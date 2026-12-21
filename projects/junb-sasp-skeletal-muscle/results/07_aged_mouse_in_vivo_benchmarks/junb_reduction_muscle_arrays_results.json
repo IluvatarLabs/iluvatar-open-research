@@ -1,0 +1,4357 @@
+{
+  "exp_136_muscle_arrays": {
+    "id": "exp_136_muscle_arrays",
+    "hypothesis": "H136A",
+    "status": "completed",
+    "started_utc": "2026-11-21T08:44:55.911633+00:00",
+    "registered_documents_sha256": {
+      "design.yaml": "192f79a793c95ae24fd9b41adb01eac8b08bf5c15e13b227c3f08e1ec1b86be7",
+      "brief.md": "7d2900b46fd4096383bfc46190a5f59b1a3e79e203db65b4157342efe6372fb4",
+      "inputs.sha256": "d75caf1871a10fbc880bdbb160020523127fc3d45f82e11cbbe08c38e07da767",
+      "search.md": "1afc3315bba72ea1f451c8c08bca1a7a060e3d5fecb825ba9adb8ecbe3a959a7"
+    },
+    "panel": [
+      "CCL2",
+      "CXCL1",
+      "CXCL2",
+      "CXCL3",
+      "CXCL6",
+      "IL6",
+      "CXCL8",
+      "SERPINE1",
+      "MMP1",
+      "MMP3",
+      "PLAU",
+      "PLAUR"
+    ],
+    "independent_target": "JUNB",
+    "parameters": {
+      "source": "registered design.yaml and brief.md at f3fa8c183bb8cc303e946b048d8c5124fb8b76fa",
+      "arms": {
+        "scramble": [
+          "GSM463622",
+          "GSM463623",
+          "GSM463626",
+          "GSM463627"
+        ],
+        "rnai": [
+          "GSM463628",
+          "GSM463629",
+          "GSM463630",
+          "GSM463631"
+        ]
+      },
+      "detection_field": "gIsPosAndSignif",
+      "minimum_detected_arrays": 6,
+      "aggregation": "log2 positive finite matrix; median spots/probe, median probes/gene, mean genes",
+      "sensitivity": "fixed features and genes; omit one accession per arm; range is descriptive"
+    },
+    "scope": {
+      "population": "eight deposited muscle arrays, GSE18664/GPL4134",
+      "unit": "accessioned muscle specimen",
+      "independent_mice_per_arm": null,
+      "mouse_overlap_across_arms": null,
+      "population_intervals_and_p_values": "undefined",
+      "inference": "finite array differences; no animal assignment or cross-assay covariance"
+    },
+    "figure_1D": {
+      "source": "Raffaello et al., doi:10.1083/jcb.201001136, Results and Fig. 1D",
+      "archive": "experiments/batch_135/storage/sources/raffaello.xml",
+      "archive_sha256_at_source_inspection": "e1a8d981ac7d2892f21fba778c5324a72d089b3f832d392c74f8e23416649a65",
+      "provenance": "Previously published group summary transcribed from the archived article",
+      "tissue": "adult mouse tibialis anterior",
+      "time_days": 12,
+      "outcome": "mean cross-sectional area of expressing muscle fibres",
+      "published_change_vs_scramble_percent": -20,
+      "caption_fibres": 500,
+      "caption_n": 4,
+      "caption_error_bars": "SEM",
+      "observation": "fibres nested within muscles",
+      "individual_mouse_ids": null,
+      "matched_array_to_histology_ids": null,
+      "linkage_status": "unverified; group and duration agree, but no individual cross-assay key was established"
+    },
+    "runs": 1,
+    "seeds": [],
+    "across_seed_sd": null,
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "provider": "local",
+      "cpu_requested": 1,
+      "gpu": "unused",
+      "cuda": "unused",
+      "seed_policy": "deterministic census",
+      "script_sha256": "df1bc088c515ed868f5524868fb398aa34ebea62565a96ee99a8d005bf3d49ef"
+    },
+    "errors": {},
+    "mappings": {
+      "MGI_single_class_one_to_one": {
+        "panel_members": {
+          "CCL2": {
+            "status": "excluded",
+            "reason": "ambiguous class assignment",
+            "mapping": {
+              "direct_classes": [
+                "52444424",
+                "52444425"
+              ],
+              "class_alternatives": {
+                "52444422": {
+                  "10090": [
+                    [
+                      "20292",
+                      "Ccl11"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "6355",
+                      "CCL8"
+                    ],
+                    [
+                      "6356",
+                      "CCL11"
+                    ],
+                    [
+                      "6357",
+                      "CCL13"
+                    ]
+                  ]
+                },
+                "52444423": {
+                  "10090": [
+                    [
+                      "20307",
+                      "Ccl8"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "6355",
+                      "CCL8"
+                    ]
+                  ]
+                },
+                "52444424": {
+                  "10090": [
+                    [
+                      "20293",
+                      "Ccl12"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "6347",
+                      "CCL2"
+                    ],
+                    [
+                      "6354",
+                      "CCL7"
+                    ],
+                    [
+                      "6355",
+                      "CCL8"
+                    ]
+                  ]
+                },
+                "52444425": {
+                  "10090": [
+                    [
+                      "20296",
+                      "Ccl2"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "6347",
+                      "CCL2"
+                    ]
+                  ]
+                },
+                "52444426": {
+                  "10090": [
+                    [
+                      "20306",
+                      "Ccl7"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "6354",
+                      "CCL7"
+                    ]
+                  ]
+                }
+              },
+              "exclusion": "ambiguous class assignment"
+            }
+          },
+          "CXCL1": {
+            "status": "excluded",
+            "reason": "ambiguous class assignment",
+            "mapping": {
+              "direct_classes": [
+                "52444971",
+                "52459387",
+                "52459388"
+              ],
+              "class_alternatives": {
+                "52444971": {
+                  "10090": [
+                    [
+                      "14825",
+                      "Cxcl1"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "2919",
+                      "CXCL1"
+                    ],
+                    [
+                      "2920",
+                      "CXCL2"
+                    ],
+                    [
+                      "2921",
+                      "CXCL3"
+                    ]
+                  ]
+                },
+                "52459387": {
+                  "10090": [
+                    [
+                      "330122",
+                      "Cxcl3"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "2919",
+                      "CXCL1"
+                    ],
+                    [
+                      "2920",
+                      "CXCL2"
+                    ],
+                    [
+                      "2921",
+                      "CXCL3"
+                    ]
+                  ]
+                },
+                "52459388": {
+                  "10090": [
+                    [
+                      "20310",
+                      "Cxcl2"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "2919",
+                      "CXCL1"
+                    ],
+                    [
+                      "2920",
+                      "CXCL2"
+                    ],
+                    [
+                      "2921",
+                      "CXCL3"
+                    ]
+                  ]
+                }
+              },
+              "exclusion": "ambiguous class assignment"
+            }
+          },
+          "CXCL2": {
+            "status": "excluded",
+            "reason": "ambiguous class assignment",
+            "mapping": {
+              "direct_classes": [
+                "52444971",
+                "52459387",
+                "52459388"
+              ],
+              "class_alternatives": {
+                "52444971": {
+                  "10090": [
+                    [
+                      "14825",
+                      "Cxcl1"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "2919",
+                      "CXCL1"
+                    ],
+                    [
+                      "2920",
+                      "CXCL2"
+                    ],
+                    [
+                      "2921",
+                      "CXCL3"
+                    ]
+                  ]
+                },
+                "52459387": {
+                  "10090": [
+                    [
+                      "330122",
+                      "Cxcl3"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "2919",
+                      "CXCL1"
+                    ],
+                    [
+                      "2920",
+                      "CXCL2"
+                    ],
+                    [
+                      "2921",
+                      "CXCL3"
+                    ]
+                  ]
+                },
+                "52459388": {
+                  "10090": [
+                    [
+                      "20310",
+                      "Cxcl2"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "2919",
+                      "CXCL1"
+                    ],
+                    [
+                      "2920",
+                      "CXCL2"
+                    ],
+                    [
+                      "2921",
+                      "CXCL3"
+                    ]
+                  ]
+                }
+              },
+              "exclusion": "ambiguous class assignment"
+            }
+          },
+          "CXCL3": {
+            "status": "excluded",
+            "reason": "ambiguous class assignment",
+            "mapping": {
+              "direct_classes": [
+                "52444971",
+                "52459387",
+                "52459388"
+              ],
+              "class_alternatives": {
+                "52444971": {
+                  "10090": [
+                    [
+                      "14825",
+                      "Cxcl1"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "2919",
+                      "CXCL1"
+                    ],
+                    [
+                      "2920",
+                      "CXCL2"
+                    ],
+                    [
+                      "2921",
+                      "CXCL3"
+                    ]
+                  ]
+                },
+                "52459387": {
+                  "10090": [
+                    [
+                      "330122",
+                      "Cxcl3"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "2919",
+                      "CXCL1"
+                    ],
+                    [
+                      "2920",
+                      "CXCL2"
+                    ],
+                    [
+                      "2921",
+                      "CXCL3"
+                    ]
+                  ]
+                },
+                "52459388": {
+                  "10090": [
+                    [
+                      "20310",
+                      "Cxcl2"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "2919",
+                      "CXCL1"
+                    ],
+                    [
+                      "2920",
+                      "CXCL2"
+                    ],
+                    [
+                      "2921",
+                      "CXCL3"
+                    ]
+                  ]
+                }
+              },
+              "exclusion": "ambiguous class assignment"
+            }
+          },
+          "CXCL6": {
+            "status": "excluded",
+            "reason": "class lacks a single identified gene in each species",
+            "mapping": {
+              "direct_classes": [
+                "52459393"
+              ],
+              "class_alternatives": {
+                "52459393": {
+                  "10090": [
+                    [
+                      "20311",
+                      "Cxcl5"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "6372",
+                      "CXCL6"
+                    ],
+                    [
+                      "6374",
+                      "CXCL5"
+                    ]
+                  ]
+                }
+              },
+              "exclusion": "class lacks a single identified gene in each species"
+            }
+          },
+          "IL6": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "singleton_entrez": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "noncontrol": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "id_and_probe_match": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "positive_finite_all_arrays": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "detected_at_least_six": {
+                "spots": 9,
+                "distinct_probes": 1
+              }
+            },
+            "spots": [
+              {
+                "id": 673,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 3871,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 15973,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 24917,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 7,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 26374,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 32039,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 32605,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 35867,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 36981,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 0,
+                  "GSM463629": 0,
+                  "GSM463630": 1,
+                  "GSM463631": 0
+                },
+                "raw_detected_arrays": 5,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": [
+                  "incomplete or insufficient raw detection"
+                ]
+              },
+              {
+                "id": 40614,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P217218": {
+                "GSM463622": 4.764208130139947,
+                "GSM463623": 4.339493737901733,
+                "GSM463626": 5.147204924942229,
+                "GSM463627": 4.430870663548153,
+                "GSM463628": 3.640823344585667,
+                "GSM463629": 3.314152693882219,
+                "GSM463630": 2.9500017490834987,
+                "GSM463631": 3.3154213159457777
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 4.764208130139947,
+              "GSM463623": 4.339493737901733,
+              "GSM463626": 5.147204924942229,
+              "GSM463627": 4.430870663548153,
+              "GSM463628": 3.640823344585667,
+              "GSM463629": 3.314152693882219,
+              "GSM463630": 2.9500017490834987,
+              "GSM463631": 3.3154213159457777
+            },
+            "arm_means_log2": {
+              "scramble": 4.670444364133015,
+              "rnai": 3.3050997758742904
+            },
+            "rnai_minus_scramble_log2": -1.3653445882587247,
+            "proportional_change": -0.6118582813689926,
+            "contrast_status": "complete",
+            "mapping": {
+              "direct_classes": [
+                "52458347"
+              ],
+              "class_alternatives": {
+                "52458347": {
+                  "10090": [
+                    [
+                      "16193",
+                      "Il6"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "3569",
+                      "IL6"
+                    ]
+                  ]
+                }
+              },
+              "mouse_entrez": "16193"
+            }
+          },
+          "CXCL8": {
+            "status": "excluded",
+            "reason": "human symbol absent from MGI report",
+            "mapping": {
+              "direct_classes": [],
+              "class_alternatives": {},
+              "exclusion": "human symbol absent from MGI report"
+            }
+          },
+          "SERPINE1": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "singleton_entrez": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "noncontrol": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "id_and_probe_match": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "positive_finite_all_arrays": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "detected_at_least_six": {
+                "spots": 1,
+                "distinct_probes": 1
+              }
+            },
+            "spots": [
+              {
+                "id": 9723,
+                "gene_id_field": "18787",
+                "annotation_probe": "A_52_P207173",
+                "gpl_probe": "A_52_P207173",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 0,
+                  "GSM463623": 0,
+                  "GSM463626": 0,
+                  "GSM463627": 0,
+                  "GSM463628": 0,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 0
+                },
+                "raw_detected_arrays": 0,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": [
+                  "incomplete or insufficient raw detection"
+                ]
+              },
+              {
+                "id": 18383,
+                "gene_id_field": "18787",
+                "annotation_probe": "A_51_P183571",
+                "gpl_probe": "A_51_P183571",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P183571": {
+                "GSM463622": 7.637168247394603,
+                "GSM463623": 7.589276615089814,
+                "GSM463626": 7.8526855523485795,
+                "GSM463627": 7.375528213574793,
+                "GSM463628": 8.455840909126398,
+                "GSM463629": 7.651948610723446,
+                "GSM463630": 7.258801556711595,
+                "GSM463631": 6.984988018635179
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 7.637168247394603,
+              "GSM463623": 7.589276615089814,
+              "GSM463626": 7.8526855523485795,
+              "GSM463627": 7.375528213574793,
+              "GSM463628": 8.455840909126398,
+              "GSM463629": 7.651948610723446,
+              "GSM463630": 7.258801556711595,
+              "GSM463631": 6.984988018635179
+            },
+            "arm_means_log2": {
+              "scramble": 7.613664657101947,
+              "rnai": 7.587894773799155
+            },
+            "rnai_minus_scramble_log2": -0.025769883302792174,
+            "proportional_change": -0.01770373632160549,
+            "contrast_status": "complete",
+            "mapping": {
+              "direct_classes": [
+                "52450617"
+              ],
+              "class_alternatives": {
+                "52450617": {
+                  "10090": [
+                    [
+                      "18787",
+                      "Serpine1"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "5054",
+                      "SERPINE1"
+                    ]
+                  ]
+                }
+              },
+              "mouse_entrez": "18787"
+            }
+          },
+          "MMP1": {
+            "status": "excluded",
+            "reason": "ambiguous class assignment",
+            "mapping": {
+              "direct_classes": [
+                "52461012",
+                "52461013"
+              ],
+              "class_alternatives": {
+                "52461012": {
+                  "10090": [
+                    [
+                      "83996",
+                      "Mmp1b"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "4312",
+                      "MMP1"
+                    ]
+                  ]
+                },
+                "52461013": {
+                  "10090": [
+                    [
+                      "83995",
+                      "Mmp1a"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "4312",
+                      "MMP1"
+                    ]
+                  ]
+                }
+              },
+              "exclusion": "ambiguous class assignment"
+            }
+          },
+          "MMP3": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "singleton_entrez": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "noncontrol": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "id_and_probe_match": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "positive_finite_all_arrays": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "detected_at_least_six": {
+                "spots": 1,
+                "distinct_probes": 1
+              }
+            },
+            "spots": [
+              {
+                "id": 28608,
+                "gene_id_field": "17392",
+                "annotation_probe": "A_51_P255699",
+                "gpl_probe": "A_51_P255699",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P255699": {
+                "GSM463622": 10.074308741440255,
+                "GSM463623": 10.042001306279133,
+                "GSM463626": 10.156399144871584,
+                "GSM463627": 9.909424356698473,
+                "GSM463628": 9.60246690183057,
+                "GSM463629": 10.400078902622013,
+                "GSM463630": 8.481799431665753,
+                "GSM463631": 9.484948734468157
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 10.074308741440255,
+              "GSM463623": 10.042001306279133,
+              "GSM463626": 10.156399144871584,
+              "GSM463627": 9.909424356698473,
+              "GSM463628": 9.60246690183057,
+              "GSM463629": 10.400078902622013,
+              "GSM463630": 8.481799431665753,
+              "GSM463631": 9.484948734468157
+            },
+            "arm_means_log2": {
+              "scramble": 10.045533387322362,
+              "rnai": 9.492323492646623
+            },
+            "rnai_minus_scramble_log2": -0.5532098946757387,
+            "proportional_change": -0.31849785388960694,
+            "contrast_status": "complete",
+            "mapping": {
+              "direct_classes": [
+                "52461018"
+              ],
+              "class_alternatives": {
+                "52461018": {
+                  "10090": [
+                    [
+                      "17392",
+                      "Mmp3"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "4314",
+                      "MMP3"
+                    ]
+                  ]
+                }
+              },
+              "mouse_entrez": "17392"
+            }
+          },
+          "PLAU": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "singleton_entrez": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "noncontrol": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "id_and_probe_match": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "positive_finite_all_arrays": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "detected_at_least_six": {
+                "spots": 2,
+                "distinct_probes": 2
+              }
+            },
+            "spots": [
+              {
+                "id": 16862,
+                "gene_id_field": "18792",
+                "annotation_probe": "A_51_P305311",
+                "gpl_probe": "A_51_P305311",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 0,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 30403,
+                "gene_id_field": "18792",
+                "annotation_probe": "A_52_P302433",
+                "gpl_probe": "A_52_P302433",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P305311": {
+                "GSM463622": 2.731454807698346,
+                "GSM463623": 2.6544928258834615,
+                "GSM463626": 3.9053268287875067,
+                "GSM463627": 3.3746917520969255,
+                "GSM463628": 3.2441259432837293,
+                "GSM463629": 2.6616356023359593,
+                "GSM463630": 3.3088850574117634,
+                "GSM463631": 3.106432077816929
+              },
+              "A_52_P302433": {
+                "GSM463622": 6.89079625823641,
+                "GSM463623": 6.625343557572986,
+                "GSM463626": 7.253256579781154,
+                "GSM463627": 7.596096555779968,
+                "GSM463628": 7.427312844134964,
+                "GSM463629": 7.122957378695552,
+                "GSM463630": 7.131599772794423,
+                "GSM463631": 7.377969643818794
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 4.811125532967377,
+              "GSM463623": 4.639918191728224,
+              "GSM463626": 5.57929170428433,
+              "GSM463627": 5.485394153938447,
+              "GSM463628": 5.335719393709347,
+              "GSM463629": 4.892296490515756,
+              "GSM463630": 5.220242415103093,
+              "GSM463631": 5.242200860817862
+            },
+            "arm_means_log2": {
+              "scramble": 5.128932395729595,
+              "rnai": 5.172614790036514
+            },
+            "rnai_minus_scramble_log2": 0.043682394306919115,
+            "proportional_change": 0.030741378687490606,
+            "contrast_status": "complete",
+            "mapping": {
+              "direct_classes": [
+                "52453099"
+              ],
+              "class_alternatives": {
+                "52453099": {
+                  "10090": [
+                    [
+                      "18792",
+                      "Plau"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "5328",
+                      "PLAU"
+                    ]
+                  ]
+                }
+              },
+              "mouse_entrez": "18792"
+            }
+          },
+          "PLAUR": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "singleton_entrez": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "noncontrol": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "id_and_probe_match": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "positive_finite_all_arrays": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "detected_at_least_six": {
+                "spots": 2,
+                "distinct_probes": 2
+              }
+            },
+            "spots": [
+              {
+                "id": 3471,
+                "gene_id_field": "18793",
+                "annotation_probe": "A_52_P681310",
+                "gpl_probe": "A_52_P681310",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 4827,
+                "gene_id_field": "18793",
+                "annotation_probe": "A_51_P112405",
+                "gpl_probe": "A_51_P112405",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P112405": {
+                "GSM463622": 7.261389773250148,
+                "GSM463623": 7.20811240094161,
+                "GSM463626": 8.918676926815126,
+                "GSM463627": 9.637756945412145,
+                "GSM463628": 6.999295387023411,
+                "GSM463629": 6.608809242675524,
+                "GSM463630": 6.856269889697618,
+                "GSM463631": 9.179131566395528
+              },
+              "A_52_P681310": {
+                "GSM463622": 8.735556023911535,
+                "GSM463623": 8.739358707433395,
+                "GSM463626": 10.45994384837493,
+                "GSM463627": 10.800596610957857,
+                "GSM463628": 8.326991174900817,
+                "GSM463629": 8.316564385396942,
+                "GSM463630": 7.951284714966972,
+                "GSM463631": 10.374224426123732
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 7.998472898580841,
+              "GSM463623": 7.973735554187503,
+              "GSM463626": 9.689310387595029,
+              "GSM463627": 10.219176778185002,
+              "GSM463628": 7.663143280962114,
+              "GSM463629": 7.462686814036234,
+              "GSM463630": 7.403777302332295,
+              "GSM463631": 9.776677996259629
+            },
+            "arm_means_log2": {
+              "scramble": 8.970173904637093,
+              "rnai": 8.076571348397568
+            },
+            "rnai_minus_scramble_log2": -0.8936025562395251,
+            "proportional_change": -0.4617316720929574,
+            "contrast_status": "complete",
+            "mapping": {
+              "direct_classes": [
+                "52449963"
+              ],
+              "class_alternatives": {
+                "52449963": {
+                  "10090": [
+                    [
+                      "18793",
+                      "Plaur"
+                    ]
+                  ],
+                  "9606": [
+                    [
+                      "5329",
+                      "PLAUR"
+                    ]
+                  ]
+                }
+              },
+              "mouse_entrez": "18793"
+            }
+          }
+        },
+        "target": {
+          "symbol": "JUNB",
+          "stages": {
+            "annotation_candidate": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "singleton_entrez": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "noncontrol": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "id_and_probe_match": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "positive_finite_all_arrays": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "detected_at_least_six": {
+              "spots": 2,
+              "distinct_probes": 2
+            }
+          },
+          "spots": [
+            {
+              "id": 36509,
+              "gene_id_field": "16477",
+              "annotation_probe": "A_51_P159194",
+              "gpl_probe": "A_51_P159194",
+              "gpl_control_type": "FALSE",
+              "raw_flags": {
+                "GSM463622": 1,
+                "GSM463623": 1,
+                "GSM463626": 1,
+                "GSM463627": 1,
+                "GSM463628": 1,
+                "GSM463629": 1,
+                "GSM463630": 1,
+                "GSM463631": 1
+              },
+              "raw_detected_arrays": 8,
+              "valid_flag_count": 8,
+              "annotation_id_unique": true,
+              "raw_missing_ids": [],
+              "raw_probe_mismatches": {},
+              "missing_or_nonpositive_signals": [],
+              "matrix_id_present": true,
+              "exclusions": []
+            },
+            {
+              "id": 45074,
+              "gene_id_field": "16477",
+              "annotation_probe": "A_51_P159201",
+              "gpl_probe": "A_51_P159201",
+              "gpl_control_type": "FALSE",
+              "raw_flags": {
+                "GSM463622": 1,
+                "GSM463623": 1,
+                "GSM463626": 1,
+                "GSM463627": 1,
+                "GSM463628": 1,
+                "GSM463629": 1,
+                "GSM463630": 1,
+                "GSM463631": 1
+              },
+              "raw_detected_arrays": 8,
+              "valid_flag_count": 8,
+              "annotation_id_unique": true,
+              "raw_missing_ids": [],
+              "raw_probe_mismatches": {},
+              "missing_or_nonpositive_signals": [],
+              "matrix_id_present": true,
+              "exclusions": []
+            }
+          ],
+          "status": "measured",
+          "probe_medians_log2": {
+            "A_51_P159194": {
+              "GSM463622": 13.682912310861331,
+              "GSM463623": 13.750549980978473,
+              "GSM463626": 14.080463637605396,
+              "GSM463627": 13.001188254604154,
+              "GSM463628": 12.740834826145262,
+              "GSM463629": 12.886077584873094,
+              "GSM463630": 12.27884869960845,
+              "GSM463631": 12.736877536361627
+            },
+            "A_51_P159201": {
+              "GSM463622": 14.144797630771318,
+              "GSM463623": 14.130037577732521,
+              "GSM463626": 14.57902123937842,
+              "GSM463627": 13.882260929099804,
+              "GSM463628": 12.89947493961432,
+              "GSM463629": 13.147185046401386,
+              "GSM463630": 13.116750068218584,
+              "GSM463631": 13.7638347994296
+            }
+          },
+          "per_array_log2": {
+            "GSM463622": 13.913854970816324,
+            "GSM463623": 13.940293779355496,
+            "GSM463626": 14.329742438491909,
+            "GSM463627": 13.44172459185198,
+            "GSM463628": 12.820154882879791,
+            "GSM463629": 13.016631315637241,
+            "GSM463630": 12.697799383913516,
+            "GSM463631": 13.250356167895614
+          },
+          "arm_means_log2": {
+            "scramble": 13.906403945128927,
+            "rnai": 12.946235437581542
+          },
+          "rnai_minus_scramble_log2": -0.9601685075473849,
+          "proportional_change": -0.4860031252862601,
+          "contrast_status": "complete",
+          "omissions": [
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 13.903920269899794,
+                "rnai": 12.98826228914879
+              },
+              "rnai_minus_scramble_log2": -0.9156579807510035,
+              "proportional_change": -0.46989795207470564
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 13.903920269899794,
+                "rnai": 12.922770144896306
+              },
+              "rnai_minus_scramble_log2": -0.981150125003488,
+              "proportional_change": -0.49342426628711045
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 13.903920269899794,
+                "rnai": 13.029047455470883
+              },
+              "rnai_minus_scramble_log2": -0.8748728144289117,
+              "proportional_change": -0.4546980628836489
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 13.903920269899794,
+                "rnai": 12.844861860810184
+              },
+              "rnai_minus_scramble_log2": -1.0590584090896105,
+              "proportional_change": -0.520054800981194
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 13.895107333720071,
+                "rnai": 12.98826228914879
+              },
+              "rnai_minus_scramble_log2": -0.9068450445712806,
+              "proportional_change": -0.4666498271618754
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 13.895107333720071,
+                "rnai": 12.922770144896306
+              },
+              "rnai_minus_scramble_log2": -0.9723371888237651,
+              "proportional_change": -0.49032029551893874
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 13.895107333720071,
+                "rnai": 13.029047455470883
+              },
+              "rnai_minus_scramble_log2": -0.8660598782491888,
+              "proportional_change": -0.45135680281137736
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 13.895107333720071,
+                "rnai": 12.844861860810184
+              },
+              "rnai_minus_scramble_log2": -1.0502454729098876,
+              "proportional_change": -0.5171140050272309
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 13.765291114007931,
+                "rnai": 12.98826228914879
+              },
+              "rnai_minus_scramble_log2": -0.7770288248591406,
+              "proportional_change": -0.41643260880776656
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 13.765291114007931,
+                "rnai": 12.922770144896306
+              },
+              "rnai_minus_scramble_log2": -0.8425209691116251,
+              "proportional_change": -0.44233175381774137
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 13.765291114007931,
+                "rnai": 13.029047455470883
+              },
+              "rnai_minus_scramble_log2": -0.7362436585370489,
+              "proportional_change": -0.3996996802775865
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 13.765291114007931,
+                "rnai": 12.844861860810184
+              },
+              "rnai_minus_scramble_log2": -0.9204292531977476,
+              "proportional_change": -0.4716482065994343
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 14.06129706288791,
+                "rnai": 12.98826228914879
+              },
+              "rnai_minus_scramble_log2": -1.0730347737391188,
+              "proportional_change": -0.5246819062669128
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 14.06129706288791,
+                "rnai": 12.922770144896306
+              },
+              "rnai_minus_scramble_log2": -1.1385269179916033,
+              "proportional_change": -0.5457768687704
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 14.06129706288791,
+                "rnai": 13.029047455470883
+              },
+              "rnai_minus_scramble_log2": -1.032249607417027,
+              "proportional_change": -0.5110528656255429
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 14.06129706288791,
+                "rnai": 12.844861860810184
+              },
+              "rnai_minus_scramble_log2": -1.2164352020777258,
+              "proportional_change": -0.5696552428220099
+            }
+          ],
+          "omission_range_log2": [
+            -1.2164352020777258,
+            -0.7362436585370489
+          ],
+          "mapping": {
+            "direct_classes": [
+              "52449741"
+            ],
+            "class_alternatives": {
+              "52449741": {
+                "10090": [
+                  [
+                    "16477",
+                    "Junb"
+                  ]
+                ],
+                "9606": [
+                  [
+                    "3726",
+                    "JUNB"
+                  ]
+                ]
+              }
+            },
+            "mouse_entrez": "16477"
+          }
+        },
+        "panel": {
+          "denominator": 12,
+          "verified_members": [
+            "IL6",
+            "SERPINE1",
+            "MMP3",
+            "PLAU",
+            "PLAUR"
+          ],
+          "exclusions": {
+            "CCL2": "ambiguous class assignment",
+            "CXCL1": "ambiguous class assignment",
+            "CXCL2": "ambiguous class assignment",
+            "CXCL3": "ambiguous class assignment",
+            "CXCL6": "class lacks a single identified gene in each species",
+            "CXCL8": "human symbol absent from MGI report",
+            "MMP1": "ambiguous class assignment"
+          },
+          "unresolved": [],
+          "verified_count": 5,
+          "coverage": 5,
+          "coverage_class": "partial",
+          "score_name": "partial panel (IL6, SERPINE1, MMP3, PLAU, PLAUR)",
+          "score_status": "measured",
+          "per_array_log2": {
+            "GSM463622": 7.057056710104606,
+            "GSM463623": 6.9168850810372815,
+            "GSM463626": 7.68497834280835,
+            "GSM463627": 7.484078833188974,
+            "GSM463628": 6.939598766042819,
+            "GSM463629": 6.744232702355933,
+            "GSM463630": 6.2629244909792465,
+            "GSM463631": 6.960847385225321
+          },
+          "arm_means_log2": {
+            "scramble": 7.2857497417848025,
+            "rnai": 6.726900836150829
+          },
+          "rnai_minus_scramble_log2": -0.5588489056339734,
+          "proportional_change": -0.32115641806422257,
+          "contrast_status": "complete",
+          "omissions": [
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 7.361980752344869,
+                "rnai": 6.6560015261868335
+              },
+              "rnai_minus_scramble_log2": -0.7059792261580355,
+              "proportional_change": -0.38697374286960695
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 7.361980752344869,
+                "rnai": 6.721123547415796
+              },
+              "rnai_minus_scramble_log2": -0.6408572049290733,
+              "proportional_change": -0.35866822402317944
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 7.361980752344869,
+                "rnai": 6.88155961787469
+              },
+              "rnai_minus_scramble_log2": -0.48042113447017876,
+              "proportional_change": -0.2832316370747051
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 7.361980752344869,
+                "rnai": 6.648918653125999
+              },
+              "rnai_minus_scramble_log2": -0.7130620992188703,
+              "proportional_change": -0.3899760032399996
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 7.408704628700643,
+                "rnai": 6.6560015261868335
+              },
+              "rnai_minus_scramble_log2": -0.7527031025138093,
+              "proportional_change": -0.40650947715415664
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 7.408704628700643,
+                "rnai": 6.721123547415796
+              },
+              "rnai_minus_scramble_log2": -0.6875810812848471,
+              "proportional_change": -0.37910598997201483
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 7.408704628700643,
+                "rnai": 6.88155961787469
+              },
+              "rnai_minus_scramble_log2": -0.5271450108259526,
+              "proportional_change": -0.30607339322920835
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 7.408704628700643,
+                "rnai": 6.648918653125999
+              },
+              "rnai_minus_scramble_log2": -0.7597859755746441,
+              "proportional_change": -0.40941606240432915
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 7.15267354144362,
+                "rnai": 6.6560015261868335
+              },
+              "rnai_minus_scramble_log2": -0.4966720152567863,
+              "proportional_change": -0.2912601939474625
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 7.15267354144362,
+                "rnai": 6.721123547415796
+              },
+              "rnai_minus_scramble_log2": -0.431549994027824,
+              "proportional_change": -0.2585352532061944
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 7.15267354144362,
+                "rnai": 6.88155961787469
+              },
+              "rnai_minus_scramble_log2": -0.2711139235689295,
+              "proportional_change": -0.17132053543309433
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 7.15267354144362,
+                "rnai": 6.648918653125999
+              },
+              "rnai_minus_scramble_log2": -0.503754888317621,
+              "proportional_change": -0.29473120584602563
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 7.219640044650078,
+                "rnai": 6.6560015261868335
+              },
+              "rnai_minus_scramble_log2": -0.5636385184632449,
+              "proportional_change": -0.32340637847587306
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 7.219640044650078,
+                "rnai": 6.721123547415796
+              },
+              "rnai_minus_scramble_log2": -0.4985164972342826,
+              "proportional_change": -0.29216573701449067
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 7.219640044650078,
+                "rnai": 6.88155961787469
+              },
+              "rnai_minus_scramble_log2": -0.3380804267753881,
+              "proportional_change": -0.2089068015851856
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 7.219640044650078,
+                "rnai": 6.648918653125999
+              },
+              "rnai_minus_scramble_log2": -0.5707213915240796,
+              "proportional_change": -0.3267199563090166
+            }
+          ],
+          "omission_range_log2": [
+            -0.7597859755746441,
+            -0.2711139235689295
+          ]
+        }
+      },
+      "Ensembl_116_one_to_one": {
+        "panel_members": {
+          "CCL2": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "singleton_entrez": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "noncontrol": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "id_and_probe_match": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "positive_finite_all_arrays": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "detected_at_least_six": {
+                "spots": 10,
+                "distinct_probes": 1
+              }
+            },
+            "spots": [
+              {
+                "id": 2495,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 13304,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 20013,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 22627,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 24552,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 34602,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 35743,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 39024,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 42529,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 44566,
+                "gene_id_field": "20296",
+                "annotation_probe": "A_51_P286737",
+                "gpl_probe": "A_51_P286737",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P286737": {
+                "GSM463622": 12.16995934619704,
+                "GSM463623": 12.09383017558508,
+                "GSM463626": 12.771896584324903,
+                "GSM463627": 12.65248771796529,
+                "GSM463628": 10.283822111672475,
+                "GSM463629": 11.439561845681972,
+                "GSM463630": 11.671527067586606,
+                "GSM463631": 11.334018653096564
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 12.16995934619704,
+              "GSM463623": 12.09383017558508,
+              "GSM463626": 12.771896584324903,
+              "GSM463627": 12.65248771796529,
+              "GSM463628": 10.283822111672475,
+              "GSM463629": 11.439561845681972,
+              "GSM463630": 11.671527067586606,
+              "GSM463631": 11.334018653096564
+            },
+            "arm_means_log2": {
+              "scramble": 12.422043456018077,
+              "rnai": 11.182232419509404
+            },
+            "rnai_minus_scramble_log2": -1.239811036508673,
+            "proportional_change": -0.5765718870433851,
+            "contrast_status": "complete",
+            "mapping": {
+              "human_id": "ENSG00000108691",
+              "mouse_relationships": [
+                {
+                  "species": "mus_musculus",
+                  "protein_id": "ENSMUSP00000000193",
+                  "type": "ortholog_one2one",
+                  "id": "ENSMUSG00000035385",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES",
+                  "taxonomy_level": "Euarchontoglires"
+                }
+              ],
+              "xref_file": "xref-ENSMUSG00000035385.json",
+              "entrez_alternatives": [
+                "20296"
+              ],
+              "mouse_entrez": "20296"
+            }
+          },
+          "CXCL1": {
+            "status": "excluded",
+            "reason": "no unique one-to-one mouse ortholog",
+            "mapping": {
+              "human_id": "ENSG00000163739",
+              "mouse_relationships": [],
+              "exclusion": "no unique one-to-one mouse ortholog"
+            }
+          },
+          "CXCL2": {
+            "status": "excluded",
+            "reason": "no unique one-to-one mouse ortholog",
+            "mapping": {
+              "human_id": "ENSG00000081041",
+              "mouse_relationships": [],
+              "exclusion": "no unique one-to-one mouse ortholog"
+            }
+          },
+          "CXCL3": {
+            "status": "excluded",
+            "reason": "no unique one-to-one mouse ortholog",
+            "mapping": {
+              "human_id": "ENSG00000163734",
+              "mouse_relationships": [
+                {
+                  "id": "ENSMUSG00000058427",
+                  "species": "mus_musculus",
+                  "taxonomy_level": "Eutheria",
+                  "type": "ortholog_one2many",
+                  "protein_id": "ENSMUSP00000074885",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES"
+                },
+                {
+                  "taxonomy_level": "Eutheria",
+                  "species": "mus_musculus",
+                  "id": "ENSMUSG00000029379",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES",
+                  "protein_id": "ENSMUSP00000031326",
+                  "type": "ortholog_one2many"
+                },
+                {
+                  "taxonomy_level": "Eutheria",
+                  "id": "ENSMUSG00000029380",
+                  "species": "mus_musculus",
+                  "type": "ortholog_one2many",
+                  "protein_id": "ENSMUSP00000031327",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES"
+                }
+              ],
+              "exclusion": "no unique one-to-one mouse ortholog"
+            }
+          },
+          "CXCL6": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "singleton_entrez": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "noncontrol": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "id_and_probe_match": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "positive_finite_all_arrays": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "detected_at_least_six": {
+                "spots": 0,
+                "distinct_probes": 0
+              }
+            },
+            "spots": [
+              {
+                "id": 24451,
+                "gene_id_field": "20311",
+                "annotation_probe": "A_52_P295432",
+                "gpl_probe": "A_52_P295432",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 0,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 1,
+                  "GSM463631": 0
+                },
+                "raw_detected_arrays": 5,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": [
+                  "incomplete or insufficient raw detection"
+                ]
+              }
+            ],
+            "status": "excluded",
+            "reason": "no spots at stage detected_at_least_six",
+            "mapping": {
+              "human_id": "ENSG00000124875",
+              "mouse_relationships": [
+                {
+                  "species": "mus_musculus",
+                  "id": "ENSMUSG00000029371",
+                  "protein_id": "ENSMUSP00000031318",
+                  "type": "ortholog_one2one",
+                  "taxonomy_level": "Euarchontoglires",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES"
+                }
+              ],
+              "xref_file": "xref-ENSMUSG00000029371.json",
+              "entrez_alternatives": [
+                "20311"
+              ],
+              "mouse_entrez": "20311"
+            }
+          },
+          "IL6": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "singleton_entrez": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "noncontrol": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "id_and_probe_match": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "positive_finite_all_arrays": {
+                "spots": 10,
+                "distinct_probes": 1
+              },
+              "detected_at_least_six": {
+                "spots": 9,
+                "distinct_probes": 1
+              }
+            },
+            "spots": [
+              {
+                "id": 673,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 3871,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 15973,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 24917,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 7,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 26374,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 32039,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 32605,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 35867,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 36981,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 0,
+                  "GSM463629": 0,
+                  "GSM463630": 1,
+                  "GSM463631": 0
+                },
+                "raw_detected_arrays": 5,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": [
+                  "incomplete or insufficient raw detection"
+                ]
+              },
+              {
+                "id": 40614,
+                "gene_id_field": "16193",
+                "annotation_probe": "A_51_P217218",
+                "gpl_probe": "A_51_P217218",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P217218": {
+                "GSM463622": 4.764208130139947,
+                "GSM463623": 4.339493737901733,
+                "GSM463626": 5.147204924942229,
+                "GSM463627": 4.430870663548153,
+                "GSM463628": 3.640823344585667,
+                "GSM463629": 3.314152693882219,
+                "GSM463630": 2.9500017490834987,
+                "GSM463631": 3.3154213159457777
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 4.764208130139947,
+              "GSM463623": 4.339493737901733,
+              "GSM463626": 5.147204924942229,
+              "GSM463627": 4.430870663548153,
+              "GSM463628": 3.640823344585667,
+              "GSM463629": 3.314152693882219,
+              "GSM463630": 2.9500017490834987,
+              "GSM463631": 3.3154213159457777
+            },
+            "arm_means_log2": {
+              "scramble": 4.670444364133015,
+              "rnai": 3.3050997758742904
+            },
+            "rnai_minus_scramble_log2": -1.3653445882587247,
+            "proportional_change": -0.6118582813689926,
+            "contrast_status": "complete",
+            "mapping": {
+              "human_id": "ENSG00000136244",
+              "mouse_relationships": [
+                {
+                  "id": "ENSMUSG00000025746",
+                  "protein_id": "ENSMUSP00000026845",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES",
+                  "taxonomy_level": "Euarchontoglires",
+                  "species": "mus_musculus",
+                  "type": "ortholog_one2one"
+                }
+              ],
+              "xref_file": "xref-ENSMUSG00000025746.json",
+              "entrez_alternatives": [
+                "16193"
+              ],
+              "mouse_entrez": "16193"
+            }
+          },
+          "CXCL8": {
+            "status": "excluded",
+            "reason": "no unique one-to-one mouse ortholog",
+            "mapping": {
+              "human_id": "ENSG00000169429",
+              "mouse_relationships": [],
+              "exclusion": "no unique one-to-one mouse ortholog"
+            }
+          },
+          "SERPINE1": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "singleton_entrez": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "noncontrol": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "id_and_probe_match": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "positive_finite_all_arrays": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "detected_at_least_six": {
+                "spots": 1,
+                "distinct_probes": 1
+              }
+            },
+            "spots": [
+              {
+                "id": 9723,
+                "gene_id_field": "18787",
+                "annotation_probe": "A_52_P207173",
+                "gpl_probe": "A_52_P207173",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 0,
+                  "GSM463623": 0,
+                  "GSM463626": 0,
+                  "GSM463627": 0,
+                  "GSM463628": 0,
+                  "GSM463629": 0,
+                  "GSM463630": 0,
+                  "GSM463631": 0
+                },
+                "raw_detected_arrays": 0,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": [
+                  "incomplete or insufficient raw detection"
+                ]
+              },
+              {
+                "id": 18383,
+                "gene_id_field": "18787",
+                "annotation_probe": "A_51_P183571",
+                "gpl_probe": "A_51_P183571",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P183571": {
+                "GSM463622": 7.637168247394603,
+                "GSM463623": 7.589276615089814,
+                "GSM463626": 7.8526855523485795,
+                "GSM463627": 7.375528213574793,
+                "GSM463628": 8.455840909126398,
+                "GSM463629": 7.651948610723446,
+                "GSM463630": 7.258801556711595,
+                "GSM463631": 6.984988018635179
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 7.637168247394603,
+              "GSM463623": 7.589276615089814,
+              "GSM463626": 7.8526855523485795,
+              "GSM463627": 7.375528213574793,
+              "GSM463628": 8.455840909126398,
+              "GSM463629": 7.651948610723446,
+              "GSM463630": 7.258801556711595,
+              "GSM463631": 6.984988018635179
+            },
+            "arm_means_log2": {
+              "scramble": 7.613664657101947,
+              "rnai": 7.587894773799155
+            },
+            "rnai_minus_scramble_log2": -0.025769883302792174,
+            "proportional_change": -0.01770373632160549,
+            "contrast_status": "complete",
+            "mapping": {
+              "human_id": "ENSG00000106366",
+              "mouse_relationships": [
+                {
+                  "id": "ENSMUSG00000037411",
+                  "protein_id": "ENSMUSP00000039586",
+                  "species": "mus_musculus",
+                  "type": "ortholog_one2one",
+                  "taxonomy_level": "Euarchontoglires",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES"
+                }
+              ],
+              "xref_file": "xref-ENSMUSG00000037411.json",
+              "entrez_alternatives": [
+                "18787"
+              ],
+              "mouse_entrez": "18787"
+            }
+          },
+          "MMP1": {
+            "status": "excluded",
+            "reason": "no unique one-to-one mouse ortholog",
+            "mapping": {
+              "human_id": "ENSG00000196611",
+              "mouse_relationships": [
+                {
+                  "species": "mus_musculus",
+                  "protein_id": "ENSMUSP00000047261",
+                  "type": "ortholog_one2many",
+                  "id": "ENSMUSG00000041620",
+                  "taxonomy_level": "Euarchontoglires",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES"
+                },
+                {
+                  "taxonomy_level": "Euarchontoglires",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES",
+                  "id": "ENSMUSG00000043089",
+                  "protein_id": "ENSMUSP00000151193",
+                  "type": "ortholog_one2many",
+                  "species": "mus_musculus"
+                }
+              ],
+              "exclusion": "no unique one-to-one mouse ortholog"
+            }
+          },
+          "MMP3": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "singleton_entrez": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "noncontrol": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "id_and_probe_match": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "positive_finite_all_arrays": {
+                "spots": 1,
+                "distinct_probes": 1
+              },
+              "detected_at_least_six": {
+                "spots": 1,
+                "distinct_probes": 1
+              }
+            },
+            "spots": [
+              {
+                "id": 28608,
+                "gene_id_field": "17392",
+                "annotation_probe": "A_51_P255699",
+                "gpl_probe": "A_51_P255699",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P255699": {
+                "GSM463622": 10.074308741440255,
+                "GSM463623": 10.042001306279133,
+                "GSM463626": 10.156399144871584,
+                "GSM463627": 9.909424356698473,
+                "GSM463628": 9.60246690183057,
+                "GSM463629": 10.400078902622013,
+                "GSM463630": 8.481799431665753,
+                "GSM463631": 9.484948734468157
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 10.074308741440255,
+              "GSM463623": 10.042001306279133,
+              "GSM463626": 10.156399144871584,
+              "GSM463627": 9.909424356698473,
+              "GSM463628": 9.60246690183057,
+              "GSM463629": 10.400078902622013,
+              "GSM463630": 8.481799431665753,
+              "GSM463631": 9.484948734468157
+            },
+            "arm_means_log2": {
+              "scramble": 10.045533387322362,
+              "rnai": 9.492323492646623
+            },
+            "rnai_minus_scramble_log2": -0.5532098946757387,
+            "proportional_change": -0.31849785388960694,
+            "contrast_status": "complete",
+            "mapping": {
+              "human_id": "ENSG00000149968",
+              "mouse_relationships": [
+                {
+                  "taxonomy_level": "Euarchontoglires",
+                  "type": "ortholog_one2one",
+                  "species": "mus_musculus",
+                  "id": "ENSMUSG00000043613",
+                  "protein_id": "ENSMUSP00000034497",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES"
+                }
+              ],
+              "xref_file": "xref-ENSMUSG00000043613.json",
+              "entrez_alternatives": [
+                "17392"
+              ],
+              "mouse_entrez": "17392"
+            }
+          },
+          "PLAU": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "singleton_entrez": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "noncontrol": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "id_and_probe_match": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "positive_finite_all_arrays": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "detected_at_least_six": {
+                "spots": 2,
+                "distinct_probes": 2
+              }
+            },
+            "spots": [
+              {
+                "id": 16862,
+                "gene_id_field": "18792",
+                "annotation_probe": "A_51_P305311",
+                "gpl_probe": "A_51_P305311",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 0,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 0,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 6,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 30403,
+                "gene_id_field": "18792",
+                "annotation_probe": "A_52_P302433",
+                "gpl_probe": "A_52_P302433",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P305311": {
+                "GSM463622": 2.731454807698346,
+                "GSM463623": 2.6544928258834615,
+                "GSM463626": 3.9053268287875067,
+                "GSM463627": 3.3746917520969255,
+                "GSM463628": 3.2441259432837293,
+                "GSM463629": 2.6616356023359593,
+                "GSM463630": 3.3088850574117634,
+                "GSM463631": 3.106432077816929
+              },
+              "A_52_P302433": {
+                "GSM463622": 6.89079625823641,
+                "GSM463623": 6.625343557572986,
+                "GSM463626": 7.253256579781154,
+                "GSM463627": 7.596096555779968,
+                "GSM463628": 7.427312844134964,
+                "GSM463629": 7.122957378695552,
+                "GSM463630": 7.131599772794423,
+                "GSM463631": 7.377969643818794
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 4.811125532967377,
+              "GSM463623": 4.639918191728224,
+              "GSM463626": 5.57929170428433,
+              "GSM463627": 5.485394153938447,
+              "GSM463628": 5.335719393709347,
+              "GSM463629": 4.892296490515756,
+              "GSM463630": 5.220242415103093,
+              "GSM463631": 5.242200860817862
+            },
+            "arm_means_log2": {
+              "scramble": 5.128932395729595,
+              "rnai": 5.172614790036514
+            },
+            "rnai_minus_scramble_log2": 0.043682394306919115,
+            "proportional_change": 0.030741378687490606,
+            "contrast_status": "complete",
+            "mapping": {
+              "human_id": "ENSG00000122861",
+              "mouse_relationships": [
+                {
+                  "protein_id": "ENSMUSP00000022368",
+                  "type": "ortholog_one2one",
+                  "id": "ENSMUSG00000021822",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES",
+                  "taxonomy_level": "Eutheria",
+                  "species": "mus_musculus"
+                }
+              ],
+              "xref_file": "xref-ENSMUSG00000021822.json",
+              "entrez_alternatives": [
+                "18792"
+              ],
+              "mouse_entrez": "18792"
+            }
+          },
+          "PLAUR": {
+            "stages": {
+              "annotation_candidate": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "singleton_entrez": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "noncontrol": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "id_and_probe_match": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "positive_finite_all_arrays": {
+                "spots": 2,
+                "distinct_probes": 2
+              },
+              "detected_at_least_six": {
+                "spots": 2,
+                "distinct_probes": 2
+              }
+            },
+            "spots": [
+              {
+                "id": 3471,
+                "gene_id_field": "18793",
+                "annotation_probe": "A_52_P681310",
+                "gpl_probe": "A_52_P681310",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              },
+              {
+                "id": 4827,
+                "gene_id_field": "18793",
+                "annotation_probe": "A_51_P112405",
+                "gpl_probe": "A_51_P112405",
+                "gpl_control_type": "FALSE",
+                "raw_flags": {
+                  "GSM463622": 1,
+                  "GSM463623": 1,
+                  "GSM463626": 1,
+                  "GSM463627": 1,
+                  "GSM463628": 1,
+                  "GSM463629": 1,
+                  "GSM463630": 1,
+                  "GSM463631": 1
+                },
+                "raw_detected_arrays": 8,
+                "valid_flag_count": 8,
+                "annotation_id_unique": true,
+                "raw_missing_ids": [],
+                "raw_probe_mismatches": {},
+                "missing_or_nonpositive_signals": [],
+                "matrix_id_present": true,
+                "exclusions": []
+              }
+            ],
+            "status": "measured",
+            "probe_medians_log2": {
+              "A_51_P112405": {
+                "GSM463622": 7.261389773250148,
+                "GSM463623": 7.20811240094161,
+                "GSM463626": 8.918676926815126,
+                "GSM463627": 9.637756945412145,
+                "GSM463628": 6.999295387023411,
+                "GSM463629": 6.608809242675524,
+                "GSM463630": 6.856269889697618,
+                "GSM463631": 9.179131566395528
+              },
+              "A_52_P681310": {
+                "GSM463622": 8.735556023911535,
+                "GSM463623": 8.739358707433395,
+                "GSM463626": 10.45994384837493,
+                "GSM463627": 10.800596610957857,
+                "GSM463628": 8.326991174900817,
+                "GSM463629": 8.316564385396942,
+                "GSM463630": 7.951284714966972,
+                "GSM463631": 10.374224426123732
+              }
+            },
+            "per_array_log2": {
+              "GSM463622": 7.998472898580841,
+              "GSM463623": 7.973735554187503,
+              "GSM463626": 9.689310387595029,
+              "GSM463627": 10.219176778185002,
+              "GSM463628": 7.663143280962114,
+              "GSM463629": 7.462686814036234,
+              "GSM463630": 7.403777302332295,
+              "GSM463631": 9.776677996259629
+            },
+            "arm_means_log2": {
+              "scramble": 8.970173904637093,
+              "rnai": 8.076571348397568
+            },
+            "rnai_minus_scramble_log2": -0.8936025562395251,
+            "proportional_change": -0.4617316720929574,
+            "contrast_status": "complete",
+            "mapping": {
+              "human_id": "ENSG00000011422",
+              "mouse_relationships": [
+                {
+                  "species": "mus_musculus",
+                  "type": "ortholog_one2one",
+                  "protein_id": "ENSMUSP00000002284",
+                  "id": "ENSMUSG00000046223",
+                  "method_link_type": "ENSEMBL_ORTHOLOGUES",
+                  "taxonomy_level": "Euarchontoglires"
+                }
+              ],
+              "xref_file": "xref-ENSMUSG00000046223.json",
+              "entrez_alternatives": [
+                "18793"
+              ],
+              "mouse_entrez": "18793"
+            }
+          }
+        },
+        "target": {
+          "symbol": "JUNB",
+          "stages": {
+            "annotation_candidate": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "singleton_entrez": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "noncontrol": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "id_and_probe_match": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "positive_finite_all_arrays": {
+              "spots": 2,
+              "distinct_probes": 2
+            },
+            "detected_at_least_six": {
+              "spots": 2,
+              "distinct_probes": 2
+            }
+          },
+          "spots": [
+            {
+              "id": 36509,
+              "gene_id_field": "16477",
+              "annotation_probe": "A_51_P159194",
+              "gpl_probe": "A_51_P159194",
+              "gpl_control_type": "FALSE",
+              "raw_flags": {
+                "GSM463622": 1,
+                "GSM463623": 1,
+                "GSM463626": 1,
+                "GSM463627": 1,
+                "GSM463628": 1,
+                "GSM463629": 1,
+                "GSM463630": 1,
+                "GSM463631": 1
+              },
+              "raw_detected_arrays": 8,
+              "valid_flag_count": 8,
+              "annotation_id_unique": true,
+              "raw_missing_ids": [],
+              "raw_probe_mismatches": {},
+              "missing_or_nonpositive_signals": [],
+              "matrix_id_present": true,
+              "exclusions": []
+            },
+            {
+              "id": 45074,
+              "gene_id_field": "16477",
+              "annotation_probe": "A_51_P159201",
+              "gpl_probe": "A_51_P159201",
+              "gpl_control_type": "FALSE",
+              "raw_flags": {
+                "GSM463622": 1,
+                "GSM463623": 1,
+                "GSM463626": 1,
+                "GSM463627": 1,
+                "GSM463628": 1,
+                "GSM463629": 1,
+                "GSM463630": 1,
+                "GSM463631": 1
+              },
+              "raw_detected_arrays": 8,
+              "valid_flag_count": 8,
+              "annotation_id_unique": true,
+              "raw_missing_ids": [],
+              "raw_probe_mismatches": {},
+              "missing_or_nonpositive_signals": [],
+              "matrix_id_present": true,
+              "exclusions": []
+            }
+          ],
+          "status": "measured",
+          "probe_medians_log2": {
+            "A_51_P159194": {
+              "GSM463622": 13.682912310861331,
+              "GSM463623": 13.750549980978473,
+              "GSM463626": 14.080463637605396,
+              "GSM463627": 13.001188254604154,
+              "GSM463628": 12.740834826145262,
+              "GSM463629": 12.886077584873094,
+              "GSM463630": 12.27884869960845,
+              "GSM463631": 12.736877536361627
+            },
+            "A_51_P159201": {
+              "GSM463622": 14.144797630771318,
+              "GSM463623": 14.130037577732521,
+              "GSM463626": 14.57902123937842,
+              "GSM463627": 13.882260929099804,
+              "GSM463628": 12.89947493961432,
+              "GSM463629": 13.147185046401386,
+              "GSM463630": 13.116750068218584,
+              "GSM463631": 13.7638347994296
+            }
+          },
+          "per_array_log2": {
+            "GSM463622": 13.913854970816324,
+            "GSM463623": 13.940293779355496,
+            "GSM463626": 14.329742438491909,
+            "GSM463627": 13.44172459185198,
+            "GSM463628": 12.820154882879791,
+            "GSM463629": 13.016631315637241,
+            "GSM463630": 12.697799383913516,
+            "GSM463631": 13.250356167895614
+          },
+          "arm_means_log2": {
+            "scramble": 13.906403945128927,
+            "rnai": 12.946235437581542
+          },
+          "rnai_minus_scramble_log2": -0.9601685075473849,
+          "proportional_change": -0.4860031252862601,
+          "contrast_status": "complete",
+          "omissions": [
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 13.903920269899794,
+                "rnai": 12.98826228914879
+              },
+              "rnai_minus_scramble_log2": -0.9156579807510035,
+              "proportional_change": -0.46989795207470564
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 13.903920269899794,
+                "rnai": 12.922770144896306
+              },
+              "rnai_minus_scramble_log2": -0.981150125003488,
+              "proportional_change": -0.49342426628711045
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 13.903920269899794,
+                "rnai": 13.029047455470883
+              },
+              "rnai_minus_scramble_log2": -0.8748728144289117,
+              "proportional_change": -0.4546980628836489
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 13.903920269899794,
+                "rnai": 12.844861860810184
+              },
+              "rnai_minus_scramble_log2": -1.0590584090896105,
+              "proportional_change": -0.520054800981194
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 13.895107333720071,
+                "rnai": 12.98826228914879
+              },
+              "rnai_minus_scramble_log2": -0.9068450445712806,
+              "proportional_change": -0.4666498271618754
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 13.895107333720071,
+                "rnai": 12.922770144896306
+              },
+              "rnai_minus_scramble_log2": -0.9723371888237651,
+              "proportional_change": -0.49032029551893874
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 13.895107333720071,
+                "rnai": 13.029047455470883
+              },
+              "rnai_minus_scramble_log2": -0.8660598782491888,
+              "proportional_change": -0.45135680281137736
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 13.895107333720071,
+                "rnai": 12.844861860810184
+              },
+              "rnai_minus_scramble_log2": -1.0502454729098876,
+              "proportional_change": -0.5171140050272309
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 13.765291114007931,
+                "rnai": 12.98826228914879
+              },
+              "rnai_minus_scramble_log2": -0.7770288248591406,
+              "proportional_change": -0.41643260880776656
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 13.765291114007931,
+                "rnai": 12.922770144896306
+              },
+              "rnai_minus_scramble_log2": -0.8425209691116251,
+              "proportional_change": -0.44233175381774137
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 13.765291114007931,
+                "rnai": 13.029047455470883
+              },
+              "rnai_minus_scramble_log2": -0.7362436585370489,
+              "proportional_change": -0.3996996802775865
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 13.765291114007931,
+                "rnai": 12.844861860810184
+              },
+              "rnai_minus_scramble_log2": -0.9204292531977476,
+              "proportional_change": -0.4716482065994343
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 14.06129706288791,
+                "rnai": 12.98826228914879
+              },
+              "rnai_minus_scramble_log2": -1.0730347737391188,
+              "proportional_change": -0.5246819062669128
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 14.06129706288791,
+                "rnai": 12.922770144896306
+              },
+              "rnai_minus_scramble_log2": -1.1385269179916033,
+              "proportional_change": -0.5457768687704
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 14.06129706288791,
+                "rnai": 13.029047455470883
+              },
+              "rnai_minus_scramble_log2": -1.032249607417027,
+              "proportional_change": -0.5110528656255429
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 14.06129706288791,
+                "rnai": 12.844861860810184
+              },
+              "rnai_minus_scramble_log2": -1.2164352020777258,
+              "proportional_change": -0.5696552428220099
+            }
+          ],
+          "omission_range_log2": [
+            -1.2164352020777258,
+            -0.7362436585370489
+          ],
+          "mapping": {
+            "human_id": "ENSG00000171223",
+            "mouse_relationships": [
+              {
+                "id": "ENSMUSG00000052837",
+                "species": "mus_musculus",
+                "taxonomy_level": "Euarchontoglires",
+                "type": "ortholog_one2one",
+                "protein_id": "ENSMUSP00000064680",
+                "method_link_type": "ENSEMBL_ORTHOLOGUES"
+              }
+            ],
+            "xref_file": "xref-ENSMUSG00000052837.json",
+            "entrez_alternatives": [
+              "16477"
+            ],
+            "mouse_entrez": "16477"
+          }
+        },
+        "panel": {
+          "denominator": 12,
+          "verified_members": [
+            "CCL2",
+            "IL6",
+            "SERPINE1",
+            "MMP3",
+            "PLAU",
+            "PLAUR"
+          ],
+          "exclusions": {
+            "CXCL1": "no unique one-to-one mouse ortholog",
+            "CXCL2": "no unique one-to-one mouse ortholog",
+            "CXCL3": "no unique one-to-one mouse ortholog",
+            "CXCL6": "no spots at stage detected_at_least_six",
+            "CXCL8": "no unique one-to-one mouse ortholog",
+            "MMP1": "no unique one-to-one mouse ortholog"
+          },
+          "unresolved": [],
+          "verified_count": 6,
+          "coverage": 6,
+          "coverage_class": "partial",
+          "score_name": "partial panel (CCL2, IL6, SERPINE1, MMP3, PLAU, PLAUR)",
+          "score_status": "measured",
+          "per_array_log2": {
+            "GSM463622": 7.909207149453344,
+            "GSM463623": 7.779709263461913,
+            "GSM463626": 8.532798049727775,
+            "GSM463627": 8.345480313985027,
+            "GSM463628": 7.496969323647761,
+            "GSM463629": 7.526787559576939,
+            "GSM463630": 7.16435825374714,
+            "GSM463631": 7.68970926320386
+          },
+          "arm_means_log2": {
+            "scramble": 8.141798694157016,
+            "rnai": 7.469456100043924
+          },
+          "rnai_minus_scramble_log2": -0.6723425941130916,
+          "proportional_change": -0.372513030218251,
+          "contrast_status": "complete",
+          "omissions": [
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 8.219329209058237,
+                "rnai": 7.460285025509314
+              },
+              "rnai_minus_scramble_log2": -0.7590441835489239,
+              "proportional_change": -0.4091123231600482
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 8.219329209058237,
+                "rnai": 7.45034561353292
+              },
+              "rnai_minus_scramble_log2": -0.7689835955253175,
+              "proportional_change": -0.4131692382116947
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 8.219329209058237,
+                "rnai": 7.5711553821428526
+              },
+              "rnai_minus_scramble_log2": -0.6481738269153849,
+              "proportional_change": -0.36191250187175894
+            },
+            {
+              "omitted_scramble": "GSM463622",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 8.219329209058237,
+                "rnai": 7.396038378990613
+              },
+              "rnai_minus_scramble_log2": -0.8232908300676245,
+              "proportional_change": -0.43484865567430686
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 8.262495171055383,
+                "rnai": 7.460285025509314
+              },
+              "rnai_minus_scramble_log2": -0.8022101455460691,
+              "proportional_change": -0.42653002663538875
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 8.262495171055383,
+                "rnai": 7.45034561353292
+              },
+              "rnai_minus_scramble_log2": -0.8121495575224627,
+              "proportional_change": -0.43046735526449875
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 8.262495171055383,
+                "rnai": 7.5711553821428526
+              },
+              "rnai_minus_scramble_log2": -0.6913397889125301,
+              "proportional_change": -0.38072152306028173
+            },
+            {
+              "omitted_scramble": "GSM463623",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 8.262495171055383,
+                "rnai": 7.396038378990613
+              },
+              "rnai_minus_scramble_log2": -0.8664567920647697,
+              "proportional_change": -0.45150772459718325
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 8.011465575633428,
+                "rnai": 7.460285025509314
+              },
+              "rnai_minus_scramble_log2": -0.5511805501241147,
+              "proportional_change": -0.3175385549568882
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 8.011465575633428,
+                "rnai": 7.45034561353292
+              },
+              "rnai_minus_scramble_log2": -0.5611199621005083,
+              "proportional_change": -0.32222419694450033
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 8.011465575633428,
+                "rnai": 7.5711553821428526
+              },
+              "rnai_minus_scramble_log2": -0.44031019349057576,
+              "proportional_change": -0.263023865440174
+            },
+            {
+              "omitted_scramble": "GSM463626",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 8.011465575633428,
+                "rnai": 7.396038378990613
+              },
+              "rnai_minus_scramble_log2": -0.6154271966428153,
+              "proportional_change": -0.34726341700126695
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463628",
+              "arm_means_log2": {
+                "scramble": 8.073904820881012,
+                "rnai": 7.460285025509314
+              },
+              "rnai_minus_scramble_log2": -0.6136197953716982,
+              "proportional_change": -0.3464451593640623
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463629",
+              "arm_means_log2": {
+                "scramble": 8.073904820881012,
+                "rnai": 7.45034561353292
+              },
+              "rnai_minus_scramble_log2": -0.6235592073480918,
+              "proportional_change": -0.35093233446345184
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463630",
+              "arm_means_log2": {
+                "scramble": 8.073904820881012,
+                "rnai": 7.5711553821428526
+              },
+              "rnai_minus_scramble_log2": -0.5027494387381592,
+              "proportional_change": -0.2942395153995697
+            },
+            {
+              "omitted_scramble": "GSM463627",
+              "omitted_rnai": "GSM463631",
+              "arm_means_log2": {
+                "scramble": 8.073904820881012,
+                "rnai": 7.396038378990613
+              },
+              "rnai_minus_scramble_log2": -0.6778664418903988,
+              "proportional_change": -0.3749109835032002
+            }
+          ],
+          "omission_range_log2": [
+            -0.8664567920647697,
+            -0.44031019349057576
+          ]
+        }
+      }
+    },
+    "inputs": {
+      "matrix.gz": {
+        "expected_sha256": "5c3ee1cf401a10e4d7830edecfcedb076502fb3649302f319d8042d1aaca2a06",
+        "bytes": 1037978,
+        "sha256": "5c3ee1cf401a10e4d7830edecfcedb076502fb3649302f319d8042d1aaca2a06",
+        "status": "verified"
+      },
+      "family.gz": {
+        "expected_sha256": "d30d2f617bbadd690ad59626b53873631fba97fa7e6fa4564b4bd04ec682ba4a",
+        "bytes": 8711826,
+        "sha256": "d30d2f617bbadd690ad59626b53873631fba97fa7e6fa4564b4bd04ec682ba4a",
+        "status": "verified"
+      },
+      "annot.gz": {
+        "expected_sha256": "f3185c5bb5f74bf3ad9b7a394b48ce549e61d6372e2460863fa181c7c664abf9",
+        "bytes": 10502415,
+        "sha256": "f3185c5bb5f74bf3ad9b7a394b48ce549e61d6372e2460863fa181c7c664abf9",
+        "status": "verified"
+      },
+      "orthology.tsv": {
+        "expected_sha256": "0b8eb746eb41eb9505b3bf3c5c8b986aba8a51e6a75df77642dcac34322aeb06",
+        "bytes": 15112917,
+        "sha256": "0b8eb746eb41eb9505b3bf3c5c8b986aba8a51e6a75df77642dcac34322aeb06",
+        "status": "verified"
+      },
+      "GSM463622.txt.gz": {
+        "expected_sha256": "b53da8a43a55c2fb75bde7ec215b4e08b92d53b100f0dd929f4b503aec101af8",
+        "bytes": 8395493,
+        "sha256": "b53da8a43a55c2fb75bde7ec215b4e08b92d53b100f0dd929f4b503aec101af8",
+        "status": "verified"
+      },
+      "GSM463623.txt.gz": {
+        "expected_sha256": "5df93241bca6275643aec7a2cf00a5b54cab0ac56751c42e94e2f1301264df88",
+        "bytes": 8365367,
+        "sha256": "5df93241bca6275643aec7a2cf00a5b54cab0ac56751c42e94e2f1301264df88",
+        "status": "verified"
+      },
+      "GSM463626.txt.gz": {
+        "expected_sha256": "99b92041cad514061291ec59448d7ce758e463e0ff1e3f5520060576e373e0a2",
+        "bytes": 8409051,
+        "sha256": "99b92041cad514061291ec59448d7ce758e463e0ff1e3f5520060576e373e0a2",
+        "status": "verified"
+      },
+      "GSM463627.txt.gz": {
+        "expected_sha256": "ac68605c9558b04af5b7abf4c14f4d307b1924c0c8f1d6a5cfbb4d664f84ba1b",
+        "bytes": 8364887,
+        "sha256": "ac68605c9558b04af5b7abf4c14f4d307b1924c0c8f1d6a5cfbb4d664f84ba1b",
+        "status": "verified"
+      },
+      "GSM463628.txt.gz": {
+        "expected_sha256": "5190a1d5a21c42bca347a8d2e5725b43d7fc17543790d6b289950a70238529ac",
+        "bytes": 8384824,
+        "sha256": "5190a1d5a21c42bca347a8d2e5725b43d7fc17543790d6b289950a70238529ac",
+        "status": "verified"
+      },
+      "GSM463629.txt.gz": {
+        "expected_sha256": "9c80d0de8172dd5c56f71ef839b446a48df3ecadf4f743726d9ec5c61ca834ee",
+        "bytes": 8397843,
+        "sha256": "9c80d0de8172dd5c56f71ef839b446a48df3ecadf4f743726d9ec5c61ca834ee",
+        "status": "verified"
+      },
+      "GSM463630.txt.gz": {
+        "expected_sha256": "f1e0e50bcdb4d8fbcde99197a84b0b79f0dd8af968a32aa5fcded45eb4e297d6",
+        "bytes": 8337618,
+        "sha256": "f1e0e50bcdb4d8fbcde99197a84b0b79f0dd8af968a32aa5fcded45eb4e297d6",
+        "status": "verified"
+      },
+      "GSM463631.txt.gz": {
+        "expected_sha256": "b99738489cb6a7a92ca65afeb5cf1f8c8b6837d54630270e4c5fd6099659a148",
+        "bytes": 8327197,
+        "sha256": "b99738489cb6a7a92ca65afeb5cf1f8c8b6837d54630270e4c5fd6099659a148",
+        "status": "verified"
+      },
+      "ensembl-CCL2.json": {
+        "expected_sha256": "25f1f09e76c0139a4d30326729525585c9b530b52a8b1cb4ce09fd0e0b75de69",
+        "bytes": 240,
+        "sha256": "25f1f09e76c0139a4d30326729525585c9b530b52a8b1cb4ce09fd0e0b75de69",
+        "status": "verified"
+      },
+      "ensembl-CXCL1.json": {
+        "expected_sha256": "dbfc7d5590b64a650a2c4ebd8c54933423ad17b3df3db697a4951a9e273b7348",
+        "bytes": 51,
+        "sha256": "dbfc7d5590b64a650a2c4ebd8c54933423ad17b3df3db697a4951a9e273b7348",
+        "status": "verified"
+      },
+      "ensembl-CXCL2.json": {
+        "expected_sha256": "ab2f8cb31ff9c4c35279a0f3ad82fd57832d9483e6c3fc2fca8ba60b8884cf1a",
+        "bytes": 51,
+        "sha256": "ab2f8cb31ff9c4c35279a0f3ad82fd57832d9483e6c3fc2fca8ba60b8884cf1a",
+        "status": "verified"
+      },
+      "ensembl-CXCL3.json": {
+        "expected_sha256": "0d2d596b72d6f04ed92de8c12b7732deb17a0186a585c78db4993059a0f2bbec",
+        "bytes": 599,
+        "sha256": "0d2d596b72d6f04ed92de8c12b7732deb17a0186a585c78db4993059a0f2bbec",
+        "status": "verified"
+      },
+      "ensembl-CXCL6.json": {
+        "expected_sha256": "b47d2f06b3f2c2d43703577176817117bf4e20fbfcf189537a115583e59d2cce",
+        "bytes": 240,
+        "sha256": "b47d2f06b3f2c2d43703577176817117bf4e20fbfcf189537a115583e59d2cce",
+        "status": "verified"
+      },
+      "ensembl-CXCL8.json": {
+        "expected_sha256": "f60540f95326b737084cbd8dd238a9eb4108b972a0506b533bbaf504c4666758",
+        "bytes": 51,
+        "sha256": "f60540f95326b737084cbd8dd238a9eb4108b972a0506b533bbaf504c4666758",
+        "status": "verified"
+      },
+      "ensembl-IL6.json": {
+        "expected_sha256": "3cc73714c0367b1fb75831cbe4cf9c99d7d2d7eda09fc63862feb9d474b729ff",
+        "bytes": 240,
+        "sha256": "3cc73714c0367b1fb75831cbe4cf9c99d7d2d7eda09fc63862feb9d474b729ff",
+        "status": "verified"
+      },
+      "ensembl-JUNB.json": {
+        "expected_sha256": "e2f2a95f8ba3626c5326ee50ff9d91fceba894ad195df07c60509e6479bcd4d9",
+        "bytes": 240,
+        "sha256": "e2f2a95f8ba3626c5326ee50ff9d91fceba894ad195df07c60509e6479bcd4d9",
+        "status": "verified"
+      },
+      "ensembl-MMP1.json": {
+        "expected_sha256": "b7eef895163396fe175362464a469960ae5781f6c0887ac1e49749186390170e",
+        "bytes": 432,
+        "sha256": "b7eef895163396fe175362464a469960ae5781f6c0887ac1e49749186390170e",
+        "status": "verified"
+      },
+      "ensembl-MMP3.json": {
+        "expected_sha256": "8ffe75e1ceb43ba1c244297b1ea358e6ddbb9a48b3f00d0d3de595993d7e74b2",
+        "bytes": 240,
+        "sha256": "8ffe75e1ceb43ba1c244297b1ea358e6ddbb9a48b3f00d0d3de595993d7e74b2",
+        "status": "verified"
+      },
+      "ensembl-PLAU.json": {
+        "expected_sha256": "ce5223297cc26d82a3dbc4f1ab4ef330a3047d0ea50939a3971483e12a94ac5e",
+        "bytes": 232,
+        "sha256": "ce5223297cc26d82a3dbc4f1ab4ef330a3047d0ea50939a3971483e12a94ac5e",
+        "status": "verified"
+      },
+      "ensembl-PLAUR.json": {
+        "expected_sha256": "cfbf8ef6ae2ec302c6ce48d0237235252b4dd2b50213143b830f69306cff19cb",
+        "bytes": 240,
+        "sha256": "cfbf8ef6ae2ec302c6ce48d0237235252b4dd2b50213143b830f69306cff19cb",
+        "status": "verified"
+      },
+      "ensembl-SERPINE1.json": {
+        "expected_sha256": "64fb5390a37fa6b6abd70d15c96a37d0a19142c6c22ba849f6fb173e777a15d9",
+        "bytes": 240,
+        "sha256": "64fb5390a37fa6b6abd70d15c96a37d0a19142c6c22ba849f6fb173e777a15d9",
+        "status": "verified"
+      },
+      "ensembl-release.json": {
+        "expected_sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
+        "bytes": 18,
+        "sha256": "86e87c46ae1a424702676493d024d0508ce60f6c951b0b2803ce10269e09c20c",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000021822.json": {
+        "expected_sha256": "c8ef57ecca96c2b6361b1d93969f4e2216e1669f86ea86d99ab9c3b1238bcb6f",
+        "bytes": 234,
+        "sha256": "c8ef57ecca96c2b6361b1d93969f4e2216e1669f86ea86d99ab9c3b1238bcb6f",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000025746.json": {
+        "expected_sha256": "a2a8223805c0aa43ab7ff5055a84654eb0de7b29aa74442c488f0b7560cbcbee",
+        "bytes": 214,
+        "sha256": "a2a8223805c0aa43ab7ff5055a84654eb0de7b29aa74442c488f0b7560cbcbee",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000029371.json": {
+        "expected_sha256": "e0e3104769bf62e1987bbf45fd65719482ec2d1c0b7574a083a52f71b4849a8a",
+        "bytes": 233,
+        "sha256": "e0e3104769bf62e1987bbf45fd65719482ec2d1c0b7574a083a52f71b4849a8a",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000029379.json": {
+        "expected_sha256": "6a44b86e6412bfbda289e10ef9a84fe45c8c2049ae95d855c0ad2c23714e2d7e",
+        "bytes": 234,
+        "sha256": "6a44b86e6412bfbda289e10ef9a84fe45c8c2049ae95d855c0ad2c23714e2d7e",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000029380.json": {
+        "expected_sha256": "4453de250a293cea6fd7f6df7d3260528e5a5d2b18b622bf68294294a665531d",
+        "bytes": 233,
+        "sha256": "4453de250a293cea6fd7f6df7d3260528e5a5d2b18b622bf68294294a665531d",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000035385.json": {
+        "expected_sha256": "1f1306aced6726e06d7b6d7b9548c45b8e978246b2a3b57b8a2205709c7f1d14",
+        "bytes": 230,
+        "sha256": "1f1306aced6726e06d7b6d7b9548c45b8e978246b2a3b57b8a2205709c7f1d14",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000037411.json": {
+        "expected_sha256": "840b3e29637aea30b970c3aa65c1f64397297a645cda2049071c7e675b7a4fcf",
+        "bytes": 265,
+        "sha256": "840b3e29637aea30b970c3aa65c1f64397297a645cda2049071c7e675b7a4fcf",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000041620.json": {
+        "expected_sha256": "375b0efbfd7a6acb809b6b981ce82ee320a6c2e5a6a09c90d2dac1848a36a44c",
+        "bytes": 256,
+        "sha256": "375b0efbfd7a6acb809b6b981ce82ee320a6c2e5a6a09c90d2dac1848a36a44c",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000043089.json": {
+        "expected_sha256": "5da15b25a1632b318111434f933c7f7b4010dbf4fb36069c3e4f6fcbf38a3fa0",
+        "bytes": 256,
+        "sha256": "5da15b25a1632b318111434f933c7f7b4010dbf4fb36069c3e4f6fcbf38a3fa0",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000043613.json": {
+        "expected_sha256": "0d94633ed571c5466bed6bcef2f7a813b74c1a0037fb0fda9efe8079b8de8612",
+        "bytes": 227,
+        "sha256": "0d94633ed571c5466bed6bcef2f7a813b74c1a0037fb0fda9efe8079b8de8612",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000046223.json": {
+        "expected_sha256": "270baa78290a669d9f0ec9d45d7b4f28df3c2524f485f2394084c37cc8902333",
+        "bytes": 244,
+        "sha256": "270baa78290a669d9f0ec9d45d7b4f28df3c2524f485f2394084c37cc8902333",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000052837.json": {
+        "expected_sha256": "3991b54efe8122b0035dfe8e27639a206a11653b2a928eca02f67df611c7464d",
+        "bytes": 222,
+        "sha256": "3991b54efe8122b0035dfe8e27639a206a11653b2a928eca02f67df611c7464d",
+        "status": "verified"
+      },
+      "xref-ENSMUSG00000058427.json": {
+        "expected_sha256": "70ccb92ee0c8101a4d4c2c6ed4926cb0ac12be9a577dd7d4f909f2c798d225e5",
+        "bytes": 233,
+        "sha256": "70ccb92ee0c8101a4d4c2c6ed4926cb0ac12be9a577dd7d4f909f2c798d225e5",
+        "status": "verified"
+      }
+    },
+    "input_universe": {
+      "matrix": {
+        "rows": 45018,
+        "duplicate_ids": [],
+        "per_array": {
+          "GSM463622": {
+            "missing": 0,
+            "infinite": 0,
+            "nonpositive_finite": 0,
+            "positive_finite": 45018
+          },
+          "GSM463623": {
+            "missing": 0,
+            "infinite": 0,
+            "nonpositive_finite": 0,
+            "positive_finite": 45018
+          },
+          "GSM463626": {
+            "missing": 0,
+            "infinite": 0,
+            "nonpositive_finite": 0,
+            "positive_finite": 45018
+          },
+          "GSM463627": {
+            "missing": 0,
+            "infinite": 0,
+            "nonpositive_finite": 0,
+            "positive_finite": 45018
+          },
+          "GSM463628": {
+            "missing": 0,
+            "infinite": 0,
+            "nonpositive_finite": 0,
+            "positive_finite": 45018
+          },
+          "GSM463629": {
+            "missing": 0,
+            "infinite": 0,
+            "nonpositive_finite": 0,
+            "positive_finite": 45018
+          },
+          "GSM463630": {
+            "missing": 0,
+            "infinite": 0,
+            "nonpositive_finite": 0,
+            "positive_finite": 45018
+          },
+          "GSM463631": {
+            "missing": 0,
+            "infinite": 0,
+            "nonpositive_finite": 0,
+            "positive_finite": 45018
+          }
+        },
+        "all_eight_finite": 45018,
+        "all_eight_positive_finite": 45018
+      },
+      "gpl": {
+        "rows": 45220,
+        "duplicate_ids": []
+      },
+      "annotation": {
+        "rows": 45220,
+        "duplicate_ids": []
+      },
+      "raw_detection": {
+        "raw_union_ids": 45018,
+        "raw_ids_with_eight_valid_flags": 45018,
+        "raw_ids_with_incomplete_flags": [],
+        "raw_detection_histogram_0_to_8": {
+          "0": 6791,
+          "1": 4013,
+          "2": 2350,
+          "3": 1555,
+          "4": 1206,
+          "5": 1119,
+          "6": 1091,
+          "7": 1594,
+          "8": 25299
+        },
+        "raw_six_of_eight_spots": 27984,
+        "matrix_ids_absent_from_raw_union": [],
+        "raw_ids_absent_from_matrix": [],
+        "matrix_ids_with_eight_valid_flags": 45018,
+        "matrix_ids_passing_raw_detection": 27984,
+        "matrix_ids_positive_finite_and_flag_pass": 27984
+      }
+    },
+    "samples": {
+      "GSM463622": {
+        "accession": "GSM463622",
+        "raw_features": {
+          "rows": 45018,
+          "duplicate_ids": [],
+          "flag_field": "gIsPosAndSignif",
+          "invalid_flags": {},
+          "detected_spots": 29831,
+          "undetected_spots": 15187,
+          "distinct_probes": 41267,
+          "detected_distinct_probes": 27768,
+          "status": "verified"
+        },
+        "deposited": {
+          "title": "Down-regulation of JunB by RNAi in mouse muscles in vivo_control 1",
+          "geo_accession": "GSM463622",
+          "tissue": "tibialis anterior muscle",
+          "sex": "male",
+          "strain": "CD1",
+          "transfection protocol": "electroporated with control, non targeting scramble construct for 12 days",
+          "platform_id": "GPL4134",
+          "supplementary_file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM463nnn/GSM463622/suppl/GSM463622.txt.gz"
+        },
+        "arm": "scramble",
+        "scanner": {
+          "barcode": "251486823854_1_1",
+          "slide": "251486823854",
+          "position": [
+            1,
+            1
+          ],
+          "scan_time_deposited": "06-10-2009 14:04:51"
+        }
+      },
+      "GSM463623": {
+        "accession": "GSM463623",
+        "raw_features": {
+          "rows": 45018,
+          "duplicate_ids": [],
+          "flag_field": "gIsPosAndSignif",
+          "invalid_flags": {},
+          "detected_spots": 30102,
+          "undetected_spots": 14916,
+          "distinct_probes": 41267,
+          "detected_distinct_probes": 27959,
+          "status": "verified"
+        },
+        "deposited": {
+          "title": "Down-regulation of JunB by RNAi in mouse muscles in vivo_control 2",
+          "geo_accession": "GSM463623",
+          "tissue": "tibialis anterior muscle",
+          "sex": "male",
+          "strain": "CD1",
+          "transfection protocol": "electroporated with control, non targeting scramble construct for 12 days",
+          "platform_id": "GPL4134",
+          "supplementary_file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM463nnn/GSM463623/suppl/GSM463623.txt.gz"
+        },
+        "arm": "scramble",
+        "scanner": {
+          "barcode": "251486823854_1_2",
+          "slide": "251486823854",
+          "position": [
+            1,
+            2
+          ],
+          "scan_time_deposited": "06-10-2009 14:04:51"
+        }
+      },
+      "GSM463626": {
+        "accession": "GSM463626",
+        "raw_features": {
+          "rows": 45018,
+          "duplicate_ids": [],
+          "flag_field": "gIsPosAndSignif",
+          "invalid_flags": {},
+          "detected_spots": 31901,
+          "undetected_spots": 13117,
+          "distinct_probes": 41267,
+          "detected_distinct_probes": 29702,
+          "status": "verified"
+        },
+        "deposited": {
+          "title": "Down-regulation of JunB by RNAi in mouse muscles in vivo_control 3",
+          "geo_accession": "GSM463626",
+          "tissue": "tibialis anterior muscle",
+          "sex": "male",
+          "strain": "CD1",
+          "transfection protocol": "electroporated with control, non targeting scramble construct for 12 days",
+          "platform_id": "GPL4134",
+          "supplementary_file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM463nnn/GSM463626/suppl/GSM463626.txt.gz"
+        },
+        "arm": "scramble",
+        "scanner": {
+          "barcode": "251486823854_1_3",
+          "slide": "251486823854",
+          "position": [
+            1,
+            3
+          ],
+          "scan_time_deposited": "06-10-2009 14:04:51"
+        }
+      },
+      "GSM463627": {
+        "accession": "GSM463627",
+        "raw_features": {
+          "rows": 45018,
+          "duplicate_ids": [],
+          "flag_field": "gIsPosAndSignif",
+          "invalid_flags": {},
+          "detected_spots": 30063,
+          "undetected_spots": 14955,
+          "distinct_probes": 41267,
+          "detected_distinct_probes": 27908,
+          "status": "verified"
+        },
+        "deposited": {
+          "title": "Down-regulation of JunB by RNAi in mouse muscles in vivo_control 4",
+          "geo_accession": "GSM463627",
+          "tissue": "tibialis anterior muscle",
+          "sex": "male",
+          "strain": "CD1",
+          "transfection protocol": "electroporated with control, non targeting scramble construct 12 days",
+          "platform_id": "GPL4134",
+          "supplementary_file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM463nnn/GSM463627/suppl/GSM463627.txt.gz"
+        },
+        "arm": "scramble",
+        "scanner": {
+          "barcode": "251486823854_1_4",
+          "slide": "251486823854",
+          "position": [
+            1,
+            4
+          ],
+          "scan_time_deposited": "06-10-2009 14:04:51"
+        }
+      },
+      "GSM463628": {
+        "accession": "GSM463628",
+        "raw_features": {
+          "rows": 45018,
+          "duplicate_ids": [],
+          "flag_field": "gIsPosAndSignif",
+          "invalid_flags": {},
+          "detected_spots": 30248,
+          "undetected_spots": 14770,
+          "distinct_probes": 41267,
+          "detected_distinct_probes": 28063,
+          "status": "verified"
+        },
+        "deposited": {
+          "title": "Down-regulation of JunB by RNAi in mouse muscles in vivo_JunB_RNAi_1",
+          "geo_accession": "GSM463628",
+          "tissue": "tibialis anterior muscle",
+          "sex": "male",
+          "strain": "CD1",
+          "transfection protocol": "electroporated with JunB RNAi for 12 days",
+          "platform_id": "GPL4134",
+          "supplementary_file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM463nnn/GSM463628/suppl/GSM463628.txt.gz"
+        },
+        "arm": "rnai",
+        "scanner": {
+          "barcode": "251486823855_1_1",
+          "slide": "251486823855",
+          "position": [
+            1,
+            1
+          ],
+          "scan_time_deposited": "06-10-2009 14:55:45"
+        }
+      },
+      "GSM463629": {
+        "accession": "GSM463629",
+        "raw_features": {
+          "rows": 45018,
+          "duplicate_ids": [],
+          "flag_field": "gIsPosAndSignif",
+          "invalid_flags": {},
+          "detected_spots": 27915,
+          "undetected_spots": 17103,
+          "distinct_probes": 41267,
+          "detected_distinct_probes": 25801,
+          "status": "verified"
+        },
+        "deposited": {
+          "title": "Down-regulation of JunB by RNAi in mouse muscles in vivo_JunB_RNAi_2",
+          "geo_accession": "GSM463629",
+          "tissue": "tibialis anterior muscle",
+          "sex": "male",
+          "strain": "CD1",
+          "transfection protocol": "electroporated with JunB RNAi for 12 days",
+          "platform_id": "GPL4134",
+          "supplementary_file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM463nnn/GSM463629/suppl/GSM463629.txt.gz"
+        },
+        "arm": "rnai",
+        "scanner": {
+          "barcode": "251486823855_1_2",
+          "slide": "251486823855",
+          "position": [
+            1,
+            2
+          ],
+          "scan_time_deposited": "06-10-2009 14:55:45"
+        }
+      },
+      "GSM463630": {
+        "accession": "GSM463630",
+        "raw_features": {
+          "rows": 45018,
+          "duplicate_ids": [],
+          "flag_field": "gIsPosAndSignif",
+          "invalid_flags": {},
+          "detected_spots": 30581,
+          "undetected_spots": 14437,
+          "distinct_probes": 41267,
+          "detected_distinct_probes": 28436,
+          "status": "verified"
+        },
+        "deposited": {
+          "title": "Down-regulation of JunB by RNAi in mouse muscles in vivo_JunB_RNAi_3",
+          "geo_accession": "GSM463630",
+          "tissue": "tibialis anterior muscle",
+          "sex": "male",
+          "strain": "CD1",
+          "transfection protocol": "electroporated with JunB RNAi for 12 days",
+          "platform_id": "GPL4134",
+          "supplementary_file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM463nnn/GSM463630/suppl/GSM463630.txt.gz"
+        },
+        "arm": "rnai",
+        "scanner": {
+          "barcode": "251486823855_1_3",
+          "slide": "251486823855",
+          "position": [
+            1,
+            3
+          ],
+          "scan_time_deposited": "06-10-2009 14:55:45"
+        }
+      },
+      "GSM463631": {
+        "accession": "GSM463631",
+        "raw_features": {
+          "rows": 45018,
+          "duplicate_ids": [],
+          "flag_field": "gIsPosAndSignif",
+          "invalid_flags": {},
+          "detected_spots": 33252,
+          "undetected_spots": 11766,
+          "distinct_probes": 41267,
+          "detected_distinct_probes": 30844,
+          "status": "verified"
+        },
+        "deposited": {
+          "title": "Down-regulation of JunB by RNAi in mouse muscles in vivo_JunB_RNAi_4",
+          "geo_accession": "GSM463631",
+          "tissue": "tibialis anterior muscle",
+          "sex": "male",
+          "strain": "CD1",
+          "transfection protocol": "electroporated with JunB RNAi for 12 days",
+          "platform_id": "GPL4134",
+          "supplementary_file": "ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM463nnn/GSM463631/suppl/GSM463631.txt.gz"
+        },
+        "arm": "rnai",
+        "scanner": {
+          "barcode": "251486823855_1_4",
+          "slide": "251486823855",
+          "position": [
+            1,
+            4
+          ],
+          "scan_time_deposited": "06-10-2009 14:55:45"
+        }
+      }
+    },
+    "slide_design": {
+      "arm_by_slide": {
+        "scramble": {
+          "251486823854": 4,
+          "251486823855": 0
+        },
+        "rnai": {
+          "251486823854": 0,
+          "251486823855": 4
+        }
+      },
+      "reference_slide": "251486823854",
+      "rank_without_arm": 2,
+      "rank_with_arm": 2,
+      "increment": 0,
+      "arm_identifiable_after_slide": false,
+      "status": "complete"
+    },
+    "finished_utc": "2026-11-21T08:45:00.276529+00:00"
+  }
+}

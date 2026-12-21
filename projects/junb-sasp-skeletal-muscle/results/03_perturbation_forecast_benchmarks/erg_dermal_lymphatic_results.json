@@ -1,0 +1,264 @@
+{
+  "exp_164_erg_transfer": {
+    "status": "completed",
+    "hypothesis": "H164A",
+    "series": "GSE267348",
+    "samples": {
+      "control": [
+        "GSM8264341",
+        "GSM8264342",
+        "GSM8264343"
+      ],
+      "treated": [
+        "GSM8264344",
+        "GSM8264345",
+        "GSM8264346"
+      ]
+    },
+    "run_count": 1,
+    "seeds": [],
+    "environment": {
+      "python": "3.13.12",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "PyYAML": "6.0.2"
+    },
+    "provenance": {
+      "matrix_sha256": "144b5b7b54a1b99eb5566d9fb0cc83ec654a244b09486ca214e330d3e5567957",
+      "forecast_sha256": "c7d45208b97b44790432e28f066516872baba63014cabb251e1253bde8da16d4",
+      "code_sha256": {
+        "measure.py": "2f02621b2241311966f9c5b795e0ff058fee3fc9b76279bd890ab8dcb4288ea4",
+        "array_inputs.py": "6ee55b018ecae7d5b1678d76ea118a392a3769f2d66bf033c1d245f2407c059e",
+        "scoring.py": "2dd75e84242b2280023a0d9d8538ca9a9a6e1a8da86b47525e27752a8caa905d",
+        "design.yaml": "183dd2533daf7be091b9782e4fa6a60900148409958e22caee2e42f4e9ad1073"
+      }
+    },
+    "qc": {
+      "arrays_deposited": 12,
+      "matrix_ids": 23786,
+      "non_gene_probes": 0,
+      "forecast_ids": 11450,
+      "mapped_in_matrix": 10756,
+      "missing_values_selected": 0,
+      "incomplete_rows": 0,
+      "common_complete_genes": 10756,
+      "erg_finite": true,
+      "erg_values": [
+        7.1,
+        7.3,
+        7.1,
+        6.0,
+        6.2,
+        6.3
+      ],
+      "array_ranges": {
+        "GSM8264341": [
+          0.8,
+          12.5
+        ],
+        "GSM8264342": [
+          0.9,
+          12.5
+        ],
+        "GSM8264343": [
+          0.9,
+          12.6
+        ],
+        "GSM8264344": [
+          0.9,
+          12.6
+        ],
+        "GSM8264345": [
+          0.9,
+          12.5
+        ],
+        "GSM8264346": [
+          0.9,
+          12.6
+        ]
+      },
+      "duplicate_pairs": [],
+      "below_minimum_genes": false
+    },
+    "scores": {
+      "n_genes": 10756,
+      "minimum_genes": 1000,
+      "enough_genes": true,
+      "margin": 0.01,
+      "alpha": 0.05,
+      "duplicate_pairs": [],
+      "degenerate_variance": false,
+      "erg": {
+        "effect": -1.0,
+        "engaged": true,
+        "nominal_ci": {
+          "estimate": -1.0,
+          "sd_treated": 0.1527525231651946,
+          "sd_control": 0.11547005383792526,
+          "se_sum": 0.15485837703548638,
+          "t_quantile": 6.205346816570705,
+          "identifiable": true,
+          "lower": -1.9609499369564614,
+          "upper": -0.03905006304353864,
+          "width": 1.9218998739129227
+        },
+        "all_omissions_negative": true
+      },
+      "comparisons": {
+        "zero": {
+          "mse_baseline": 0.027987169951654886,
+          "mse_model": 0.035217825817736755,
+          "gain": -0.0072306558660818684,
+          "gain_identity": -0.007230655866081863,
+          "identity_abs_diff": 5.204170427930421e-18,
+          "interval": {
+            "estimate": -0.007230655866081377,
+            "sd_treated": 0.00031261049451547697,
+            "sd_control": 0.0005220153872242826,
+            "se_sum": 0.000481871477495079,
+            "t_quantile": 10.885866619162513,
+            "identifiable": true,
+            "lower": -0.012476244497671578,
+            "upper": -0.0019850672344911757,
+            "width": 0.010491177263180402,
+            "adjusted_p_vs_margin": 0.0046870647237579575,
+            "required_se_sum_to_resolve": 0.0015828464989411188
+          },
+          "signal_ceiling_observed": 0.027987169951654886,
+          "signal_ceiling_adjusted": 0.014279988430230149
+        },
+        "mean": {
+          "mse_baseline": 0.028904718188301558,
+          "mse_model": 0.035217825817736755,
+          "gain": -0.006313107629435197,
+          "gain_identity": -0.006313107629435193,
+          "identity_abs_diff": 3.469446951953614e-18,
+          "interval": {
+            "estimate": -0.006313107629435152,
+            "sd_treated": 0.00010104849489681114,
+            "sd_control": 0.0002790905523491196,
+            "se_sum": 0.000219473381256926,
+            "t_quantile": 10.885866619162513,
+            "identifiable": true,
+            "lower": -0.008702265584254649,
+            "upper": -0.003923949674615654,
+            "width": 0.004778315909638996,
+            "adjusted_p_vs_margin": 0.0010857345592616432,
+            "required_se_sum_to_resolve": 0.001498558470367348
+          },
+          "signal_ceiling_observed": 0.028904718188301558,
+          "signal_ceiling_adjusted": 0.01519753666687682
+        },
+        "ridge": {
+          "mse_baseline": 0.029149499855977753,
+          "mse_model": 0.035217825817736755,
+          "gain": -0.006068325961759002,
+          "gain_identity": -0.006068325961759,
+          "identity_abs_diff": 1.734723475976807e-18,
+          "interval": {
+            "estimate": -0.0060683259617591466,
+            "sd_treated": 0.00014920144040630312,
+            "sd_control": 0.00026199100160183845,
+            "se_sum": 0.00023740206708214014,
+            "t_quantile": 10.885866619162513,
+            "identifiable": true,
+            "lower": -0.008652653199128797,
+            "upper": -0.0034839987243894975,
+            "width": 0.005168654474739298,
+            "adjusted_p_vs_margin": 0.0013092928713409257,
+            "required_se_sum_to_resolve": 0.001476072280131918
+          },
+          "signal_ceiling_observed": 0.029149499855977753,
+          "signal_ceiling_adjusted": 0.015442318334553016
+        }
+      },
+      "noise_contribution_V": 0.013707181521424737,
+      "scale": {
+        "B": 0.007059352230863348,
+        "C": -8.565181760925765e-05,
+        "max_gain_vs_zero_nonneg_scale": 0.0,
+        "max_any_predictor_vs_zero": 0.027987169951654886,
+        "alignment_required": 0.008529676115431675
+      },
+      "omissions": [
+        {
+          "finite_decision": "negative",
+          "omitted_index": 0,
+          "arm": "control",
+          "gains": {
+            "zero": -0.006930153453050668,
+            "mean": -0.006154736814824716,
+            "ridge": -0.005917230778741775
+          },
+          "erg_effect": -1.0333333333333323,
+          "gate_pass": false
+        },
+        {
+          "finite_decision": "negative",
+          "omitted_index": 1,
+          "arm": "control",
+          "gains": {
+            "zero": -0.0074008755714559255,
+            "mean": -0.006366565660030944,
+            "ridge": -0.006137749381337418
+          },
+          "erg_effect": -0.9333333333333327,
+          "gate_pass": false
+        },
+        {
+          "finite_decision": "negative",
+          "omitted_index": 2,
+          "arm": "control",
+          "gains": {
+            "zero": -0.007360938573738991,
+            "mean": -0.00641802041344991,
+            "ridge": -0.006149997725197802
+          },
+          "erg_effect": -1.0333333333333323,
+          "gate_pass": false
+        },
+        {
+          "finite_decision": "negative",
+          "omitted_index": 3,
+          "arm": "treated",
+          "gains": {
+            "zero": -0.007081416668931091,
+            "mean": -0.006256428296521295,
+            "ridge": -0.0060083219670281005
+          },
+          "erg_effect": -0.916666666666667,
+          "gate_pass": false
+        },
+        {
+          "finite_decision": "negative",
+          "omitted_index": 4,
+          "arm": "treated",
+          "gains": {
+            "zero": -0.00739317925778156,
+            "mean": -0.00632947693685177,
+            "ridge": -0.0060448031245420725
+          },
+          "erg_effect": -1.0166666666666666,
+          "gate_pass": false
+        },
+        {
+          "finite_decision": "negative",
+          "omitted_index": 5,
+          "arm": "treated",
+          "gains": {
+            "zero": -0.007217371671532934,
+            "mean": -0.006353417654932511,
+            "ridge": -0.006151852793706836
+          },
+          "erg_effect": -1.0666666666666673,
+          "gate_pass": false
+        }
+      ],
+      "omission_changes_finite_decision": false,
+      "finite_decision": "negative",
+      "broader_decision": "miss_supported_conditional_preparation_model",
+      "inference_suppressed_reasons": []
+    }
+  }
+}

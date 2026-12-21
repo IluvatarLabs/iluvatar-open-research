@@ -1,0 +1,5702 @@
+{
+  "exp_183_pavia": {
+    "hypothesis": "H183A",
+    "code_sha256": "3c87707c8b643e23fa25c3dcf47e63e42c9001bce8788147c2a03159d5ab43c8",
+    "environment": {
+      "python": "3.13.12",
+      "openpyxl": "3.1.5",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "compute": "local CPU",
+      "gpu": null,
+      "cuda": null,
+      "deterministic": true,
+      "seeds": []
+    },
+    "sources": {
+      "xlsx": {
+        "expected_sha256": "c692b29ead644202ec8d1e3e18bd60666bce2e1053c9ae93b672c384e94d87a4",
+        "sha256": "c692b29ead644202ec8d1e3e18bd60666bce2e1053c9ae93b672c384e94d87a4",
+        "bytes": 27775
+      },
+      "docx": {
+        "expected_sha256": "1097c5bb8327f545b2b977b0a526556ecef9c6e4cf0ef9e74baa7cd02fd5970c",
+        "sha256": "1097c5bb8327f545b2b977b0a526556ecef9c6e4cf0ef9e74baa7cd02fd5970c",
+        "bytes": 10034526
+      }
+    },
+    "source_coverage": {
+      "xlsx": {
+        "n_participants": 21,
+        "worksheet_rows": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "ignored_empty_or_formatting_rows": [],
+        "headers": {
+          "A": "sex",
+          "B": "motor/resp worsening",
+          "C": "time to worsening",
+          "D": "mutation severity",
+          "E": "age first evaluation",
+          "F": "Disease Duration",
+          "G": "age actual",
+          "H": "death",
+          "I": "Age Onset",
+          "J": "ERT",
+          "K": "WaltonT0",
+          "L": "diet",
+          "M": "AgeERTStart",
+          "N": "6MWT percentage T0",
+          "O": "CPK T0",
+          "P": "basal metabolism T0",
+          "Q": "energy expenditure T0",
+          "R": "weight _T0",
+          "S": "high  cm",
+          "T": "body mass index_T0",
+          "U": "fat mass T0",
+          "V": "fat free mass T0",
+          "W": "Fat free mass % T0",
+          "X": "Fat Mass % normal value",
+          "Y": "fat free mass percentage T0",
+          "Z": "body cell mass T0",
+          "AA": "Body Cell mass T0%",
+          "AB": "body cell mass deviation from normal",
+          "AC": "phase angle  0 normal -1 1 Ds from normal -2 2DS",
+          "AD": "Phase angle z score",
+          "AE": "Phase Angle difference from T0",
+          "AF": "Phase Angle T0",
+          "AG": "CK T0",
+          "AH": "LDH T0",
+          "AI": "CREATININe T0",
+          "AJ": "ALBUMINAt0",
+          "AK": "PREALBUMINAt0",
+          "AL": "total protein T0",
+          "AM": "GLICEMIAt0",
+          "AN": "COLesterol TOTt0",
+          "AO": "HDLt0",
+          "AP": "TRIGLICERIDIt0",
+          "AQ": "Vital capacity To % sitting",
+          "AR": "Vital capacity supine",
+          "AS": "Delta VC",
+          "AT": "6MWT T0 metres",
+          "AU": "RESPONDER",
+          "AV": "phase angle last F.up",
+          "AW": "FASE VN",
+          "AX": "PESO1",
+          "AY": "ALTEZZA1",
+          "AZ": "BMI1",
+          "BA": "Fat Mass T1",
+          "BB": "FAT mass % T1",
+          "BC": "Fat Free mass T1",
+          "BD": "Fat free mass % T1",
+          "BE": "Body cell mass T1",
+          "BF": "BCM % T1",
+          "BG": "phase angle T1",
+          "BH": "CK t1",
+          "BI": "LDH t1",
+          "BJ": "CREATININA_T1",
+          "BK": "PROTTOT_T1",
+          "BL": "ALBUMINA_T1",
+          "BM": "PREALBUMINA_A",
+          "BN": "GLICEMIA_T1",
+          "BO": "COLTOT_T1",
+          "BP": "HDL_T1",
+          "BQ": "TRIGLICERIDI_T1",
+          "BR": "CVSEDUTO T1",
+          "BS": "CVSEDUTO_% T1",
+          "BT": "CVSUPINO_T1",
+          "BU": "DELTACV_T1",
+          "BV": "outcomeMWTT T1-T3",
+          "BW": "outcome MWT T9",
+          "BX": "outcome MWT T12",
+          "BY": "outcome MWT T15",
+          "BZ": "outcomeVC T0",
+          "CA": "outcome VC T1",
+          "CB": "outcome VC T2",
+          "CC": "outcome VC T3",
+          "CD": "outcome VC T6",
+          "CE": "outcome VC T9",
+          "CF": "outcome VC T12",
+          "CG": "outcome VC T15",
+          "CH": "outcome MIP T0",
+          "CI": "outcome MIP T3",
+          "CJ": "outcome MIP T6",
+          "CK": "outcome MIP T9",
+          "CL": "outcome MIP T12",
+          "CM": "outcome MIP T15",
+          "CN": "outcome MEP T0",
+          "CO": "outcome MEP T3",
+          "CP": "outcome MEP T6",
+          "CQ": "outctome MEP T9",
+          "CR": "outcome MEP T12",
+          "CS": "outcome MEP T15",
+          "CT": "MRI Ant T0",
+          "CU": "MRI Med T0",
+          "CV": "MRI post T0",
+          "CW": "MRI Ant T Last",
+          "CX": "MRI Med T Last",
+          "CY": "MRI Post T last",
+          "CZ": "strength knee extensors",
+          "DA": "knee extensors T1",
+          "DB": "knee extensors T15",
+          "DC": "strength medial thigh",
+          "DD": "medial thigh T6",
+          "DE": "medial thigh strenght T15",
+          "DF": "strenght posterio thigh T0",
+          "DG": "strength posterio thigh T6",
+          "DH": "strength posterio thigh T15"
+        },
+        "legend": {
+          "sex": "01=  male             02=    female",
+          "motor/resp worsening": "00= no worsening        01=worsening",
+          "time to worsening": "years",
+          "mutation severity": "00= mild            01= potentially severe",
+          "age first evaluation": "years",
+          "disease duration": "years",
+          "age actual": "years",
+          "death": "01= died",
+          "age onset": "years",
+          "ERT (Enzyme Replacement Therapy)": "1=yes      0=no      2= very severe",
+          "WaltonT0": "walton score at T0",
+          "diet y/n": "0 no diet; 1 high protein diet",
+          "age ERT start": "age at which ERT was started (years)",
+          "phase angle": "0 normal, -1 1SD from normal, -2: -2 SD from normal",
+          "delta VC": "VC upright - VS supine / VC upright",
+          "responder": "0= stable -1= worsened, 1= improved",
+          "Fase VN": "normal phase angle for sex-age",
+          "VC": "vital capacity",
+          "outcome VC T-N": "follow-yp vital capacity T-years",
+          "MIP": "maximal inspiratory pressure",
+          "MEP": "maximal expiratory pressure",
+          "MRI ant/med/post": "MRI mercuri score of anterior/medial/posterio thigh"
+        },
+        "all_participants": {
+          "A": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "B": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 12,
+            "other_present": 0
+          },
+          "C": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "D": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 7,
+            "other_present": 0
+          },
+          "E": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "F": {
+            "n": 21,
+            "missing": 2,
+            "present": 19,
+            "numeric": 19,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "G": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "H": {
+            "n": 21,
+            "missing": 16,
+            "present": 5,
+            "numeric": 5,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "I": {
+            "n": 21,
+            "missing": 2,
+            "present": 19,
+            "numeric": 19,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "J": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 3,
+            "other_present": 0
+          },
+          "K": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 2,
+            "other_present": 0
+          },
+          "L": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 6,
+            "other_present": 0
+          },
+          "M": {
+            "n": 21,
+            "missing": 3,
+            "present": 18,
+            "numeric": 18,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "N": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "O": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "P": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "Q": {
+            "n": 21,
+            "missing": 8,
+            "present": 13,
+            "numeric": 13,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "R": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "S": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "T": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "U": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "V": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "W": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "X": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "Y": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "Z": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AA": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AB": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 1,
+            "other_present": 0
+          },
+          "AC": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 10,
+            "other_present": 0
+          },
+          "AD": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AE": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AF": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AG": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AH": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AI": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AJ": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AK": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AL": {
+            "n": 21,
+            "missing": 8,
+            "present": 13,
+            "numeric": 13,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AM": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AN": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AO": {
+            "n": 21,
+            "missing": 10,
+            "present": 11,
+            "numeric": 11,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AP": {
+            "n": 21,
+            "missing": 10,
+            "present": 11,
+            "numeric": 11,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AQ": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AR": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AS": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AT": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AU": {
+            "n": 21,
+            "missing": 0,
+            "present": 21,
+            "numeric": 21,
+            "numeric_zero": 6,
+            "other_present": 0
+          },
+          "AV": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AW": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AX": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AY": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "AZ": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BA": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BB": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BC": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BD": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BE": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BF": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BG": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BH": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BI": {
+            "n": 21,
+            "missing": 12,
+            "present": 9,
+            "numeric": 9,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BJ": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BK": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BL": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BM": {
+            "n": 21,
+            "missing": 12,
+            "present": 9,
+            "numeric": 9,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BN": {
+            "n": 21,
+            "missing": 10,
+            "present": 11,
+            "numeric": 11,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BO": {
+            "n": 21,
+            "missing": 8,
+            "present": 13,
+            "numeric": 13,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BP": {
+            "n": 21,
+            "missing": 10,
+            "present": 11,
+            "numeric": 11,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BQ": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BR": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BS": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BT": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BU": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "BV": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 1,
+            "other_present": 0
+          },
+          "BW": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 1,
+            "other_present": 0
+          },
+          "BX": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 2,
+            "other_present": 0
+          },
+          "BY": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 1,
+            "other_present": 0
+          },
+          "BZ": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CA": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CB": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CC": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CD": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CE": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CF": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CG": {
+            "n": 21,
+            "missing": 10,
+            "present": 11,
+            "numeric": 11,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CH": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CI": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CJ": {
+            "n": 21,
+            "missing": 8,
+            "present": 13,
+            "numeric": 13,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CK": {
+            "n": 21,
+            "missing": 17,
+            "present": 4,
+            "numeric": 4,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CL": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CM": {
+            "n": 21,
+            "missing": 12,
+            "present": 9,
+            "numeric": 9,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CN": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CO": {
+            "n": 21,
+            "missing": 8,
+            "present": 13,
+            "numeric": 13,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CP": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CQ": {
+            "n": 21,
+            "missing": 10,
+            "present": 11,
+            "numeric": 11,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CR": {
+            "n": 21,
+            "missing": 21,
+            "present": 0,
+            "numeric": 0,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CS": {
+            "n": 21,
+            "missing": 16,
+            "present": 5,
+            "numeric": 5,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CT": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CU": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CV": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 1,
+            "other_present": 0
+          },
+          "CW": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CX": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CY": {
+            "n": 21,
+            "missing": 7,
+            "present": 14,
+            "numeric": 14,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "CZ": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "DA": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "DB": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "DC": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 1,
+            "other_present": 0
+          },
+          "DD": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 1,
+            "other_present": 0
+          },
+          "DE": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 1,
+            "other_present": 0
+          },
+          "DF": {
+            "n": 21,
+            "missing": 6,
+            "present": 15,
+            "numeric": 15,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "DG": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 0,
+            "other_present": 0
+          },
+          "DH": {
+            "n": 21,
+            "missing": 9,
+            "present": 12,
+            "numeric": 12,
+            "numeric_zero": 0,
+            "other_present": 0
+          }
+        },
+        "by_workbook_ERT_code": {
+          "1": {
+            "n": 12,
+            "fields": {
+              "A": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "B": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 6,
+                "other_present": 0
+              },
+              "C": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "D": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 5,
+                "other_present": 0
+              },
+              "E": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "F": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "G": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "H": {
+                "n": 12,
+                "missing": 10,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "I": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "J": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "K": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "L": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 5,
+                "other_present": 0
+              },
+              "M": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "N": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "O": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "P": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Q": {
+                "n": 12,
+                "missing": 2,
+                "present": 10,
+                "numeric": 10,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "R": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "S": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "T": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "U": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "V": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "W": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "X": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Y": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Z": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AA": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AB": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "AC": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 7,
+                "other_present": 0
+              },
+              "AD": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AE": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AF": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AG": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AH": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AI": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AJ": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AK": {
+                "n": 12,
+                "missing": 3,
+                "present": 9,
+                "numeric": 9,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AL": {
+                "n": 12,
+                "missing": 2,
+                "present": 10,
+                "numeric": 10,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AM": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AN": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AO": {
+                "n": 12,
+                "missing": 3,
+                "present": 9,
+                "numeric": 9,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AP": {
+                "n": 12,
+                "missing": 3,
+                "present": 9,
+                "numeric": 9,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AQ": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AR": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AS": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AT": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AU": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 3,
+                "other_present": 0
+              },
+              "AV": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AW": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AX": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AY": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AZ": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BA": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BB": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BC": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BD": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BE": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BF": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BG": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BH": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BI": {
+                "n": 12,
+                "missing": 5,
+                "present": 7,
+                "numeric": 7,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BJ": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BK": {
+                "n": 12,
+                "missing": 2,
+                "present": 10,
+                "numeric": 10,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BL": {
+                "n": 12,
+                "missing": 2,
+                "present": 10,
+                "numeric": 10,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BM": {
+                "n": 12,
+                "missing": 5,
+                "present": 7,
+                "numeric": 7,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BN": {
+                "n": 12,
+                "missing": 2,
+                "present": 10,
+                "numeric": 10,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BO": {
+                "n": 12,
+                "missing": 2,
+                "present": 10,
+                "numeric": 10,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BP": {
+                "n": 12,
+                "missing": 3,
+                "present": 9,
+                "numeric": 9,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BQ": {
+                "n": 12,
+                "missing": 3,
+                "present": 9,
+                "numeric": 9,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BR": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BS": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BT": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BU": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BV": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "BW": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "BX": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 2,
+                "other_present": 0
+              },
+              "BY": {
+                "n": 12,
+                "missing": 2,
+                "present": 10,
+                "numeric": 10,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "BZ": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CA": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CB": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CC": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CD": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CE": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CF": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CG": {
+                "n": 12,
+                "missing": 3,
+                "present": 9,
+                "numeric": 9,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CH": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CI": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CJ": {
+                "n": 12,
+                "missing": 2,
+                "present": 10,
+                "numeric": 10,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CK": {
+                "n": 12,
+                "missing": 10,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CL": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CM": {
+                "n": 12,
+                "missing": 4,
+                "present": 8,
+                "numeric": 8,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CN": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CO": {
+                "n": 12,
+                "missing": 2,
+                "present": 10,
+                "numeric": 10,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CP": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CQ": {
+                "n": 12,
+                "missing": 3,
+                "present": 9,
+                "numeric": 9,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CR": {
+                "n": 12,
+                "missing": 12,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CS": {
+                "n": 12,
+                "missing": 8,
+                "present": 4,
+                "numeric": 4,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CT": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CU": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CV": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CW": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CX": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CY": {
+                "n": 12,
+                "missing": 1,
+                "present": 11,
+                "numeric": 11,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CZ": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DA": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DB": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DC": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "DD": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "DE": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "DF": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DG": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DH": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              }
+            }
+          },
+          "0": {
+            "n": 3,
+            "fields": {
+              "A": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "B": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 3,
+                "other_present": 0
+              },
+              "C": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "D": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "E": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "F": {
+                "n": 3,
+                "missing": 2,
+                "present": 1,
+                "numeric": 1,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "G": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "H": {
+                "n": 3,
+                "missing": 3,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "I": {
+                "n": 3,
+                "missing": 2,
+                "present": 1,
+                "numeric": 1,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "J": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 3,
+                "other_present": 0
+              },
+              "K": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 2,
+                "other_present": 0
+              },
+              "L": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "M": {
+                "n": 3,
+                "missing": 3,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "N": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "O": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "P": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Q": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "R": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "S": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "T": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "U": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "V": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "W": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "X": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Y": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Z": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AA": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AB": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AC": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 3,
+                "other_present": 0
+              },
+              "AD": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AE": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AF": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AG": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AH": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AI": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AJ": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AK": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AL": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AM": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AN": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AO": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AP": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AQ": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AR": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AS": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AT": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AU": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AV": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AW": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AX": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AY": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AZ": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BA": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BB": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BC": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BD": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BE": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BF": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BG": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BH": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BI": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BJ": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BK": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BL": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BM": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BN": {
+                "n": 3,
+                "missing": 2,
+                "present": 1,
+                "numeric": 1,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BO": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BP": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BQ": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BR": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BS": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BT": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BU": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BV": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BW": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BX": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BY": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BZ": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CA": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CB": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CC": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CD": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CE": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CF": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CG": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CH": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CI": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CJ": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CK": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CL": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CM": {
+                "n": 3,
+                "missing": 2,
+                "present": 1,
+                "numeric": 1,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CN": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CO": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CP": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CQ": {
+                "n": 3,
+                "missing": 1,
+                "present": 2,
+                "numeric": 2,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CR": {
+                "n": 3,
+                "missing": 3,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CS": {
+                "n": 3,
+                "missing": 2,
+                "present": 1,
+                "numeric": 1,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CT": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CU": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CV": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "CW": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CX": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CY": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CZ": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DA": {
+                "n": 3,
+                "missing": 3,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DB": {
+                "n": 3,
+                "missing": 3,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DC": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DD": {
+                "n": 3,
+                "missing": 3,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DE": {
+                "n": 3,
+                "missing": 3,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DF": {
+                "n": 3,
+                "missing": 0,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DG": {
+                "n": 3,
+                "missing": 3,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DH": {
+                "n": 3,
+                "missing": 3,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              }
+            }
+          },
+          "2": {
+            "n": 6,
+            "fields": {
+              "A": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "B": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 3,
+                "other_present": 0
+              },
+              "C": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "D": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 2,
+                "other_present": 0
+              },
+              "E": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "F": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "G": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "H": {
+                "n": 6,
+                "missing": 3,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "I": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "J": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "K": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "L": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "M": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "N": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "O": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "P": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Q": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "R": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "S": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "T": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "U": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "V": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "W": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "X": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Y": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Z": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AA": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AB": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AC": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AD": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AE": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AF": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AG": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AH": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AI": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AJ": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AK": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AL": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AM": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AN": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AO": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AP": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AQ": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AR": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AS": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AT": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AU": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 3,
+                "other_present": 0
+              },
+              "AV": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AW": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AX": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AY": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "AZ": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BA": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BB": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BC": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BD": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BE": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BF": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BG": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BH": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BI": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BJ": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BK": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BL": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BM": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BN": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BO": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BP": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BQ": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BR": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BS": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BT": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BU": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BV": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BW": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BX": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BY": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "BZ": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CA": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CB": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CC": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CD": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CE": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CF": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CG": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CH": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CI": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CJ": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CK": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CL": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CM": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CN": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CO": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CP": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CQ": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CR": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CS": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CT": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CU": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CV": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CW": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CX": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CY": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "CZ": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DA": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DB": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DC": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DD": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DE": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DF": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DG": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "DH": {
+                "n": 6,
+                "missing": 6,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              }
+            }
+          }
+        },
+        "measurement_notes": [
+          "A is sex, J is ERT code, M is age at ERT start in years, AT is baseline walk in metres. N is baseline percent predicted.",
+          "CT/CU/CV are anterior/medial/posterior baseline regional Mercuri scores; CW/CX/CY refer to the last scan. Individual scan dates and a common last-scan year are unavailable.",
+          "CZ/DA/DB are knee extensors (unlabelled/T1/T15); DC/DD/DE are medial thigh (unlabelled/T6/T15); DF/DG/DH are posterior thigh (T0/T6/T15). Figure 2A gives newtons and labels the intermediate force visit T1 for all regions; workbook force headers omit units. Individual alignment is unknown.",
+          "BV combines T1–T3; BW/BX/BY label T9/T12/T15. Units and category decoding are unspecified. AU responder codes apply only to AU. Only S4 supplies the primary T6 metres.",
+          "B/C refer to motor or respiratory worsening and time in years; C is not a scan or force visit. S1 legend numbering of severe exclusions differs from the numbered tables. S4 defines the longitudinal roster."
+        ]
+      },
+      "docx": {
+        "S1": {
+          "all": {
+            "n_rows": 21,
+            "published_pts": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "fields": {
+              "ERT duration (y)": {
+                "n": 21,
+                "missing": 3,
+                "present": 18,
+                "numeric": 18,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Age at symptom onset": {
+                "n": 21,
+                "missing": 2,
+                "present": 19,
+                "numeric": 19,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Age at ERT start (disease duration at start ERT)": {
+                "n": 21,
+                "missing": 2,
+                "present": 19,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 19
+              },
+              "Actual age/age of death#": {
+                "n": 21,
+                "missing": 0,
+                "present": 21,
+                "numeric": 16,
+                "numeric_zero": 0,
+                "other_present": 5
+              },
+              "Walton score at the start of ERT": {
+                "n": 21,
+                "missing": 0,
+                "present": 21,
+                "numeric": 21,
+                "numeric_zero": 2,
+                "other_present": 0
+              },
+              "Respiratory support at the start of ERT": {
+                "n": 21,
+                "missing": 0,
+                "present": 21,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 21
+              },
+              "Walking support at the start of ERT": {
+                "n": 21,
+                "missing": 0,
+                "present": 21,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 21
+              },
+              "parsed age at ERT start (years)": {
+                "n": 21,
+                "missing": 3,
+                "present": 18,
+                "numeric": 18,
+                "numeric_zero": 0,
+                "other_present": 0
+              }
+            }
+          },
+          "in_S4": {
+            "n_rows": 12,
+            "published_pts": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "fields": {
+              "ERT duration (y)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Age at symptom onset": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Age at ERT start (disease duration at start ERT)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 12
+              },
+              "Actual age/age of death#": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 10,
+                "numeric_zero": 0,
+                "other_present": 2
+              },
+              "Walton score at the start of ERT": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Respiratory support at the start of ERT": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 12
+              },
+              "Walking support at the start of ERT": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 12
+              },
+              "parsed age at ERT start (years)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              }
+            }
+          },
+          "outside_S4": {
+            "n_rows": 9,
+            "published_pts": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "fields": {
+              "ERT duration (y)": {
+                "n": 9,
+                "missing": 3,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Age at symptom onset": {
+                "n": 9,
+                "missing": 2,
+                "present": 7,
+                "numeric": 7,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Age at ERT start (disease duration at start ERT)": {
+                "n": 9,
+                "missing": 2,
+                "present": 7,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 7
+              },
+              "Actual age/age of death#": {
+                "n": 9,
+                "missing": 0,
+                "present": 9,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 3
+              },
+              "Walton score at the start of ERT": {
+                "n": 9,
+                "missing": 0,
+                "present": 9,
+                "numeric": 9,
+                "numeric_zero": 2,
+                "other_present": 0
+              },
+              "Respiratory support at the start of ERT": {
+                "n": 9,
+                "missing": 0,
+                "present": 9,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 9
+              },
+              "Walking support at the start of ERT": {
+                "n": 9,
+                "missing": 0,
+                "present": 9,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 9
+              },
+              "parsed age at ERT start (years)": {
+                "n": 9,
+                "missing": 3,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              }
+            }
+          }
+        },
+        "S3": {
+          "all": {
+            "n_rows": 18,
+            "published_pts": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "fields": {
+              "ERT start (year)": {
+                "n": 18,
+                "missing": 0,
+                "present": 18,
+                "numeric": 18,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T0 %": {
+                "n": 18,
+                "missing": 0,
+                "present": 18,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 6
+              },
+              "MWT T0 (meters)": {
+                "n": 18,
+                "missing": 3,
+                "present": 15,
+                "numeric": 15,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "FVC upright T0 %": {
+                "n": 18,
+                "missing": 2,
+                "present": 16,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 4
+              },
+              "FVC upright T0 (liters)": {
+                "n": 18,
+                "missing": 0,
+                "present": 18,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 6
+              },
+              "Outcome/event during ERT and timing (year)": {
+                "n": 18,
+                "missing": 6,
+                "present": 12,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 12
+              }
+            }
+          },
+          "in_S4": {
+            "n_rows": 12,
+            "published_pts": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "fields": {
+              "ERT start (year)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T0 %": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T0 (meters)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "FVC upright T0 %": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "FVC upright T0 (liters)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Outcome/event during ERT and timing (year)": {
+                "n": 12,
+                "missing": 6,
+                "present": 6,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 6
+              }
+            }
+          },
+          "outside_S4": {
+            "n_rows": 6,
+            "published_pts": [
+              16,
+              17,
+              18,
+              19,
+              20,
+              21
+            ],
+            "fields": {
+              "ERT start (year)": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 6,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T0 %": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 6
+              },
+              "MWT T0 (meters)": {
+                "n": 6,
+                "missing": 3,
+                "present": 3,
+                "numeric": 3,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "FVC upright T0 %": {
+                "n": 6,
+                "missing": 2,
+                "present": 4,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 4
+              },
+              "FVC upright T0 (liters)": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 6
+              },
+              "Outcome/event during ERT and timing (year)": {
+                "n": 6,
+                "missing": 0,
+                "present": 6,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 6
+              }
+            }
+          }
+        },
+        "S4": {
+          "all": {
+            "n_rows": 12,
+            "published_pts": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "fields": {
+              "ERT start (year)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T0 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T1 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T3 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T6 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "MWT T8/9 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "MWT T11/12 (m)": {
+                "n": 12,
+                "missing": 4,
+                "present": 8,
+                "numeric": 8,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "Final MWT (m, year)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 12
+              },
+              "final measured metres": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 2,
+                "other_present": 0
+              },
+              "final follow-up years": {
+                "13": 2,
+                "11": 3,
+                "14": 4,
+                "8": 2,
+                "9": 1
+              }
+            }
+          },
+          "in_S4": {
+            "n_rows": 12,
+            "published_pts": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "fields": {
+              "ERT start (year)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T0 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T1 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T3 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T6 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "MWT T8/9 (m)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "MWT T11/12 (m)": {
+                "n": 12,
+                "missing": 4,
+                "present": 8,
+                "numeric": 8,
+                "numeric_zero": 1,
+                "other_present": 0
+              },
+              "Final MWT (m, year)": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 12
+              },
+              "final measured metres": {
+                "n": 12,
+                "missing": 0,
+                "present": 12,
+                "numeric": 12,
+                "numeric_zero": 2,
+                "other_present": 0
+              },
+              "final follow-up years": {
+                "13": 2,
+                "11": 3,
+                "14": 4,
+                "8": 2,
+                "9": 1
+              }
+            }
+          },
+          "outside_S4": {
+            "n_rows": 0,
+            "published_pts": [],
+            "fields": {
+              "ERT start (year)": {
+                "n": 0,
+                "missing": 0,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T0 (m)": {
+                "n": 0,
+                "missing": 0,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T1 (m)": {
+                "n": 0,
+                "missing": 0,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T3 (m)": {
+                "n": 0,
+                "missing": 0,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T6 (m)": {
+                "n": 0,
+                "missing": 0,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T8/9 (m)": {
+                "n": 0,
+                "missing": 0,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "MWT T11/12 (m)": {
+                "n": 0,
+                "missing": 0,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "Final MWT (m, year)": {
+                "n": 0,
+                "missing": 0,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "final measured metres": {
+                "n": 0,
+                "missing": 0,
+                "present": 0,
+                "numeric": 0,
+                "numeric_zero": 0,
+                "other_present": 0
+              },
+              "final follow-up years": {}
+            }
+          }
+        }
+      }
+    },
+    "errors": {},
+    "participants": [
+      {
+        "pt": 1,
+        "S4_row": 2,
+        "S1_rows": [
+          2
+        ],
+        "S3_rows": [
+          2
+        ],
+        "S1_sex": "M",
+        "S3_sex": "M",
+        "S1_ERT_start_age_raw": "28 (7)",
+        "S1_ERT_start_age": 28,
+        "S3_ERT_start_year": "2007",
+        "S4_ERT_start_year": "2007",
+        "S3_T0_raw": "495",
+        "S3_T0_m": 495,
+        "S4_T0_raw": "495",
+        "T0_m": 495,
+        "S4_T6_raw": "492",
+        "T6_m": 492,
+        "candidate_workbook_rows": [],
+        "exclusion_reasons": [
+          "workbook_sex_baseline_unmatched"
+        ],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": null,
+        "qualified_workbook_row": null,
+        "workbook_ERT_code": null,
+        "workbook_ERT_start_age": null,
+        "MRI_components": null,
+        "MRI_sum": null,
+        "change_T6_minus_T0_m": -3,
+        "loss_m": 3,
+        "loss_gt_30m": false,
+        "loss_gt_10pct": false,
+        "decline": false,
+        "included": false
+      },
+      {
+        "pt": 2,
+        "S4_row": 3,
+        "S1_rows": [
+          3
+        ],
+        "S3_rows": [
+          3
+        ],
+        "S1_sex": "M",
+        "S3_sex": "M",
+        "S1_ERT_start_age_raw": "40 (4)",
+        "S1_ERT_start_age": 40,
+        "S3_ERT_start_year": "2009",
+        "S4_ERT_start_year": "2009",
+        "S3_T0_raw": "420",
+        "S3_T0_m": 420,
+        "S4_T0_raw": "420",
+        "T0_m": 420,
+        "S4_T6_raw": "480",
+        "T6_m": 480,
+        "candidate_workbook_rows": [
+          3
+        ],
+        "exclusion_reasons": [],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": 3,
+        "qualified_workbook_row": 3,
+        "workbook_ERT_code": 1,
+        "workbook_ERT_start_age": 40,
+        "MRI_components": {
+          "CT": 8,
+          "CU": 10,
+          "CV": 10
+        },
+        "MRI_sum": 28,
+        "change_T6_minus_T0_m": 60,
+        "loss_m": -60,
+        "loss_gt_30m": false,
+        "loss_gt_10pct": false,
+        "decline": false,
+        "included": true
+      },
+      {
+        "pt": 3,
+        "S4_row": 4,
+        "S1_rows": [
+          4
+        ],
+        "S3_rows": [
+          4
+        ],
+        "S1_sex": "M",
+        "S3_sex": "M",
+        "S1_ERT_start_age_raw": "49 (29)",
+        "S1_ERT_start_age": 49,
+        "S3_ERT_start_year": "2007",
+        "S4_ERT_start_year": "2007",
+        "S3_T0_raw": "394",
+        "S3_T0_m": 394,
+        "S4_T0_raw": "394",
+        "T0_m": 394,
+        "S4_T6_raw": "498",
+        "T6_m": 498,
+        "candidate_workbook_rows": [
+          4
+        ],
+        "exclusion_reasons": [],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": 4,
+        "qualified_workbook_row": 4,
+        "workbook_ERT_code": 1,
+        "workbook_ERT_start_age": 49,
+        "MRI_components": {
+          "CT": 25,
+          "CU": 20,
+          "CV": 22
+        },
+        "MRI_sum": 67,
+        "change_T6_minus_T0_m": 104,
+        "loss_m": -104,
+        "loss_gt_30m": false,
+        "loss_gt_10pct": false,
+        "decline": false,
+        "included": true
+      },
+      {
+        "pt": 4,
+        "S4_row": 5,
+        "S1_rows": [
+          5
+        ],
+        "S3_rows": [
+          5
+        ],
+        "S1_sex": "M",
+        "S3_sex": "M",
+        "S1_ERT_start_age_raw": "54 (12)",
+        "S1_ERT_start_age": 54,
+        "S3_ERT_start_year": "2007",
+        "S4_ERT_start_year": "2007",
+        "S3_T0_raw": "480",
+        "S3_T0_m": 480,
+        "S4_T0_raw": "480",
+        "T0_m": 480,
+        "S4_T6_raw": "360",
+        "T6_m": 360,
+        "candidate_workbook_rows": [
+          5
+        ],
+        "exclusion_reasons": [],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": 5,
+        "qualified_workbook_row": 5,
+        "workbook_ERT_code": 1,
+        "workbook_ERT_start_age": 54,
+        "MRI_components": {
+          "CT": 21,
+          "CU": 25,
+          "CV": 26
+        },
+        "MRI_sum": 72,
+        "change_T6_minus_T0_m": -120,
+        "loss_m": 120,
+        "loss_gt_30m": true,
+        "loss_gt_10pct": true,
+        "decline": true,
+        "included": true
+      },
+      {
+        "pt": 5,
+        "S4_row": 6,
+        "S1_rows": [
+          6
+        ],
+        "S3_rows": [
+          6
+        ],
+        "S1_sex": "F",
+        "S3_sex": "F",
+        "S1_ERT_start_age_raw": "39 (7)",
+        "S1_ERT_start_age": 39,
+        "S3_ERT_start_year": "2009",
+        "S4_ERT_start_year": "2009",
+        "S3_T0_raw": "360",
+        "S3_T0_m": 360,
+        "S4_T0_raw": "360",
+        "T0_m": 360,
+        "S4_T6_raw": "426",
+        "T6_m": 426,
+        "candidate_workbook_rows": [],
+        "exclusion_reasons": [
+          "workbook_sex_baseline_unmatched"
+        ],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": null,
+        "qualified_workbook_row": null,
+        "workbook_ERT_code": null,
+        "workbook_ERT_start_age": null,
+        "MRI_components": null,
+        "MRI_sum": null,
+        "change_T6_minus_T0_m": 66,
+        "loss_m": -66,
+        "loss_gt_30m": false,
+        "loss_gt_10pct": false,
+        "decline": false,
+        "included": false
+      },
+      {
+        "pt": 6,
+        "S4_row": 7,
+        "S1_rows": [
+          7
+        ],
+        "S3_rows": [
+          7
+        ],
+        "S1_sex": "F",
+        "S3_sex": "F",
+        "S1_ERT_start_age_raw": "28 (21)",
+        "S1_ERT_start_age": 28,
+        "S3_ERT_start_year": "2007",
+        "S4_ERT_start_year": "2007",
+        "S3_T0_raw": "214",
+        "S3_T0_m": 214,
+        "S4_T0_raw": "214",
+        "T0_m": 214,
+        "S4_T6_raw": "0",
+        "T6_m": 0,
+        "candidate_workbook_rows": [
+          7
+        ],
+        "exclusion_reasons": [],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": 7,
+        "qualified_workbook_row": 7,
+        "workbook_ERT_code": 1,
+        "workbook_ERT_start_age": 28,
+        "MRI_components": {
+          "CT": 22,
+          "CU": 28,
+          "CV": 24
+        },
+        "MRI_sum": 74,
+        "change_T6_minus_T0_m": -214,
+        "loss_m": 214,
+        "loss_gt_30m": true,
+        "loss_gt_10pct": true,
+        "decline": true,
+        "included": true
+      },
+      {
+        "pt": 7,
+        "S4_row": 8,
+        "S1_rows": [
+          8
+        ],
+        "S3_rows": [
+          8
+        ],
+        "S1_sex": "F",
+        "S3_sex": "F",
+        "S1_ERT_start_age_raw": "60 (13)",
+        "S1_ERT_start_age": 60,
+        "S3_ERT_start_year": "2006",
+        "S4_ERT_start_year": "2006",
+        "S3_T0_raw": "256",
+        "S3_T0_m": 256,
+        "S4_T0_raw": "256",
+        "T0_m": 256,
+        "S4_T6_raw": "324",
+        "T6_m": 324,
+        "candidate_workbook_rows": [
+          8
+        ],
+        "exclusion_reasons": [
+          "workbook_candidate_reused"
+        ],
+        "reused_candidate_rows": [
+          8
+        ],
+        "unique_candidate_row": null,
+        "qualified_workbook_row": null,
+        "workbook_ERT_code": null,
+        "workbook_ERT_start_age": null,
+        "MRI_components": null,
+        "MRI_sum": null,
+        "change_T6_minus_T0_m": 68,
+        "loss_m": -68,
+        "loss_gt_30m": false,
+        "loss_gt_10pct": false,
+        "decline": false,
+        "included": false
+      },
+      {
+        "pt": 8,
+        "S4_row": 9,
+        "S1_rows": [
+          9
+        ],
+        "S3_rows": [
+          9
+        ],
+        "S1_sex": "F",
+        "S3_sex": "F",
+        "S1_ERT_start_age_raw": "39 (9)",
+        "S1_ERT_start_age": 39,
+        "S3_ERT_start_year": "2012",
+        "S4_ERT_start_year": "2012",
+        "S3_T0_raw": "580",
+        "S3_T0_m": 580,
+        "S4_T0_raw": "580",
+        "T0_m": 580,
+        "S4_T6_raw": "555",
+        "T6_m": 555,
+        "candidate_workbook_rows": [],
+        "exclusion_reasons": [
+          "workbook_sex_baseline_unmatched"
+        ],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": null,
+        "qualified_workbook_row": null,
+        "workbook_ERT_code": null,
+        "workbook_ERT_start_age": null,
+        "MRI_components": null,
+        "MRI_sum": null,
+        "change_T6_minus_T0_m": -25,
+        "loss_m": 25,
+        "loss_gt_30m": false,
+        "loss_gt_10pct": false,
+        "decline": false,
+        "included": false
+      },
+      {
+        "pt": 9,
+        "S4_row": 10,
+        "S1_rows": [
+          10
+        ],
+        "S3_rows": [
+          10
+        ],
+        "S1_sex": "F",
+        "S3_sex": "F",
+        "S1_ERT_start_age_raw": "72 (12)",
+        "S1_ERT_start_age": 72,
+        "S3_ERT_start_year": "2007",
+        "S4_ERT_start_year": "2007",
+        "S3_T0_raw": "60",
+        "S3_T0_m": 60,
+        "S4_T0_raw": "60",
+        "T0_m": 60,
+        "S4_T6_raw": "25",
+        "T6_m": 25,
+        "candidate_workbook_rows": [
+          10
+        ],
+        "exclusion_reasons": [],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": 10,
+        "qualified_workbook_row": 10,
+        "workbook_ERT_code": 1,
+        "workbook_ERT_start_age": 72,
+        "MRI_components": {
+          "CT": 14,
+          "CU": 16,
+          "CV": 20
+        },
+        "MRI_sum": 50,
+        "change_T6_minus_T0_m": -35,
+        "loss_m": 35,
+        "loss_gt_30m": true,
+        "loss_gt_10pct": true,
+        "decline": true,
+        "included": true
+      },
+      {
+        "pt": 10,
+        "S4_row": 11,
+        "S1_rows": [
+          11
+        ],
+        "S3_rows": [
+          11
+        ],
+        "S1_sex": "F",
+        "S3_sex": "F",
+        "S1_ERT_start_age_raw": "60 (13)",
+        "S1_ERT_start_age": 60,
+        "S3_ERT_start_year": "2006",
+        "S4_ERT_start_year": "2006",
+        "S3_T0_raw": "256",
+        "S3_T0_m": 256,
+        "S4_T0_raw": "256",
+        "T0_m": 256,
+        "S4_T6_raw": "252",
+        "T6_m": 252,
+        "candidate_workbook_rows": [
+          8
+        ],
+        "exclusion_reasons": [
+          "workbook_candidate_reused"
+        ],
+        "reused_candidate_rows": [
+          8
+        ],
+        "unique_candidate_row": null,
+        "qualified_workbook_row": null,
+        "workbook_ERT_code": null,
+        "workbook_ERT_start_age": null,
+        "MRI_components": null,
+        "MRI_sum": null,
+        "change_T6_minus_T0_m": -4,
+        "loss_m": 4,
+        "loss_gt_30m": false,
+        "loss_gt_10pct": false,
+        "decline": false,
+        "included": false
+      },
+      {
+        "pt": 11,
+        "S4_row": 12,
+        "S1_rows": [
+          12
+        ],
+        "S3_rows": [
+          12
+        ],
+        "S1_sex": "F",
+        "S3_sex": "F",
+        "S1_ERT_start_age_raw": "58 (10)",
+        "S1_ERT_start_age": 58,
+        "S3_ERT_start_year": "2011",
+        "S4_ERT_start_year": "2011",
+        "S3_T0_raw": "513",
+        "S3_T0_m": 513,
+        "S4_T0_raw": "513",
+        "T0_m": 513,
+        "S4_T6_raw": "336",
+        "T6_m": 336,
+        "candidate_workbook_rows": [
+          12
+        ],
+        "exclusion_reasons": [],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": 12,
+        "qualified_workbook_row": 12,
+        "workbook_ERT_code": 1,
+        "workbook_ERT_start_age": 58,
+        "MRI_components": {
+          "CT": 9,
+          "CU": 12,
+          "CV": 21
+        },
+        "MRI_sum": 42,
+        "change_T6_minus_T0_m": -177,
+        "loss_m": 177,
+        "loss_gt_30m": true,
+        "loss_gt_10pct": true,
+        "decline": true,
+        "included": true
+      },
+      {
+        "pt": 12,
+        "S4_row": 13,
+        "S1_rows": [
+          13
+        ],
+        "S3_rows": [
+          13
+        ],
+        "S1_sex": "F",
+        "S3_sex": "F",
+        "S1_ERT_start_age_raw": "44 (23)",
+        "S1_ERT_start_age": 44,
+        "S3_ERT_start_year": "2006",
+        "S4_ERT_start_year": "2006",
+        "S3_T0_raw": "384",
+        "S3_T0_m": 384,
+        "S4_T0_raw": "384",
+        "T0_m": 384,
+        "S4_T6_raw": "460",
+        "T6_m": 460,
+        "candidate_workbook_rows": [
+          13
+        ],
+        "exclusion_reasons": [],
+        "reused_candidate_rows": [],
+        "unique_candidate_row": 13,
+        "qualified_workbook_row": 13,
+        "workbook_ERT_code": 1,
+        "workbook_ERT_start_age": 44,
+        "MRI_components": {
+          "CT": 13,
+          "CU": 20,
+          "CV": 24
+        },
+        "MRI_sum": 57,
+        "change_T6_minus_T0_m": 76,
+        "loss_m": -76,
+        "loss_gt_30m": false,
+        "loss_gt_10pct": false,
+        "decline": false,
+        "included": true
+      }
+    ],
+    "workbook_roster": [
+      {
+        "worksheet_row": 2,
+        "sex_code": 1,
+        "baseline_m": 528,
+        "ERT_code": 1,
+        "ERT_start_age": 29,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "no_S4_candidate_with_this_sex_and_T0"
+        ]
+      },
+      {
+        "worksheet_row": 3,
+        "sex_code": 1,
+        "baseline_m": 420,
+        "ERT_code": 1,
+        "ERT_start_age": 40,
+        "candidate_Pts": [
+          2
+        ],
+        "candidate_S4_rows": [
+          3
+        ],
+        "included": true,
+        "reasons": []
+      },
+      {
+        "worksheet_row": 4,
+        "sex_code": 1,
+        "baseline_m": 394,
+        "ERT_code": 1,
+        "ERT_start_age": 49,
+        "candidate_Pts": [
+          3
+        ],
+        "candidate_S4_rows": [
+          4
+        ],
+        "included": true,
+        "reasons": []
+      },
+      {
+        "worksheet_row": 5,
+        "sex_code": 1,
+        "baseline_m": 480,
+        "ERT_code": 1,
+        "ERT_start_age": 54,
+        "candidate_Pts": [
+          4
+        ],
+        "candidate_S4_rows": [
+          5
+        ],
+        "included": true,
+        "reasons": []
+      },
+      {
+        "worksheet_row": 6,
+        "sex_code": 2,
+        "baseline_m": 510,
+        "ERT_code": 1,
+        "ERT_start_age": 39,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "no_S4_candidate_with_this_sex_and_T0"
+        ]
+      },
+      {
+        "worksheet_row": 7,
+        "sex_code": 2,
+        "baseline_m": 214,
+        "ERT_code": 1,
+        "ERT_start_age": 28,
+        "candidate_Pts": [
+          6
+        ],
+        "candidate_S4_rows": [
+          7
+        ],
+        "included": true,
+        "reasons": []
+      },
+      {
+        "worksheet_row": 8,
+        "sex_code": 2,
+        "baseline_m": 256,
+        "ERT_code": 1,
+        "ERT_start_age": 60,
+        "candidate_Pts": [
+          7,
+          10
+        ],
+        "candidate_S4_rows": [
+          8,
+          11
+        ],
+        "included": false,
+        "reasons": [
+          "workbook_candidate_reused"
+        ]
+      },
+      {
+        "worksheet_row": 9,
+        "sex_code": 2,
+        "baseline_m": 603,
+        "ERT_code": 1,
+        "ERT_start_age": 39,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "no_S4_candidate_with_this_sex_and_T0"
+        ]
+      },
+      {
+        "worksheet_row": 10,
+        "sex_code": 2,
+        "baseline_m": 60,
+        "ERT_code": 1,
+        "ERT_start_age": 72,
+        "candidate_Pts": [
+          9
+        ],
+        "candidate_S4_rows": [
+          10
+        ],
+        "included": true,
+        "reasons": []
+      },
+      {
+        "worksheet_row": 11,
+        "sex_code": 2,
+        "baseline_m": 252,
+        "ERT_code": 1,
+        "ERT_start_age": 60,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "no_S4_candidate_with_this_sex_and_T0"
+        ]
+      },
+      {
+        "worksheet_row": 12,
+        "sex_code": 2,
+        "baseline_m": 513,
+        "ERT_code": 1,
+        "ERT_start_age": 58,
+        "candidate_Pts": [
+          11
+        ],
+        "candidate_S4_rows": [
+          12
+        ],
+        "included": true,
+        "reasons": []
+      },
+      {
+        "worksheet_row": 13,
+        "sex_code": 2,
+        "baseline_m": 384,
+        "ERT_code": 1,
+        "ERT_start_age": 44,
+        "candidate_Pts": [
+          12
+        ],
+        "candidate_S4_rows": [
+          13
+        ],
+        "included": true,
+        "reasons": []
+      },
+      {
+        "worksheet_row": 14,
+        "sex_code": 1,
+        "baseline_m": 642,
+        "ERT_code": 0,
+        "ERT_start_age": null,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "no_S4_candidate_with_this_sex_and_T0"
+        ]
+      },
+      {
+        "worksheet_row": 15,
+        "sex_code": 1,
+        "baseline_m": 510,
+        "ERT_code": 0,
+        "ERT_start_age": null,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "no_S4_candidate_with_this_sex_and_T0"
+        ]
+      },
+      {
+        "worksheet_row": 16,
+        "sex_code": 1,
+        "baseline_m": 559,
+        "ERT_code": 0,
+        "ERT_start_age": null,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "no_S4_candidate_with_this_sex_and_T0"
+        ]
+      },
+      {
+        "worksheet_row": 17,
+        "sex_code": 2,
+        "baseline_m": null,
+        "ERT_code": 2,
+        "ERT_start_age": 61,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "workbook_T0_missing_or_nonmeasurement"
+        ]
+      },
+      {
+        "worksheet_row": 18,
+        "sex_code": 1,
+        "baseline_m": null,
+        "ERT_code": 2,
+        "ERT_start_age": 52,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "workbook_T0_missing_or_nonmeasurement"
+        ]
+      },
+      {
+        "worksheet_row": 19,
+        "sex_code": 1,
+        "baseline_m": null,
+        "ERT_code": 2,
+        "ERT_start_age": 82,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "workbook_T0_missing_or_nonmeasurement"
+        ]
+      },
+      {
+        "worksheet_row": 20,
+        "sex_code": 1,
+        "baseline_m": null,
+        "ERT_code": 2,
+        "ERT_start_age": 47,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "workbook_T0_missing_or_nonmeasurement"
+        ]
+      },
+      {
+        "worksheet_row": 21,
+        "sex_code": 2,
+        "baseline_m": null,
+        "ERT_code": 2,
+        "ERT_start_age": 61,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "workbook_T0_missing_or_nonmeasurement"
+        ]
+      },
+      {
+        "worksheet_row": 22,
+        "sex_code": 2,
+        "baseline_m": null,
+        "ERT_code": 2,
+        "ERT_start_age": 57,
+        "candidate_Pts": [],
+        "candidate_S4_rows": [],
+        "included": false,
+        "reasons": [
+          "workbook_T0_missing_or_nonmeasurement"
+        ]
+      }
+    ],
+    "roster": {
+      "S4_rows": 12,
+      "workbook_rows": 21,
+      "unique_candidates": 7,
+      "unique_candidate_ERT_counts": {
+        "1": 7
+      },
+      "qualified_matches": 7,
+      "included": 7,
+      "excluded": 5,
+      "excluded_Pts": [
+        1,
+        5,
+        7,
+        8,
+        10
+      ],
+      "exclusions_by_reason_nonexclusive": {
+        "workbook_sex_baseline_unmatched": {
+          "n": 3,
+          "Pts": [
+            1,
+            5,
+            8
+          ]
+        },
+        "workbook_candidate_reused": {
+          "n": 2,
+          "Pts": [
+            7,
+            10
+          ]
+        }
+      },
+      "workbook_rows_by_reason_nonexclusive": {
+        "no_S4_candidate_with_this_sex_and_T0": 7,
+        "workbook_candidate_reused": 1,
+        "workbook_T0_missing_or_nonmeasurement": 6
+      }
+    },
+    "primary": {
+      "scenario": "POSITIVE",
+      "verdict": "SUPPORTS_H183A_ON_MEASURED_ROSTER",
+      "evaluable": true,
+      "gate_reasons": [],
+      "scope": "Finite measured S4 roster conditional on correctly recorded baseline crosswalk. Baseline distance also enters the decline definition.",
+      "n_included": 7,
+      "decline_Pts": [
+        4,
+        6,
+        9,
+        11
+      ],
+      "other_Pts": [
+        2,
+        3,
+        12
+      ],
+      "n_decline": 4,
+      "n_other": 3,
+      "n_pairs": 12,
+      "rankings": {
+        "MRI": {
+          "concordant": 8,
+          "tied": 0,
+          "reversed": 4,
+          "half_pair_credits": 16,
+          "AUC": 0.6666666666666666
+        },
+        "shorter_baseline_walk": {
+          "concordant": 6,
+          "tied": 0,
+          "reversed": 6,
+          "half_pair_credits": 12,
+          "AUC": 0.5
+        },
+        "constant": {
+          "concordant": 0,
+          "tied": 12,
+          "reversed": 0,
+          "half_pair_credits": 12,
+          "AUC": 0.5
+        }
+      },
+      "half_pair_AUC_increment": 0.041666666666666664,
+      "MRI_minus_constant": 0.16666666666666666,
+      "MRI_minus_walk": 0.16666666666666666,
+      "stronger_reference_AUC": 0.5,
+      "MRI_minus_stronger_reference": 0.16666666666666666,
+      "leave_one_out": [
+        {
+          "omitted_pt": 2,
+          "n_decline": 4,
+          "n_other": 2,
+          "n_pairs": 8,
+          "rankings": {
+            "MRI": {
+              "concordant": 4,
+              "tied": 0,
+              "reversed": 4,
+              "half_pair_credits": 8,
+              "AUC": 0.5
+            },
+            "shorter_baseline_walk": {
+              "concordant": 4,
+              "tied": 0,
+              "reversed": 4,
+              "half_pair_credits": 8,
+              "AUC": 0.5
+            },
+            "constant": {
+              "concordant": 0,
+              "tied": 8,
+              "reversed": 0,
+              "half_pair_credits": 8,
+              "AUC": 0.5
+            }
+          },
+          "half_pair_AUC_increment": 0.0625,
+          "MRI_minus_constant": 0.0,
+          "MRI_minus_walk": 0.0,
+          "stronger_reference_AUC": 0.5,
+          "MRI_minus_stronger_reference": 0.0,
+          "change_in_margin": -0.16666666666666666,
+          "margin_sign_changed": true,
+          "status": "computed"
+        },
+        {
+          "omitted_pt": 3,
+          "n_decline": 4,
+          "n_other": 2,
+          "n_pairs": 8,
+          "rankings": {
+            "MRI": {
+              "concordant": 6,
+              "tied": 0,
+              "reversed": 2,
+              "half_pair_credits": 12,
+              "AUC": 0.75
+            },
+            "shorter_baseline_walk": {
+              "concordant": 4,
+              "tied": 0,
+              "reversed": 4,
+              "half_pair_credits": 8,
+              "AUC": 0.5
+            },
+            "constant": {
+              "concordant": 0,
+              "tied": 8,
+              "reversed": 0,
+              "half_pair_credits": 8,
+              "AUC": 0.5
+            }
+          },
+          "half_pair_AUC_increment": 0.0625,
+          "MRI_minus_constant": 0.25,
+          "MRI_minus_walk": 0.25,
+          "stronger_reference_AUC": 0.5,
+          "MRI_minus_stronger_reference": 0.25,
+          "change_in_margin": 0.08333333333333333,
+          "margin_sign_changed": false,
+          "status": "computed"
+        },
+        {
+          "omitted_pt": 4,
+          "n_decline": 3,
+          "n_other": 3,
+          "n_pairs": 9,
+          "rankings": {
+            "MRI": {
+              "concordant": 5,
+              "tied": 0,
+              "reversed": 4,
+              "half_pair_credits": 10,
+              "AUC": 0.5555555555555556
+            },
+            "shorter_baseline_walk": {
+              "concordant": 6,
+              "tied": 0,
+              "reversed": 3,
+              "half_pair_credits": 12,
+              "AUC": 0.6666666666666666
+            },
+            "constant": {
+              "concordant": 0,
+              "tied": 9,
+              "reversed": 0,
+              "half_pair_credits": 9,
+              "AUC": 0.5
+            }
+          },
+          "half_pair_AUC_increment": 0.05555555555555555,
+          "MRI_minus_constant": 0.05555555555555555,
+          "MRI_minus_walk": -0.1111111111111111,
+          "stronger_reference_AUC": 0.6666666666666666,
+          "MRI_minus_stronger_reference": -0.1111111111111111,
+          "change_in_margin": -0.2777777777777778,
+          "margin_sign_changed": true,
+          "status": "computed"
+        },
+        {
+          "omitted_pt": 6,
+          "n_decline": 3,
+          "n_other": 3,
+          "n_pairs": 9,
+          "rankings": {
+            "MRI": {
+              "concordant": 5,
+              "tied": 0,
+              "reversed": 4,
+              "half_pair_credits": 10,
+              "AUC": 0.5555555555555556
+            },
+            "shorter_baseline_walk": {
+              "concordant": 3,
+              "tied": 0,
+              "reversed": 6,
+              "half_pair_credits": 6,
+              "AUC": 0.3333333333333333
+            },
+            "constant": {
+              "concordant": 0,
+              "tied": 9,
+              "reversed": 0,
+              "half_pair_credits": 9,
+              "AUC": 0.5
+            }
+          },
+          "half_pair_AUC_increment": 0.05555555555555555,
+          "MRI_minus_constant": 0.05555555555555555,
+          "MRI_minus_walk": 0.2222222222222222,
+          "stronger_reference_AUC": 0.5,
+          "MRI_minus_stronger_reference": 0.05555555555555555,
+          "change_in_margin": -0.1111111111111111,
+          "margin_sign_changed": false,
+          "status": "computed"
+        },
+        {
+          "omitted_pt": 9,
+          "n_decline": 3,
+          "n_other": 3,
+          "n_pairs": 9,
+          "rankings": {
+            "MRI": {
+              "concordant": 7,
+              "tied": 0,
+              "reversed": 2,
+              "half_pair_credits": 14,
+              "AUC": 0.7777777777777778
+            },
+            "shorter_baseline_walk": {
+              "concordant": 3,
+              "tied": 0,
+              "reversed": 6,
+              "half_pair_credits": 6,
+              "AUC": 0.3333333333333333
+            },
+            "constant": {
+              "concordant": 0,
+              "tied": 9,
+              "reversed": 0,
+              "half_pair_credits": 9,
+              "AUC": 0.5
+            }
+          },
+          "half_pair_AUC_increment": 0.05555555555555555,
+          "MRI_minus_constant": 0.2777777777777778,
+          "MRI_minus_walk": 0.4444444444444444,
+          "stronger_reference_AUC": 0.5,
+          "MRI_minus_stronger_reference": 0.2777777777777778,
+          "change_in_margin": 0.1111111111111111,
+          "margin_sign_changed": false,
+          "status": "computed"
+        },
+        {
+          "omitted_pt": 11,
+          "n_decline": 3,
+          "n_other": 3,
+          "n_pairs": 9,
+          "rankings": {
+            "MRI": {
+              "concordant": 7,
+              "tied": 0,
+              "reversed": 2,
+              "half_pair_credits": 14,
+              "AUC": 0.7777777777777778
+            },
+            "shorter_baseline_walk": {
+              "concordant": 6,
+              "tied": 0,
+              "reversed": 3,
+              "half_pair_credits": 12,
+              "AUC": 0.6666666666666666
+            },
+            "constant": {
+              "concordant": 0,
+              "tied": 9,
+              "reversed": 0,
+              "half_pair_credits": 9,
+              "AUC": 0.5
+            }
+          },
+          "half_pair_AUC_increment": 0.05555555555555555,
+          "MRI_minus_constant": 0.2777777777777778,
+          "MRI_minus_walk": 0.1111111111111111,
+          "stronger_reference_AUC": 0.6666666666666666,
+          "MRI_minus_stronger_reference": 0.1111111111111111,
+          "change_in_margin": -0.05555555555555555,
+          "margin_sign_changed": false,
+          "status": "computed"
+        },
+        {
+          "omitted_pt": 12,
+          "n_decline": 4,
+          "n_other": 2,
+          "n_pairs": 8,
+          "rankings": {
+            "MRI": {
+              "concordant": 6,
+              "tied": 0,
+              "reversed": 2,
+              "half_pair_credits": 12,
+              "AUC": 0.75
+            },
+            "shorter_baseline_walk": {
+              "concordant": 4,
+              "tied": 0,
+              "reversed": 4,
+              "half_pair_credits": 8,
+              "AUC": 0.5
+            },
+            "constant": {
+              "concordant": 0,
+              "tied": 8,
+              "reversed": 0,
+              "half_pair_credits": 8,
+              "AUC": 0.5
+            }
+          },
+          "half_pair_AUC_increment": 0.0625,
+          "MRI_minus_constant": 0.25,
+          "MRI_minus_walk": 0.25,
+          "stronger_reference_AUC": 0.5,
+          "MRI_minus_stronger_reference": 0.25,
+          "change_in_margin": 0.08333333333333333,
+          "margin_sign_changed": false,
+          "status": "computed"
+        }
+      ],
+      "leave_one_out_margin_range": [
+        -0.1111111111111111,
+        0.2777777777777778
+      ]
+    },
+    "status": "completed"
+  }
+}

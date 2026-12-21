@@ -1,0 +1,1544 @@
+{
+  "exp_200_pompe": {
+    "hypothesis": "H200A",
+    "source_files": {
+      "brief.md": {
+        "sha256": "88defb363d81980cec9d8ef50be222550ed4830f4f104621596225ae726a23d2",
+        "expected_sha256": "88defb363d81980cec9d8ef50be222550ed4830f4f104621596225ae726a23d2"
+      },
+      "design.yaml": {
+        "sha256": "adaf48d809aea6a9e980209b18d7ec4b91db984b74e2736208f88f1af886199f",
+        "expected_sha256": "adaf48d809aea6a9e980209b18d7ec4b91db984b74e2736208f88f1af886199f"
+      },
+      "Ripolone-manuscript.pdf": {
+        "sha256": "e48c74bc8778b934cca1451fe65c2a18d080b68b6f82cc7ce1c4a7f6dbae174d",
+        "expected_sha256": "e48c74bc8778b934cca1451fe65c2a18d080b68b6f82cc7ce1c4a7f6dbae174d"
+      },
+      "nan12414-sup-0001-TableS1-S4.docx": {
+        "sha256": "fddd9520d2d2f9e0c77e3f7b347223e6eb4f870b95f5d429b7a0d859c81fbee9",
+        "expected_sha256": "fddd9520d2d2f9e0c77e3f7b347223e6eb4f870b95f5d429b7a0d859c81fbee9"
+      }
+    },
+    "environment": {
+      "provider": "local",
+      "compute": "CPU",
+      "gpu": "unused",
+      "cuda": "unused",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "pyyaml": "6.0.2",
+      "pdftotext": "pdftotext version 26.01.0",
+      "script_sha256": "cffaa09c3e875598537602670d6783fa67b0c2c650c7979b09b336e9203159d9",
+      "runs": 1,
+      "seeds": []
+    },
+    "status": "completed",
+    "prediction": "At least 10 of the 18 people have a walk gain of at least 30 m, a lower percentage of vacuolated fibres, and no worse necrosis or connective-tissue proliferation grade.",
+    "registered_parameters": {
+      "unit": "person",
+      "minimum_joint_count": 10,
+      "primary_walk_gain_m": 30,
+      "sensitivity_walk_gain_m": [
+        23.7,
+        57.2
+      ],
+      "any_positive_walk_sensitivity": true,
+      "primary_vacuolation": "strictly lower total fraction in the follow-up specimen",
+      "sensitivity_minimum_vacuolation_decrease_pp": 1.0,
+      "grades": [
+        "none",
+        "minimal",
+        "mild",
+        "moderate",
+        "marked"
+      ],
+      "primary_max_grade_rise": 0,
+      "sensitivity_max_grade_rise_each": 1,
+      "anatomical_sensitivity": "Quadriceps",
+      "age_description_min_years": 65,
+      "uncertainty": "sharp full-roster bounds from all known components",
+      "secondary": "component marginals, individual changes and eligibility, walkthrough of older cases, baseline floor, medians and ranges of observed paired changes",
+      "runs": 1,
+      "seeds": []
+    },
+    "threshold_sources": {
+      "30 m": "Pompe series, doi:10.3389/fgene.2024.1309146",
+      "23.7 and 57.2 m": "PROPEL overall estimates, doi:10.1186/s13023-024-03156-3",
+      "Other criteria and sensitivities": "Registered brief.md and design.yaml. Ordered grades from Table S3."
+    },
+    "visit_key": "Pairs are ordered first biopsy before ERT, then contralateral second biopsy after ERT. Changes are second minus first.",
+    "classification_key": "A known failed component rules out the joint criterion. Missing measurements leave it undetermined only if every observed component passes.",
+    "source_characterization": {
+      "patient_ids": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "persons": 18,
+      "biopsy_muscle_counts": {
+        "Deltoid": 2,
+        "Quadriceps": 13,
+        "Biceps": 3
+      },
+      "age_at_ert_start_years_range": [
+        16,
+        72
+      ],
+      "months_before_ert_start_range": [
+        1,
+        31
+      ],
+      "months_after_ert_start_range": [
+        7,
+        57
+      ],
+      "months_between_biopsies_range": [
+        13,
+        79
+      ],
+      "walk_m": {
+        "first_biopsy": {
+          "observed_persons": 17,
+          "missing_patient_ids": [
+            10
+          ],
+          "observed_range": [
+            80.0,
+            592.0
+          ]
+        },
+        "second_biopsy": {
+          "observed_persons": 17,
+          "missing_patient_ids": [
+            10
+          ],
+          "observed_range": [
+            78.0,
+            625.0
+          ]
+        }
+      },
+      "total_vacuolated_fibres_percent": {
+        "first_biopsy": {
+          "observed_persons": 18,
+          "missing_patient_ids": [],
+          "observed_range": [
+            2.55,
+            50.0
+          ]
+        },
+        "second_biopsy": {
+          "observed_persons": 18,
+          "missing_patient_ids": [],
+          "observed_range": [
+            0.71,
+            66.9
+          ]
+        }
+      },
+      "connective_tissue_proliferation": {
+        "first_biopsy": {
+          "observed_persons": 18,
+          "missing_patient_ids": [],
+          "grade_counts": {
+            "none": 17,
+            "minimal": 1,
+            "mild": 0,
+            "moderate": 0,
+            "marked": 0
+          },
+          "at_baseline_floor_none": 17
+        },
+        "second_biopsy": {
+          "observed_persons": 18,
+          "missing_patient_ids": [],
+          "grade_counts": {
+            "none": 15,
+            "minimal": 3,
+            "mild": 0,
+            "moderate": 0,
+            "marked": 0
+          }
+        }
+      },
+      "fibre_necrosis": {
+        "first_biopsy": {
+          "observed_persons": 18,
+          "missing_patient_ids": [],
+          "grade_counts": {
+            "none": 11,
+            "minimal": 3,
+            "mild": 2,
+            "moderate": 1,
+            "marked": 1
+          },
+          "at_baseline_floor_none": 11
+        },
+        "second_biopsy": {
+          "observed_persons": 18,
+          "missing_patient_ids": [],
+          "grade_counts": {
+            "none": 11,
+            "minimal": 2,
+            "mild": 3,
+            "moderate": 0,
+            "marked": 2
+          }
+        }
+      }
+    },
+    "primary_joint": {
+      "denominator_persons": 18,
+      "confirmed_count": 8,
+      "possible_count_including_confirmed": 9,
+      "sharp_fraction_interval": [
+        0.4444444444444444,
+        0.5
+      ],
+      "patient_ids_by_classification": {
+        "met": [
+          1,
+          2,
+          4,
+          6,
+          7,
+          9,
+          13,
+          14
+        ],
+        "did not meet": [
+          3,
+          5,
+          8,
+          11,
+          12,
+          15,
+          16,
+          17,
+          18
+        ],
+        "undetermined": [
+          10
+        ]
+      },
+      "fixed_roster_majority_decision": "refuted"
+    },
+    "component_marginals": {
+      "Six-minute walk gain": {
+        "met": 11,
+        "failed": 6,
+        "unknown": 1,
+        "observed": 17,
+        "roster": 18
+      },
+      "Lower total vacuolated-fibre percentage": {
+        "met": 14,
+        "failed": 4,
+        "unknown": 0,
+        "observed": 18,
+        "roster": 18
+      },
+      "Connective-tissue proliferation grade": {
+        "met": 16,
+        "failed": 2,
+        "unknown": 0,
+        "observed": 18,
+        "roster": 18
+      },
+      "Fibre-necrosis grade": {
+        "met": 16,
+        "failed": 2,
+        "unknown": 0,
+        "observed": 18,
+        "roster": 18
+      }
+    },
+    "all_four_components_observed_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "complete_pair_change_summaries": {
+      "walk_change_m": {
+        "paired_persons": 17,
+        "patient_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "median": 54.0,
+        "observed_range": [
+          -11.5,
+          126.0
+        ]
+      },
+      "vacuolated_fibre_change_percentage_points": {
+        "paired_persons": 18,
+        "patient_ids": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "median": -2.925,
+        "observed_range": [
+          -35.91,
+          57.5
+        ]
+      }
+    },
+    "descriptive_joint_sensitivities": {
+      "Walking distance strictly increased": {
+        "denominator_persons": 18,
+        "confirmed_count": 10,
+        "possible_count_including_confirmed": 11,
+        "sharp_fraction_interval": [
+          0.5555555555555556,
+          0.6111111111111112
+        ],
+        "patient_ids_by_classification": {
+          "met": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            9,
+            11,
+            13,
+            14,
+            15
+          ],
+          "did not meet": [
+            3,
+            5,
+            8,
+            12,
+            16,
+            17,
+            18
+          ],
+          "undetermined": [
+            10
+          ]
+        },
+        "changed_classifications": [
+          {
+            "patient": 11,
+            "primary": "did not meet",
+            "sensitivity": "met",
+            "changed_criteria": [
+              "Six-minute walk gain"
+            ]
+          },
+          {
+            "patient": 15,
+            "primary": "did not meet",
+            "sensitivity": "met",
+            "changed_criteria": [
+              "Six-minute walk gain"
+            ]
+          }
+        ]
+      },
+      "Walk gain of at least 23.7 m": {
+        "denominator_persons": 18,
+        "confirmed_count": 9,
+        "possible_count_including_confirmed": 10,
+        "sharp_fraction_interval": [
+          0.5,
+          0.5555555555555556
+        ],
+        "patient_ids_by_classification": {
+          "met": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            9,
+            13,
+            14,
+            15
+          ],
+          "did not meet": [
+            3,
+            5,
+            8,
+            11,
+            12,
+            16,
+            17,
+            18
+          ],
+          "undetermined": [
+            10
+          ]
+        },
+        "changed_classifications": [
+          {
+            "patient": 15,
+            "primary": "did not meet",
+            "sensitivity": "met",
+            "changed_criteria": [
+              "Six-minute walk gain"
+            ]
+          }
+        ]
+      },
+      "Walk gain of at least 57.2 m": {
+        "denominator_persons": 18,
+        "confirmed_count": 6,
+        "possible_count_including_confirmed": 7,
+        "sharp_fraction_interval": [
+          0.3333333333333333,
+          0.3888888888888889
+        ],
+        "patient_ids_by_classification": {
+          "met": [
+            2,
+            4,
+            6,
+            9,
+            13,
+            14
+          ],
+          "did not meet": [
+            1,
+            3,
+            5,
+            7,
+            8,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18
+          ],
+          "undetermined": [
+            10
+          ]
+        },
+        "changed_classifications": [
+          {
+            "patient": 1,
+            "primary": "met",
+            "sensitivity": "did not meet",
+            "changed_criteria": [
+              "Six-minute walk gain"
+            ]
+          },
+          {
+            "patient": 7,
+            "primary": "met",
+            "sensitivity": "did not meet",
+            "changed_criteria": [
+              "Six-minute walk gain"
+            ]
+          }
+        ]
+      },
+      "Total vacuolated-fibre percentage fell by at least 1.0 percentage point": {
+        "denominator_persons": 18,
+        "confirmed_count": 6,
+        "possible_count_including_confirmed": 7,
+        "sharp_fraction_interval": [
+          0.3333333333333333,
+          0.3888888888888889
+        ],
+        "patient_ids_by_classification": {
+          "met": [
+            1,
+            2,
+            4,
+            6,
+            7,
+            13
+          ],
+          "did not meet": [
+            3,
+            5,
+            8,
+            9,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "undetermined": [
+            10
+          ]
+        },
+        "changed_classifications": [
+          {
+            "patient": 9,
+            "primary": "met",
+            "sensitivity": "did not meet",
+            "changed_criteria": [
+              "Lower total vacuolated-fibre percentage"
+            ]
+          },
+          {
+            "patient": 14,
+            "primary": "met",
+            "sensitivity": "did not meet",
+            "changed_criteria": [
+              "Lower total vacuolated-fibre percentage"
+            ]
+          }
+        ]
+      },
+      "Each adverse grade may rise by up to 1 category": {
+        "denominator_persons": 18,
+        "confirmed_count": 9,
+        "possible_count_including_confirmed": 10,
+        "sharp_fraction_interval": [
+          0.5,
+          0.5555555555555556
+        ],
+        "patient_ids_by_classification": {
+          "met": [
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            9,
+            13,
+            14
+          ],
+          "did not meet": [
+            3,
+            8,
+            11,
+            12,
+            15,
+            16,
+            17,
+            18
+          ],
+          "undetermined": [
+            10
+          ]
+        },
+        "changed_classifications": [
+          {
+            "patient": 5,
+            "primary": "did not meet",
+            "sensitivity": "met",
+            "changed_criteria": [
+              "Connective-tissue proliferation grade"
+            ]
+          }
+        ]
+      },
+      "Quadriceps biopsies only, primary criteria": {
+        "denominator_persons": 13,
+        "confirmed_count": 6,
+        "possible_count_including_confirmed": 7,
+        "sharp_fraction_interval": [
+          0.46153846153846156,
+          0.5384615384615384
+        ],
+        "patient_ids_by_classification": {
+          "met": [
+            2,
+            4,
+            6,
+            7,
+            9,
+            13
+          ],
+          "did not meet": [
+            3,
+            8,
+            11,
+            12,
+            16,
+            17
+          ],
+          "undetermined": [
+            10
+          ]
+        }
+      }
+    },
+    "participants": [
+      {
+        "patient": 1,
+        "age_at_ert_start_years": 31,
+        "muscle": "Deltoid",
+        "age_at_first_biopsy_years": 31,
+        "months_before_ert_start": 2,
+        "age_at_second_biopsy_years": 33,
+        "months_after_ert_start": 25,
+        "months_between_biopsies": 27,
+        "walk_m": [
+          413.0,
+          460.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "< 12",
+          ">12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          5.71,
+          0.71
+        ],
+        "walk_change_m": 47.0,
+        "vacuolated_fibre_change_percentage_points": -5.0,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "met"
+      },
+      {
+        "patient": 2,
+        "age_at_ert_start_years": 52,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 51,
+        "months_before_ert_start": 2,
+        "age_at_second_biopsy_years": 55,
+        "months_after_ert_start": 39,
+        "months_between_biopsies": 41,
+        "walk_m": [
+          287.0,
+          383.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          12.3,
+          5.0
+        ],
+        "walk_change_m": 96.0,
+        "vacuolated_fibre_change_percentage_points": -7.3,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "met"
+      },
+      {
+        "patient": 3,
+        "age_at_ert_start_years": 67,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 66,
+        "months_before_ert_start": 8,
+        "age_at_second_biopsy_years": 68,
+        "months_after_ert_start": 13,
+        "months_between_biopsies": 21,
+        "walk_m": [
+          422.5,
+          411.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "< 12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "mild",
+          "marked"
+        ],
+        "total_vacuolated_fibres_percent": [
+          47.5,
+          14.7
+        ],
+        "walk_change_m": -11.5,
+        "vacuolated_fibre_change_percentage_points": -32.8,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 2,
+        "primary_criteria_met": {
+          "Six-minute walk gain": false,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": false
+        },
+        "primary_joint_classification": "did not meet"
+      },
+      {
+        "patient": 4,
+        "age_at_ert_start_years": 51,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 51,
+        "months_before_ert_start": 5,
+        "age_at_second_biopsy_years": 53,
+        "months_after_ert_start": 16,
+        "months_between_biopsies": 21,
+        "walk_m": [
+          340.0,
+          428.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "< 12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "marked",
+          "mild"
+        ],
+        "total_vacuolated_fibres_percent": [
+          47.67,
+          11.76
+        ],
+        "walk_change_m": 88.0,
+        "vacuolated_fibre_change_percentage_points": -35.91,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": -2,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "met"
+      },
+      {
+        "patient": 5,
+        "age_at_ert_start_years": 72,
+        "muscle": "Biceps",
+        "age_at_first_biopsy_years": 72,
+        "months_before_ert_start": 3,
+        "age_at_second_biopsy_years": 72,
+        "months_after_ert_start": 10,
+        "months_between_biopsies": 13,
+        "walk_m": [
+          516.0,
+          565.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "< 12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "minimal"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          3.84,
+          1.29
+        ],
+        "walk_change_m": 49.0,
+        "vacuolated_fibre_change_percentage_points": -2.55,
+        "connective_tissue_proliferation_change_categories": 1,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": false,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "did not meet"
+      },
+      {
+        "patient": 6,
+        "age_at_ert_start_years": 57,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 56,
+        "months_before_ert_start": 13,
+        "age_at_second_biopsy_years": 57,
+        "months_after_ert_start": 7,
+        "months_between_biopsies": 20,
+        "walk_m": [
+          258.0,
+          324.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "minimal",
+          "minimal"
+        ],
+        "total_vacuolated_fibres_percent": [
+          7.0,
+          3.7
+        ],
+        "walk_change_m": 66.0,
+        "vacuolated_fibre_change_percentage_points": -3.3,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "met"
+      },
+      {
+        "patient": 7,
+        "age_at_ert_start_years": 40,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 41,
+        "months_before_ert_start": 14,
+        "age_at_second_biopsy_years": 41,
+        "months_after_ert_start": 15,
+        "months_between_biopsies": 29,
+        "walk_m": [
+          442.0,
+          496.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          15.38,
+          13.75
+        ],
+        "walk_change_m": 54.0,
+        "vacuolated_fibre_change_percentage_points": -1.63,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "met"
+      },
+      {
+        "patient": 8,
+        "age_at_ert_start_years": 36,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 36,
+        "months_before_ert_start": 8,
+        "age_at_second_biopsy_years": 37,
+        "months_after_ert_start": 8,
+        "months_between_biopsies": 16,
+        "walk_m": [
+          592.0,
+          600.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          13.9,
+          17.7
+        ],
+        "walk_change_m": 8.0,
+        "vacuolated_fibre_change_percentage_points": 3.8,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": false,
+          "Lower total vacuolated-fibre percentage": false,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "did not meet"
+      },
+      {
+        "patient": 9,
+        "age_at_ert_start_years": 48,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 48,
+        "months_before_ert_start": 5,
+        "age_at_second_biopsy_years": 49,
+        "months_after_ert_start": 8,
+        "months_between_biopsies": 13,
+        "walk_m": [
+          396.0,
+          504.0
+        ],
+        "walking_device": [
+          "Yes",
+          "Yes"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "minimal",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          3.03,
+          2.11
+        ],
+        "walk_change_m": 108.0,
+        "vacuolated_fibre_change_percentage_points": -0.92,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": -1,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "met"
+      },
+      {
+        "patient": 10,
+        "age_at_ert_start_years": 53,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 52,
+        "months_before_ert_start": 17,
+        "age_at_second_biopsy_years": 54,
+        "months_after_ert_start": 8,
+        "months_between_biopsies": 25,
+        "walk_m": [
+          null,
+          null
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "< 12",
+          "<12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          4.4,
+          2.6
+        ],
+        "walk_change_m": null,
+        "vacuolated_fibre_change_percentage_points": -1.8,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": null,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "undetermined"
+      },
+      {
+        "patient": 11,
+        "age_at_ert_start_years": 54,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 54,
+        "months_before_ert_start": 1,
+        "age_at_second_biopsy_years": 55,
+        "months_after_ert_start": 12,
+        "months_between_biopsies": 13,
+        "walk_m": [
+          470.5,
+          491.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          ">12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "mild",
+          "mild"
+        ],
+        "total_vacuolated_fibres_percent": [
+          50.0,
+          38.46
+        ],
+        "walk_change_m": 20.5,
+        "vacuolated_fibre_change_percentage_points": -11.54,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": false,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "did not meet"
+      },
+      {
+        "patient": 12,
+        "age_at_ert_start_years": 59,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 58,
+        "months_before_ert_start": 7,
+        "age_at_second_biopsy_years": 59,
+        "months_after_ert_start": 7,
+        "months_between_biopsies": 14,
+        "walk_m": [
+          80.0,
+          78.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "minimal",
+          "minimal"
+        ],
+        "total_vacuolated_fibres_percent": [
+          18.6,
+          13.0
+        ],
+        "walk_change_m": -2.0,
+        "vacuolated_fibre_change_percentage_points": -5.6,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": false,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "did not meet"
+      },
+      {
+        "patient": 13,
+        "age_at_ert_start_years": 45,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 45,
+        "months_before_ert_start": 7,
+        "age_at_second_biopsy_years": 46,
+        "months_after_ert_start": 12,
+        "months_between_biopsies": 19,
+        "walk_m": [
+          400.0,
+          478.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          ">12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "moderate",
+          "mild"
+        ],
+        "total_vacuolated_fibres_percent": [
+          27.1,
+          19.56
+        ],
+        "walk_change_m": 78.0,
+        "vacuolated_fibre_change_percentage_points": -7.54,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": -1,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "met"
+      },
+      {
+        "patient": 14,
+        "age_at_ert_start_years": 16,
+        "muscle": "Biceps",
+        "age_at_first_biopsy_years": 16,
+        "months_before_ert_start": 6,
+        "age_at_second_biopsy_years": 17,
+        "months_after_ert_start": 7,
+        "months_between_biopsies": 13,
+        "walk_m": [
+          559.0,
+          625.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "< 12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          13.1,
+          12.3
+        ],
+        "walk_change_m": 66.0,
+        "vacuolated_fibre_change_percentage_points": -0.8,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "met"
+      },
+      {
+        "patient": 15,
+        "age_at_ert_start_years": 41,
+        "muscle": "Deltoid",
+        "age_at_first_biopsy_years": 40,
+        "months_before_ert_start": 6,
+        "age_at_second_biopsy_years": 41,
+        "months_after_ert_start": 8,
+        "months_between_biopsies": 14,
+        "walk_m": [
+          468.0,
+          496.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "minimal",
+          "minimal"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          16.6,
+          7.0
+        ],
+        "walk_change_m": 28.0,
+        "vacuolated_fibre_change_percentage_points": -9.6,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": false,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "did not meet"
+      },
+      {
+        "patient": 16,
+        "age_at_ert_start_years": 50,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 49,
+        "months_before_ert_start": 14,
+        "age_at_second_biopsy_years": 54,
+        "months_after_ert_start": 46,
+        "months_between_biopsies": 60,
+        "walk_m": [
+          230.0,
+          313.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          9.4,
+          66.9
+        ],
+        "walk_change_m": 83.0,
+        "vacuolated_fibre_change_percentage_points": 57.5,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": false,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "did not meet"
+      },
+      {
+        "patient": 17,
+        "age_at_ert_start_years": 41,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 39,
+        "months_before_ert_start": 22,
+        "age_at_second_biopsy_years": 45,
+        "months_after_ert_start": 57,
+        "months_between_biopsies": 79,
+        "walk_m": [
+          372.0,
+          498.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "marked"
+        ],
+        "total_vacuolated_fibres_percent": [
+          28.0,
+          36.75
+        ],
+        "walk_change_m": 126.0,
+        "vacuolated_fibre_change_percentage_points": 8.75,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 4,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": false,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": false
+        },
+        "primary_joint_classification": "did not meet"
+      },
+      {
+        "patient": 18,
+        "age_at_ert_start_years": 56,
+        "muscle": "Biceps",
+        "age_at_first_biopsy_years": 53,
+        "months_before_ert_start": 31,
+        "age_at_second_biopsy_years": 57,
+        "months_after_ert_start": 8,
+        "months_between_biopsies": 39,
+        "walk_m": [
+          450.0,
+          477.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "No"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "minimal"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          2.55,
+          5.6
+        ],
+        "walk_change_m": 27.0,
+        "vacuolated_fibre_change_percentage_points": 3.05,
+        "connective_tissue_proliferation_change_categories": 1,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": false,
+          "Lower total vacuolated-fibre percentage": false,
+          "Connective-tissue proliferation grade": false,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "did not meet"
+      }
+    ],
+    "older_initiators_individual_courses": [
+      {
+        "patient": 3,
+        "age_at_ert_start_years": 67,
+        "muscle": "Quadriceps",
+        "age_at_first_biopsy_years": 66,
+        "months_before_ert_start": 8,
+        "age_at_second_biopsy_years": 68,
+        "months_after_ert_start": 13,
+        "months_between_biopsies": 21,
+        "walk_m": [
+          422.5,
+          411.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "< 12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "none"
+        ],
+        "fibre_necrosis": [
+          "mild",
+          "marked"
+        ],
+        "total_vacuolated_fibres_percent": [
+          47.5,
+          14.7
+        ],
+        "walk_change_m": -11.5,
+        "vacuolated_fibre_change_percentage_points": -32.8,
+        "connective_tissue_proliferation_change_categories": 0,
+        "fibre_necrosis_change_categories": 2,
+        "primary_criteria_met": {
+          "Six-minute walk gain": false,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": true,
+          "Fibre-necrosis grade": false
+        },
+        "primary_joint_classification": "did not meet"
+      },
+      {
+        "patient": 5,
+        "age_at_ert_start_years": 72,
+        "muscle": "Biceps",
+        "age_at_first_biopsy_years": 72,
+        "months_before_ert_start": 3,
+        "age_at_second_biopsy_years": 72,
+        "months_after_ert_start": 10,
+        "months_between_biopsies": 13,
+        "walk_m": [
+          516.0,
+          565.0
+        ],
+        "walking_device": [
+          "No",
+          "No"
+        ],
+        "ventilation_hours_per_day_as_printed": [
+          "No",
+          "< 12"
+        ],
+        "connective_tissue_proliferation": [
+          "none",
+          "minimal"
+        ],
+        "fibre_necrosis": [
+          "none",
+          "none"
+        ],
+        "total_vacuolated_fibres_percent": [
+          3.84,
+          1.29
+        ],
+        "walk_change_m": 49.0,
+        "vacuolated_fibre_change_percentage_points": -2.55,
+        "connective_tissue_proliferation_change_categories": 1,
+        "fibre_necrosis_change_categories": 0,
+        "primary_criteria_met": {
+          "Six-minute walk gain": true,
+          "Lower total vacuolated-fibre percentage": true,
+          "Connective-tissue proliferation grade": false,
+          "Fibre-necrosis grade": true
+        },
+        "primary_joint_classification": "did not meet"
+      }
+    ],
+    "limitations": [
+      "Outcome-informed secondary analysis of a partly retrospective repeat-biopsy cohort. Outcomes were visible during selection.",
+      "Enrolment, repeat-biopsy selection and centre sampling do not define a probability sample. Only sharp fixed-roster bounds are reported. A population 95% interval is unidentified.",
+      "No untreated comparison. Follow-up windows and muscles vary. Walking measures the whole person, while each biopsy samples one muscle on opposite sides at the two visits.",
+      "P7 is recorded as 40 at ERT initiation and 41 at the baseline biopsy labelled 14 months before ERT. The table-specific visit labels determine ordering.",
+      "Methods describe first biopsies six months to three years before ERT. Table 1 includes shorter intervals. The person-level offsets are retained.",
+      "Histological repeatability is unknown. Strict declines describe printed percentages. The one-percentage-point and one-category sensitivities have no validated measurement-error interpretation.",
+      "Grade 'none' is the floor. An unchanged grade passes the no-worsening rule. Walking thresholds do not establish individual clinical benefit.",
+      "The authors reported 15/18 improved in walking and 15/18 by severity-weighted vacuolation (VWD), implying at least 12 overlapping under their definitions. H200A uses a different composite and the unweighted total vacuolated-fibre percentage.",
+      "The two older initiators are individual descriptions. The design provides no age-group inference, causal effect, or evidence of repair from these endpoints alone."
+    ]
+  }
+}

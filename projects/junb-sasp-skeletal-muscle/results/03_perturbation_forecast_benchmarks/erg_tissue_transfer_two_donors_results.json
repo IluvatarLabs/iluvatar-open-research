@@ -1,0 +1,3567 @@
+{
+  "exp_167_tissue_transfer": {
+    "status": "failed",
+    "mode": "production",
+    "hypothesis": "H167A",
+    "deterministic": true,
+    "seeds": [],
+    "runs": 1,
+    "registration_sha256": {
+      "experiments/batch_167/design.yaml": "1e99a949f74903b43591917855996b17cbddf8f146ff44a4a5c249a2462ecf77",
+      "experiments/batch_167/brief.md": "c9a8f0542c2bc5573b93ebf6d873e507b6087634cb630a7301a207b81bfe2198",
+      "experiments/batch_167/inputs.sha256": "cce9dc4423f52b1777ac33751f1b5d68f722c3456d50ff44c14436b9ef091f08",
+      "experiments/batch_167/measure.py": "c7c193aae75f3aef7c2b3dacb906f75e96a89e551ee092ccbf049017a1906730",
+      "experiments/batch_166/measure.py": "17051417577a895e70073ea3a03b5ba4727e6257727b18b6b63466c3b3b28646"
+    },
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.3.2",
+        "scipy": "1.16.2",
+        "PyYAML": "6.0.2",
+        "threadpoolctl": "3.6.0"
+      },
+      "device": "CPU only",
+      "gpu": null,
+      "cuda": null,
+      "cpus": 4,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "thread_variables": {
+        "OPENBLAS_NUM_THREADS": "4",
+        "OMP_NUM_THREADS": "4",
+        "MKL_NUM_THREADS": "4",
+        "BLIS_NUM_THREADS": "4",
+        "NUMEXPR_NUM_THREADS": "4",
+        "VECLIB_MAXIMUM_THREADS": "4"
+      },
+      "memory_advisory_gb": 70,
+      "thread_pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "version": "0.3.31.188.0"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "version": "0.3.29.dev"
+        }
+      ]
+    },
+    "started_utc": "2026-11-27T05:57:32.784529+00:00",
+    "registration": {
+      "status": "completed",
+      "design": {
+        "iteration": 167,
+        "pursuit": "G1U",
+        "experiment": "exp_167_tissue_transfer",
+        "hypothesis": "H167A",
+        "protocol": "experiments/batch_167/brief.md",
+        "input_hashes": "experiments/batch_167/inputs.sha256",
+        "forecast_source": "GSE32984",
+        "source_hours": 24,
+        "aortic_reference": "GSE89970",
+        "evaluation_series": "GSE237895",
+        "donor_arms": {
+          "941": {
+            "control": "GSM7656140",
+            "treated": "GSM7656141"
+          },
+          "936": {
+            "control": "GSM7656144",
+            "treated": "GSM7656145"
+          }
+        },
+        "comparators": [
+          "zero",
+          "aortic",
+          "mean",
+          "ridge",
+          "knn"
+        ],
+        "exclude_target": "ERG",
+        "cell_qc": {
+          "min_genes": 100,
+          "max_genes": 9000,
+          "max_mito_fraction": 0.3,
+          "sensitivity_min_genes": 500
+        },
+        "minimum_common_genes": 1000,
+        "minimum_gain": 0.01,
+        "alpha": 0.05,
+        "power": "two donor pairs, one residual degree of freedom, finite primary estimand",
+        "compute": {
+          "provider": "local",
+          "cpu": 4,
+          "storage": "local",
+          "nas_required": true,
+          "stochastic": false
+        },
+        "freeze": "exp_167_forecast_issue",
+        "diagnostics": [
+          "zero_count_contributions",
+          "covariance_and_penalty",
+          "rank_agreement",
+          "stricter_barcode_qc"
+        ]
+      },
+      "batch166_module": {
+        "path": "experiments/batch_166/measure.py",
+        "sha256": "17051417577a895e70073ea3a03b5ba4727e6257727b18b6b63466c3b3b28646",
+        "verified_before_import": true
+      },
+      "batch166_pins_equal_batch167_pins": {
+        "data/runs/iteration_157/production/experiments/batch_157/primary_genes.tsv.gz": true,
+        "experiments/batch_157/results.json": true,
+        "experiments/batch_166/storage/sources/GSE32984_series_matrix.txt.gz": true,
+        "experiments/batch_166/storage/sources/GPL570.annot.gz": true
+      }
+    },
+    "issuance": {
+      "status": "completed",
+      "receipt": {
+        "tracked": true,
+        "unchanged_from_head": true
+      },
+      "manifest": {
+        "experiments/batch_167/storage/freeze/experiments/batch_167/forecast.tsv": "91223df92fe29cff13528f37da727f0b6880f6536d8cf72990e0937a8ddc6024",
+        "experiments/batch_167/storage/freeze/experiments/batch_167/results.json": "6253851f9ff39a4d6c9c455eeaa5fe5b3b55b6090aab3dc34290dbd16a9fa06c"
+      },
+      "forecast_sha256": "91223df92fe29cff13528f37da727f0b6880f6536d8cf72990e0937a8ddc6024",
+      "rows": 10545,
+      "freeze_results_covered": true,
+      "freeze_finished_utc": "2026-11-27T05:56:59.006325+00:00",
+      "measure_unchanged_since_freeze": true
+    },
+    "forecast_source": {
+      "status": "completed",
+      "receipt_check": {
+        "experiments/batch_157/results.json": {
+          "expected_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+          "bytes": 132714,
+          "observed_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+          "verified": true
+        }
+      },
+      "batch166_config": {
+        "source_series": "GSE89970",
+        "external_series": "GSE32984",
+        "comparators": [
+          "zero",
+          "mean",
+          "ridge",
+          "knn"
+        ],
+        "exclude_target_geneid": "2078",
+        "external_minimum_genes": 1000
+      },
+      "aortic_source": {
+        "input_checks": {
+          "data/runs/iteration_157/production/experiments/batch_157/primary_genes.tsv.gz": {
+            "expected_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+            "bytes": 1657098,
+            "observed_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+            "verified": true
+          },
+          "experiments/batch_157/results.json": {
+            "expected_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+            "bytes": 132714,
+            "observed_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+            "verified": true
+          }
+        },
+        "source_proof": {
+          "artifact": {
+            "file": "primary_genes.tsv.gz",
+            "rows": 11435,
+            "sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700"
+          },
+          "target_geneid": "2078",
+          "donors": {
+            "donor1": {
+              "libraries": {
+                "treated": [
+                  "GSM2394445"
+                ],
+                "control": [
+                  "GSM2394456"
+                ]
+              },
+              "erg_arm_means": {
+                "treated": 4.711632485735327,
+                "control": 7.679642129667373
+              },
+              "erg_difference": -2.968009643932046,
+              "native_erg_difference": -2.968009643932046,
+              "contrast_max_abs_error": 3.635980405647388e-15
+            },
+            "donor2": {
+              "libraries": {
+                "treated": [
+                  "GSM2394446",
+                  "GSM2394447"
+                ],
+                "control": [
+                  "GSM2394457"
+                ]
+              },
+              "erg_arm_means": {
+                "treated": 4.372103842055853,
+                "control": 6.563540973543881
+              },
+              "erg_difference": -2.191437131488028,
+              "native_erg_difference": -2.191437131488028,
+              "contrast_max_abs_error": 3.497202527569243e-15
+            },
+            "donor3": {
+              "libraries": {
+                "treated": [
+                  "GSM2394448",
+                  "GSM2394449"
+                ],
+                "control": [
+                  "GSM2394458",
+                  "GSM2394459"
+                ]
+              },
+              "erg_arm_means": {
+                "treated": 4.345183885463051,
+                "control": 6.795301724134276
+              },
+              "erg_difference": -2.4501178386712255,
+              "native_erg_difference": -2.4501178386712255,
+              "contrast_max_abs_error": 3.552713678800501e-15
+            }
+          },
+          "mean_contrast_max_abs_error": 8.881784197001252e-16,
+          "source_genes": 11435,
+          "target_rows_excluded": 0,
+          "scored_genes": 11435
+        }
+      },
+      "array_inputs": {
+        "input_checks": {
+          "experiments/batch_166/storage/sources/GSE32984_series_matrix.txt.gz": {
+            "expected_sha256": "fc6da380ccc8ed7f34109a905b53090e963df438c89ba7871bc62c962e804f85",
+            "bytes": 3242885,
+            "observed_sha256": "fc6da380ccc8ed7f34109a905b53090e963df438c89ba7871bc62c962e804f85",
+            "verified": true
+          },
+          "experiments/batch_166/storage/sources/GPL570.annot.gz": {
+            "expected_sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+            "bytes": 8471521,
+            "observed_sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+            "verified": true
+          }
+        },
+        "annotation": {
+          "total_probes": 54675,
+          "controls": 62,
+          "noncontrol_unannotated": 9505,
+          "noncontrol_ambiguous_gene_id": 2214,
+          "noncontrol_other_invalid_gene_id": 0,
+          "noncontrol_single_gene": 42894
+        }
+      },
+      "array_24h": {
+        "roster": {
+          "GSM816979": {
+            "title": "HUVEC_Erg antisense_24hr_rep1",
+            "platform": "GPL570",
+            "source": "HUVEC treated with Erg antisense for 24 hours",
+            "arm": "treated",
+            "hours": 24,
+            "replicate": 1
+          },
+          "GSM816980": {
+            "title": "HUVEC_Erg antisense_24hr_rep2",
+            "platform": "GPL570",
+            "source": "HUVEC treated with Erg antisense for 24 hours",
+            "arm": "treated",
+            "hours": 24,
+            "replicate": 2
+          },
+          "GSM816981": {
+            "title": "HUVEC_Erg antisense_24hr_rep3",
+            "platform": "GPL570",
+            "source": "HUVEC treated with Erg antisense for 24 hours",
+            "arm": "treated",
+            "hours": 24,
+            "replicate": 3
+          },
+          "GSM816982": {
+            "title": "HUVEC_control antisense_24hr_rep1",
+            "platform": "GPL570",
+            "source": "HUVEC treated with control antisense for 24 hours",
+            "arm": "control",
+            "hours": 24,
+            "replicate": 1
+          },
+          "GSM816983": {
+            "title": "HUVEC_control antisense_24hr_rep2",
+            "platform": "GPL570",
+            "source": "HUVEC treated with control antisense for 24 hours",
+            "arm": "control",
+            "hours": 24,
+            "replicate": 2
+          },
+          "GSM816984": {
+            "title": "HUVEC_control antisense_24hr_rep3",
+            "platform": "GPL570",
+            "source": "HUVEC treated with control antisense for 24 hours",
+            "arm": "control",
+            "hours": 24,
+            "replicate": 3
+          }
+        },
+        "array_qc": {
+          "GSM816979": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0578634,
+              "0.25": 4.6073249999999994,
+              "0.5": 17.4598,
+              "0.75": 113.27,
+              "0.99": 4349.793200000026,
+              "1": 16308.3
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816980": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0229716,
+              "0.25": 3.781495,
+              "0.5": 15.3835,
+              "0.75": 102.325,
+              "0.99": 4180.578200000001,
+              "1": 15790.3
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816981": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0525626,
+              "0.25": 4.74301,
+              "0.5": 18.2657,
+              "0.75": 115.92,
+              "0.99": 4317.888800000014,
+              "1": 15364.9
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816982": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0442161,
+              "0.25": 3.14834,
+              "0.5": 12.5664,
+              "0.75": 84.72105,
+              "0.99": 3542.190800000002,
+              "1": 16374.8
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816983": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0430569,
+              "0.25": 4.309555,
+              "0.5": 17.8174,
+              "0.75": 123.804,
+              "0.99": 4710.957800000009,
+              "1": 16447.9
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816984": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0541279,
+              "0.25": 4.625920000000001,
+              "0.5": 18.4245,
+              "0.75": 124.7625,
+              "0.99": 4597.649400000002,
+              "1": 16047.5
+            },
+            "raw_scale_pass": true
+          }
+        },
+        "coverage": {
+          "matrix_probes": 54675,
+          "matrix_controls": 62,
+          "matrix_probes_without_annotation_row": 0,
+          "matrix_probes_passing_mapping": 42894,
+          "mapped_probes_with_invalid_signal": 0,
+          "retained_probes": 42894,
+          "genes_after_probe_collapse": 20848,
+          "external_genes_outside_score": 10303,
+          "source_genes": 11435,
+          "source_genes_lost": 890,
+          "scored_genes": 10545
+        },
+        "engagement": {
+          "GeneID": "2078",
+          "retained_probes": 4,
+          "log2_signal_by_array": {
+            "GSM816979": 6.283180987127977,
+            "GSM816980": 6.299698823049653,
+            "GSM816981": 6.262032360401848,
+            "GSM816982": 7.255869066311431,
+            "GSM816983": 8.438167761197919,
+            "GSM816984": 8.230081018157598
+          },
+          "arm_means": {
+            "treated": 6.281637390193159,
+            "control": 7.974705948555649
+          },
+          "difference": -1.6930685583624907
+        }
+      },
+      "crosswalk_check": {
+        "data/runs/iteration_157/production/experiments/batch_157/primary_genes.tsv.gz": {
+          "expected_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+          "bytes": 1657098,
+          "observed_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+          "verified": true
+        }
+      },
+      "crosswalk": {
+        "table_rows": 11435,
+        "target_geneid": "2078",
+        "target_row_in_table": false
+      },
+      "source_vector": {
+        "genes": 10545,
+        "sha256": "d75b3c0e9f12d1015369620d5b87a123a0d63b2300616134ccb7dbf89ab24e53",
+        "recorded_utc": "2026-11-27T05:57:34.378000+00:00",
+        "serialization": "UTF-8 'GeneID\\tcandidate' header, then one line per gene in\nbatch 157 table order with Python's shortest round-trip float repr."
+      },
+      "forecast_mean_square": {
+        "candidate": 0.27788867342849277,
+        "zero": 0.0,
+        "aortic": 0.11761449509236603,
+        "mean": 0.0006073961074899568,
+        "ridge": 0.0008598613091833032,
+        "knn": 0.007095746925746675
+      },
+      "training_profile_correlation": {
+        "source_universe": {
+          "genes": 10545,
+          "pearson": 0.09378819029045343,
+          "spearman": 0.09262902805582175
+        }
+      }
+    },
+    "target_inputs": {
+      "status": "completed",
+      "pins": {
+        "experiments/batch_167/storage/sources/GSM7656140_raw_feature_bc_matrix_1_HUVEC_PLKO-empty.tar.gz": {
+          "expected": "b6cd2b435a9b1a85a4244eea9dcfc50f87fac4509d7007723e93c37749203017",
+          "observed": "b6cd2b435a9b1a85a4244eea9dcfc50f87fac4509d7007723e93c37749203017",
+          "bytes": 222150353
+        },
+        "experiments/batch_167/storage/sources/GSM7656141_raw_feature_bc_matrix_2_HUVEC_shERG.tar.gz": {
+          "expected": "e79cab144fc1c0532be8e56ccf3b1daf134db6b190f4b83aad47917ea677c15b",
+          "observed": "e79cab144fc1c0532be8e56ccf3b1daf134db6b190f4b83aad47917ea677c15b",
+          "bytes": 107151173
+        },
+        "experiments/batch_167/storage/sources/GSM7656144_raw_feature_bc_matrix_5_HUVEC_PLKO-empty.tar.gz": {
+          "expected": "7be77ba63b9577f6a32526393a09e0a08006837f5a8d19055725023151026c05",
+          "observed": "7be77ba63b9577f6a32526393a09e0a08006837f5a8d19055725023151026c05",
+          "bytes": 71659068
+        },
+        "experiments/batch_167/storage/sources/GSM7656145_raw_feature_bc_matrix_6_HUVEC_shERG.tar.gz": {
+          "expected": "8ba339f42c80cf7eed8bdec2e5a230799bbebbd61683dceb108d0750628a58b0",
+          "observed": "8ba339f42c80cf7eed8bdec2e5a230799bbebbd61683dceb108d0750628a58b0",
+          "bytes": 89759726
+        },
+        "experiments/batch_167/storage/sources/series.soft": {
+          "expected": "eecd651b0acdb64e8394c804c299ac0a291f7cc314bc20cb90fe0e29d05e4a9d",
+          "observed": "eecd651b0acdb64e8394c804c299ac0a291f7cc314bc20cb90fe0e29d05e4a9d",
+          "bytes": 306778
+        },
+        "experiments/batch_167/storage/sources/ena.tsv": {
+          "expected": "2de3d6747c42c12e04dad9bac4256428486f2a341518d522d35ede2966ea354c",
+          "observed": "2de3d6747c42c12e04dad9bac4256428486f2a341518d522d35ede2966ea354c",
+          "bytes": 958
+        }
+      },
+      "archives": {
+        "GSM7656140": {
+          "file": "GSM7656140_raw_feature_bc_matrix_1_HUVEC_PLKO-empty.tar.gz",
+          "members": [
+            {
+              "name": "barcodes.tsv.gz",
+              "regular_file": true,
+              "bytes": 19367571
+            },
+            {
+              "name": "features.tsv.gz",
+              "regular_file": true,
+              "bytes": 294478
+            },
+            {
+              "name": "matrix.mtx.gz",
+              "regular_file": true,
+              "bytes": 203823768
+            }
+          ]
+        },
+        "GSM7656141": {
+          "file": "GSM7656141_raw_feature_bc_matrix_2_HUVEC_shERG.tar.gz",
+          "members": [
+            {
+              "name": "barcodes.tsv.gz",
+              "regular_file": true,
+              "bytes": 19367571
+            },
+            {
+              "name": "features.tsv.gz",
+              "regular_file": true,
+              "bytes": 294478
+            },
+            {
+              "name": "matrix.mtx.gz",
+              "regular_file": true,
+              "bytes": 88836150
+            }
+          ]
+        },
+        "GSM7656144": {
+          "file": "GSM7656144_raw_feature_bc_matrix_5_HUVEC_PLKO-empty.tar.gz",
+          "members": [
+            {
+              "name": "barcodes.tsv.gz",
+              "regular_file": true,
+              "bytes": 19367571
+            },
+            {
+              "name": "features.tsv.gz",
+              "regular_file": true,
+              "bytes": 294478
+            },
+            {
+              "name": "matrix.mtx.gz",
+              "regular_file": true,
+              "bytes": 53346001
+            }
+          ]
+        },
+        "GSM7656145": {
+          "file": "GSM7656145_raw_feature_bc_matrix_6_HUVEC_shERG.tar.gz",
+          "members": [
+            {
+              "name": "barcodes.tsv.gz",
+              "regular_file": true,
+              "bytes": 19367571
+            },
+            {
+              "name": "features.tsv.gz",
+              "regular_file": true,
+              "bytes": 294478
+            },
+            {
+              "name": "matrix.mtx.gz",
+              "regular_file": true,
+              "bytes": 71444441
+            }
+          ]
+        }
+      },
+      "geo": {
+        "samples": 12,
+        "scored": {
+          "GSM7656140": {
+            "donor": "941",
+            "arm": "control",
+            "label_fields": "1 HUVEC PLKO-empty | human umbilical vein | tissue: human umbilical vein | cell line: HUVEC donor 941 | cell type: endothelial cells | disease state: healthy donor | treatment: control transduced with empty vector | 10x Genomics",
+            "donor_label": true,
+            "arm_label": true,
+            "series": true,
+            "archive_named": true
+          },
+          "GSM7656141": {
+            "donor": "941",
+            "arm": "treated",
+            "label_fields": "2 HUVEC shERG | human umbilical vein | tissue: human umbilical vein | cell line: HUVEC donor 941 | cell type: endothelial cells | disease state: healthy donor | treatment: mesenchymal transdifferentation by ERG silencing (transduced with shERG) | 10x Genomics",
+            "donor_label": true,
+            "arm_label": true,
+            "series": true,
+            "archive_named": true
+          },
+          "GSM7656144": {
+            "donor": "936",
+            "arm": "control",
+            "label_fields": "5 HUVEC PLKO-empty | human umbilical vein | tissue: human umbilical vein | cell line: HUVEC donor 936 | cell type: endothelial cells | disease state: healthy donor | treatment: control transduced with empty vector | 10x Genomics",
+            "donor_label": true,
+            "arm_label": true,
+            "series": true,
+            "archive_named": true
+          },
+          "GSM7656145": {
+            "donor": "936",
+            "arm": "treated",
+            "label_fields": "6 HUVEC shERG | human umbilical vein | tissue: human umbilical vein | cell line: HUVEC donor 936 | cell type: endothelial cells | disease state: healthy donor | treatment: mesenchymal transdifferentation by ERG silencing (transduced with shERG) | 10x Genomics",
+            "donor_label": true,
+            "arm_label": true,
+            "series": true,
+            "archive_named": true
+          }
+        },
+        "accounting": {
+          "GSM7656140": {
+            "title": [
+              "1 HUVEC PLKO-empty"
+            ],
+            "supplementary_files": [
+              "GSM7656140_raw_feature_bc_matrix_1_HUVEC_PLKO-empty.tar.gz"
+            ],
+            "role": "scored"
+          },
+          "GSM7656141": {
+            "title": [
+              "2 HUVEC shERG"
+            ],
+            "supplementary_files": [
+              "GSM7656141_raw_feature_bc_matrix_2_HUVEC_shERG.tar.gz"
+            ],
+            "role": "scored"
+          },
+          "GSM7656142": {
+            "title": [
+              "3 HUVEC pRRL-empty"
+            ],
+            "supplementary_files": [
+              "GSM7656142_raw_feature_bc_matrix_3_HUVEC_pRRL-empty.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656143": {
+            "title": [
+              "4 HUVEC SNAIOE"
+            ],
+            "supplementary_files": [
+              "GSM7656143_raw_feature_bc_matrix_4_HUVEC_SNAIOE.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656144": {
+            "title": [
+              "5 HUVEC PLKO-empty"
+            ],
+            "supplementary_files": [
+              "GSM7656144_raw_feature_bc_matrix_5_HUVEC_PLKO-empty.tar.gz"
+            ],
+            "role": "scored"
+          },
+          "GSM7656145": {
+            "title": [
+              "6 HUVEC shERG"
+            ],
+            "supplementary_files": [
+              "GSM7656145_raw_feature_bc_matrix_6_HUVEC_shERG.tar.gz"
+            ],
+            "role": "scored"
+          },
+          "GSM7656146": {
+            "title": [
+              "7 HUVEC pRRL-empty"
+            ],
+            "supplementary_files": [
+              "GSM7656146_raw_feature_bc_matrix_7_HUVEC_pRRL-empty.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656147": {
+            "title": [
+              "8 HUVEC SNAIOE"
+            ],
+            "supplementary_files": [
+              "GSM7656147_raw_feature_bc_matrix_8_HUVEC_SNAIOE.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656148": {
+            "title": [
+              "9 HUVEC CTL DAY7"
+            ],
+            "supplementary_files": [
+              "GSM7656148_raw_feature_bc_matrix_9_HUVEC_CTL_DAY7.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656149": {
+            "title": [
+              "10 HUVEC TGF DAY7"
+            ],
+            "supplementary_files": [
+              "GSM7656149_raw_feature_bc_matrix_10_HUVEC_TGF_DAY7.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656150": {
+            "title": [
+              "11 HUVEC CTL DAY7"
+            ],
+            "supplementary_files": [
+              "GSM7656150_raw_feature_bc_matrix_11_HUVEC_CTL_DAY7.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656151": {
+            "title": [
+              "12 HUVEC TGF DAY7"
+            ],
+            "supplementary_files": [
+              "GSM7656151_raw_feature_bc_matrix_12_HUVEC_TGF_DAY7.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          }
+        }
+      },
+      "ena": {
+        "rows": 12,
+        "columns": [
+          "run_accession",
+          "sample_alias",
+          "library_name",
+          "experiment_accession",
+          "sample_accession",
+          "scientific_name"
+        ],
+        "libraries": {
+          "GSM7656140": {
+            "run_accession": "SRR25376456",
+            "sample_alias": "GSM7656140",
+            "library_name": "GSM7656140",
+            "experiment_accession": "SRX21114688",
+            "sample_accession": "SAMN36662514",
+            "scientific_name": "Homo sapiens"
+          },
+          "GSM7656141": {
+            "run_accession": "SRR25376455",
+            "sample_alias": "GSM7656141",
+            "library_name": "GSM7656141",
+            "experiment_accession": "SRX21114689",
+            "sample_accession": "SAMN36662513",
+            "scientific_name": "Homo sapiens"
+          },
+          "GSM7656144": {
+            "run_accession": "SRR25376452",
+            "sample_alias": "GSM7656144",
+            "library_name": "GSM7656144",
+            "experiment_accession": "SRX21114692",
+            "sample_accession": "SAMN36662510",
+            "scientific_name": "Homo sapiens"
+          },
+          "GSM7656145": {
+            "run_accession": "SRR25376451",
+            "sample_alias": "GSM7656145",
+            "library_name": "GSM7656145",
+            "experiment_accession": "SRX21114693",
+            "sample_accession": "SAMN36662509",
+            "scientific_name": "Homo sapiens"
+          }
+        }
+      }
+    },
+    "features": {
+      "status": "completed",
+      "GSM7656140": {
+        "rows": 36601,
+        "decompressed_sha256": "28fa7d6a0994e5fe6c1d2a39a3363ee1655916481e3ee240efd6cc8a361959c9",
+        "feature_types": {
+          "Gene Expression": 36601
+        }
+      },
+      "GSM7656141": {
+        "rows": 36601,
+        "decompressed_sha256": "28fa7d6a0994e5fe6c1d2a39a3363ee1655916481e3ee240efd6cc8a361959c9",
+        "feature_types": {
+          "Gene Expression": 36601
+        }
+      },
+      "GSM7656144": {
+        "rows": 36601,
+        "decompressed_sha256": "28fa7d6a0994e5fe6c1d2a39a3363ee1655916481e3ee240efd6cc8a361959c9",
+        "feature_types": {
+          "Gene Expression": 36601
+        }
+      },
+      "GSM7656145": {
+        "rows": 36601,
+        "decompressed_sha256": "28fa7d6a0994e5fe6c1d2a39a3363ee1655916481e3ee240efd6cc8a361959c9",
+        "feature_types": {
+          "Gene Expression": 36601
+        }
+      },
+      "shared": {
+        "identical_across_libraries": true,
+        "features": 36601,
+        "rna_features": 36601,
+        "mitochondrial_features": [
+          "MT-ND1",
+          "MT-ND2",
+          "MT-CO1",
+          "MT-CO2",
+          "MT-ATP8",
+          "MT-ATP6",
+          "MT-CO3",
+          "MT-ND3",
+          "MT-ND4L",
+          "MT-ND4",
+          "MT-ND5",
+          "MT-ND6",
+          "MT-CYB"
+        ],
+        "duplicated_rna_symbols": 10,
+        "target_feature_symbol_count": 1
+      }
+    },
+    "roster": {
+      "status": "completed",
+      "source_genes": 10545,
+      "roster_counts": {
+        "scored": 10545
+      },
+      "scored_genes": 10545,
+      "minimum_common_genes": 1000,
+      "adequate": true,
+      "measured_rna_features": 36601,
+      "measured_rna_features_not_scored": 26056,
+      "target": {
+        "symbol": "ERG",
+        "feature_symbol_count": 1,
+        "feature_id": "ENSG00000157554"
+      },
+      "training_profile_correlation_scored": {
+        "genes": 10545,
+        "pearson": 0.09378819029045343,
+        "spearman": 0.09262902805582175
+      }
+    },
+    "frozen_vector": {
+      "status": "completed",
+      "rows": 10545,
+      "scored_rows": 10545,
+      "source_vector_sha256": "d75b3c0e9f12d1015369620d5b87a123a0d63b2300616134ccb7dbf89ab24e53",
+      "max_abs_issued_minus_recomputed": {
+        "candidate": 0.0,
+        "zero": 0.0,
+        "aortic": 0.0,
+        "mean": 0.0,
+        "ridge": 0.0,
+        "knn": 0.0
+      }
+    },
+    "libraries": {
+      "status": "completed",
+      "GSM7656140": {
+        "donor": "941",
+        "arm": "control",
+        "file": "GSM7656140_raw_feature_bc_matrix_1_HUVEC_PLKO-empty.tar.gz",
+        "status": "loaded",
+        "matrix": {
+          "features": 36601,
+          "barcodes": 6794880,
+          "entries": 48328960,
+          "format": "coordinate",
+          "field": "integer",
+          "symmetry": "general",
+          "explicit_zero_entries": 0,
+          "all_feature_umis": 217597967
+        },
+        "barcode_gates": {
+          "listed": 6794880,
+          "positive_rna": 1821702,
+          "above_max_genes": 75,
+          "above_max_mito_fraction": 150056
+        },
+        "rna_umis_all_barcodes": 217597967,
+        "primary": {
+          "min_genes": 100,
+          "below_min_genes": 1799983,
+          "retained_barcodes": 21298,
+          "retained_rna_umis": 200084716,
+          "normalization_total": 200084716,
+          "rna_features_detected_after_pooling": 24682,
+          "median_detected_rna_features": 322.0,
+          "pooled_mitochondrial_fraction": 0.06410758031113181,
+          "median_mitochondrial_fraction": 0.03546099290780142
+        },
+        "sensitivity": {
+          "min_genes": 500,
+          "below_min_genes": 1812797,
+          "retained_barcodes": 8734,
+          "retained_rna_umis": 196741779,
+          "normalization_total": 196741779,
+          "rna_features_detected_after_pooling": 24622,
+          "median_detected_rna_features": 4989.0,
+          "pooled_mitochondrial_fraction": 0.0646531716072365,
+          "median_mitochondrial_fraction": 0.051833525145662515
+        },
+        "peak_rss_bytes": 2466783232
+      },
+      "GSM7656141": {
+        "donor": "941",
+        "arm": "treated",
+        "file": "GSM7656141_raw_feature_bc_matrix_2_HUVEC_shERG.tar.gz",
+        "status": "loaded",
+        "matrix": {
+          "features": 36601,
+          "barcodes": 6794880,
+          "entries": 20665469,
+          "format": "coordinate",
+          "field": "integer",
+          "symmetry": "general",
+          "explicit_zero_entries": 0,
+          "all_feature_umis": 81104062
+        },
+        "barcode_gates": {
+          "listed": 6794880,
+          "positive_rna": 1080521,
+          "above_max_genes": 10,
+          "above_max_mito_fraction": 94736
+        },
+        "rna_umis_all_barcodes": 81104062,
+        "primary": {
+          "min_genes": 100,
+          "below_min_genes": 1068954,
+          "retained_barcodes": 11426,
+          "retained_rna_umis": 74969507,
+          "normalization_total": 74969507,
+          "rna_features_detected_after_pooling": 22748,
+          "median_detected_rna_features": 351.0,
+          "pooled_mitochondrial_fraction": 0.0677796907481331,
+          "median_mitochondrial_fraction": 0.030571612578932487
+        },
+        "sensitivity": {
+          "min_genes": 500,
+          "below_min_genes": 1075862,
+          "retained_barcodes": 4627,
+          "retained_rna_umis": 72783470,
+          "normalization_total": 72783470,
+          "rna_features_detected_after_pooling": 22688,
+          "median_detected_rna_features": 1589.0,
+          "pooled_mitochondrial_fraction": 0.0688042628360533,
+          "median_mitochondrial_fraction": 0.04954128440366973
+        },
+        "peak_rss_bytes": 2466783232
+      },
+      "GSM7656144": {
+        "donor": "936",
+        "arm": "control",
+        "file": "GSM7656144_raw_feature_bc_matrix_5_HUVEC_PLKO-empty.tar.gz",
+        "status": "loaded",
+        "matrix": {
+          "features": 36601,
+          "barcodes": 6794880,
+          "entries": 12294851,
+          "format": "coordinate",
+          "field": "integer",
+          "symmetry": "general",
+          "explicit_zero_entries": 0,
+          "all_feature_umis": 43268736
+        },
+        "barcode_gates": {
+          "listed": 6794880,
+          "positive_rna": 669850,
+          "above_max_genes": 1,
+          "above_max_mito_fraction": 35950
+        },
+        "rna_umis_all_barcodes": 43268736,
+        "primary": {
+          "min_genes": 100,
+          "below_min_genes": 663470,
+          "retained_barcodes": 6337,
+          "retained_rna_umis": 39661838,
+          "normalization_total": 39661838,
+          "rna_features_detected_after_pooling": 20770,
+          "median_detected_rna_features": 386.0,
+          "pooled_mitochondrial_fraction": 0.05124338917424855,
+          "median_mitochondrial_fraction": 0.0012453300124533001
+        },
+        "sensitivity": {
+          "min_genes": 500,
+          "below_min_genes": 667134,
+          "retained_barcodes": 2695,
+          "retained_rna_umis": 38328014,
+          "normalization_total": 38328014,
+          "rna_features_detected_after_pooling": 20723,
+          "median_detected_rna_features": 1921.0,
+          "pooled_mitochondrial_fraction": 0.05276725269407384,
+          "median_mitochondrial_fraction": 0.006227758007117438
+        },
+        "peak_rss_bytes": 2466783232
+      },
+      "GSM7656145": {
+        "donor": "936",
+        "arm": "treated",
+        "file": "GSM7656145_raw_feature_bc_matrix_6_HUVEC_shERG.tar.gz",
+        "status": "loaded",
+        "matrix": {
+          "features": 36601,
+          "barcodes": 6794880,
+          "entries": 16442981,
+          "format": "coordinate",
+          "field": "integer",
+          "symmetry": "general",
+          "explicit_zero_entries": 0,
+          "all_feature_umis": 65960153
+        },
+        "barcode_gates": {
+          "listed": 6794880,
+          "positive_rna": 966649,
+          "above_max_genes": 5,
+          "above_max_mito_fraction": 79630
+        },
+        "rna_umis_all_barcodes": 65960153,
+        "primary": {
+          "min_genes": 100,
+          "below_min_genes": 957675,
+          "retained_barcodes": 8855,
+          "retained_rna_umis": 61184176,
+          "normalization_total": 61184176,
+          "rna_features_detected_after_pooling": 22177,
+          "median_detected_rna_features": 421.0,
+          "pooled_mitochondrial_fraction": 0.0599205912326089,
+          "median_mitochondrial_fraction": 0.004162330905306972
+        },
+        "sensitivity": {
+          "min_genes": 500,
+          "below_min_genes": 962596,
+          "retained_barcodes": 4025,
+          "retained_rna_umis": 59475816,
+          "normalization_total": 59475816,
+          "rna_features_detected_after_pooling": 22136,
+          "median_detected_rna_features": 1394.0,
+          "pooled_mitochondrial_fraction": 0.06116146435048491,
+          "median_mitochondrial_fraction": 0.004007398273736128
+        },
+        "peak_rss_bytes": 2466783232
+      }
+    },
+    "primary": {
+      "status": "completed",
+      "barcode_min_genes": 100,
+      "genes": {
+        "scored": 10545,
+        "minimum": 1000,
+        "adequate": true
+      },
+      "observed": {
+        "941": {
+          "mean": -0.01862053628836345,
+          "mean_square": 0.1329687565967197,
+          "exact_zero_genes": 147
+        },
+        "936": {
+          "mean": 0.04662605911738748,
+          "mean_square": 0.11480633562935227,
+          "exact_zero_genes": 304
+        }
+      },
+      "engagement": {
+        "status": "measured",
+        "feature_id": "ENSG00000157554",
+        "libraries": {
+          "GSM7656140": {
+            "count": 21659,
+            "log2_1p_cpm": 6.771478216117982
+          },
+          "GSM7656141": {
+            "count": 4361,
+            "log2_1p_cpm": 5.886801723171033
+          },
+          "GSM7656144": {
+            "count": 4010,
+            "log2_1p_cpm": 6.673906096171719
+          },
+          "GSM7656145": {
+            "count": 3427,
+            "log2_1p_cpm": 5.8331738277100875
+          }
+        },
+        "donors": {
+          "941": {
+            "control": 6.771478216117982,
+            "treated": 5.886801723171033,
+            "difference": -0.8846764929469497
+          },
+          "936": {
+            "control": 6.673906096171719,
+            "treated": 5.8331738277100875,
+            "difference": -0.8407322684616316
+          }
+        },
+        "both_negative": true
+      },
+      "mse": {
+        "donors": {
+          "941": {
+            "candidate": 0.38227254544479305,
+            "zero": 0.1329687565967197,
+            "aortic": 0.20275908079205263,
+            "mean": 0.13291766799351398,
+            "ridge": 0.13312113232539782,
+            "knn": 0.13827186027888855
+          },
+          "936": {
+            "candidate": 0.3521179263646332,
+            "zero": 0.11480633562935227,
+            "aortic": 0.18446906301600008,
+            "mean": 0.11673162941681714,
+            "ridge": 0.1168388210947481,
+            "knn": 0.1237063556730772
+          }
+        },
+        "donor_mean": {
+          "candidate": 0.36719523590471315,
+          "zero": 0.12388754611303598,
+          "aortic": 0.19361407190402635,
+          "mean": 0.12482464870516556,
+          "ridge": 0.12497997671007297,
+          "knn": 0.13098910797598287
+        }
+      },
+      "comparisons": {
+        "zero": {
+          "donor_gains": {
+            "941": -0.24930378884807336,
+            "936": -0.2373115907352809
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.24330768979167713,
+          "relative_mean_gain": -1.9639398585688448,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.011992198112792452,
+          "se": 0.005996099056396226,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.3816921256199675,
+            "lower": -0.6249998154116446,
+            "upper": 0.13838443582829038
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        },
+        "aortic": {
+          "donor_gains": {
+            "941": -0.17951346465274043,
+            "936": -0.1676488633486331
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.17358116400068677,
+          "relative_mean_gain": -0.8965317566727804,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.011864601304107325,
+          "se": 0.0059323006520536625,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.3776309271081286,
+            "lower": -0.5512120911088154,
+            "upper": 0.20404976310744186
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        },
+        "mean": {
+          "donor_gains": {
+            "941": -0.24935487745127907,
+            "936": -0.23538629694781604
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.24237058719954757,
+          "relative_mean_gain": -1.941688518363262,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.01396858050346303,
+          "se": 0.006984290251731515,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.4445971567608571,
+            "lower": -0.6869677439604047,
+            "upper": 0.20222656956130952
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        },
+        "ridge": {
+          "donor_gains": {
+            "941": -0.24915141311939523,
+            "936": -0.2352791052698851
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.24221525919464015,
+          "relative_mean_gain": -1.9380325198533856,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.01387230784951013,
+          "se": 0.006936153924755065,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.4415329550539857,
+            "lower": -0.6837482142486259,
+            "upper": 0.19931769585934556
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        },
+        "knn": {
+          "donor_gains": {
+            "941": -0.2440006851659045,
+            "936": -0.228411570691556
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.23620612792873025,
+          "relative_mean_gain": -1.8032501448291345,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.01558911447434852,
+          "se": 0.00779455723717426,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.4961761125260081,
+            "lower": -0.7323822404547383,
+            "upper": 0.2599699845972778
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        }
+      },
+      "classification": {
+        "pattern": "NEGATIVE",
+        "uninterpretable_reasons": [],
+        "finite_pass": false,
+        "each_donor_beats_zero": false,
+        "comparator_classes": {
+          "zero": "loss_or_tie",
+          "aortic": "loss_or_tie",
+          "mean": "loss_or_tie",
+          "ridge": "loss_or_tie",
+          "knn": "loss_or_tie"
+        },
+        "observed_comparison_only": false,
+        "population_interval_condition": false,
+        "population_qualification": "not claimed: also requires independent donor sampling and measurement exchangeability, which one library per donor and arm cannot establish",
+        "minimum_attainable_two_sided_sign_test_p": 0.5,
+        "interval_assumptions": "iid Gaussian donor gains, conditional on both training datasets, their shared protocols and this gene set; not diagnosable with two donors"
+      },
+      "diagnostics": {
+        "zero_count_genes": 123,
+        "zero_count_contributions": {
+          "zero": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.01005216489959819,
+                "within_group_mean": -0.8617892590753082
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.23925162394847516,
+                "within_group_mean": -0.2420752614216725
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.01005216489959819,
+                "within_group_mean": -0.8617892590753082
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.2272594258356827,
+                "within_group_mean": -0.2299415318976467
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.01005216489959819,
+              "complement": -0.23325552489207893
+            }
+          },
+          "aortic": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.010005421644664662,
+                "within_group_mean": -0.8577818800242997
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.16950804300807576,
+                "within_group_mean": -0.1715085697102436
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.010005421644664662,
+                "within_group_mean": -0.8577818800242997
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.15764344170396843,
+                "within_group_mean": -0.15950394288700318
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.010005421644664662,
+              "complement": -0.1635757423560221
+            }
+          },
+          "mean": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.010051967052804164,
+                "within_group_mean": -0.8617722973318691
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.2393029103984749,
+                "within_group_mean": -0.24212715315217018
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.010051967052804164,
+                "within_group_mean": -0.8617722973318691
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.22533432989501184,
+                "within_group_mean": -0.22799371605669738
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.010051967052804164,
+              "complement": -0.23231862014674337
+            }
+          },
+          "ridge": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.010051932764816555,
+                "within_group_mean": -0.861769357764151
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.23909948035457865,
+                "within_group_mean": -0.24192132223556245
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.010051932764816555,
+                "within_group_mean": -0.861769357764151
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.22522717250506855,
+                "within_group_mean": -0.2278852939998031
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.010051932764816555,
+              "complement": -0.2321633264298236
+            }
+          },
+          "knn": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.010049247509207335,
+                "within_group_mean": -0.8615391462161899
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.23395143765669718,
+                "within_group_mean": -0.23671252255707848
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 123,
+                "weighted_contribution": -0.010049247509207335,
+                "within_group_mean": -0.8615391462161899
+              },
+              "complement": {
+                "genes": 10422,
+                "weighted_contribution": -0.21836232318234866,
+                "within_group_mean": -0.22093942601783406
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.010049247509207335,
+              "complement": -0.22615688041952292
+            }
+          }
+        },
+        "alignment_and_penalty_vs_zero": {
+          "941": {
+            "candidate": {
+              "twice_mean_forecast_times_observed": 0.028584884580419436,
+              "mean_forecast_squared": 0.27788867342849277,
+              "gain": -0.24930378884807336
+            },
+            "aortic": {
+              "twice_mean_forecast_times_observed": 0.047824170897033114,
+              "mean_forecast_squared": 0.11761449509236603,
+              "gain": -0.06979032419533293
+            },
+            "mean": {
+              "twice_mean_forecast_times_observed": 0.0006584847106956719,
+              "mean_forecast_squared": 0.0006073961074899568,
+              "gain": 5.108860320571229e-05
+            },
+            "ridge": {
+              "twice_mean_forecast_times_observed": 0.0007074855805051951,
+              "mean_forecast_squared": 0.0008598613091833032,
+              "gain": -0.00015237572867812799
+            },
+            "knn": {
+              "twice_mean_forecast_times_observed": 0.001792643243577838,
+              "mean_forecast_squared": 0.007095746925746675,
+              "gain": -0.005303103682168853
+            }
+          },
+          "936": {
+            "candidate": {
+              "twice_mean_forecast_times_observed": 0.040577082693211884,
+              "mean_forecast_squared": 0.27788867342849277,
+              "gain": -0.2373115907352809
+            },
+            "aortic": {
+              "twice_mean_forecast_times_observed": 0.04795176770571824,
+              "mean_forecast_squared": 0.11761449509236603,
+              "gain": -0.0696627273866478
+            },
+            "mean": {
+              "twice_mean_forecast_times_observed": -0.0013178976799749084,
+              "mean_forecast_squared": 0.0006073961074899568,
+              "gain": -0.0019252937874648657
+            },
+            "ridge": {
+              "twice_mean_forecast_times_observed": -0.0011726241562125144,
+              "mean_forecast_squared": 0.0008598613091833032,
+              "gain": -0.0020324854653958196
+            },
+            "knn": {
+              "twice_mean_forecast_times_observed": -0.0018042731179782419,
+              "mean_forecast_squared": 0.007095746925746675,
+              "gain": -0.008900020043724921
+            }
+          }
+        },
+        "gene_correlations": {
+          "941": {
+            "candidate": {
+              "genes": 10545,
+              "pearson": 0.08046423396441203,
+              "spearman": 0.05364078657723015
+            },
+            "aortic": {
+              "genes": 10545,
+              "pearson": 0.19632685186642318,
+              "spearman": 0.09667735787905986
+            },
+            "mean": {
+              "genes": 10545,
+              "pearson": 0.01825730361183841,
+              "spearman": 0.023658549886902247
+            },
+            "ridge": {
+              "genes": 10545,
+              "pearson": 0.017402930288802847,
+              "spearman": 0.02054207954192715
+            },
+            "knn": {
+              "genes": 10545,
+              "pearson": 0.02168546993033874,
+              "spearman": 0.013895264705294926
+            }
+          },
+          "936": {
+            "candidate": {
+              "genes": 10545,
+              "pearson": 0.10021427680140037,
+              "spearman": 0.10392020058315977
+            },
+            "aortic": {
+              "genes": 10545,
+              "pearson": 0.19756156110108491,
+              "spearman": 0.1458463866339881
+            },
+            "mean": {
+              "genes": 10545,
+              "pearson": -0.027896537709705547,
+              "spearman": -0.039864795610878176
+            },
+            "ridge": {
+              "genes": 10545,
+              "pearson": -0.015096755926389862,
+              "spearman": -0.023597525554338757
+            },
+            "knn": {
+              "genes": 10545,
+              "pearson": -0.010882714301358638,
+              "spearman": -0.019352729154649233
+            }
+          }
+        },
+        "direction_split": {
+          "941": {
+            "candidate": {
+              "forecast_negative_observed_negative": 2435,
+              "forecast_negative_observed_zero": 76,
+              "forecast_negative_observed_positive": 1999,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 3184,
+              "forecast_positive_observed_zero": 71,
+              "forecast_positive_observed_positive": 2780
+            },
+            "aortic": {
+              "forecast_negative_observed_negative": 2645,
+              "forecast_negative_observed_zero": 42,
+              "forecast_negative_observed_positive": 2032,
+              "forecast_zero_observed_negative": 56,
+              "forecast_zero_observed_zero": 38,
+              "forecast_zero_observed_positive": 44,
+              "forecast_positive_observed_negative": 2918,
+              "forecast_positive_observed_zero": 67,
+              "forecast_positive_observed_positive": 2703
+            },
+            "mean": {
+              "forecast_negative_observed_negative": 3586,
+              "forecast_negative_observed_zero": 70,
+              "forecast_negative_observed_positive": 3085,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 2033,
+              "forecast_positive_observed_zero": 77,
+              "forecast_positive_observed_positive": 1694
+            },
+            "ridge": {
+              "forecast_negative_observed_negative": 3497,
+              "forecast_negative_observed_zero": 68,
+              "forecast_negative_observed_positive": 2993,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 2122,
+              "forecast_positive_observed_zero": 79,
+              "forecast_positive_observed_positive": 1786
+            },
+            "knn": {
+              "forecast_negative_observed_negative": 3207,
+              "forecast_negative_observed_zero": 84,
+              "forecast_negative_observed_positive": 2746,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 2412,
+              "forecast_positive_observed_zero": 63,
+              "forecast_positive_observed_positive": 2033
+            }
+          },
+          "936": {
+            "candidate": {
+              "forecast_negative_observed_negative": 2028,
+              "forecast_negative_observed_zero": 150,
+              "forecast_negative_observed_positive": 2332,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 2235,
+              "forecast_positive_observed_zero": 154,
+              "forecast_positive_observed_positive": 3646
+            },
+            "aortic": {
+              "forecast_negative_observed_negative": 2149,
+              "forecast_negative_observed_zero": 105,
+              "forecast_negative_observed_positive": 2465,
+              "forecast_zero_observed_negative": 30,
+              "forecast_zero_observed_zero": 72,
+              "forecast_zero_observed_positive": 36,
+              "forecast_positive_observed_negative": 2084,
+              "forecast_positive_observed_zero": 127,
+              "forecast_positive_observed_positive": 3477
+            },
+            "mean": {
+              "forecast_negative_observed_negative": 2718,
+              "forecast_negative_observed_zero": 142,
+              "forecast_negative_observed_positive": 3881,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 1545,
+              "forecast_positive_observed_zero": 162,
+              "forecast_positive_observed_positive": 2097
+            },
+            "ridge": {
+              "forecast_negative_observed_negative": 2659,
+              "forecast_negative_observed_zero": 147,
+              "forecast_negative_observed_positive": 3752,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 1604,
+              "forecast_positive_observed_zero": 157,
+              "forecast_positive_observed_positive": 2226
+            },
+            "knn": {
+              "forecast_negative_observed_negative": 2427,
+              "forecast_negative_observed_zero": 168,
+              "forecast_negative_observed_positive": 3442,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 1836,
+              "forecast_positive_observed_zero": 136,
+              "forecast_positive_observed_positive": 2536
+            }
+          }
+        },
+        "training_profile_correlation": {
+          "genes": 10545,
+          "pearson": 0.09378819029045343,
+          "spearman": 0.09262902805582175
+        }
+      }
+    },
+    "sensitivity": {
+      "status": "completed",
+      "barcode_min_genes": 500,
+      "genes": {
+        "scored": 10545,
+        "minimum": 1000,
+        "adequate": true
+      },
+      "observed": {
+        "941": {
+          "mean": -0.016385620957464157,
+          "mean_square": 0.1356703064938165,
+          "exact_zero_genes": 153
+        },
+        "936": {
+          "mean": 0.043614431191525936,
+          "mean_square": 0.11492993608186344,
+          "exact_zero_genes": 306
+        }
+      },
+      "engagement": {
+        "status": "measured",
+        "feature_id": "ENSG00000157554",
+        "libraries": {
+          "GSM7656140": {
+            "count": 21420,
+            "log2_1p_cpm": 6.779701923596068
+          },
+          "GSM7656141": {
+            "count": 4254,
+            "log2_1p_cpm": 5.893540279702914
+          },
+          "GSM7656144": {
+            "count": 3951,
+            "log2_1p_cpm": 6.701602695050604
+          },
+          "GSM7656145": {
+            "count": 3378,
+            "log2_1p_cpm": 5.852902593042325
+          }
+        },
+        "donors": {
+          "941": {
+            "control": 6.779701923596068,
+            "treated": 5.893540279702914,
+            "difference": -0.8861616438931543
+          },
+          "936": {
+            "control": 6.701602695050604,
+            "treated": 5.852902593042325,
+            "difference": -0.8487001020082792
+          }
+        },
+        "both_negative": true
+      },
+      "mse": {
+        "donors": {
+          "941": {
+            "candidate": 0.38438324356754794,
+            "zero": 0.1356703064938165,
+            "aortic": 0.2043569476782085,
+            "mean": 0.13567561076198303,
+            "ridge": 0.13587645882854968,
+            "knn": 0.14103645185331895
+          },
+          "936": {
+            "candidate": 0.35236579104928123,
+            "zero": 0.11492993608186344,
+            "aortic": 0.18507263587140144,
+            "mean": 0.11677439792797757,
+            "ridge": 0.11688405213061828,
+            "knn": 0.12369597744257319
+          }
+        },
+        "donor_mean": {
+          "candidate": 0.3683745173084146,
+          "zero": 0.12530012128783996,
+          "aortic": 0.19471479177480497,
+          "mean": 0.1262250043449803,
+          "ridge": 0.12638025547958398,
+          "knn": 0.13236621464794607
+        }
+      },
+      "comparisons": {
+        "zero": {
+          "donor_gains": {
+            "941": -0.24871293707373143,
+            "936": -0.2374358549674178
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.24307439602057462,
+          "relative_mean_gain": -1.9399374359916468,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.011277082106313646,
+          "se": 0.005638541053156823,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.3589311483570428,
+            "lower": -0.6020055443776174,
+            "upper": 0.1158567523364682
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        },
+        "aortic": {
+          "donor_gains": {
+            "941": -0.18002629588933944,
+            "936": -0.1672931551778798
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.17365972553360962,
+          "relative_mean_gain": -0.8918671455348584,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.012733140711459645,
+          "se": 0.0063665703557298226,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.40527512122991993,
+            "lower": -0.5789348467635296,
+            "upper": 0.23161539569631032
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        },
+        "mean": {
+          "donor_gains": {
+            "941": -0.2487076328055649,
+            "936": -0.23559139312130367
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.2421495129634343,
+          "relative_mean_gain": -1.9183957585901565,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.013116239684261233,
+          "se": 0.006558119842130616,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.41746853730561667,
+            "lower": -0.659618050269051,
+            "upper": 0.17531902434218238
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        },
+        "ridge": {
+          "donor_gains": {
+            "941": -0.24850678473899826,
+            "936": -0.23548173891866295
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.2419942618288306,
+          "relative_mean_gain": -1.9148106712596684,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.013025045820335313,
+          "se": 0.006512522910167656,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.41456598520982935,
+            "lower": -0.65656024703866,
+            "upper": 0.17257172338099874
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        },
+        "knn": {
+          "donor_gains": {
+            "941": -0.243346791714229,
+            "936": -0.22866981360670804
+          },
+          "donor_gain_positive": {
+            "941": false,
+            "936": false
+          },
+          "mean_gain": -0.23600830266046852,
+          "relative_mean_gain": -1.7829950285137255,
+          "class": "loss_or_tie",
+          "abs_donor_gain_difference": 0.014676978107520944,
+          "se": 0.007338489053760472,
+          "zero_dispersion": false,
+          "bonferroni_simultaneous_95": {
+            "t": 63.65674116287399,
+            "half_width": 0.46714429822181447,
+            "lower": -0.703152600882283,
+            "upper": 0.23113599556134595
+          },
+          "lower_bound_above_margin": false,
+          "half_width_at_most_margin": false
+        }
+      },
+      "classification": {
+        "pattern": "NEGATIVE",
+        "uninterpretable_reasons": [],
+        "finite_pass": false,
+        "each_donor_beats_zero": false,
+        "comparator_classes": {
+          "zero": "loss_or_tie",
+          "aortic": "loss_or_tie",
+          "mean": "loss_or_tie",
+          "ridge": "loss_or_tie",
+          "knn": "loss_or_tie"
+        },
+        "observed_comparison_only": false,
+        "population_interval_condition": false,
+        "population_qualification": "not claimed: also requires independent donor sampling and measurement exchangeability, which one library per donor and arm cannot establish",
+        "minimum_attainable_two_sided_sign_test_p": 0.5,
+        "interval_assumptions": "iid Gaussian donor gains, conditional on both training datasets, their shared protocols and this gene set; not diagnosable with two donors"
+      },
+      "diagnostics": {
+        "zero_count_genes": 126,
+        "zero_count_contributions": {
+          "zero": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.010449204977331173,
+                "within_group_mean": -0.8744989403647397
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.23826373209640017,
+                "within_group_mean": -0.2411451247678798
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.010449204977331173,
+                "within_group_mean": -0.8744989403647397
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.22698664999008655,
+                "within_group_mean": -0.22973166562486444
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.010449204977331173,
+              "complement": -0.23262519104324336
+            }
+          },
+          "aortic": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.010400917758495113,
+                "within_group_mean": -0.8704577600264362
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.16962537813084425,
+                "within_group_mean": -0.1716767072070019
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.010400917758495113,
+                "within_group_mean": -0.8704577600264362
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.1568922374193846,
+                "within_group_mean": -0.15878958091826573
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.010400917758495113,
+              "complement": -0.16325880777511442
+            }
+          },
+          "mean": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.010449006972779071,
+                "within_group_mean": -0.8744823692694865
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.2382586258327858,
+                "within_group_mean": -0.24113995675273311
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.010449006972779071,
+                "within_group_mean": -0.8744823692694865
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.2251423861485245,
+                "within_group_mean": -0.22786509856379603
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.010449006972779071,
+              "complement": -0.23170050599065514
+            }
+          },
+          "ridge": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.0104489702808683,
+                "within_group_mean": -0.8744792985060017
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.23805781445812993,
+                "within_group_mean": -0.24093671690766677
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.0104489702808683,
+                "within_group_mean": -0.8744792985060017
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.22503276863779456,
+                "within_group_mean": -0.22775415541659888
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.0104489702808683,
+              "complement": -0.23154529154796225
+            }
+          },
+          "knn": {
+            "941": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.01044625717321202,
+                "within_group_mean": -0.8742522372342917
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.23290053454101692,
+                "within_group_mean": -0.23571706850321753
+              }
+            },
+            "936": {
+              "zero_in_all_four_libraries": {
+                "genes": 126,
+                "weighted_contribution": -0.01044625717321202,
+                "within_group_mean": -0.8742522372342917
+              },
+              "complement": {
+                "genes": 10419,
+                "weighted_contribution": -0.21822355643349595,
+                "within_group_mean": -0.22086259742693298
+              }
+            },
+            "donor_mean": {
+              "zero_in_all_four_libraries": -0.01044625717321202,
+              "complement": -0.22556204548725645
+            }
+          }
+        },
+        "alignment_and_penalty_vs_zero": {
+          "941": {
+            "candidate": {
+              "twice_mean_forecast_times_observed": 0.029175736354761415,
+              "mean_forecast_squared": 0.27788867342849277,
+              "gain": -0.24871293707373143
+            },
+            "aortic": {
+              "twice_mean_forecast_times_observed": 0.048927853907974043,
+              "mean_forecast_squared": 0.11761449509236603,
+              "gain": -0.068686641184392
+            },
+            "mean": {
+              "twice_mean_forecast_times_observed": 0.0006020918393234453,
+              "mean_forecast_squared": 0.0006073961074899568,
+              "gain": -5.304268166528292e-06
+            },
+            "ridge": {
+              "twice_mean_forecast_times_observed": 0.0006537089744501498,
+              "mean_forecast_squared": 0.0008598613091833032,
+              "gain": -0.00020615233473317285
+            },
+            "knn": {
+              "twice_mean_forecast_times_observed": 0.0017296015662442471,
+              "mean_forecast_squared": 0.007095746925746675,
+              "gain": -0.005366145359502444
+            }
+          },
+          "936": {
+            "candidate": {
+              "twice_mean_forecast_times_observed": 0.04045281846107505,
+              "mean_forecast_squared": 0.27788867342849277,
+              "gain": -0.2374358549674178
+            },
+            "aortic": {
+              "twice_mean_forecast_times_observed": 0.047471795302828,
+              "mean_forecast_squared": 0.11761449509236603,
+              "gain": -0.070142699789538
+            },
+            "mean": {
+              "twice_mean_forecast_times_observed": -0.0012370657386241784,
+              "mean_forecast_squared": 0.0006073961074899568,
+              "gain": -0.0018444618461141288
+            },
+            "ridge": {
+              "twice_mean_forecast_times_observed": -0.0010942547395715492,
+              "mean_forecast_squared": 0.0008598613091833032,
+              "gain": -0.0019541160487548392
+            },
+            "knn": {
+              "twice_mean_forecast_times_observed": -0.001670294434963077,
+              "mean_forecast_squared": 0.007095746925746675,
+              "gain": -0.008766041360709742
+            }
+          }
+        },
+        "gene_correlations": {
+          "941": {
+            "candidate": {
+              "genes": 10545,
+              "pearson": 0.08050396192660698,
+              "spearman": 0.05367020189085256
+            },
+            "aortic": {
+              "genes": 10545,
+              "pearson": 0.19818802501504837,
+              "spearman": 0.0995025462916774
+            },
+            "mean": {
+              "genes": 10545,
+              "pearson": 0.017254880559105557,
+              "spearman": 0.022327259211293998
+            },
+            "ridge": {
+              "genes": 10545,
+              "pearson": 0.016682515755784107,
+              "spearman": 0.019508620316991326
+            },
+            "knn": {
+              "genes": 10545,
+              "pearson": 0.02136855818192246,
+              "spearman": 0.013249230641972741
+            }
+          },
+          "936": {
+            "candidate": {
+              "genes": 10545,
+              "pearson": 0.10066264588656335,
+              "spearman": 0.10395825609892739
+            },
+            "aortic": {
+              "genes": 10545,
+              "pearson": 0.19586592788036966,
+              "spearman": 0.1428530110094438
+            },
+            "mean": {
+              "genes": 10545,
+              "pearson": -0.026330091742783054,
+              "spearman": -0.03801809195231493
+            },
+            "ridge": {
+              "genes": 10545,
+              "pearson": -0.013955906013047904,
+              "spearman": -0.02226142540403312
+            },
+            "knn": {
+              "genes": 10545,
+              "pearson": -0.009850446905045343,
+              "spearman": -0.017862101637139333
+            }
+          }
+        },
+        "direction_split": {
+          "941": {
+            "candidate": {
+              "forecast_negative_observed_negative": 2418,
+              "forecast_negative_observed_zero": 80,
+              "forecast_negative_observed_positive": 2012,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 3169,
+              "forecast_positive_observed_zero": 73,
+              "forecast_positive_observed_positive": 2793
+            },
+            "aortic": {
+              "forecast_negative_observed_negative": 2634,
+              "forecast_negative_observed_zero": 45,
+              "forecast_negative_observed_positive": 2040,
+              "forecast_zero_observed_negative": 55,
+              "forecast_zero_observed_zero": 38,
+              "forecast_zero_observed_positive": 45,
+              "forecast_positive_observed_negative": 2898,
+              "forecast_positive_observed_zero": 70,
+              "forecast_positive_observed_positive": 2720
+            },
+            "mean": {
+              "forecast_negative_observed_negative": 3570,
+              "forecast_negative_observed_zero": 73,
+              "forecast_negative_observed_positive": 3098,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 2017,
+              "forecast_positive_observed_zero": 80,
+              "forecast_positive_observed_positive": 1707
+            },
+            "ridge": {
+              "forecast_negative_observed_negative": 3481,
+              "forecast_negative_observed_zero": 71,
+              "forecast_negative_observed_positive": 3006,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 2106,
+              "forecast_positive_observed_zero": 82,
+              "forecast_positive_observed_positive": 1799
+            },
+            "knn": {
+              "forecast_negative_observed_negative": 3188,
+              "forecast_negative_observed_zero": 87,
+              "forecast_negative_observed_positive": 2762,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 2399,
+              "forecast_positive_observed_zero": 66,
+              "forecast_positive_observed_positive": 2043
+            }
+          },
+          "936": {
+            "candidate": {
+              "forecast_negative_observed_negative": 2034,
+              "forecast_negative_observed_zero": 150,
+              "forecast_negative_observed_positive": 2326,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 2270,
+              "forecast_positive_observed_zero": 156,
+              "forecast_positive_observed_positive": 3609
+            },
+            "aortic": {
+              "forecast_negative_observed_negative": 2168,
+              "forecast_negative_observed_zero": 106,
+              "forecast_negative_observed_positive": 2445,
+              "forecast_zero_observed_negative": 31,
+              "forecast_zero_observed_zero": 72,
+              "forecast_zero_observed_positive": 35,
+              "forecast_positive_observed_negative": 2105,
+              "forecast_positive_observed_zero": 128,
+              "forecast_positive_observed_positive": 3455
+            },
+            "mean": {
+              "forecast_negative_observed_negative": 2747,
+              "forecast_negative_observed_zero": 143,
+              "forecast_negative_observed_positive": 3851,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 1557,
+              "forecast_positive_observed_zero": 163,
+              "forecast_positive_observed_positive": 2084
+            },
+            "ridge": {
+              "forecast_negative_observed_negative": 2684,
+              "forecast_negative_observed_zero": 148,
+              "forecast_negative_observed_positive": 3726,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 1620,
+              "forecast_positive_observed_zero": 158,
+              "forecast_positive_observed_positive": 2209
+            },
+            "knn": {
+              "forecast_negative_observed_negative": 2457,
+              "forecast_negative_observed_zero": 170,
+              "forecast_negative_observed_positive": 3410,
+              "forecast_zero_observed_negative": 0,
+              "forecast_zero_observed_zero": 0,
+              "forecast_zero_observed_positive": 0,
+              "forecast_positive_observed_negative": 1847,
+              "forecast_positive_observed_zero": 136,
+              "forecast_positive_observed_positive": 2525
+            }
+          }
+        },
+        "training_profile_correlation": {
+          "genes": 10545,
+          "pearson": 0.09378819029045343,
+          "spearman": 0.09262902805582175
+        }
+      }
+    }
+  },
+  "exp_167_forecast_issue": {
+    "status": "issued",
+    "mode": "freeze",
+    "hypothesis": "H167A",
+    "deterministic": true,
+    "seeds": [],
+    "runs": 1,
+    "registration_sha256": {
+      "experiments/batch_167/design.yaml": "1e99a949f74903b43591917855996b17cbddf8f146ff44a4a5c249a2462ecf77",
+      "experiments/batch_167/brief.md": "c9a8f0542c2bc5573b93ebf6d873e507b6087634cb630a7301a207b81bfe2198",
+      "experiments/batch_167/inputs.sha256": "cce9dc4423f52b1777ac33751f1b5d68f722c3456d50ff44c14436b9ef091f08",
+      "experiments/batch_167/measure.py": "c7c193aae75f3aef7c2b3dacb906f75e96a89e551ee092ccbf049017a1906730",
+      "experiments/batch_166/measure.py": "17051417577a895e70073ea3a03b5ba4727e6257727b18b6b63466c3b3b28646"
+    },
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.3.2",
+        "scipy": "1.16.2",
+        "PyYAML": "6.0.2",
+        "threadpoolctl": "3.6.0"
+      },
+      "device": "CPU only",
+      "gpu": null,
+      "cuda": null,
+      "cpus": 4,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "thread_variables": {
+        "OPENBLAS_NUM_THREADS": "4",
+        "OMP_NUM_THREADS": "4",
+        "MKL_NUM_THREADS": "4",
+        "BLIS_NUM_THREADS": "4",
+        "NUMEXPR_NUM_THREADS": "4",
+        "VECLIB_MAXIMUM_THREADS": "4"
+      },
+      "memory_advisory_gb": 70,
+      "thread_pools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "version": "0.3.31.188.0"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "version": "0.3.29.dev"
+        }
+      ],
+      "thread_pools_final": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "version": "0.3.31.188.0"
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 4,
+          "version": "0.3.29.dev"
+        }
+      ],
+      "peak_rss_bytes": 577581056
+    },
+    "started_utc": "2026-11-27T05:56:43.674286+00:00",
+    "registration": {
+      "status": "completed",
+      "design": {
+        "iteration": 167,
+        "pursuit": "G1U",
+        "experiment": "exp_167_tissue_transfer",
+        "hypothesis": "H167A",
+        "protocol": "experiments/batch_167/brief.md",
+        "input_hashes": "experiments/batch_167/inputs.sha256",
+        "forecast_source": "GSE32984",
+        "source_hours": 24,
+        "aortic_reference": "GSE89970",
+        "evaluation_series": "GSE237895",
+        "donor_arms": {
+          "941": {
+            "control": "GSM7656140",
+            "treated": "GSM7656141"
+          },
+          "936": {
+            "control": "GSM7656144",
+            "treated": "GSM7656145"
+          }
+        },
+        "comparators": [
+          "zero",
+          "aortic",
+          "mean",
+          "ridge",
+          "knn"
+        ],
+        "exclude_target": "ERG",
+        "cell_qc": {
+          "min_genes": 100,
+          "max_genes": 9000,
+          "max_mito_fraction": 0.3,
+          "sensitivity_min_genes": 500
+        },
+        "minimum_common_genes": 1000,
+        "minimum_gain": 0.01,
+        "alpha": 0.05,
+        "power": "two donor pairs, one residual degree of freedom, finite primary estimand",
+        "compute": {
+          "provider": "local",
+          "cpu": 4,
+          "storage": "local",
+          "nas_required": true,
+          "stochastic": false
+        },
+        "freeze": "exp_167_forecast_issue",
+        "diagnostics": [
+          "zero_count_contributions",
+          "covariance_and_penalty",
+          "rank_agreement",
+          "stricter_barcode_qc"
+        ]
+      },
+      "batch166_module": {
+        "path": "experiments/batch_166/measure.py",
+        "sha256": "17051417577a895e70073ea3a03b5ba4727e6257727b18b6b63466c3b3b28646",
+        "verified_before_import": true
+      },
+      "batch166_pins_equal_batch167_pins": {
+        "data/runs/iteration_157/production/experiments/batch_157/primary_genes.tsv.gz": true,
+        "experiments/batch_157/results.json": true,
+        "experiments/batch_166/storage/sources/GSE32984_series_matrix.txt.gz": true,
+        "experiments/batch_166/storage/sources/GPL570.annot.gz": true
+      }
+    },
+    "forecast_source": {
+      "status": "completed",
+      "receipt_check": {
+        "experiments/batch_157/results.json": {
+          "expected_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+          "bytes": 132714,
+          "observed_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+          "verified": true
+        }
+      },
+      "batch166_config": {
+        "source_series": "GSE89970",
+        "external_series": "GSE32984",
+        "comparators": [
+          "zero",
+          "mean",
+          "ridge",
+          "knn"
+        ],
+        "exclude_target_geneid": "2078",
+        "external_minimum_genes": 1000
+      },
+      "aortic_source": {
+        "input_checks": {
+          "data/runs/iteration_157/production/experiments/batch_157/primary_genes.tsv.gz": {
+            "expected_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+            "bytes": 1657098,
+            "observed_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+            "verified": true
+          },
+          "experiments/batch_157/results.json": {
+            "expected_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+            "bytes": 132714,
+            "observed_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+            "verified": true
+          }
+        },
+        "source_proof": {
+          "artifact": {
+            "file": "primary_genes.tsv.gz",
+            "rows": 11435,
+            "sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700"
+          },
+          "target_geneid": "2078",
+          "donors": {
+            "donor1": {
+              "libraries": {
+                "treated": [
+                  "GSM2394445"
+                ],
+                "control": [
+                  "GSM2394456"
+                ]
+              },
+              "erg_arm_means": {
+                "treated": 4.711632485735327,
+                "control": 7.679642129667373
+              },
+              "erg_difference": -2.968009643932046,
+              "native_erg_difference": -2.968009643932046,
+              "contrast_max_abs_error": 3.635980405647388e-15
+            },
+            "donor2": {
+              "libraries": {
+                "treated": [
+                  "GSM2394446",
+                  "GSM2394447"
+                ],
+                "control": [
+                  "GSM2394457"
+                ]
+              },
+              "erg_arm_means": {
+                "treated": 4.372103842055853,
+                "control": 6.563540973543881
+              },
+              "erg_difference": -2.191437131488028,
+              "native_erg_difference": -2.191437131488028,
+              "contrast_max_abs_error": 3.497202527569243e-15
+            },
+            "donor3": {
+              "libraries": {
+                "treated": [
+                  "GSM2394448",
+                  "GSM2394449"
+                ],
+                "control": [
+                  "GSM2394458",
+                  "GSM2394459"
+                ]
+              },
+              "erg_arm_means": {
+                "treated": 4.345183885463051,
+                "control": 6.795301724134276
+              },
+              "erg_difference": -2.4501178386712255,
+              "native_erg_difference": -2.4501178386712255,
+              "contrast_max_abs_error": 3.552713678800501e-15
+            }
+          },
+          "mean_contrast_max_abs_error": 8.881784197001252e-16,
+          "source_genes": 11435,
+          "target_rows_excluded": 0,
+          "scored_genes": 11435
+        }
+      },
+      "array_inputs": {
+        "input_checks": {
+          "experiments/batch_166/storage/sources/GSE32984_series_matrix.txt.gz": {
+            "expected_sha256": "fc6da380ccc8ed7f34109a905b53090e963df438c89ba7871bc62c962e804f85",
+            "bytes": 3242885,
+            "observed_sha256": "fc6da380ccc8ed7f34109a905b53090e963df438c89ba7871bc62c962e804f85",
+            "verified": true
+          },
+          "experiments/batch_166/storage/sources/GPL570.annot.gz": {
+            "expected_sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+            "bytes": 8471521,
+            "observed_sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+            "verified": true
+          }
+        },
+        "annotation": {
+          "total_probes": 54675,
+          "controls": 62,
+          "noncontrol_unannotated": 9505,
+          "noncontrol_ambiguous_gene_id": 2214,
+          "noncontrol_other_invalid_gene_id": 0,
+          "noncontrol_single_gene": 42894
+        }
+      },
+      "array_24h": {
+        "roster": {
+          "GSM816979": {
+            "title": "HUVEC_Erg antisense_24hr_rep1",
+            "platform": "GPL570",
+            "source": "HUVEC treated with Erg antisense for 24 hours",
+            "arm": "treated",
+            "hours": 24,
+            "replicate": 1
+          },
+          "GSM816980": {
+            "title": "HUVEC_Erg antisense_24hr_rep2",
+            "platform": "GPL570",
+            "source": "HUVEC treated with Erg antisense for 24 hours",
+            "arm": "treated",
+            "hours": 24,
+            "replicate": 2
+          },
+          "GSM816981": {
+            "title": "HUVEC_Erg antisense_24hr_rep3",
+            "platform": "GPL570",
+            "source": "HUVEC treated with Erg antisense for 24 hours",
+            "arm": "treated",
+            "hours": 24,
+            "replicate": 3
+          },
+          "GSM816982": {
+            "title": "HUVEC_control antisense_24hr_rep1",
+            "platform": "GPL570",
+            "source": "HUVEC treated with control antisense for 24 hours",
+            "arm": "control",
+            "hours": 24,
+            "replicate": 1
+          },
+          "GSM816983": {
+            "title": "HUVEC_control antisense_24hr_rep2",
+            "platform": "GPL570",
+            "source": "HUVEC treated with control antisense for 24 hours",
+            "arm": "control",
+            "hours": 24,
+            "replicate": 2
+          },
+          "GSM816984": {
+            "title": "HUVEC_control antisense_24hr_rep3",
+            "platform": "GPL570",
+            "source": "HUVEC treated with control antisense for 24 hours",
+            "arm": "control",
+            "hours": 24,
+            "replicate": 3
+          }
+        },
+        "array_qc": {
+          "GSM816979": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0578634,
+              "0.25": 4.6073249999999994,
+              "0.5": 17.4598,
+              "0.75": 113.27,
+              "0.99": 4349.793200000026,
+              "1": 16308.3
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816980": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0229716,
+              "0.25": 3.781495,
+              "0.5": 15.3835,
+              "0.75": 102.325,
+              "0.99": 4180.578200000001,
+              "1": 15790.3
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816981": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0525626,
+              "0.25": 4.74301,
+              "0.5": 18.2657,
+              "0.75": 115.92,
+              "0.99": 4317.888800000014,
+              "1": 15364.9
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816982": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0442161,
+              "0.25": 3.14834,
+              "0.5": 12.5664,
+              "0.75": 84.72105,
+              "0.99": 3542.190800000002,
+              "1": 16374.8
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816983": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0430569,
+              "0.25": 4.309555,
+              "0.5": 17.8174,
+              "0.75": 123.804,
+              "0.99": 4710.957800000009,
+              "1": 16447.9
+            },
+            "raw_scale_pass": true
+          },
+          "GSM816984": {
+            "probes": 54675,
+            "invalid_probes": 0,
+            "positive_quantiles": {
+              "0": 0.0541279,
+              "0.25": 4.625920000000001,
+              "0.5": 18.4245,
+              "0.75": 124.7625,
+              "0.99": 4597.649400000002,
+              "1": 16047.5
+            },
+            "raw_scale_pass": true
+          }
+        },
+        "coverage": {
+          "matrix_probes": 54675,
+          "matrix_controls": 62,
+          "matrix_probes_without_annotation_row": 0,
+          "matrix_probes_passing_mapping": 42894,
+          "mapped_probes_with_invalid_signal": 0,
+          "retained_probes": 42894,
+          "genes_after_probe_collapse": 20848,
+          "external_genes_outside_score": 10303,
+          "source_genes": 11435,
+          "source_genes_lost": 890,
+          "scored_genes": 10545
+        },
+        "engagement": {
+          "GeneID": "2078",
+          "retained_probes": 4,
+          "log2_signal_by_array": {
+            "GSM816979": 6.283180987127977,
+            "GSM816980": 6.299698823049653,
+            "GSM816981": 6.262032360401848,
+            "GSM816982": 7.255869066311431,
+            "GSM816983": 8.438167761197919,
+            "GSM816984": 8.230081018157598
+          },
+          "arm_means": {
+            "treated": 6.281637390193159,
+            "control": 7.974705948555649
+          },
+          "difference": -1.6930685583624907
+        }
+      },
+      "crosswalk_check": {
+        "data/runs/iteration_157/production/experiments/batch_157/primary_genes.tsv.gz": {
+          "expected_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+          "bytes": 1657098,
+          "observed_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+          "verified": true
+        }
+      },
+      "crosswalk": {
+        "table_rows": 11435,
+        "target_geneid": "2078",
+        "target_row_in_table": false
+      },
+      "source_vector": {
+        "genes": 10545,
+        "sha256": "d75b3c0e9f12d1015369620d5b87a123a0d63b2300616134ccb7dbf89ab24e53",
+        "recorded_utc": "2026-11-27T05:56:45.234984+00:00",
+        "serialization": "UTF-8 'GeneID\\tcandidate' header, then one line per gene in\nbatch 157 table order with Python's shortest round-trip float repr."
+      },
+      "forecast_mean_square": {
+        "candidate": 0.27788867342849277,
+        "zero": 0.0,
+        "aortic": 0.11761449509236603,
+        "mean": 0.0006073961074899568,
+        "ridge": 0.0008598613091833032,
+        "knn": 0.007095746925746675
+      },
+      "training_profile_correlation": {
+        "source_universe": {
+          "genes": 10545,
+          "pearson": 0.09378819029045343,
+          "spearman": 0.09262902805582175
+        }
+      }
+    },
+    "target_inputs": {
+      "status": "completed",
+      "pins": {
+        "experiments/batch_167/storage/sources/GSM7656140_raw_feature_bc_matrix_1_HUVEC_PLKO-empty.tar.gz": {
+          "expected": "b6cd2b435a9b1a85a4244eea9dcfc50f87fac4509d7007723e93c37749203017",
+          "observed": "b6cd2b435a9b1a85a4244eea9dcfc50f87fac4509d7007723e93c37749203017",
+          "bytes": 222150353
+        },
+        "experiments/batch_167/storage/sources/GSM7656141_raw_feature_bc_matrix_2_HUVEC_shERG.tar.gz": {
+          "expected": "e79cab144fc1c0532be8e56ccf3b1daf134db6b190f4b83aad47917ea677c15b",
+          "observed": "e79cab144fc1c0532be8e56ccf3b1daf134db6b190f4b83aad47917ea677c15b",
+          "bytes": 107151173
+        },
+        "experiments/batch_167/storage/sources/GSM7656144_raw_feature_bc_matrix_5_HUVEC_PLKO-empty.tar.gz": {
+          "expected": "7be77ba63b9577f6a32526393a09e0a08006837f5a8d19055725023151026c05",
+          "observed": "7be77ba63b9577f6a32526393a09e0a08006837f5a8d19055725023151026c05",
+          "bytes": 71659068
+        },
+        "experiments/batch_167/storage/sources/GSM7656145_raw_feature_bc_matrix_6_HUVEC_shERG.tar.gz": {
+          "expected": "8ba339f42c80cf7eed8bdec2e5a230799bbebbd61683dceb108d0750628a58b0",
+          "observed": "8ba339f42c80cf7eed8bdec2e5a230799bbebbd61683dceb108d0750628a58b0",
+          "bytes": 89759726
+        },
+        "experiments/batch_167/storage/sources/series.soft": {
+          "expected": "eecd651b0acdb64e8394c804c299ac0a291f7cc314bc20cb90fe0e29d05e4a9d",
+          "observed": "eecd651b0acdb64e8394c804c299ac0a291f7cc314bc20cb90fe0e29d05e4a9d",
+          "bytes": 306778
+        },
+        "experiments/batch_167/storage/sources/ena.tsv": {
+          "expected": "2de3d6747c42c12e04dad9bac4256428486f2a341518d522d35ede2966ea354c",
+          "observed": "2de3d6747c42c12e04dad9bac4256428486f2a341518d522d35ede2966ea354c",
+          "bytes": 958
+        }
+      },
+      "archives": {
+        "GSM7656140": {
+          "file": "GSM7656140_raw_feature_bc_matrix_1_HUVEC_PLKO-empty.tar.gz",
+          "members": [
+            {
+              "name": "barcodes.tsv.gz",
+              "regular_file": true,
+              "bytes": 19367571
+            },
+            {
+              "name": "features.tsv.gz",
+              "regular_file": true,
+              "bytes": 294478
+            },
+            {
+              "name": "matrix.mtx.gz",
+              "regular_file": true,
+              "bytes": 203823768
+            }
+          ]
+        },
+        "GSM7656141": {
+          "file": "GSM7656141_raw_feature_bc_matrix_2_HUVEC_shERG.tar.gz",
+          "members": [
+            {
+              "name": "barcodes.tsv.gz",
+              "regular_file": true,
+              "bytes": 19367571
+            },
+            {
+              "name": "features.tsv.gz",
+              "regular_file": true,
+              "bytes": 294478
+            },
+            {
+              "name": "matrix.mtx.gz",
+              "regular_file": true,
+              "bytes": 88836150
+            }
+          ]
+        },
+        "GSM7656144": {
+          "file": "GSM7656144_raw_feature_bc_matrix_5_HUVEC_PLKO-empty.tar.gz",
+          "members": [
+            {
+              "name": "barcodes.tsv.gz",
+              "regular_file": true,
+              "bytes": 19367571
+            },
+            {
+              "name": "features.tsv.gz",
+              "regular_file": true,
+              "bytes": 294478
+            },
+            {
+              "name": "matrix.mtx.gz",
+              "regular_file": true,
+              "bytes": 53346001
+            }
+          ]
+        },
+        "GSM7656145": {
+          "file": "GSM7656145_raw_feature_bc_matrix_6_HUVEC_shERG.tar.gz",
+          "members": [
+            {
+              "name": "barcodes.tsv.gz",
+              "regular_file": true,
+              "bytes": 19367571
+            },
+            {
+              "name": "features.tsv.gz",
+              "regular_file": true,
+              "bytes": 294478
+            },
+            {
+              "name": "matrix.mtx.gz",
+              "regular_file": true,
+              "bytes": 71444441
+            }
+          ]
+        }
+      },
+      "geo": {
+        "samples": 12,
+        "scored": {
+          "GSM7656140": {
+            "donor": "941",
+            "arm": "control",
+            "label_fields": "1 HUVEC PLKO-empty | human umbilical vein | tissue: human umbilical vein | cell line: HUVEC donor 941 | cell type: endothelial cells | disease state: healthy donor | treatment: control transduced with empty vector | 10x Genomics",
+            "donor_label": true,
+            "arm_label": true,
+            "series": true,
+            "archive_named": true
+          },
+          "GSM7656141": {
+            "donor": "941",
+            "arm": "treated",
+            "label_fields": "2 HUVEC shERG | human umbilical vein | tissue: human umbilical vein | cell line: HUVEC donor 941 | cell type: endothelial cells | disease state: healthy donor | treatment: mesenchymal transdifferentation by ERG silencing (transduced with shERG) | 10x Genomics",
+            "donor_label": true,
+            "arm_label": true,
+            "series": true,
+            "archive_named": true
+          },
+          "GSM7656144": {
+            "donor": "936",
+            "arm": "control",
+            "label_fields": "5 HUVEC PLKO-empty | human umbilical vein | tissue: human umbilical vein | cell line: HUVEC donor 936 | cell type: endothelial cells | disease state: healthy donor | treatment: control transduced with empty vector | 10x Genomics",
+            "donor_label": true,
+            "arm_label": true,
+            "series": true,
+            "archive_named": true
+          },
+          "GSM7656145": {
+            "donor": "936",
+            "arm": "treated",
+            "label_fields": "6 HUVEC shERG | human umbilical vein | tissue: human umbilical vein | cell line: HUVEC donor 936 | cell type: endothelial cells | disease state: healthy donor | treatment: mesenchymal transdifferentation by ERG silencing (transduced with shERG) | 10x Genomics",
+            "donor_label": true,
+            "arm_label": true,
+            "series": true,
+            "archive_named": true
+          }
+        },
+        "accounting": {
+          "GSM7656140": {
+            "title": [
+              "1 HUVEC PLKO-empty"
+            ],
+            "supplementary_files": [
+              "GSM7656140_raw_feature_bc_matrix_1_HUVEC_PLKO-empty.tar.gz"
+            ],
+            "role": "scored"
+          },
+          "GSM7656141": {
+            "title": [
+              "2 HUVEC shERG"
+            ],
+            "supplementary_files": [
+              "GSM7656141_raw_feature_bc_matrix_2_HUVEC_shERG.tar.gz"
+            ],
+            "role": "scored"
+          },
+          "GSM7656142": {
+            "title": [
+              "3 HUVEC pRRL-empty"
+            ],
+            "supplementary_files": [
+              "GSM7656142_raw_feature_bc_matrix_3_HUVEC_pRRL-empty.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656143": {
+            "title": [
+              "4 HUVEC SNAIOE"
+            ],
+            "supplementary_files": [
+              "GSM7656143_raw_feature_bc_matrix_4_HUVEC_SNAIOE.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656144": {
+            "title": [
+              "5 HUVEC PLKO-empty"
+            ],
+            "supplementary_files": [
+              "GSM7656144_raw_feature_bc_matrix_5_HUVEC_PLKO-empty.tar.gz"
+            ],
+            "role": "scored"
+          },
+          "GSM7656145": {
+            "title": [
+              "6 HUVEC shERG"
+            ],
+            "supplementary_files": [
+              "GSM7656145_raw_feature_bc_matrix_6_HUVEC_shERG.tar.gz"
+            ],
+            "role": "scored"
+          },
+          "GSM7656146": {
+            "title": [
+              "7 HUVEC pRRL-empty"
+            ],
+            "supplementary_files": [
+              "GSM7656146_raw_feature_bc_matrix_7_HUVEC_pRRL-empty.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656147": {
+            "title": [
+              "8 HUVEC SNAIOE"
+            ],
+            "supplementary_files": [
+              "GSM7656147_raw_feature_bc_matrix_8_HUVEC_SNAIOE.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656148": {
+            "title": [
+              "9 HUVEC CTL DAY7"
+            ],
+            "supplementary_files": [
+              "GSM7656148_raw_feature_bc_matrix_9_HUVEC_CTL_DAY7.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656149": {
+            "title": [
+              "10 HUVEC TGF DAY7"
+            ],
+            "supplementary_files": [
+              "GSM7656149_raw_feature_bc_matrix_10_HUVEC_TGF_DAY7.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656150": {
+            "title": [
+              "11 HUVEC CTL DAY7"
+            ],
+            "supplementary_files": [
+              "GSM7656150_raw_feature_bc_matrix_11_HUVEC_CTL_DAY7.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          },
+          "GSM7656151": {
+            "title": [
+              "12 HUVEC TGF DAY7"
+            ],
+            "supplementary_files": [
+              "GSM7656151_raw_feature_bc_matrix_12_HUVEC_TGF_DAY7.tar.gz"
+            ],
+            "role": "not scored: other exposure or control type (sources.md)"
+          }
+        }
+      },
+      "ena": {
+        "rows": 12,
+        "columns": [
+          "run_accession",
+          "sample_alias",
+          "library_name",
+          "experiment_accession",
+          "sample_accession",
+          "scientific_name"
+        ],
+        "libraries": {
+          "GSM7656140": {
+            "run_accession": "SRR25376456",
+            "sample_alias": "GSM7656140",
+            "library_name": "GSM7656140",
+            "experiment_accession": "SRX21114688",
+            "sample_accession": "SAMN36662514",
+            "scientific_name": "Homo sapiens"
+          },
+          "GSM7656141": {
+            "run_accession": "SRR25376455",
+            "sample_alias": "GSM7656141",
+            "library_name": "GSM7656141",
+            "experiment_accession": "SRX21114689",
+            "sample_accession": "SAMN36662513",
+            "scientific_name": "Homo sapiens"
+          },
+          "GSM7656144": {
+            "run_accession": "SRR25376452",
+            "sample_alias": "GSM7656144",
+            "library_name": "GSM7656144",
+            "experiment_accession": "SRX21114692",
+            "sample_accession": "SAMN36662510",
+            "scientific_name": "Homo sapiens"
+          },
+          "GSM7656145": {
+            "run_accession": "SRR25376451",
+            "sample_alias": "GSM7656145",
+            "library_name": "GSM7656145",
+            "experiment_accession": "SRX21114693",
+            "sample_accession": "SAMN36662509",
+            "scientific_name": "Homo sapiens"
+          }
+        }
+      }
+    },
+    "features": {
+      "status": "completed",
+      "GSM7656140": {
+        "rows": 36601,
+        "decompressed_sha256": "28fa7d6a0994e5fe6c1d2a39a3363ee1655916481e3ee240efd6cc8a361959c9",
+        "feature_types": {
+          "Gene Expression": 36601
+        }
+      },
+      "GSM7656141": {
+        "rows": 36601,
+        "decompressed_sha256": "28fa7d6a0994e5fe6c1d2a39a3363ee1655916481e3ee240efd6cc8a361959c9",
+        "feature_types": {
+          "Gene Expression": 36601
+        }
+      },
+      "GSM7656144": {
+        "rows": 36601,
+        "decompressed_sha256": "28fa7d6a0994e5fe6c1d2a39a3363ee1655916481e3ee240efd6cc8a361959c9",
+        "feature_types": {
+          "Gene Expression": 36601
+        }
+      },
+      "GSM7656145": {
+        "rows": 36601,
+        "decompressed_sha256": "28fa7d6a0994e5fe6c1d2a39a3363ee1655916481e3ee240efd6cc8a361959c9",
+        "feature_types": {
+          "Gene Expression": 36601
+        }
+      },
+      "shared": {
+        "identical_across_libraries": true,
+        "features": 36601,
+        "rna_features": 36601,
+        "mitochondrial_features": [
+          "MT-ND1",
+          "MT-ND2",
+          "MT-CO1",
+          "MT-CO2",
+          "MT-ATP8",
+          "MT-ATP6",
+          "MT-CO3",
+          "MT-ND3",
+          "MT-ND4L",
+          "MT-ND4",
+          "MT-ND5",
+          "MT-ND6",
+          "MT-CYB"
+        ],
+        "duplicated_rna_symbols": 10,
+        "target_feature_symbol_count": 1
+      }
+    },
+    "roster": {
+      "status": "completed",
+      "source_genes": 10545,
+      "roster_counts": {
+        "scored": 10545
+      },
+      "scored_genes": 10545,
+      "minimum_common_genes": 1000,
+      "adequate": true,
+      "measured_rna_features": 36601,
+      "measured_rna_features_not_scored": 26056,
+      "target": {
+        "symbol": "ERG",
+        "feature_symbol_count": 1,
+        "feature_id": "ENSG00000157554"
+      },
+      "training_profile_correlation_scored": {
+        "genes": 10545,
+        "pearson": 0.09378819029045343,
+        "spearman": 0.09262902805582175
+      }
+    },
+    "issue": {
+      "status": "completed",
+      "sha256": "91223df92fe29cff13528f37da727f0b6880f6536d8cf72990e0937a8ddc6024",
+      "bytes": 1499981,
+      "rows": 10545,
+      "scored_rows": 10545,
+      "columns": [
+        "GeneID",
+        "symbol",
+        "feature_id",
+        "roster",
+        "candidate",
+        "zero",
+        "aortic",
+        "mean",
+        "ridge",
+        "knn"
+      ],
+      "issued_utc": "2026-11-27T05:56:58.975022+00:00",
+      "reads": "target archives: features.tsv.gz decompressed; barcodes and matrix members inventoried only",
+      "sha256sum_line": "91223df92fe29cff13528f37da727f0b6880f6536d8cf72990e0937a8ddc6024  experiments/batch_167/storage/freeze/experiments/batch_167/forecast.tsv"
+    },
+    "finished_utc": "2026-11-27T05:56:59.006325+00:00"
+  },
+  "collection": {
+    "status": "completed",
+    "note": "Collector completion only; the scorer job failed. qc_dependence is measure.py's registered stage applied to the checkpointed primary and sensitivity records. Nothing was rescored.",
+    "collector": {
+      "path": "experiments/batch_167/collect.py",
+      "sha256": "8d42a416fd7fac2f2767510988d4fa17d23a41398e6bc8a832311293fa9b24dd",
+      "git": {
+        "tracked": true,
+        "unchanged_from_head": true
+      }
+    },
+    "parent_job": {
+      "id": "a3ed2ba315ab",
+      "state": "finished",
+      "submitted_at": 1795759051.9689603,
+      "pid": 3961182,
+      "started_at": 1795759052.1336021,
+      "status": "failed",
+      "exit_code": 1,
+      "ended_at": 1795759093.8141115
+    },
+    "scorer": {
+      "experiment": "exp_167_tissue_transfer",
+      "status": "failed",
+      "checkpoint_status": "running",
+      "completed_stages": [
+        "issuance",
+        "frozen_vector",
+        "libraries",
+        "primary",
+        "sensitivity"
+      ],
+      "unavailable": {
+        "qc_dependence": "not persisted by the scorer: its last checkpoint followed the sensitivity stage (measure.py:741) and it exited in its final results save (measure.py:776; collection.parent_job.report)",
+        "pattern": "not persisted by the scorer: its last checkpoint followed the sensitivity stage (measure.py:741) and it exited in its final results save (measure.py:776; collection.parent_job.report)",
+        "finished_utc": "not persisted by the scorer: its last checkpoint followed the sensitivity stage (measure.py:741) and it exited in its final results save (measure.py:776; collection.parent_job.report)",
+        "environment.thread_pools_final": "not persisted by the scorer: its last checkpoint followed the sensitivity stage (measure.py:741) and it exited in its final results save (measure.py:776; collection.parent_job.report)",
+        "environment.peak_rss_bytes": "not persisted by the scorer: its last checkpoint followed the sensitivity stage (measure.py:741) and it exited in its final results save (measure.py:776; collection.parent_job.report)"
+      }
+    },
+    "inputs_sha256": {
+      "experiments/batch_167/checkpoint.sha256": "f7f79a4a20d9fcfef586b1e0ecc5b9721b0fe84f23c651ac0e1f85fbce5aa797",
+      "experiments/batch_167/storage/production/experiments/batch_167/results.json": "bc2a83be318070ad04d97bf667110367d271d5be3be420836e7d091a6e7c7bb3",
+      "experiments/batch_167/design.yaml": "1e99a949f74903b43591917855996b17cbddf8f146ff44a4a5c249a2462ecf77",
+      "experiments/batch_167/brief.md": "c9a8f0542c2bc5573b93ebf6d873e507b6087634cb630a7301a207b81bfe2198",
+      "experiments/batch_167/inputs.sha256": "cce9dc4423f52b1777ac33751f1b5d68f722c3456d50ff44c14436b9ef091f08",
+      "experiments/batch_167/measure.py": "c7c193aae75f3aef7c2b3dacb906f75e96a89e551ee092ccbf049017a1906730",
+      "experiments/batch_166/measure.py": "17051417577a895e70073ea3a03b5ba4727e6257727b18b6b63466c3b3b28646",
+      "experiments/batch_167/issued.sha256": "5fefa1e6d71ff467c421c2c91863e2edbb21cb2e79de196b79109d0c6d8f5b76"
+    },
+    "checkpoint_manifest_git": {
+      "tracked": true,
+      "unchanged_from_head": true
+    },
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "cpus": 1,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ]
+    },
+    "started_utc": "2026-11-27T06:18:43.151397+00:00",
+    "qc_dependence": {
+      "status": "completed",
+      "primary_pattern": "NEGATIVE",
+      "sensitivity_pattern": "NEGATIVE",
+      "comparator_classes_differ": [],
+      "qc_dependent": false,
+      "note": "The primary outcome stands; the sensitivity reuses the same donors and genes."
+    },
+    "finished_utc": "2026-11-27T06:18:43.763576+00:00"
+  }
+}

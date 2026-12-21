@@ -1,0 +1,3408 @@
+{
+  "exp_192_training": {
+    "hypothesis": "H192A",
+    "status": "completed",
+    "attribution_blockers": [
+      "age_out_of_range_or_unknown"
+    ],
+    "cohorts": {
+      "all_released": {
+        "n": 30,
+        "arms": {
+          "IMT": {
+            "n": 15,
+            "age_years": {
+              "n": 15,
+              "mean": 73.26666666666667,
+              "sd": 6.605913656572817,
+              "median": 75.0,
+              "min": 61.0,
+              "max": 83.0
+            },
+            "age_table1": {
+              "mean": {
+                "published": 73.27,
+                "difference_years": -0.0033333333333303017,
+                "matches_published_to_2dp": true
+              },
+              "sd": {
+                "published": 6.61,
+                "difference_years": -0.004086343427183614,
+                "matches_published_to_2dp": true
+              }
+            },
+            "age_below_60": 0,
+            "age_above_80": 3,
+            "age_unknown": 0,
+            "height": {
+              "n": 15,
+              "mean": 176.93333333333334,
+              "sd": 3.453086955726647,
+              "median": 176.0,
+              "min": 172.0,
+              "max": 183.0
+            },
+            "weight": {
+              "n": 15,
+              "mean": 82.2,
+              "sd": 3.6488745818794204,
+              "median": 81.0,
+              "min": 78.0,
+              "max": 89.0
+            },
+            "missing_or_nonfinite_by_field": {
+              "groups": 0,
+              "age": 0,
+              "height": 0,
+              "weight": 0,
+              "DT_Pre": 0,
+              "DT_Post": 0,
+              "Wt_6m_pre": 0,
+              "Wt_6m_post": 0,
+              "HU_pre": 0,
+              "HU_post": 0,
+              "physical_pre": 0,
+              "physical_post": 0,
+              "mental_pre": 0,
+              "Mental_post": 0
+            },
+            "endpoints": {
+              "DT": {
+                "assessable_pre": {
+                  "n": 15,
+                  "mean": 3.506666666666667,
+                  "sd": 0.659509197018799,
+                  "median": 3.5,
+                  "min": 2.6,
+                  "max": 4.9
+                },
+                "assessable_post": {
+                  "n": 15,
+                  "mean": 3.92,
+                  "sd": 0.7664388895590903,
+                  "median": 3.7,
+                  "min": 3.0,
+                  "max": 6.0
+                },
+                "change": {
+                  "n": 15,
+                  "mean": 0.41333333333333333,
+                  "sd": 0.29728934118288247,
+                  "median": 0.30000000000000027,
+                  "min": 0.10000000000000009,
+                  "max": 1.0999999999999996
+                },
+                "finite_pre_n": 15,
+                "finite_post_n": 15,
+                "finite_pair_n": 15,
+                "pre_nonpositive": 0,
+                "post_negative": 0,
+                "post_zero": 0,
+                "unassessable_pairs": 0,
+                "recorded_difference_frequencies": {
+                  "0.1": 2,
+                  "0.2": 4,
+                  "0.3": 2,
+                  "0.4": 2,
+                  "0.5": 1,
+                  "0.6": 1,
+                  "0.7": 1,
+                  "0.9": 1,
+                  "1.1": 1
+                },
+                "published_check_available_visits": {
+                  "pre_n": 15,
+                  "post_n": 15,
+                  "percent_change_of_means": 11.787072243346008,
+                  "published_pct": 11.68,
+                  "difference_pp": 0.10707224334600873,
+                  "outside_0.10_pp": true
+                },
+                "published_check_same_pairs": {
+                  "pre_n": 15,
+                  "post_n": 15,
+                  "percent_change_of_means": 11.787072243346008,
+                  "published_pct": 11.68,
+                  "difference_pp": 0.10707224334600873,
+                  "outside_0.10_pp": true
+                },
+                "change_diagnostics": {
+                  "q1": 0.20000000000000018,
+                  "q3": 0.5499999999999998,
+                  "outside_1.5_IQR_n": 1,
+                  "skew_bias_corrected": 1.1495334157305337
+                }
+              },
+              "walk": {
+                "assessable_pre": {
+                  "n": 15,
+                  "mean": 517.514,
+                  "sd": 43.65315825589582,
+                  "median": 511.0,
+                  "min": 448.6,
+                  "max": 601.0
+                },
+                "assessable_post": {
+                  "n": 15,
+                  "mean": 545.158,
+                  "sd": 45.76105833566353,
+                  "median": 534.25,
+                  "min": 474.5,
+                  "max": 626.62
+                },
+                "change": {
+                  "n": 15,
+                  "mean": 27.644,
+                  "sd": 3.9475486064138625,
+                  "median": 26.0,
+                  "min": 21.80000000000001,
+                  "max": 35.200000000000045
+                },
+                "finite_pre_n": 15,
+                "finite_post_n": 15,
+                "finite_pair_n": 15,
+                "pre_nonpositive": 0,
+                "post_negative": 0,
+                "post_zero": 0,
+                "unassessable_pairs": 0,
+                "recorded_difference_frequencies": {
+                  "21.8": 1,
+                  "23.25": 1,
+                  "24.5": 1,
+                  "25.5": 1,
+                  "25.62": 1,
+                  "25.9": 1,
+                  "26.0": 3,
+                  "27.3": 1,
+                  "30.0": 1,
+                  "32.0": 1,
+                  "32.5": 1,
+                  "33.09": 1,
+                  "35.2": 1
+                },
+                "published_check_available_visits": {
+                  "pre_n": 15,
+                  "post_n": 15,
+                  "percent_change_of_means": 5.341691239270818,
+                  "published_pct": 5.34,
+                  "difference_pp": 0.0016912392708183788,
+                  "outside_0.10_pp": false
+                },
+                "published_check_same_pairs": {
+                  "pre_n": 15,
+                  "post_n": 15,
+                  "percent_change_of_means": 5.341691239270818,
+                  "published_pct": 5.34,
+                  "difference_pp": 0.0016912392708183788,
+                  "outside_0.10_pp": false
+                },
+                "change_diagnostics": {
+                  "q1": 25.560000000000002,
+                  "q3": 31.0,
+                  "outside_1.5_IQR_n": 0,
+                  "skew_bias_corrected": 0.604026459324251
+                }
+              }
+            },
+            "responses": {
+              "primary_5pct": {
+                "joint": {
+                  "yes": 9,
+                  "no": 6,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.6,
+                  "roster_rate_bounds": [
+                    0.6,
+                    0.6
+                  ]
+                },
+                "DT": {
+                  "yes": 12,
+                  "no": 3,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.8,
+                  "roster_rate_bounds": [
+                    0.8,
+                    0.8
+                  ]
+                },
+                "walk": {
+                  "yes": 11,
+                  "no": 4,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.7333333333333333,
+                  "roster_rate_bounds": [
+                    0.7333333333333333,
+                    0.7333333333333333
+                  ]
+                },
+                "four_categories": {
+                  "both": 9,
+                  "DT_only": 3,
+                  "walking_only": 2,
+                  "neither": 1
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.6,
+                  "DT_only": 0.2,
+                  "walking_only": 0.13333333333333333,
+                  "neither": 0.06666666666666667
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 12,
+                  "walk_gains": 11,
+                  "observed": 9,
+                  "possible_counts": [
+                    8,
+                    11
+                  ],
+                  "forced_by_margins": false
+                }
+              },
+              "strict_increase": {
+                "joint": {
+                  "yes": 15,
+                  "no": 0,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "DT": {
+                  "yes": 15,
+                  "no": 0,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "walk": {
+                  "yes": 15,
+                  "no": 0,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 15,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 0
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 1.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 0.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 15,
+                  "walk_gains": 15,
+                  "observed": 15,
+                  "possible_counts": [
+                    15,
+                    15
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "both_2.5pct": {
+                "joint": {
+                  "yes": 14,
+                  "no": 1,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.9333333333333333,
+                  "roster_rate_bounds": [
+                    0.9333333333333333,
+                    0.9333333333333333
+                  ]
+                },
+                "DT": {
+                  "yes": 14,
+                  "no": 1,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.9333333333333333,
+                  "roster_rate_bounds": [
+                    0.9333333333333333,
+                    0.9333333333333333
+                  ]
+                },
+                "walk": {
+                  "yes": 15,
+                  "no": 0,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 14,
+                  "DT_only": 0,
+                  "walking_only": 1,
+                  "neither": 0
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.9333333333333333,
+                  "DT_only": 0.0,
+                  "walking_only": 0.06666666666666667,
+                  "neither": 0.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 14,
+                  "walk_gains": 15,
+                  "observed": 14,
+                  "possible_counts": [
+                    14,
+                    14
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "both_10pct": {
+                "joint": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 8,
+                  "no": 7,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.5333333333333333,
+                  "roster_rate_bounds": [
+                    0.5333333333333333,
+                    0.5333333333333333
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 8,
+                  "walking_only": 0,
+                  "neither": 7
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.5333333333333333,
+                  "walking_only": 0.0,
+                  "neither": 0.4666666666666667
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 8,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "DT_up_walk_20_units": {
+                "joint": {
+                  "yes": 15,
+                  "no": 0,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "DT": {
+                  "yes": 15,
+                  "no": 0,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "walk": {
+                  "yes": 15,
+                  "no": 0,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 15,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 0
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 1.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 0.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 15,
+                  "walk_gains": 15,
+                  "observed": 15,
+                  "possible_counts": [
+                    15,
+                    15
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "DT_up_walk_50_units": {
+                "joint": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 15,
+                  "no": 0,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 15,
+                  "walking_only": 0,
+                  "neither": 0
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 1.0,
+                  "walking_only": 0.0,
+                  "neither": 0.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 15,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              }
+            }
+          },
+          "control": {
+            "n": 15,
+            "age_years": {
+              "n": 15,
+              "mean": 71.66666666666667,
+              "sd": 7.943251103624894,
+              "median": 73.0,
+              "min": 60.0,
+              "max": 84.0
+            },
+            "age_table1": {
+              "mean": {
+                "published": 71.67,
+                "difference_years": -0.0033333333333303017,
+                "matches_published_to_2dp": true
+              },
+              "sd": {
+                "published": 7.94,
+                "difference_years": 0.0032511036248932257,
+                "matches_published_to_2dp": true
+              }
+            },
+            "age_below_60": 0,
+            "age_above_80": 2,
+            "age_unknown": 0,
+            "height": {
+              "n": 15,
+              "mean": 177.06666666666666,
+              "sd": 4.949266419908923,
+              "median": 176.0,
+              "min": 170.0,
+              "max": 186.0
+            },
+            "weight": {
+              "n": 15,
+              "mean": 87.6,
+              "sd": 5.369224471799575,
+              "median": 88.0,
+              "min": 80.0,
+              "max": 97.0
+            },
+            "missing_or_nonfinite_by_field": {
+              "groups": 0,
+              "age": 0,
+              "height": 0,
+              "weight": 0,
+              "DT_Pre": 0,
+              "DT_Post": 0,
+              "Wt_6m_pre": 0,
+              "Wt_6m_post": 0,
+              "HU_pre": 0,
+              "HU_post": 0,
+              "physical_pre": 0,
+              "physical_post": 0,
+              "mental_pre": 0,
+              "Mental_post": 0
+            },
+            "endpoints": {
+              "DT": {
+                "assessable_pre": {
+                  "n": 15,
+                  "mean": 4.1033333333333335,
+                  "sd": 0.957762770110388,
+                  "median": 4.1,
+                  "min": 2.8,
+                  "max": 5.95
+                },
+                "assessable_post": {
+                  "n": 15,
+                  "mean": 3.95,
+                  "sd": 0.9675078441911613,
+                  "median": 3.9,
+                  "min": 2.7,
+                  "max": 5.8
+                },
+                "change": {
+                  "n": 15,
+                  "mean": -0.15333333333333332,
+                  "sd": 0.06113996432854071,
+                  "median": -0.19999999999999973,
+                  "min": -0.20000000000000018,
+                  "max": 0.0
+                },
+                "finite_pre_n": 15,
+                "finite_post_n": 15,
+                "finite_pair_n": 15,
+                "pre_nonpositive": 0,
+                "post_negative": 0,
+                "post_zero": 0,
+                "unassessable_pairs": 0,
+                "recorded_difference_frequencies": {
+                  "-0.2": 8,
+                  "-0.15": 2,
+                  "-0.1": 4,
+                  "0.0": 1
+                },
+                "published_check_available_visits": {
+                  "pre_n": 15,
+                  "post_n": 15,
+                  "percent_change_of_means": -3.7367993501218555,
+                  "published_pct": -3.65,
+                  "difference_pp": -0.08679935012185558,
+                  "outside_0.10_pp": false
+                },
+                "published_check_same_pairs": {
+                  "pre_n": 15,
+                  "post_n": 15,
+                  "percent_change_of_means": -3.7367993501218555,
+                  "published_pct": -3.65,
+                  "difference_pp": -0.08679935012185558,
+                  "outside_0.10_pp": false
+                },
+                "change_diagnostics": {
+                  "q1": -0.19999999999999973,
+                  "q3": -0.10000000000000053,
+                  "outside_1.5_IQR_n": 0,
+                  "skew_bias_corrected": 1.2256918422345557
+                }
+              },
+              "walk": {
+                "assessable_pre": {
+                  "n": 15,
+                  "mean": 517.1133333333333,
+                  "sd": 52.330745765572196,
+                  "median": 497.0,
+                  "min": 441.2,
+                  "max": 620.0
+                },
+                "assessable_post": {
+                  "n": 15,
+                  "mean": 512.4713333333333,
+                  "sd": 52.314740188138,
+                  "median": 491.0,
+                  "min": 436.7,
+                  "max": 615.5
+                },
+                "change": {
+                  "n": 15,
+                  "mean": -4.641999999999996,
+                  "sd": 1.5211940798502397,
+                  "median": -4.5,
+                  "min": -8.699999999999989,
+                  "max": -1.6000000000000227
+                },
+                "finite_pre_n": 15,
+                "finite_post_n": 15,
+                "finite_pair_n": 15,
+                "pre_nonpositive": 0,
+                "post_negative": 0,
+                "post_zero": 0,
+                "unassessable_pairs": 0,
+                "recorded_difference_frequencies": {
+                  "-8.7": 1,
+                  "-6.0": 1,
+                  "-5.5": 1,
+                  "-5.0": 3,
+                  "-4.5": 3,
+                  "-4.33": 1,
+                  "-4.1": 1,
+                  "-4.0": 1,
+                  "-3.5": 1,
+                  "-3.4": 1,
+                  "-1.6": 1
+                },
+                "published_check_available_visits": {
+                  "pre_n": 15,
+                  "post_n": 15,
+                  "percent_change_of_means": -0.8976755579047868,
+                  "published_pct": -0.89,
+                  "difference_pp": -0.0076755579047868006,
+                  "outside_0.10_pp": false
+                },
+                "published_check_same_pairs": {
+                  "pre_n": 15,
+                  "post_n": 15,
+                  "percent_change_of_means": -0.8976755579047868,
+                  "published_pct": -0.89,
+                  "difference_pp": -0.0076755579047868006,
+                  "outside_0.10_pp": false
+                },
+                "change_diagnostics": {
+                  "q1": -5.0,
+                  "q3": -4.050000000000011,
+                  "outside_1.5_IQR_n": 2,
+                  "skew_bias_corrected": -0.8915913176083974
+                }
+              }
+            },
+            "responses": {
+              "primary_5pct": {
+                "joint": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 15
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "strict_increase": {
+                "joint": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 15
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "both_2.5pct": {
+                "joint": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 15
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "both_10pct": {
+                "joint": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 15
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "DT_up_walk_20_units": {
+                "joint": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 15
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "DT_up_walk_50_units": {
+                "joint": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 15,
+                  "known": 15,
+                  "unresolved": 0,
+                  "roster_n": 15,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 15
+                },
+                "both_components_known_n": 15,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 15,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              }
+            }
+          }
+        },
+        "finite_source_contrasts": {
+          "arm_order": [
+            "IMT",
+            "control"
+          ],
+          "responses": {
+            "primary_5pct": {
+              "joint": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.6,
+                  0.6
+                ],
+                "RD_among_known": 0.6,
+                "nominal_Newcombe95_among_known": [
+                  0.28315614987653814,
+                  0.8017550385865843
+                ],
+                "roster_RD": 0.6,
+                "nominal_Newcombe95_full_rosters": [
+                  0.28315614987653814,
+                  0.8017550385865843
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.8,
+                  0.8
+                ],
+                "RD_among_known": 0.8,
+                "nominal_Newcombe95_among_known": [
+                  0.4759643798288264,
+                  0.9295245065301845
+                ],
+                "roster_RD": 0.8,
+                "nominal_Newcombe95_full_rosters": [
+                  0.4759643798288264,
+                  0.9295245065301845
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.7333333333333333,
+                  0.7333333333333333
+                ],
+                "RD_among_known": 0.7333333333333333,
+                "nominal_Newcombe95_among_known": [
+                  0.4085329488185242,
+                  0.8910254667430763
+                ],
+                "roster_RD": 0.7333333333333333,
+                "nominal_Newcombe95_full_rosters": [
+                  0.4085329488185242,
+                  0.8910254667430763
+                ]
+              }
+            },
+            "strict_increase": {
+              "joint": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.7116654705337062,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.7116654705337062,
+                  1.0
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.7116654705337062,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.7116654705337062,
+                  1.0
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.7116654705337062,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.7116654705337062,
+                  1.0
+                ]
+              }
+            },
+            "both_2.5pct": {
+              "joint": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.9333333333333333,
+                  0.9333333333333333
+                ],
+                "RD_among_known": 0.9333333333333333,
+                "nominal_Newcombe95_among_known": [
+                  0.6248531604014566,
+                  0.9881331045067314
+                ],
+                "roster_RD": 0.9333333333333333,
+                "nominal_Newcombe95_full_rosters": [
+                  0.6248531604014566,
+                  0.9881331045067314
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.9333333333333333,
+                  0.9333333333333333
+                ],
+                "RD_among_known": 0.9333333333333333,
+                "nominal_Newcombe95_among_known": [
+                  0.6248531604014566,
+                  0.9881331045067314
+                ],
+                "roster_RD": 0.9333333333333333,
+                "nominal_Newcombe95_full_rosters": [
+                  0.6248531604014566,
+                  0.9881331045067314
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.7116654705337062,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.7116654705337062,
+                  1.0
+                ]
+              }
+            },
+            "both_10pct": {
+              "joint": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.0,
+                  0.0
+                ],
+                "RD_among_known": 0.0,
+                "nominal_Newcombe95_among_known": [
+                  -0.20388330103584867,
+                  0.20388330103584867
+                ],
+                "roster_RD": 0.0,
+                "nominal_Newcombe95_full_rosters": [
+                  -0.20388330103584867,
+                  0.20388330103584867
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.5333333333333333,
+                  0.5333333333333333
+                ],
+                "RD_among_known": 0.5333333333333333,
+                "nominal_Newcombe95_among_known": [
+                  0.22435387360713033,
+                  0.7519046463426261
+                ],
+                "roster_RD": 0.5333333333333333,
+                "nominal_Newcombe95_full_rosters": [
+                  0.22435387360713033,
+                  0.7519046463426261
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.0,
+                  0.0
+                ],
+                "RD_among_known": 0.0,
+                "nominal_Newcombe95_among_known": [
+                  -0.20388330103584867,
+                  0.20388330103584867
+                ],
+                "roster_RD": 0.0,
+                "nominal_Newcombe95_full_rosters": [
+                  -0.20388330103584867,
+                  0.20388330103584867
+                ]
+              }
+            },
+            "DT_up_walk_20_units": {
+              "joint": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.7116654705337062,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.7116654705337062,
+                  1.0
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.7116654705337062,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.7116654705337062,
+                  1.0
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.7116654705337062,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.7116654705337062,
+                  1.0
+                ]
+              }
+            },
+            "DT_up_walk_50_units": {
+              "joint": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.0,
+                  0.0
+                ],
+                "RD_among_known": 0.0,
+                "nominal_Newcombe95_among_known": [
+                  -0.20388330103584867,
+                  0.20388330103584867
+                ],
+                "roster_RD": 0.0,
+                "nominal_Newcombe95_full_rosters": [
+                  -0.20388330103584867,
+                  0.20388330103584867
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.7116654705337062,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.7116654705337062,
+                  1.0
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  15,
+                  15
+                ],
+                "roster_RD_bounds": [
+                  0.0,
+                  0.0
+                ],
+                "RD_among_known": 0.0,
+                "nominal_Newcombe95_among_known": [
+                  -0.20388330103584867,
+                  0.20388330103584867
+                ],
+                "roster_RD": 0.0,
+                "nominal_Newcombe95_full_rosters": [
+                  -0.20388330103584867,
+                  0.20388330103584867
+                ]
+              }
+            }
+          },
+          "primary_fixed_margins": {
+            "scope": "Both components known, each arm's marginal gains fixed",
+            "denominators": [
+              15,
+              15
+            ],
+            "count_ranges": [
+              [
+                8,
+                11
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "RD_range": [
+              0.5333333333333333,
+              0.7333333333333333
+            ],
+            "feasible_count_pairs_by_interval_verdict": {
+              "POSITIVE": 4
+            }
+          },
+          "change": {
+            "DT": {
+              "n": [
+                15,
+                15
+              ],
+              "mean_change_difference": 0.5666666666666667,
+              "approx_Welch95": [
+                0.3998073256440421,
+                0.7335260076892912
+              ],
+              "interval_status": "computed"
+            },
+            "walk": {
+              "n": [
+                15,
+                15
+              ],
+              "mean_change_difference": 32.285999999999994,
+              "approx_Welch95": [
+                29.991758883702076,
+                34.58024111629791
+              ],
+              "interval_status": "computed"
+            }
+          }
+        }
+      },
+      "age_60_to_80_inclusive": {
+        "n": 25,
+        "arms": {
+          "IMT": {
+            "n": 12,
+            "age_years": {
+              "n": 12,
+              "mean": 71.16666666666667,
+              "sd": 5.589492306321231,
+              "median": 73.5,
+              "min": 61.0,
+              "max": 77.0
+            },
+            "age_table1": {
+              "mean": {
+                "published": 73.27,
+                "difference_years": -2.1033333333333246,
+                "matches_published_to_2dp": false
+              },
+              "sd": {
+                "published": 6.61,
+                "difference_years": -1.020507693678769,
+                "matches_published_to_2dp": false
+              }
+            },
+            "age_below_60": 0,
+            "age_above_80": 0,
+            "age_unknown": 0,
+            "height": {
+              "n": 12,
+              "mean": 177.25,
+              "sd": 3.0188799849673327,
+              "median": 176.0,
+              "min": 174.0,
+              "max": 183.0
+            },
+            "weight": {
+              "n": 12,
+              "mean": 82.5,
+              "sd": 3.605551275463989,
+              "median": 81.5,
+              "min": 79.0,
+              "max": 89.0
+            },
+            "missing_or_nonfinite_by_field": {
+              "groups": 0,
+              "age": 0,
+              "height": 0,
+              "weight": 0,
+              "DT_Pre": 0,
+              "DT_Post": 0,
+              "Wt_6m_pre": 0,
+              "Wt_6m_post": 0,
+              "HU_pre": 0,
+              "HU_post": 0,
+              "physical_pre": 0,
+              "physical_post": 0,
+              "mental_pre": 0,
+              "Mental_post": 0
+            },
+            "endpoints": {
+              "DT": {
+                "assessable_pre": {
+                  "n": 12,
+                  "mean": 3.533333333333333,
+                  "sd": 0.6169327845122681,
+                  "median": 3.5,
+                  "min": 2.6,
+                  "max": 4.9
+                },
+                "assessable_post": {
+                  "n": 12,
+                  "mean": 3.9583333333333335,
+                  "sd": 0.7879297769048542,
+                  "median": 3.8,
+                  "min": 3.0,
+                  "max": 6.0
+                },
+                "change": {
+                  "n": 12,
+                  "mean": 0.42500000000000004,
+                  "sd": 0.32227881773960304,
+                  "median": 0.3500000000000001,
+                  "min": 0.10000000000000009,
+                  "max": 1.0999999999999996
+                },
+                "finite_pre_n": 12,
+                "finite_post_n": 12,
+                "finite_pair_n": 12,
+                "pre_nonpositive": 0,
+                "post_negative": 0,
+                "post_zero": 0,
+                "unassessable_pairs": 0,
+                "recorded_difference_frequencies": {
+                  "0.1": 2,
+                  "0.2": 3,
+                  "0.3": 1,
+                  "0.4": 2,
+                  "0.5": 1,
+                  "0.7": 1,
+                  "0.9": 1,
+                  "1.1": 1
+                },
+                "published_check_available_visits": {
+                  "pre_n": 12,
+                  "post_n": 12,
+                  "percent_change_of_means": 12.02830188679247,
+                  "published_pct": 11.68,
+                  "difference_pp": 0.3483018867924699,
+                  "outside_0.10_pp": true
+                },
+                "published_check_same_pairs": {
+                  "pre_n": 12,
+                  "post_n": 12,
+                  "percent_change_of_means": 12.02830188679247,
+                  "published_pct": 11.68,
+                  "difference_pp": 0.3483018867924699,
+                  "outside_0.10_pp": true
+                },
+                "change_diagnostics": {
+                  "q1": 0.20000000000000007,
+                  "q3": 0.5499999999999999,
+                  "outside_1.5_IQR_n": 1,
+                  "skew_bias_corrected": 1.0791585273702204
+                }
+              },
+              "walk": {
+                "assessable_pre": {
+                  "n": 12,
+                  "mean": 529.4091666666667,
+                  "sd": 39.02596931609266,
+                  "median": 517.25,
+                  "min": 487.0,
+                  "max": 601.0
+                },
+                "assessable_post": {
+                  "n": 12,
+                  "mean": 557.7141666666666,
+                  "sd": 40.732025027965264,
+                  "median": 542.5,
+                  "min": 513.0,
+                  "max": 626.62
+                },
+                "change": {
+                  "n": 12,
+                  "mean": 28.305000000000003,
+                  "sd": 3.995550934818289,
+                  "median": 26.0,
+                  "min": 23.25,
+                  "max": 35.200000000000045
+                },
+                "finite_pre_n": 12,
+                "finite_post_n": 12,
+                "finite_pair_n": 12,
+                "pre_nonpositive": 0,
+                "post_negative": 0,
+                "post_zero": 0,
+                "unassessable_pairs": 0,
+                "recorded_difference_frequencies": {
+                  "23.25": 1,
+                  "24.5": 1,
+                  "25.5": 1,
+                  "25.62": 1,
+                  "26.0": 3,
+                  "30.0": 1,
+                  "32.0": 1,
+                  "32.5": 1,
+                  "33.09": 1,
+                  "35.2": 1
+                },
+                "published_check_available_visits": {
+                  "pre_n": 12,
+                  "post_n": 12,
+                  "percent_change_of_means": 5.34652623758245,
+                  "published_pct": 5.34,
+                  "difference_pp": 0.006526237582449745,
+                  "outside_0.10_pp": false
+                },
+                "published_check_same_pairs": {
+                  "pre_n": 12,
+                  "post_n": 12,
+                  "percent_change_of_means": 5.34652623758245,
+                  "published_pct": 5.34,
+                  "difference_pp": 0.006526237582449745,
+                  "outside_0.10_pp": false
+                },
+                "change_diagnostics": {
+                  "q1": 25.590000000000003,
+                  "q3": 32.125,
+                  "outside_1.5_IQR_n": 0,
+                  "skew_bias_corrected": 0.5200338588309782
+                }
+              }
+            },
+            "responses": {
+              "primary_5pct": {
+                "joint": {
+                  "yes": 8,
+                  "no": 4,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.6666666666666666,
+                  "roster_rate_bounds": [
+                    0.6666666666666666,
+                    0.6666666666666666
+                  ]
+                },
+                "DT": {
+                  "yes": 10,
+                  "no": 2,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.8333333333333334,
+                  "roster_rate_bounds": [
+                    0.8333333333333334,
+                    0.8333333333333334
+                  ]
+                },
+                "walk": {
+                  "yes": 9,
+                  "no": 3,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.75,
+                  "roster_rate_bounds": [
+                    0.75,
+                    0.75
+                  ]
+                },
+                "four_categories": {
+                  "both": 8,
+                  "DT_only": 2,
+                  "walking_only": 1,
+                  "neither": 1
+                },
+                "both_components_known_n": 12,
+                "proportions_among_both_known": {
+                  "both": 0.6666666666666666,
+                  "DT_only": 0.16666666666666666,
+                  "walking_only": 0.08333333333333333,
+                  "neither": 0.08333333333333333
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 12,
+                  "DT_gains": 10,
+                  "walk_gains": 9,
+                  "observed": 8,
+                  "possible_counts": [
+                    7,
+                    9
+                  ],
+                  "forced_by_margins": false
+                }
+              },
+              "strict_increase": {
+                "joint": {
+                  "yes": 12,
+                  "no": 0,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "DT": {
+                  "yes": 12,
+                  "no": 0,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "walk": {
+                  "yes": 12,
+                  "no": 0,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 12,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 0
+                },
+                "both_components_known_n": 12,
+                "proportions_among_both_known": {
+                  "both": 1.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 0.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 12,
+                  "DT_gains": 12,
+                  "walk_gains": 12,
+                  "observed": 12,
+                  "possible_counts": [
+                    12,
+                    12
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "both_2.5pct": {
+                "joint": {
+                  "yes": 11,
+                  "no": 1,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.9166666666666666,
+                  "roster_rate_bounds": [
+                    0.9166666666666666,
+                    0.9166666666666666
+                  ]
+                },
+                "DT": {
+                  "yes": 11,
+                  "no": 1,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.9166666666666666,
+                  "roster_rate_bounds": [
+                    0.9166666666666666,
+                    0.9166666666666666
+                  ]
+                },
+                "walk": {
+                  "yes": 12,
+                  "no": 0,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 11,
+                  "DT_only": 0,
+                  "walking_only": 1,
+                  "neither": 0
+                },
+                "both_components_known_n": 12,
+                "proportions_among_both_known": {
+                  "both": 0.9166666666666666,
+                  "DT_only": 0.0,
+                  "walking_only": 0.08333333333333333,
+                  "neither": 0.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 12,
+                  "DT_gains": 11,
+                  "walk_gains": 12,
+                  "observed": 11,
+                  "possible_counts": [
+                    11,
+                    11
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "both_10pct": {
+                "joint": {
+                  "yes": 0,
+                  "no": 12,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 6,
+                  "no": 6,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.5,
+                  "roster_rate_bounds": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 12,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 6,
+                  "walking_only": 0,
+                  "neither": 6
+                },
+                "both_components_known_n": 12,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.5,
+                  "walking_only": 0.0,
+                  "neither": 0.5
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 12,
+                  "DT_gains": 6,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "DT_up_walk_20_units": {
+                "joint": {
+                  "yes": 12,
+                  "no": 0,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "DT": {
+                  "yes": 12,
+                  "no": 0,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "walk": {
+                  "yes": 12,
+                  "no": 0,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 12,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 0
+                },
+                "both_components_known_n": 12,
+                "proportions_among_both_known": {
+                  "both": 1.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 0.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 12,
+                  "DT_gains": 12,
+                  "walk_gains": 12,
+                  "observed": 12,
+                  "possible_counts": [
+                    12,
+                    12
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "DT_up_walk_50_units": {
+                "joint": {
+                  "yes": 0,
+                  "no": 12,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 12,
+                  "no": 0,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 1.0,
+                  "roster_rate_bounds": [
+                    1.0,
+                    1.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 12,
+                  "known": 12,
+                  "unresolved": 0,
+                  "roster_n": 12,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 12,
+                  "walking_only": 0,
+                  "neither": 0
+                },
+                "both_components_known_n": 12,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 1.0,
+                  "walking_only": 0.0,
+                  "neither": 0.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 12,
+                  "DT_gains": 12,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              }
+            }
+          },
+          "control": {
+            "n": 13,
+            "age_years": {
+              "n": 13,
+              "mean": 69.92307692307692,
+              "sd": 6.981660958796964,
+              "median": 70.0,
+              "min": 60.0,
+              "max": 80.0
+            },
+            "age_table1": {
+              "mean": {
+                "published": 71.67,
+                "difference_years": -1.746923076923082,
+                "matches_published_to_2dp": false
+              },
+              "sd": {
+                "published": 7.94,
+                "difference_years": -0.9583390412030361,
+                "matches_published_to_2dp": false
+              }
+            },
+            "age_below_60": 0,
+            "age_above_80": 0,
+            "age_unknown": 0,
+            "height": {
+              "n": 13,
+              "mean": 177.3846153846154,
+              "sd": 5.268435275905955,
+              "median": 177.0,
+              "min": 170.0,
+              "max": 186.0
+            },
+            "weight": {
+              "n": 13,
+              "mean": 88.0,
+              "sd": 5.627314338711377,
+              "median": 89.0,
+              "min": 80.0,
+              "max": 97.0
+            },
+            "missing_or_nonfinite_by_field": {
+              "groups": 0,
+              "age": 0,
+              "height": 0,
+              "weight": 0,
+              "DT_Pre": 0,
+              "DT_Post": 0,
+              "Wt_6m_pre": 0,
+              "Wt_6m_post": 0,
+              "HU_pre": 0,
+              "HU_post": 0,
+              "physical_pre": 0,
+              "physical_post": 0,
+              "mental_pre": 0,
+              "Mental_post": 0
+            },
+            "endpoints": {
+              "DT": {
+                "assessable_pre": {
+                  "n": 13,
+                  "mean": 4.203846153846154,
+                  "sd": 0.9579625815721133,
+                  "median": 4.1,
+                  "min": 2.9,
+                  "max": 5.95
+                },
+                "assessable_post": {
+                  "n": 13,
+                  "mean": 4.05,
+                  "sd": 0.9751068317540049,
+                  "median": 3.9,
+                  "min": 2.7,
+                  "max": 5.8
+                },
+                "change": {
+                  "n": 13,
+                  "mean": -0.15384615384615388,
+                  "sd": 0.06278779891274802,
+                  "median": -0.19999999999999973,
+                  "min": -0.20000000000000018,
+                  "max": 0.0
+                },
+                "finite_pre_n": 13,
+                "finite_post_n": 13,
+                "finite_pair_n": 13,
+                "pre_nonpositive": 0,
+                "post_negative": 0,
+                "post_zero": 0,
+                "unassessable_pairs": 0,
+                "recorded_difference_frequencies": {
+                  "-0.2": 7,
+                  "-0.15": 2,
+                  "-0.1": 3,
+                  "0.0": 1
+                },
+                "published_check_available_visits": {
+                  "pre_n": 13,
+                  "post_n": 13,
+                  "percent_change_of_means": -3.6596523330283737,
+                  "published_pct": -3.65,
+                  "difference_pp": -0.00965233302837376,
+                  "outside_0.10_pp": false
+                },
+                "published_check_same_pairs": {
+                  "pre_n": 13,
+                  "post_n": 13,
+                  "percent_change_of_means": -3.6596523330283737,
+                  "published_pct": -3.65,
+                  "difference_pp": -0.00965233302837376,
+                  "outside_0.10_pp": false
+                },
+                "change_diagnostics": {
+                  "q1": -0.19999999999999973,
+                  "q3": -0.10000000000000053,
+                  "outside_1.5_IQR_n": 0,
+                  "skew_bias_corrected": 1.3613587334432469
+                }
+              },
+              "walk": {
+                "assessable_pre": {
+                  "n": 13,
+                  "mean": 527.4230769230769,
+                  "sd": 48.146757485943496,
+                  "median": 502.5,
+                  "min": 466.1,
+                  "max": 620.0
+                },
+                "assessable_post": {
+                  "n": 13,
+                  "mean": 522.6823076923076,
+                  "sd": 48.281456784471295,
+                  "median": 497.5,
+                  "min": 462.0,
+                  "max": 615.5
+                },
+                "change": {
+                  "n": 13,
+                  "mean": -4.740769230769226,
+                  "sd": 1.6058562697123138,
+                  "median": -4.5,
+                  "min": -8.699999999999989,
+                  "max": -1.6000000000000227
+                },
+                "finite_pre_n": 13,
+                "finite_post_n": 13,
+                "finite_pair_n": 13,
+                "pre_nonpositive": 0,
+                "post_negative": 0,
+                "post_zero": 0,
+                "unassessable_pairs": 0,
+                "recorded_difference_frequencies": {
+                  "-8.7": 1,
+                  "-6.0": 1,
+                  "-5.5": 1,
+                  "-5.0": 3,
+                  "-4.5": 2,
+                  "-4.33": 1,
+                  "-4.1": 1,
+                  "-4.0": 1,
+                  "-3.4": 1,
+                  "-1.6": 1
+                },
+                "published_check_available_visits": {
+                  "pre_n": 13,
+                  "post_n": 13,
+                  "percent_change_of_means": -0.8988551009990631,
+                  "published_pct": -0.89,
+                  "difference_pp": -0.00885510099906306,
+                  "outside_0.10_pp": false
+                },
+                "published_check_same_pairs": {
+                  "pre_n": 13,
+                  "post_n": 13,
+                  "percent_change_of_means": -0.8988551009990631,
+                  "published_pct": -0.89,
+                  "difference_pp": -0.00885510099906306,
+                  "outside_0.10_pp": false
+                },
+                "change_diagnostics": {
+                  "q1": -5.0,
+                  "q3": -4.100000000000023,
+                  "outside_1.5_IQR_n": 2,
+                  "skew_bias_corrected": -0.722751412199281
+                }
+              }
+            },
+            "responses": {
+              "primary_5pct": {
+                "joint": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 13
+                },
+                "both_components_known_n": 13,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 13,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "strict_increase": {
+                "joint": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 13
+                },
+                "both_components_known_n": 13,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 13,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "both_2.5pct": {
+                "joint": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 13
+                },
+                "both_components_known_n": 13,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 13,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "both_10pct": {
+                "joint": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 13
+                },
+                "both_components_known_n": 13,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 13,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "DT_up_walk_20_units": {
+                "joint": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 13
+                },
+                "both_components_known_n": 13,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 13,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              },
+              "DT_up_walk_50_units": {
+                "joint": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "DT": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "walk": {
+                  "yes": 0,
+                  "no": 13,
+                  "known": 13,
+                  "unresolved": 0,
+                  "roster_n": 13,
+                  "rate_among_known": 0.0,
+                  "roster_rate_bounds": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "four_categories": {
+                  "both": 0,
+                  "DT_only": 0,
+                  "walking_only": 0,
+                  "neither": 13
+                },
+                "both_components_known_n": 13,
+                "proportions_among_both_known": {
+                  "both": 0.0,
+                  "DT_only": 0.0,
+                  "walking_only": 0.0,
+                  "neither": 1.0
+                },
+                "partially_observed": {
+                  "DT_only_assessed_pass": 0,
+                  "DT_only_assessed_fail": 0,
+                  "walk_only_assessed_pass": 0,
+                  "walk_only_assessed_fail": 0,
+                  "neither_assessed": 0
+                },
+                "overlap_among_both_known": {
+                  "n": 13,
+                  "DT_gains": 0,
+                  "walk_gains": 0,
+                  "observed": 0,
+                  "possible_counts": [
+                    0,
+                    0
+                  ],
+                  "forced_by_margins": true
+                }
+              }
+            }
+          }
+        },
+        "finite_source_contrasts": {
+          "arm_order": [
+            "IMT",
+            "control"
+          ],
+          "responses": {
+            "primary_5pct": {
+              "joint": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.6666666666666666,
+                  0.6666666666666666
+                ],
+                "RD_among_known": 0.6666666666666666,
+                "nominal_Newcombe95_among_known": [
+                  0.3085771418006147,
+                  0.8618799089087869
+                ],
+                "roster_RD": 0.6666666666666666,
+                "nominal_Newcombe95_full_rosters": [
+                  0.3085771418006147,
+                  0.8618799089087869
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.8333333333333334,
+                  0.8333333333333334
+                ],
+                "RD_among_known": 0.8333333333333334,
+                "nominal_Newcombe95_among_known": [
+                  0.4711271635248526,
+                  0.9530348578161462
+                ],
+                "roster_RD": 0.8333333333333334,
+                "nominal_Newcombe95_full_rosters": [
+                  0.4711271635248526,
+                  0.9530348578161462
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.75,
+                  0.75
+                ],
+                "RD_among_known": 0.75,
+                "nominal_Newcombe95_among_known": [
+                  0.3870622628861072,
+                  0.9110583316059453
+                ],
+                "roster_RD": 0.75,
+                "nominal_Newcombe95_full_rosters": [
+                  0.3870622628861072,
+                  0.9110583316059453
+                ]
+              }
+            },
+            "strict_increase": {
+              "joint": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.667087335547125,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.667087335547125,
+                  1.0
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.667087335547125,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.667087335547125,
+                  1.0
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.667087335547125,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.667087335547125,
+                  1.0
+                ]
+              }
+            },
+            "both_2.5pct": {
+              "joint": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.9166666666666666,
+                  0.9166666666666666
+                ],
+                "RD_among_known": 0.9166666666666666,
+                "nominal_Newcombe95_among_known": [
+                  0.5627981181166386,
+                  0.9851349055950829
+                ],
+                "roster_RD": 0.9166666666666666,
+                "nominal_Newcombe95_full_rosters": [
+                  0.5627981181166386,
+                  0.9851349055950829
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.9166666666666666,
+                  0.9166666666666666
+                ],
+                "RD_among_known": 0.9166666666666666,
+                "nominal_Newcombe95_among_known": [
+                  0.5627981181166386,
+                  0.9851349055950829
+                ],
+                "roster_RD": 0.9166666666666666,
+                "nominal_Newcombe95_full_rosters": [
+                  0.5627981181166386,
+                  0.9851349055950829
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.667087335547125,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.667087335547125,
+                  1.0
+                ]
+              }
+            },
+            "both_10pct": {
+              "joint": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.0,
+                  0.0
+                ],
+                "RD_among_known": 0.0,
+                "nominal_Newcombe95_among_known": [
+                  -0.22809537235419847,
+                  0.24249400665524096
+                ],
+                "roster_RD": 0.0,
+                "nominal_Newcombe95_full_rosters": [
+                  -0.22809537235419847,
+                  0.24249400665524096
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.5,
+                  0.5
+                ],
+                "RD_among_known": 0.5,
+                "nominal_Newcombe95_among_known": [
+                  0.16436478052324321,
+                  0.746218402366294
+                ],
+                "roster_RD": 0.5,
+                "nominal_Newcombe95_full_rosters": [
+                  0.16436478052324321,
+                  0.746218402366294
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.0,
+                  0.0
+                ],
+                "RD_among_known": 0.0,
+                "nominal_Newcombe95_among_known": [
+                  -0.22809537235419847,
+                  0.24249400665524096
+                ],
+                "roster_RD": 0.0,
+                "nominal_Newcombe95_full_rosters": [
+                  -0.22809537235419847,
+                  0.24249400665524096
+                ]
+              }
+            },
+            "DT_up_walk_20_units": {
+              "joint": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.667087335547125,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.667087335547125,
+                  1.0
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.667087335547125,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.667087335547125,
+                  1.0
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.667087335547125,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.667087335547125,
+                  1.0
+                ]
+              }
+            },
+            "DT_up_walk_50_units": {
+              "joint": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.0,
+                  0.0
+                ],
+                "RD_among_known": 0.0,
+                "nominal_Newcombe95_among_known": [
+                  -0.22809537235419847,
+                  0.24249400665524096
+                ],
+                "roster_RD": 0.0,
+                "nominal_Newcombe95_full_rosters": [
+                  -0.22809537235419847,
+                  0.24249400665524096
+                ]
+              },
+              "DT": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  1.0,
+                  1.0
+                ],
+                "RD_among_known": 1.0,
+                "nominal_Newcombe95_among_known": [
+                  0.667087335547125,
+                  1.0
+                ],
+                "roster_RD": 1.0,
+                "nominal_Newcombe95_full_rosters": [
+                  0.667087335547125,
+                  1.0
+                ]
+              },
+              "walk": {
+                "known_denominators": [
+                  12,
+                  13
+                ],
+                "roster_RD_bounds": [
+                  0.0,
+                  0.0
+                ],
+                "RD_among_known": 0.0,
+                "nominal_Newcombe95_among_known": [
+                  -0.22809537235419847,
+                  0.24249400665524096
+                ],
+                "roster_RD": 0.0,
+                "nominal_Newcombe95_full_rosters": [
+                  -0.22809537235419847,
+                  0.24249400665524096
+                ]
+              }
+            }
+          },
+          "primary_fixed_margins": {
+            "scope": "Both components known, each arm's marginal gains fixed",
+            "denominators": [
+              12,
+              13
+            ],
+            "count_ranges": [
+              [
+                7,
+                9
+              ],
+              [
+                0,
+                0
+              ]
+            ],
+            "RD_range": [
+              0.5833333333333334,
+              0.75
+            ],
+            "feasible_count_pairs_by_interval_verdict": {
+              "POSITIVE": 3
+            }
+          },
+          "change": {
+            "DT": {
+              "n": [
+                12,
+                13
+              ],
+              "mean_change_difference": 0.5788461538461539,
+              "approx_Welch95": [
+                0.3721765552072501,
+                0.7855157524850577
+              ],
+              "interval_status": "computed"
+            },
+            "walk": {
+              "n": [
+                12,
+                13
+              ],
+              "mean_change_difference": 33.04576923076923,
+              "approx_Welch95": [
+                30.398008487345045,
+                35.69352997419342
+              ],
+              "interval_status": "computed"
+            }
+          }
+        }
+      }
+    },
+    "primary": {
+      "inference_status": "withheld",
+      "verdict": "UNINTERPRETABLE"
+    },
+    "source": {
+      "file": "experiments/batch_192/storage/input/ERKANK~1.SAV",
+      "expected_sha256": "dd32796c86f0b6465d987f110fcbee52f9b316db48da5849dc6374ff8b66591d",
+      "profile_columns": [
+        "groups",
+        "age",
+        "height",
+        "weight",
+        "DT_Pre",
+        "DT_Post",
+        "Wt_6m_pre",
+        "Wt_6m_post",
+        "HU_pre",
+        "HU_post",
+        "physical_pre",
+        "physical_post",
+        "mental_pre",
+        "Mental_post"
+      ],
+      "script_sha256": "2a717528458740fbd55c372f7d140fcb0247c582dce7d5071746f1cc53fa6e51",
+      "sha256": "dd32796c86f0b6465d987f110fcbee52f9b316db48da5849dc6374ff8b66591d",
+      "header_n": 30,
+      "group_labels_verified": true,
+      "original_fields_absent": [],
+      "original_fields_nonnumeric": [],
+      "released_n": 30,
+      "duplicate_profile_records": 0,
+      "distinct_repeated_profiles": 0,
+      "arm_code_counts": {
+        "2": 15,
+        "1": 15
+      },
+      "unassigned_n": 0
+    },
+    "config": {
+      "registration": "5fb7f80:experiments/batch_192/{brief.md,design.yaml}",
+      "analysis_unit": "one intact SAV case",
+      "primary_rule": "primary_5pct",
+      "cutoffs": {
+        "primary_5pct": [
+          5,
+          5
+        ],
+        "strict_increase": [
+          0,
+          0
+        ],
+        "both_2.5pct": [
+          2.5,
+          2.5
+        ],
+        "both_10pct": [
+          10,
+          10
+        ],
+        "DT_up_walk_20_units": [
+          0,
+          20
+        ],
+        "DT_up_walk_50_units": [
+          0,
+          50
+        ]
+      },
+      "relative_tolerance_at_percent_boundary": 1e-10,
+      "alpha": 0.05,
+      "RD_margin": 0.2,
+      "age_range_inclusive": [
+        60,
+        80
+      ],
+      "expected_per_arm": 15,
+      "scale": "recorded units; 20/50 walking benchmarks conditional on metres",
+      "walk_zero": "No case-specific completion indicator in the registered sources; unexplained zero is unassessable.",
+      "interval_scope": "Descriptive unadjusted contrasts for released records. Only primary.verdict addresses H192A.",
+      "Welch_assumptions": "Independent people across arms, paired differences within people, approximately normal arm means. Unequal variances allowed; check change spread, skew and extremes."
+    },
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "device": "local CPU",
+      "gpu_used": null,
+      "cuda_used": null,
+      "stochastic": false,
+      "seeds": [],
+      "runs": 1,
+      "versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.3.2",
+        "scipy": "1.16.2",
+        "statsmodels": "0.14.6",
+        "pyreadstat": "1.3.8"
+      }
+    }
+  }
+}

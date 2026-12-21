@@ -1,0 +1,649 @@
+{
+  "status": "completed",
+  "exp_115_human_fap": {
+    "experiment": "exp_115_human_fap",
+    "hypothesis": "H115A",
+    "status": "completed",
+    "pattern": "POSITIVE",
+    "decision": "SUPPORTED",
+    "sources": {
+      "figure.jpg": {
+        "path": "data/runs/iteration_115/inputs/figure.jpg",
+        "sha256": "be95eada6fddf3efb92cb6f35785cce80af6881431dd6555dcc945e0ddda5c7a",
+        "expected_sha256": "be95eada6fddf3efb92cb6f35785cce80af6881431dd6555dcc945e0ddda5c7a"
+      },
+      "article.pdf": {
+        "path": "data/runs/iteration_115/inputs/article.pdf",
+        "sha256": "cb139c51bcfe7cbd65c5f08efb5f733139e5507313b0ccdde492326e3de9ecad",
+        "expected_sha256": "cb139c51bcfe7cbd65c5f08efb5f733139e5507313b0ccdde492326e3de9ecad"
+      },
+      "article.xml": {
+        "path": "data/runs/iteration_115/inputs/article.xml",
+        "sha256": "72354549fbc0021243d10024fedee8168efae5e101a93d012cb8a37ce3fc654e",
+        "expected_sha256": "72354549fbc0021243d10024fedee8168efae5e101a93d012cb8a37ce3fc654e"
+      },
+      "appendix.pdf": {
+        "path": "data/runs/iteration_115/inputs/appendix.pdf",
+        "sha256": "9bcc3572b2c14a72c7d8398f13aab14d12ea84e38cec2a579a748409571d7fcf",
+        "expected_sha256": "9bcc3572b2c14a72c7d8398f13aab14d12ea84e38cec2a579a748409571d7fcf"
+      }
+    },
+    "readers": {
+      "reader1": {
+        "path": "data/runs/iteration_115/inputs/reader1.json",
+        "sha256": "2f554c6606ec51c9210df2be5808f1e8431dca5817d4cc2205e7567b9f5e7de4",
+        "calibration": {
+          "F": {
+            "zero_y": 2984,
+            "top_y": 2201,
+            "top_value": 30,
+            "units_per_pixel": 0.038314176245210725,
+            "qualified": true
+          },
+          "E": {
+            "zero_y": 3089,
+            "top_y": 2277,
+            "top_value": 6,
+            "units_per_pixel": 0.007389162561576354,
+            "qualified": true
+          }
+        }
+      },
+      "reader2": {
+        "path": "data/runs/iteration_115/inputs/reader2.json",
+        "sha256": "f8bfa980797e195d0195ba3f8e3d3952372e8b6a835dd33f78d6be44da4a0efb",
+        "calibration": {
+          "F": {
+            "zero_y": 2984,
+            "top_y": 2201,
+            "top_value": 30,
+            "units_per_pixel": 0.038314176245210725,
+            "qualified": true
+          },
+          "E": {
+            "zero_y": 3089,
+            "top_y": 2277,
+            "top_value": 6,
+            "units_per_pixel": 0.007389162561576354,
+            "qualified": true
+          }
+        }
+      }
+    },
+    "F": {
+      "units": "percent (differences in percentage points)",
+      "readings": {
+        "reader1": {
+          "displayed_means": {
+            "control": 8.88888888888889,
+            "c1q": 22.183908045977013
+          },
+          "points_in_annotation_order": {
+            "control": [
+              12.490421455938698,
+              8.88888888888889,
+              5.78544061302682
+            ],
+            "c1q": [
+              27.8544061302682,
+              23.371647509578544,
+              15.78544061302682
+            ]
+          },
+          "sorted_points": {
+            "control": [
+              5.78544061302682,
+              8.88888888888889,
+              12.490421455938698
+            ],
+            "c1q": [
+              15.78544061302682,
+              23.371647509578544,
+              27.8544061302682
+            ]
+          },
+          "point_means": {
+            "control": 9.054916985951468,
+            "c1q": 22.337164750957854
+          },
+          "point_mean_minus_displayed": {
+            "control": 0.16602809706257982,
+            "c1q": 0.1532567049808429
+          },
+          "repeated_point_rows": {
+            "control": [],
+            "c1q": []
+          },
+          "qualified": true,
+          "issues": []
+        },
+        "reader2": {
+          "displayed_means": {
+            "control": 8.88888888888889,
+            "c1q": 22.183908045977013
+          },
+          "points_in_annotation_order": {
+            "control": [
+              12.490421455938698,
+              8.88888888888889,
+              5.78544061302682
+            ],
+            "c1q": [
+              27.8544061302682,
+              23.371647509578544,
+              15.78544061302682
+            ]
+          },
+          "sorted_points": {
+            "control": [
+              5.78544061302682,
+              8.88888888888889,
+              12.490421455938698
+            ],
+            "c1q": [
+              15.78544061302682,
+              23.371647509578544,
+              27.8544061302682
+            ]
+          },
+          "point_means": {
+            "control": 9.054916985951468,
+            "c1q": 22.337164750957854
+          },
+          "point_mean_minus_displayed": {
+            "control": 0.16602809706257982,
+            "c1q": 0.1532567049808429
+          },
+          "repeated_point_rows": {
+            "control": [],
+            "c1q": []
+          },
+          "qualified": true,
+          "issues": []
+        }
+      },
+      "cross_read": {
+        "control_bar": {
+          "status": "agreed",
+          "absolute_disagreement": 0.0
+        },
+        "control_rank_1": {
+          "status": "agreed",
+          "absolute_disagreement": 0.0
+        },
+        "control_rank_2": {
+          "status": "agreed",
+          "absolute_disagreement": 0.0
+        },
+        "control_rank_3": {
+          "status": "agreed",
+          "absolute_disagreement": 0.0
+        },
+        "c1q_bar": {
+          "status": "agreed",
+          "absolute_disagreement": 0.0
+        },
+        "c1q_rank_1": {
+          "status": "agreed",
+          "absolute_disagreement": 0.0
+        },
+        "c1q_rank_2": {
+          "status": "agreed",
+          "absolute_disagreement": 0.0
+        },
+        "c1q_rank_3": {
+          "status": "agreed",
+          "absolute_disagreement": 0.0
+        }
+      },
+      "qualified": true,
+      "pattern": "POSITIVE",
+      "decision": "SUPPORTED",
+      "estimates_by_reader": {
+        "reader1": {
+          "point_means": {
+            "control": {
+              "value": 9.054916985951468,
+              "sensitivity_range": [
+                8.054916985951468,
+                10.054916985951468
+              ]
+            },
+            "c1q": {
+              "value": 22.337164750957854,
+              "sensitivity_range": [
+                21.337164750957854,
+                23.337164750957854
+              ]
+            }
+          },
+          "point_mean_difference": {
+            "value": 13.282247765006385,
+            "sensitivity_range": [
+              11.282247765006385,
+              15.282247765006385
+            ]
+          },
+          "displayed_mean_difference": {
+            "value": 13.295019157088122,
+            "sensitivity_range": [
+              11.295019157088122,
+              15.295019157088122
+            ]
+          },
+          "minimum_c1q_minus_maximum_control": {
+            "value": 3.2950191570881224,
+            "sensitivity_range": [
+              1.2950191570881227,
+              5.295019157088123
+            ]
+          }
+        },
+        "reader2": {
+          "point_means": {
+            "control": {
+              "value": 9.054916985951468,
+              "sensitivity_range": [
+                8.054916985951468,
+                10.054916985951468
+              ]
+            },
+            "c1q": {
+              "value": 22.337164750957854,
+              "sensitivity_range": [
+                21.337164750957854,
+                23.337164750957854
+              ]
+            }
+          },
+          "point_mean_difference": {
+            "value": 13.282247765006385,
+            "sensitivity_range": [
+              11.282247765006385,
+              15.282247765006385
+            ]
+          },
+          "displayed_mean_difference": {
+            "value": 13.295019157088122,
+            "sensitivity_range": [
+              11.295019157088122,
+              15.295019157088122
+            ]
+          },
+          "minimum_c1q_minus_maximum_control": {
+            "value": 3.2950191570881224,
+            "sensitivity_range": [
+              1.2950191570881227,
+              5.295019157088123
+            ]
+          }
+        }
+      }
+    },
+    "E": {
+      "COL1A1": {
+        "units": "fold-change units",
+        "reader_displayed_means": {
+          "reader1": {
+            "control": 0.9753694581280788,
+            "c1q": 2.2019704433497536
+          },
+          "reader2": {
+            "control": 0.9753694581280788,
+            "c1q": 2.20935960591133
+          }
+        },
+        "cross_read": {
+          "control": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          },
+          "c1q": {
+            "status": "agreed",
+            "absolute_disagreement": 0.007389162561576354
+          }
+        },
+        "qualified": true,
+        "displayed_means": {
+          "control": {
+            "value": 0.9753694581280788,
+            "sensitivity_range": [
+              0.8753694581280789,
+              1.0753694581280788
+            ]
+          },
+          "c1q": {
+            "value": 2.2019704433497536,
+            "sensitivity_range": [
+              2.101970443349754,
+              2.3019704433497536
+            ]
+          }
+        },
+        "c1q_minus_control_by_reader": {
+          "reader1": {
+            "value": 1.2266009852216748,
+            "sensitivity_range": [
+              1.0266009852216749,
+              1.4266009852216748
+            ]
+          },
+          "reader2": {
+            "value": 1.2339901477832513,
+            "sensitivity_range": [
+              1.0339901477832512,
+              1.4339901477832513
+            ]
+          }
+        }
+      },
+      "COL3A1": {
+        "units": "fold-change units",
+        "reader_displayed_means": {
+          "reader1": {
+            "control": 0.9753694581280788,
+            "c1q": 2.438423645320197
+          },
+          "reader2": {
+            "control": 0.9753694581280788,
+            "c1q": 2.438423645320197
+          }
+        },
+        "cross_read": {
+          "control": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          },
+          "c1q": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          }
+        },
+        "qualified": true,
+        "displayed_means": {
+          "control": {
+            "value": 0.9753694581280788,
+            "sensitivity_range": [
+              0.8753694581280789,
+              1.0753694581280788
+            ]
+          },
+          "c1q": {
+            "value": 2.438423645320197,
+            "sensitivity_range": [
+              2.338423645320197,
+              2.538423645320197
+            ]
+          }
+        },
+        "c1q_minus_control_by_reader": {
+          "reader1": {
+            "value": 1.4630541871921183,
+            "sensitivity_range": [
+              1.2630541871921181,
+              1.6630541871921183
+            ]
+          },
+          "reader2": {
+            "value": 1.4630541871921183,
+            "sensitivity_range": [
+              1.2630541871921181,
+              1.6630541871921183
+            ]
+          }
+        }
+      },
+      "COL4A1": {
+        "units": "fold-change units",
+        "reader_displayed_means": {
+          "reader1": {
+            "control": 0.9753694581280788,
+            "c1q": 3.605911330049261
+          },
+          "reader2": {
+            "control": 0.9753694581280788,
+            "c1q": 3.605911330049261
+          }
+        },
+        "cross_read": {
+          "control": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          },
+          "c1q": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          }
+        },
+        "qualified": true,
+        "displayed_means": {
+          "control": {
+            "value": 0.9753694581280788,
+            "sensitivity_range": [
+              0.8753694581280789,
+              1.0753694581280788
+            ]
+          },
+          "c1q": {
+            "value": 3.605911330049261,
+            "sensitivity_range": [
+              3.505911330049261,
+              3.705911330049261
+            ]
+          }
+        },
+        "c1q_minus_control_by_reader": {
+          "reader1": {
+            "value": 2.6305418719211824,
+            "sensitivity_range": [
+              2.430541871921182,
+              2.830541871921182
+            ]
+          },
+          "reader2": {
+            "value": 2.6305418719211824,
+            "sensitivity_range": [
+              2.430541871921182,
+              2.830541871921182
+            ]
+          }
+        }
+      },
+      "TIMP2": {
+        "units": "fold-change units",
+        "reader_displayed_means": {
+          "reader1": {
+            "control": 0.9753694581280788,
+            "c1q": 3.9088669950738915
+          },
+          "reader2": {
+            "control": 0.9753694581280788,
+            "c1q": 3.9014778325123154
+          }
+        },
+        "cross_read": {
+          "control": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          },
+          "c1q": {
+            "status": "agreed",
+            "absolute_disagreement": 0.007389162561576354
+          }
+        },
+        "qualified": true,
+        "displayed_means": {
+          "control": {
+            "value": 0.9753694581280788,
+            "sensitivity_range": [
+              0.8753694581280789,
+              1.0753694581280788
+            ]
+          },
+          "c1q": {
+            "value": 3.9088669950738915,
+            "sensitivity_range": [
+              3.808866995073892,
+              4.008866995073892
+            ]
+          }
+        },
+        "c1q_minus_control_by_reader": {
+          "reader1": {
+            "value": 2.9334975369458127,
+            "sensitivity_range": [
+              2.733497536945813,
+              3.133497536945813
+            ]
+          },
+          "reader2": {
+            "value": 2.9261083743842367,
+            "sensitivity_range": [
+              2.7261083743842365,
+              3.1261083743842364
+            ]
+          }
+        }
+      },
+      "TIMP3": {
+        "units": "fold-change units",
+        "reader_displayed_means": {
+          "reader1": {
+            "control": 0.9753694581280788,
+            "c1q": 2.1502463054187193
+          },
+          "reader2": {
+            "control": 0.9753694581280788,
+            "c1q": 2.1502463054187193
+          }
+        },
+        "cross_read": {
+          "control": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          },
+          "c1q": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          }
+        },
+        "qualified": true,
+        "displayed_means": {
+          "control": {
+            "value": 0.9753694581280788,
+            "sensitivity_range": [
+              0.8753694581280789,
+              1.0753694581280788
+            ]
+          },
+          "c1q": {
+            "value": 2.1502463054187193,
+            "sensitivity_range": [
+              2.050246305418719,
+              2.2502463054187194
+            ]
+          }
+        },
+        "c1q_minus_control_by_reader": {
+          "reader1": {
+            "value": 1.1748768472906403,
+            "sensitivity_range": [
+              0.9748768472906404,
+              1.3748768472906403
+            ]
+          },
+          "reader2": {
+            "value": 1.1748768472906403,
+            "sensitivity_range": [
+              0.9748768472906404,
+              1.3748768472906403
+            ]
+          }
+        }
+      },
+      "MMP14": {
+        "units": "fold-change units",
+        "reader_displayed_means": {
+          "reader1": {
+            "control": 0.9753694581280788,
+            "c1q": 0.4064039408866995
+          },
+          "reader2": {
+            "control": 0.9753694581280788,
+            "c1q": 0.4064039408866995
+          }
+        },
+        "cross_read": {
+          "control": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          },
+          "c1q": {
+            "status": "agreed",
+            "absolute_disagreement": 0.0
+          }
+        },
+        "qualified": true,
+        "displayed_means": {
+          "control": {
+            "value": 0.9753694581280788,
+            "sensitivity_range": [
+              0.8753694581280789,
+              1.0753694581280788
+            ]
+          },
+          "c1q": {
+            "value": 0.4064039408866995,
+            "sensitivity_range": [
+              0.30640394088669953,
+              0.5064039408866995
+            ]
+          }
+        },
+        "c1q_minus_control_by_reader": {
+          "reader1": {
+            "value": -0.5689655172413793,
+            "sensitivity_range": [
+              -0.7689655172413793,
+              -0.3689655172413793
+            ]
+          },
+          "reader2": {
+            "value": -0.5689655172413793,
+            "sensitivity_range": [
+              -0.7689655172413793,
+              -0.3689655172413793
+            ]
+          }
+        }
+      }
+    },
+    "qualification_failures": [],
+    "errors": [],
+    "primary_reader": "reader1",
+    "verification_reader": "reader2",
+    "read_allowances": {
+      "F_percentage_points": 1.0,
+      "E_fold_change_units": 0.1
+    },
+    "limitations": [
+      "Read-off ranges describe raster sensitivity only. An upper gap bound of zero permits a tie.",
+      "Repeated y rows can belong to horizontally distinct marks. Readers encode unresolved marks as null.",
+      "Reader 2 checks the same figure. Three F marks per arm and six E mean contrasts are descriptive.",
+      "Donor identities, treatment pairing, cross-assay linkage and cell-count denominators are unknown.",
+      "E reports normalized expression. These panels supply no age-specific, repair or population estimate."
+    ],
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "libraries": "Python standard library",
+      "compute": "local CPU",
+      "gpu_used": null,
+      "cuda_used": null,
+      "runs": 1,
+      "seeds": [],
+      "randomness": "deterministic",
+      "script_sha256": "7e6c1a570ba6796f8b6b853ef80471acbe9128a9efa3b3a0b7edbfaea54b1226"
+    }
+  }
+}

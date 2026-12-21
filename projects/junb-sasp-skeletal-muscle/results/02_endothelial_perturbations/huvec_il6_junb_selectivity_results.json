@@ -1,0 +1,2040 @@
+{
+  "exp_149_junb_selectivity": {
+    "status": "completed",
+    "mode": "production",
+    "hypothesis": "H149A",
+    "inputs": {
+      "data/runs/iteration_089/sources/archs4.zip": {
+        "expected_sha256": "2ca3dea4229b378c47a688075d7a75d7b48c7aab227fd6fa331d682f34b50cfe",
+        "observed_sha256": "2ca3dea4229b378c47a688075d7a75d7b48c7aab227fd6fa331d682f34b50cfe",
+        "status": "verified"
+      },
+      "data/runs/iteration_089/sources/GSE299261_family.soft.gz": {
+        "expected_sha256": "f53d8bcc7dc5f8ba450fc71c2014142e61e944d38c1d7e6523378711b696e973",
+        "observed_sha256": "f53d8bcc7dc5f8ba450fc71c2014142e61e944d38c1d7e6523378711b696e973",
+        "status": "verified"
+      },
+      "data/runs/iteration_089/sources/GSE299261_counts_per_sample_allsamples-siJUnB72hrs.csv.gz": {
+        "expected_sha256": "32714ec5eac7c4161ebcb3b746b99a8447613e50c4b84c1ac05f1a6be271326c",
+        "observed_sha256": "32714ec5eac7c4161ebcb3b746b99a8447613e50c4b84c1ac05f1a6be271326c",
+        "status": "verified"
+      }
+    },
+    "runs": 1,
+    "seeds": [],
+    "random_draws": 0,
+    "smoke_expected_failures": [],
+    "hashes": {
+      "script_sha256": "2568e262e1bcd650dcff57fb08115c40052e3606a734c8f6f0b75f5620c282d4",
+      "design_sha256": "cf11a545d7873b69205eb6a0c4341bc0510764d1e0b2042ebbc0718308757b53",
+      "input_manifest_sha256": "55bfcfda9db29c1de5fa0938f8ecee0e914c97d9fd5998137a2005d9450ca9c1"
+    },
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.3.2",
+        "scipy": "1.16.2",
+        "PyYAML": "6.0.2"
+      },
+      "cpu": 1,
+      "cpu_affinity": [
+        0
+      ],
+      "gpu": "unused",
+      "cuda": "unused"
+    },
+    "sampling": "Intervals assume independent, approximately normal library-level observations per cell. Donors, pairing and preparations are unknown; genes and reads add no independent samples.",
+    "design": {
+      "iteration": 149,
+      "experiment": "exp_149_junb_selectivity",
+      "hypothesis": "H149A",
+      "pursuit": "G3AW",
+      "input_sha256_manifest": "experiments/batch_089/inputs.sha256",
+      "genes": [
+        "PTGS2",
+        "PCDH17"
+      ],
+      "reference": "SOCS3",
+      "target": "JUNB",
+      "primary_groups": {
+        "nts_PBS": [
+          "GSM9036160",
+          "GSM9036161"
+        ],
+        "nts_IL6": [
+          "GSM9036157",
+          "GSM9036158",
+          "GSM9036159"
+        ],
+        "sijunb_PBS": [
+          "GSM9036166",
+          "GSM9036167",
+          "GSM9036168"
+        ],
+        "sijunb_IL6": [
+          "GSM9036163",
+          "GSM9036164",
+          "GSM9036165"
+        ]
+      },
+      "disputed": "GSM9036162",
+      "offset_counts": 0.5,
+      "threshold_log2": 0.5,
+      "primary_coefficients": {
+        "nts_PBS": -1,
+        "nts_IL6": 1,
+        "sijunb_PBS": 1,
+        "sijunb_IL6": -1
+      },
+      "primary_family_size": 2,
+      "family_alpha": 0.05,
+      "intervals": "Welch-Satterthwaite, 95% ordinary, 97.5% Bonferroni for the primary pair",
+      "secondary": [
+        "disputed_as_control",
+        "disputed_as_knockdown",
+        "zero_offset",
+        "submitter_counts"
+      ],
+      "compute": {
+        "provider": "local",
+        "storage": "local",
+        "cpu": 1,
+        "runs_per_mode": 1,
+        "random_draws": 0
+      }
+    },
+    "metadata": {
+      "status": "verified",
+      "problems": [],
+      "samples": {
+        "GSM9036160": {
+          "titles": [
+            "PBS-NTS-exp2"
+          ],
+          "treatments": [
+            "nts_PBS"
+          ],
+          "title": "PBS-NTS-exp2",
+          "treatment": "nts_PBS",
+          "title_cell": "nts_PBS",
+          "treatment_cell": "nts_PBS",
+          "registered_cell": "nts_PBS",
+          "identity_confirmed": true
+        },
+        "GSM9036161": {
+          "titles": [
+            "PBS-NTS-exp3"
+          ],
+          "treatments": [
+            "nts_PBS"
+          ],
+          "title": "PBS-NTS-exp3",
+          "treatment": "nts_PBS",
+          "title_cell": "nts_PBS",
+          "treatment_cell": "nts_PBS",
+          "registered_cell": "nts_PBS",
+          "identity_confirmed": true
+        },
+        "GSM9036157": {
+          "titles": [
+            "IL6-NTS-exp1"
+          ],
+          "treatments": [
+            "nts_IL6"
+          ],
+          "title": "IL6-NTS-exp1",
+          "treatment": "nts_IL6",
+          "title_cell": "nts_IL6",
+          "treatment_cell": "nts_IL6",
+          "registered_cell": "nts_IL6",
+          "identity_confirmed": true
+        },
+        "GSM9036158": {
+          "titles": [
+            "IL6-NTS-exp2"
+          ],
+          "treatments": [
+            "nts_IL6"
+          ],
+          "title": "IL6-NTS-exp2",
+          "treatment": "nts_IL6",
+          "title_cell": "nts_IL6",
+          "treatment_cell": "nts_IL6",
+          "registered_cell": "nts_IL6",
+          "identity_confirmed": true
+        },
+        "GSM9036159": {
+          "titles": [
+            "IL6-NTS-exp3"
+          ],
+          "treatments": [
+            "nts_IL6"
+          ],
+          "title": "IL6-NTS-exp3",
+          "treatment": "nts_IL6",
+          "title_cell": "nts_IL6",
+          "treatment_cell": "nts_IL6",
+          "registered_cell": "nts_IL6",
+          "identity_confirmed": true
+        },
+        "GSM9036166": {
+          "titles": [
+            "sijunb-pbs-1"
+          ],
+          "treatments": [
+            "sijunb_PBS"
+          ],
+          "title": "sijunb-pbs-1",
+          "treatment": "sijunb_PBS",
+          "title_cell": "sijunb_PBS",
+          "treatment_cell": "sijunb_PBS",
+          "registered_cell": "sijunb_PBS",
+          "identity_confirmed": true
+        },
+        "GSM9036167": {
+          "titles": [
+            "sijunb-pbs-2"
+          ],
+          "treatments": [
+            "sijunb_PBS"
+          ],
+          "title": "sijunb-pbs-2",
+          "treatment": "sijunb_PBS",
+          "title_cell": "sijunb_PBS",
+          "treatment_cell": "sijunb_PBS",
+          "registered_cell": "sijunb_PBS",
+          "identity_confirmed": true
+        },
+        "GSM9036168": {
+          "titles": [
+            "sijunb-pbs-3"
+          ],
+          "treatments": [
+            "sijunb_PBS"
+          ],
+          "title": "sijunb-pbs-3",
+          "treatment": "sijunb_PBS",
+          "title_cell": "sijunb_PBS",
+          "treatment_cell": "sijunb_PBS",
+          "registered_cell": "sijunb_PBS",
+          "identity_confirmed": true
+        },
+        "GSM9036163": {
+          "titles": [
+            "sijunb-IL6-1"
+          ],
+          "treatments": [
+            "sijunb_IL6"
+          ],
+          "title": "sijunb-IL6-1",
+          "treatment": "sijunb_IL6",
+          "title_cell": "sijunb_IL6",
+          "treatment_cell": "sijunb_IL6",
+          "registered_cell": "sijunb_IL6",
+          "identity_confirmed": true
+        },
+        "GSM9036164": {
+          "titles": [
+            "sijunb-IL6-2"
+          ],
+          "treatments": [
+            "sijunb_IL6"
+          ],
+          "title": "sijunb-IL6-2",
+          "treatment": "sijunb_IL6",
+          "title_cell": "sijunb_IL6",
+          "treatment_cell": "sijunb_IL6",
+          "registered_cell": "sijunb_IL6",
+          "identity_confirmed": true
+        },
+        "GSM9036165": {
+          "titles": [
+            "sijunb-IL6-3"
+          ],
+          "treatments": [
+            "sijunb_IL6"
+          ],
+          "title": "sijunb-IL6-3",
+          "treatment": "sijunb_IL6",
+          "title_cell": "sijunb_IL6",
+          "treatment_cell": "sijunb_IL6",
+          "registered_cell": "sijunb_IL6",
+          "identity_confirmed": true
+        },
+        "GSM9036162": {
+          "titles": [
+            "PBS-si1-exp1"
+          ],
+          "treatments": [
+            "nts_PBS"
+          ],
+          "title": "PBS-si1-exp1",
+          "treatment": "nts_PBS",
+          "title_cell": null,
+          "treatment_cell": "nts_PBS",
+          "conflict_as_registered": true
+        }
+      },
+      "soft_samples": [
+        "GSM9036157",
+        "GSM9036158",
+        "GSM9036159",
+        "GSM9036160",
+        "GSM9036161",
+        "GSM9036162",
+        "GSM9036163",
+        "GSM9036164",
+        "GSM9036165",
+        "GSM9036166",
+        "GSM9036167",
+        "GSM9036168"
+      ],
+      "registered_cells": {
+        "GSM9036160": "nts_PBS",
+        "GSM9036161": "nts_PBS",
+        "GSM9036157": "nts_IL6",
+        "GSM9036158": "nts_IL6",
+        "GSM9036159": "nts_IL6",
+        "GSM9036166": "sijunb_PBS",
+        "GSM9036167": "sijunb_PBS",
+        "GSM9036168": "sijunb_PBS",
+        "GSM9036163": "sijunb_IL6",
+        "GSM9036164": "sijunb_IL6",
+        "GSM9036165": "sijunb_IL6"
+      },
+      "disputed_rule": "GSM9036162 excluded from the primary; both PBS assignments are sensitivities"
+    },
+    "archs4": {
+      "status": "verified",
+      "problems": [],
+      "zip_members": [
+        "matrix.tsv"
+      ],
+      "feature_rows": 67186,
+      "columns": [
+        "GSM9036157",
+        "GSM9036158",
+        "GSM9036159",
+        "GSM9036160",
+        "GSM9036161",
+        "GSM9036162",
+        "GSM9036163",
+        "GSM9036164",
+        "GSM9036165",
+        "GSM9036166",
+        "GSM9036167",
+        "GSM9036168"
+      ],
+      "gene_rows": {
+        "PTGS2": 1,
+        "PCDH17": 1,
+        "SOCS3": 1,
+        "JUNB": 1
+      },
+      "offset_counts": 0.5,
+      "libraries": {
+        "GSM9036160": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 13867988,
+          "counts": {
+            "PTGS2": 47,
+            "PCDH17": 74,
+            "SOCS3": 234,
+            "JUNB": 679
+          },
+          "x": {
+            "PTGS2": 1.7761690201567997,
+            "PCDH17": 2.425481932288013,
+            "SOCS3": 4.079757524341228,
+            "JUNB": 5.614643152593243
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -2.303588504184429,
+            "PCDH17": -1.6542755920532148
+          }
+        },
+        "GSM9036161": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 15177601,
+          "counts": {
+            "PTGS2": 267,
+            "PCDH17": 78,
+            "SOCS3": 233,
+            "JUNB": 719
+          },
+          "x": {
+            "PTGS2": 4.139523212704208,
+            "PCDH17": 2.370748880307325,
+            "SOCS3": 3.9434068711253603,
+            "JUNB": 5.566979008155996
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": 0.19611634157884736,
+            "PCDH17": -1.572657990818035
+          }
+        },
+        "GSM9036157": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 24341427,
+          "counts": {
+            "PTGS2": 1499,
+            "PCDH17": 1529,
+            "SOCS3": 16818,
+            "JUNB": 2287
+          },
+          "x": {
+            "PTGS2": 5.9449239644113945,
+            "PCDH17": 5.973502549100856,
+            "SOCS3": 9.432419578056074,
+            "JUNB": 6.554214185601421
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -3.4874956136446795,
+            "PCDH17": -3.4589170289552174
+          }
+        },
+        "GSM9036158": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 15009424,
+          "counts": {
+            "PTGS2": 283,
+            "PCDH17": 873,
+            "SOCS3": 10014,
+            "JUNB": 1944
+          },
+          "x": {
+            "PTGS2": 4.2394082167397285,
+            "PCDH17": 5.862867184714259,
+            "SOCS3": 9.382006063987562,
+            "JUNB": 7.017386811231708
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -5.142597847247834,
+            "PCDH17": -3.5191388792733034
+          }
+        },
+        "GSM9036159": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 17695438,
+          "counts": {
+            "PTGS2": 1321,
+            "PCDH17": 694,
+            "SOCS3": 5648,
+            "JUNB": 1355
+          },
+          "x": {
+            "PTGS2": 6.222655142756117,
+            "PCDH17": 5.294525317095939,
+            "SOCS3": 8.318346518070038,
+            "JUNB": 6.259303830952258
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -2.0956913753139226,
+            "PCDH17": -3.0238212009741
+          }
+        },
+        "GSM9036166": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 34002309,
+          "counts": {
+            "PTGS2": 300,
+            "PCDH17": 112,
+            "SOCS3": 809,
+            "JUNB": 483
+          },
+          "x": {
+            "PTGS2": 3.1436603668213965,
+            "PCDH17": 1.7262203773272482,
+            "SOCS3": 4.573326456412777,
+            "JUNB": 3.829811265587052
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -1.4296660895913804,
+            "PCDH17": -2.847106079085529
+          }
+        },
+        "GSM9036167": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 39321920,
+          "counts": {
+            "PTGS2": 304,
+            "PCDH17": 117,
+            "SOCS3": 1015,
+            "JUNB": 598
+          },
+          "x": {
+            "PTGS2": 2.9530365561000993,
+            "PCDH17": 1.5792550847587667,
+            "SOCS3": 4.69071266248992,
+            "JUNB": 3.927945575137269
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -1.7376761063898205,
+            "PCDH17": -3.1114575777311533
+          }
+        },
+        "GSM9036168": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 38794810,
+          "counts": {
+            "PTGS2": 401,
+            "PCDH17": 113,
+            "SOCS3": 970,
+            "JUNB": 561
+          },
+          "x": {
+            "PTGS2": 3.3714644221785677,
+            "PCDH17": 1.5487567319521682,
+            "SOCS3": 4.644792647374917,
+            "JUNB": 3.855350457061854
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -1.2733282251963491,
+            "PCDH17": -3.096035915422749
+          }
+        },
+        "GSM9036163": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 39084139,
+          "counts": {
+            "PTGS2": 549,
+            "PCDH17": 819,
+            "SOCS3": 31123,
+            "JUNB": 2347
+          },
+          "x": {
+            "PTGS2": 3.8134643196413753,
+            "PCDH17": 4.390088787791603,
+            "SOCS3": 9.637205336275048,
+            "JUNB": 5.908398091233281
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -5.823741016633672,
+            "PCDH17": -5.2471165484834446
+          }
+        },
+        "GSM9036164": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 39790599,
+          "counts": {
+            "PTGS2": 582,
+            "PCDH17": 754,
+            "SOCS3": 27403,
+            "JUNB": 2032
+          },
+          "x": {
+            "PTGS2": 3.8717585274063717,
+            "PCDH17": 4.245021378391413,
+            "SOCS3": 9.427716834693788,
+            "JUNB": 5.67468392482712
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -5.555958307287416,
+            "PCDH17": -5.182695456302375
+          }
+        },
+        "GSM9036165": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 28263759,
+          "counts": {
+            "PTGS2": 385,
+            "PCDH17": 583,
+            "SOCS3": 21238,
+            "JUNB": 1396
+          },
+          "x": {
+            "PTGS2": 3.7697056022356903,
+            "PCDH17": 4.367707398028004,
+            "SOCS3": 9.553512809171359,
+            "JUNB": 5.626718410600605
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -5.783807206935669,
+            "PCDH17": -5.185805411143355
+          }
+        },
+        "GSM9036162": {
+          "nonfinite_or_nonnumeric": 0,
+          "negative": 0,
+          "noninteger": 0,
+          "library_size": 21030393,
+          "counts": {
+            "PTGS2": 317,
+            "PCDH17": 100,
+            "SOCS3": 1067,
+            "JUNB": 381
+          },
+          "x": {
+            "PTGS2": 3.9162088764621785,
+            "PCDH17": 2.2566477859815794,
+            "SOCS3": 5.6656164493105035,
+            "JUNB": 4.181135341637181
+          },
+          "log2_ratio_to_reference": {
+            "PTGS2": -1.7494075728483245,
+            "PCDH17": -3.408968663328924
+          }
+        }
+      },
+      "min_counts": {
+        "PTGS2": {
+          "primary_11": 47,
+          "all_12": 47
+        },
+        "PCDH17": {
+          "primary_11": 74,
+          "all_12": 74
+        },
+        "SOCS3": {
+          "primary_11": 233,
+          "all_12": 233
+        },
+        "JUNB": {
+          "primary_11": 483,
+          "all_12": 381
+        }
+      }
+    },
+    "primary": {
+      "groups": {
+        "nts_PBS": [
+          "GSM9036160",
+          "GSM9036161"
+        ],
+        "nts_IL6": [
+          "GSM9036157",
+          "GSM9036158",
+          "GSM9036159"
+        ],
+        "sijunb_PBS": [
+          "GSM9036166",
+          "GSM9036167",
+          "GSM9036168"
+        ],
+        "sijunb_IL6": [
+          "GSM9036163",
+          "GSM9036164",
+          "GSM9036165"
+        ]
+      },
+      "genes": {
+        "PTGS2": {
+          "cells": {
+            "nts_PBS": {
+              "values": {
+                "GSM9036160": -2.303588504184429,
+                "GSM9036161": 0.19611634157884736
+              },
+              "n": 2,
+              "mean": -1.0537360813027907,
+              "sd": 1.7675582474040854
+            },
+            "nts_IL6": {
+              "values": {
+                "GSM9036157": -3.4874956136446795,
+                "GSM9036158": -5.142597847247834,
+                "GSM9036159": -2.0956913753139226
+              },
+              "n": 3,
+              "mean": -3.5752616120688123,
+              "sd": 1.5253481291291269
+            },
+            "sijunb_PBS": {
+              "values": {
+                "GSM9036166": -1.4296660895913804,
+                "GSM9036167": -1.7376761063898205,
+                "GSM9036168": -1.2733282251963491
+              },
+              "n": 3,
+              "mean": -1.4802234737258502,
+              "sd": 0.2362663232670005
+            },
+            "sijunb_IL6": {
+              "values": {
+                "GSM9036163": -5.823741016633672,
+                "GSM9036164": -5.555958307287416,
+                "GSM9036165": -5.783807206935669
+              },
+              "n": 3,
+              "mean": -5.721168843618919,
+              "sd": 0.1444630342871705
+            }
+          },
+          "coefficients": {
+            "nts_PBS": -1,
+            "nts_IL6": 1,
+            "sijunb_PBS": 1,
+            "sijunb_IL6": -1
+          },
+          "estimate": 1.7194198391270474,
+          "se": 1.5372889010389463,
+          "zero_variance_cells": [],
+          "df": 2.0374237299719895,
+          "intervals": {
+            "ordinary": {
+              "confidence": 0.95,
+              "low": -4.77992641886981,
+              "high": 8.218766097123904,
+              "half_width": 6.499346257996857,
+              "includes_zero": true,
+              "ratio_low": 0.03639978101155522,
+              "ratio_high": 297.9168878886402
+            },
+            "simultaneous": {
+              "confidence": 0.975,
+              "low": -7.602444935269366,
+              "high": 11.04128461352346,
+              "half_width": 9.321864774396413,
+              "includes_zero": true,
+              "ratio_low": 0.005145600134688575,
+              "ratio_high": 2107.4528130715044
+            }
+          },
+          "ratio": 3.293039550140653,
+          "position": "at_or_above_threshold",
+          "p_two_sided": 0.37785291447506364
+        },
+        "PCDH17": {
+          "cells": {
+            "nts_PBS": {
+              "values": {
+                "GSM9036160": -1.6542755920532148,
+                "GSM9036161": -1.572657990818035
+              },
+              "n": 2,
+              "mean": -1.6134667914356249,
+              "sd": 0.057712359297575254
+            },
+            "nts_IL6": {
+              "values": {
+                "GSM9036157": -3.4589170289552174,
+                "GSM9036158": -3.5191388792733034,
+                "GSM9036159": -3.0238212009741
+              },
+              "n": 3,
+              "mean": -3.3339590364008735,
+              "sd": 0.2702698198769831
+            },
+            "sijunb_PBS": {
+              "values": {
+                "GSM9036166": -2.847106079085529,
+                "GSM9036167": -3.1114575777311533,
+                "GSM9036168": -3.096035915422749
+              },
+              "n": 3,
+              "mean": -3.0181998574131437,
+              "sd": 0.14837205819797353
+            },
+            "sijunb_IL6": {
+              "values": {
+                "GSM9036163": -5.2471165484834446,
+                "GSM9036164": -5.182695456302375,
+                "GSM9036165": -5.185805411143355
+              },
+              "n": 3,
+              "mean": -5.205205805309725,
+              "sd": 0.03632906205516934
+            }
+          },
+          "coefficients": {
+            "nts_PBS": -1,
+            "nts_IL6": 1,
+            "sijunb_PBS": 1,
+            "sijunb_IL6": -1
+          },
+          "estimate": 0.46651370293133265,
+          "se": 0.18382593085451493,
+          "zero_variance_cells": [],
+          "df": 3.5003806681483285,
+          "intervals": {
+            "ordinary": {
+              "confidence": 0.95,
+              "low": -0.07392346646064274,
+              "high": 1.006950872323308,
+              "half_width": 0.5404371693919754,
+              "includes_zero": true,
+              "ratio_low": 0.9500507807886376,
+              "ratio_high": 2.0096592053390734
+            },
+            "simultaneous": {
+              "confidence": 0.975,
+              "low": -0.22571806102356873,
+              "high": 1.158745466886234,
+              "half_width": 0.6922317639549014,
+              "includes_zero": true,
+              "ratio_low": 0.8551692831969961,
+              "ratio_high": 2.2326319883868417
+            }
+          },
+          "ratio": 1.3817663685122241,
+          "position": "between_zero_and_threshold",
+          "p_two_sided": 0.07294355610389336
+        }
+      },
+      "finite_classification": "intermediate",
+      "both_estimates_positive": true,
+      "status": "completed",
+      "decision_rule": "Finite, on the 11 fixed libraries: both S >= 0.50 supported; either S <= 0 refuted; otherwise intermediate. Conditional, on 97.5% Bonferroni intervals: both lower limits >= 0.50 magnitude_supported; any upper limit < 0.50 conjunction_excluded; otherwise unresolved.",
+      "measure": "x = log2((count + 0.5) * 1e6 / ARCHS4 full-matrix library total); primary S(g) is the four-cell contrast of log2((count_g + 0.5) / (count_SOCS3 + 0.5)), so depth cancels. Expression is relative to sequenced RNA; 2**S is a ratio of fold changes, not a transcript change per cell.",
+      "conditional_classification": "unresolved",
+      "holm_two_sided": {
+        "PCDH17": 0.14588711220778672,
+        "PTGS2": 0.37785291447506364
+      }
+    },
+    "components": {
+      "status": "completed",
+      "scale": "x",
+      "genes": {
+        "PTGS2": {
+          "cells": {
+            "nts_PBS": {
+              "values": {
+                "GSM9036160": 1.7761690201567997,
+                "GSM9036161": 4.139523212704208
+              },
+              "n": 2,
+              "mean": 2.9578461164305034,
+              "sd": 1.6711437758959298
+            },
+            "nts_IL6": {
+              "values": {
+                "GSM9036157": 5.9449239644113945,
+                "GSM9036158": 4.2394082167397285,
+                "GSM9036159": 6.222655142756117
+              },
+              "n": 3,
+              "mean": 5.468995774635746,
+              "sd": 1.0738704874218805
+            },
+            "sijunb_PBS": {
+              "values": {
+                "GSM9036166": 3.1436603668213965,
+                "GSM9036167": 2.9530365561000993,
+                "GSM9036168": 3.3714644221785677
+              },
+              "n": 3,
+              "mean": 3.1560537817000216,
+              "sd": 0.20948906254745248
+            },
+            "sijunb_IL6": {
+              "values": {
+                "GSM9036163": 3.8134643196413753,
+                "GSM9036164": 3.8717585274063717,
+                "GSM9036165": 3.7697056022356903
+              },
+              "n": 3,
+              "mean": 3.8183094830944793,
+              "sd": 0.05119869715762936
+            }
+          },
+          "R_control": {
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1
+            },
+            "estimate": 2.511149658205243,
+            "se": 1.334451210963926,
+            "zero_variance_cells": [],
+            "df": 1.5669806895045832,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -5.0543342287792274,
+                "high": 10.076633545189713,
+                "half_width": 7.56548388698447,
+                "includes_zero": true
+              }
+            }
+          },
+          "R_knockdown": {
+            "coefficients": {
+              "sijunb_PBS": -1,
+              "sijunb_IL6": 1
+            },
+            "estimate": 0.6622557013944577,
+            "se": 0.12450833160562537,
+            "zero_variance_cells": [],
+            "df": 2.2380720558929554,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": 0.17760868668435031,
+                "high": 1.146902716104565,
+                "half_width": 0.48464701471010735,
+                "includes_zero": false
+              }
+            }
+          },
+          "A": {
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 1.8488939568107852,
+            "se": 1.3402471261235014,
+            "zero_variance_cells": [],
+            "df": 1.5942974053491845,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -5.579700457389009,
+                "high": 9.277488371010579,
+                "half_width": 7.428594414199794,
+                "includes_zero": true
+              }
+            }
+          }
+        },
+        "PCDH17": {
+          "cells": {
+            "nts_PBS": {
+              "values": {
+                "GSM9036160": 2.425481932288013,
+                "GSM9036161": 2.370748880307325
+              },
+              "n": 2,
+              "mean": 2.398115406297669,
+              "sd": 0.03870211221058021
+            },
+            "nts_IL6": {
+              "values": {
+                "GSM9036157": 5.973502549100856,
+                "GSM9036158": 5.862867184714259,
+                "GSM9036159": 5.294525317095939
+              },
+              "n": 3,
+              "mean": 5.710298350303685,
+              "sd": 0.36429446512445895
+            },
+            "sijunb_PBS": {
+              "values": {
+                "GSM9036166": 1.7262203773272482,
+                "GSM9036167": 1.5792550847587667,
+                "GSM9036168": 1.5487567319521682
+              },
+              "n": 3,
+              "mean": 1.6180773980127279,
+              "sd": 0.09488790946292652
+            },
+            "sijunb_IL6": {
+              "values": {
+                "GSM9036163": 4.390088787791603,
+                "GSM9036164": 4.245021378391413,
+                "GSM9036165": 4.367707398028004
+              },
+              "n": 3,
+              "mean": 4.3342725214036735,
+              "sd": 0.078099657801323
+            }
+          },
+          "R_control": {
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1
+            },
+            "estimate": 3.3121829440060155,
+            "se": 0.21209843434488634,
+            "zero_variance_cells": [],
+            "df": 2.0671080494336107,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": 2.4274084248058823,
+                "high": 4.196957463206148,
+                "half_width": 0.8847745192001333,
+                "includes_zero": false
+              }
+            }
+          },
+          "R_knockdown": {
+            "coefficients": {
+              "sijunb_PBS": -1,
+              "sijunb_IL6": 1
+            },
+            "estimate": 2.7161951233909454,
+            "se": 0.07095367481892274,
+            "zero_variance_cells": [],
+            "df": 3.857376632391936,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": 2.516290004330902,
+                "high": 2.9161002424509888,
+                "half_width": 0.1999051190600433,
+                "includes_zero": false
+              }
+            }
+          },
+          "A": {
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 0.5959878206150699,
+            "se": 0.22365189429526747,
+            "zero_variance_cells": [],
+            "df": 2.5386253530773066,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -0.19485436900282083,
+                "high": 1.3868300102329607,
+                "half_width": 0.7908421896178908,
+                "includes_zero": true
+              }
+            }
+          }
+        },
+        "SOCS3": {
+          "cells": {
+            "nts_PBS": {
+              "values": {
+                "GSM9036160": 4.079757524341228,
+                "GSM9036161": 3.9434068711253603
+              },
+              "n": 2,
+              "mean": 4.011582197733294,
+              "sd": 0.09641447150815546
+            },
+            "nts_IL6": {
+              "values": {
+                "GSM9036157": 9.432419578056074,
+                "GSM9036158": 9.382006063987562,
+                "GSM9036159": 8.318346518070038
+              },
+              "n": 3,
+              "mean": 9.044257386704558,
+              "sd": 0.6291623975584334
+            },
+            "sijunb_PBS": {
+              "values": {
+                "GSM9036166": 4.573326456412777,
+                "GSM9036167": 4.69071266248992,
+                "GSM9036168": 4.644792647374917
+              },
+              "n": 3,
+              "mean": 4.636277255425871,
+              "sd": 0.05915457944513517
+            },
+            "sijunb_IL6": {
+              "values": {
+                "GSM9036163": 9.637205336275048,
+                "GSM9036164": 9.427716834693788,
+                "GSM9036165": 9.553512809171359
+              },
+              "n": 3,
+              "mean": 9.539478326713398,
+              "sd": 0.10544706300835284
+            }
+          },
+          "R_control": {
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1
+            },
+            "estimate": 5.032675188971264,
+            "se": 0.369589388364877,
+            "zero_variance_cells": [],
+            "df": 2.138075498119895,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": 3.536929409606686,
+                "high": 6.528420968335841,
+                "half_width": 1.4957457793645774,
+                "includes_zero": false
+              }
+            }
+          },
+          "R_knockdown": {
+            "coefficients": {
+              "sijunb_PBS": -1,
+              "sijunb_IL6": 1
+            },
+            "estimate": 4.903201071287527,
+            "se": 0.06980531824633981,
+            "zero_variance_cells": [],
+            "df": 3.145391133734024,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": 4.68674709625255,
+                "high": 5.119655046322504,
+                "half_width": 0.21645397503497638,
+                "includes_zero": false
+              }
+            }
+          },
+          "A": {
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 0.12947411768373662,
+            "se": 0.3761237807522899,
+            "zero_variance_cells": [],
+            "df": 2.291356825338214,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -1.3068078069567448,
+                "high": 1.565756042324218,
+                "half_width": 1.4362819246404814,
+                "includes_zero": true
+              }
+            }
+          }
+        },
+        "JUNB": {
+          "cells": {
+            "nts_PBS": {
+              "values": {
+                "GSM9036160": 5.614643152593243,
+                "GSM9036161": 5.566979008155996
+              },
+              "n": 2,
+              "mean": 5.590811080374619,
+              "sd": 0.033703639751032556
+            },
+            "nts_IL6": {
+              "values": {
+                "GSM9036157": 6.554214185601421,
+                "GSM9036158": 7.017386811231708,
+                "GSM9036159": 6.259303830952258
+              },
+              "n": 3,
+              "mean": 6.610301609261796,
+              "sd": 0.3821410741689341
+            },
+            "sijunb_PBS": {
+              "values": {
+                "GSM9036166": 3.829811265587052,
+                "GSM9036167": 3.927945575137269,
+                "GSM9036168": 3.855350457061854
+              },
+              "n": 3,
+              "mean": 3.8710357659287253,
+              "sd": 0.050912742642793336
+            },
+            "sijunb_IL6": {
+              "values": {
+                "GSM9036163": 5.908398091233281,
+                "GSM9036164": 5.67468392482712,
+                "GSM9036165": 5.626718410600605
+              },
+              "n": 3,
+              "mean": 5.736600142220335,
+              "sd": 0.15070193795218612
+            }
+          },
+          "R_control": {
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1
+            },
+            "estimate": 1.019490528887177,
+            "se": 0.2219126731890181,
+            "zero_variance_cells": [],
+            "df": 2.0463871919071703,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": 0.0851212231984344,
+                "high": 1.9538598345759195,
+                "half_width": 0.9343693056887425,
+                "includes_zero": false
+              }
+            }
+          },
+          "R_knockdown": {
+            "coefficients": {
+              "sijunb_PBS": -1,
+              "sijunb_IL6": 1
+            },
+            "estimate": 1.8655643762916099,
+            "se": 0.0918389559064414,
+            "zero_variance_cells": [],
+            "df": 2.4506656523614905,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": 1.5324947866524268,
+                "high": 2.198633965930793,
+                "half_width": 0.33306958963918315,
+                "includes_zero": false
+              }
+            }
+          },
+          "A": {
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": -0.8460738474044329,
+            "se": 0.24016583508875955,
+            "zero_variance_cells": [],
+            "df": 2.740276067347041,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -1.6530507409922537,
+                "high": -0.03909695381661216,
+                "half_width": 0.8069768935878208,
+                "includes_zero": false
+              }
+            }
+          },
+          "knockdown_minus_control_PBS": {
+            "coefficients": {
+              "nts_PBS": -1,
+              "sijunb_PBS": 1
+            },
+            "estimate": -1.719775314445894,
+            "se": 0.03784182149470953,
+            "zero_variance_cells": [],
+            "df": 2.9468796132616557,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -1.8414423444920969,
+                "high": -1.5981082843996912,
+                "half_width": 0.12166703004620272,
+                "includes_zero": false
+              }
+            }
+          },
+          "knockdown_minus_control_IL6": {
+            "coefficients": {
+              "nts_IL6": -1,
+              "sijunb_IL6": 1
+            },
+            "estimate": -0.8737014670414611,
+            "se": 0.2371658172879131,
+            "zero_variance_cells": [],
+            "df": 2.607394706684355,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -1.697018847070824,
+                "high": -0.05038408701209807,
+                "half_width": 0.823317380029363,
+                "includes_zero": false
+              }
+            }
+          }
+        }
+      },
+      "directional_signs": {
+        "control_induction_positive": {
+          "PTGS2": true,
+          "PCDH17": true
+        },
+        "attenuation_positive": {
+          "PTGS2": true,
+          "PCDH17": true
+        },
+        "reference_induction_positive": {
+          "control": true,
+          "knockdown": true
+        },
+        "target_lower_in_knockdown": {
+          "PBS": true,
+          "IL6": true
+        },
+        "all_concordant": true
+      },
+      "scope": "Descriptive; signs allow residual induction and establish neither abrogation, equal SOCS3 induction nor JUNB protein loss."
+    },
+    "sensitivities": {
+      "disputed_as_control": {
+        "groups": {
+          "nts_PBS": [
+            "GSM9036160",
+            "GSM9036161",
+            "GSM9036162"
+          ],
+          "nts_IL6": [
+            "GSM9036157",
+            "GSM9036158",
+            "GSM9036159"
+          ],
+          "sijunb_PBS": [
+            "GSM9036166",
+            "GSM9036167",
+            "GSM9036168"
+          ],
+          "sijunb_IL6": [
+            "GSM9036163",
+            "GSM9036164",
+            "GSM9036165"
+          ]
+        },
+        "genes": {
+          "PTGS2": {
+            "cells": {
+              "nts_PBS": {
+                "values": {
+                  "GSM9036160": -2.303588504184429,
+                  "GSM9036161": 0.19611634157884736,
+                  "GSM9036162": -1.7494075728483245
+                },
+                "n": 3,
+                "mean": -1.2856265784846352,
+                "sd": 1.3128026077948012
+              },
+              "nts_IL6": {
+                "values": {
+                  "GSM9036157": -3.4874956136446795,
+                  "GSM9036158": -5.142597847247834,
+                  "GSM9036159": -2.0956913753139226
+                },
+                "n": 3,
+                "mean": -3.5752616120688123,
+                "sd": 1.5253481291291269
+              },
+              "sijunb_PBS": {
+                "values": {
+                  "GSM9036166": -1.4296660895913804,
+                  "GSM9036167": -1.7376761063898205,
+                  "GSM9036168": -1.2733282251963491
+                },
+                "n": 3,
+                "mean": -1.4802234737258502,
+                "sd": 0.2362663232670005
+              },
+              "sijunb_IL6": {
+                "values": {
+                  "GSM9036163": -5.823741016633672,
+                  "GSM9036164": -5.555958307287416,
+                  "GSM9036165": -5.783807206935669
+                },
+                "n": 3,
+                "mean": -5.721168843618919,
+                "sd": 0.1444630342871705
+              }
+            },
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 1.951310336308892,
+            "se": 1.1728638661919408,
+            "zero_variance_cells": [],
+            "df": 4.061069761974062,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -1.2858599673597235,
+                "high": 5.188480639977508,
+                "half_width": 3.2371703036686155,
+                "includes_zero": true,
+                "ratio_low": 0.41012626184606854,
+                "ratio_high": 36.46601485527622
+              }
+            },
+            "ratio": 3.867256179388384,
+            "position": "at_or_above_threshold"
+          },
+          "PCDH17": {
+            "cells": {
+              "nts_PBS": {
+                "values": {
+                  "GSM9036160": -1.6542755920532148,
+                  "GSM9036161": -1.572657990818035,
+                  "GSM9036162": -3.408968663328924
+                },
+                "n": 3,
+                "mean": -2.211967415400058,
+                "sd": 1.0374364312406295
+              },
+              "nts_IL6": {
+                "values": {
+                  "GSM9036157": -3.4589170289552174,
+                  "GSM9036158": -3.5191388792733034,
+                  "GSM9036159": -3.0238212009741
+                },
+                "n": 3,
+                "mean": -3.3339590364008735,
+                "sd": 0.2702698198769831
+              },
+              "sijunb_PBS": {
+                "values": {
+                  "GSM9036166": -2.847106079085529,
+                  "GSM9036167": -3.1114575777311533,
+                  "GSM9036168": -3.096035915422749
+                },
+                "n": 3,
+                "mean": -3.0181998574131437,
+                "sd": 0.14837205819797353
+              },
+              "sijunb_IL6": {
+                "values": {
+                  "GSM9036163": -5.2471165484834446,
+                  "GSM9036164": -5.182695456302375,
+                  "GSM9036165": -5.185805411143355
+                },
+                "n": 3,
+                "mean": -5.205205805309725,
+                "sd": 0.03632906205516934
+              }
+            },
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 1.0650143268957657,
+            "se": 0.6252077502199679,
+            "zero_variance_cells": [],
+            "df": 2.362362832839093,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -1.2658589751836078,
+                "high": 3.395887628975139,
+                "half_width": 2.3308733020793735,
+                "includes_zero": true,
+                "ratio_low": 0.4158516971007952,
+                "ratio_high": 10.52601630048073
+              }
+            },
+            "ratio": 2.0921906562896093,
+            "position": "at_or_above_threshold"
+          }
+        },
+        "finite_classification": "supported",
+        "both_estimates_positive": true,
+        "status": "completed",
+        "assignment": "GSM9036162 in nts_PBS"
+      },
+      "disputed_as_knockdown": {
+        "groups": {
+          "nts_PBS": [
+            "GSM9036160",
+            "GSM9036161"
+          ],
+          "nts_IL6": [
+            "GSM9036157",
+            "GSM9036158",
+            "GSM9036159"
+          ],
+          "sijunb_PBS": [
+            "GSM9036166",
+            "GSM9036167",
+            "GSM9036168",
+            "GSM9036162"
+          ],
+          "sijunb_IL6": [
+            "GSM9036163",
+            "GSM9036164",
+            "GSM9036165"
+          ]
+        },
+        "genes": {
+          "PTGS2": {
+            "cells": {
+              "nts_PBS": {
+                "values": {
+                  "GSM9036160": -2.303588504184429,
+                  "GSM9036161": 0.19611634157884736
+                },
+                "n": 2,
+                "mean": -1.0537360813027907,
+                "sd": 1.7675582474040854
+              },
+              "nts_IL6": {
+                "values": {
+                  "GSM9036157": -3.4874956136446795,
+                  "GSM9036158": -5.142597847247834,
+                  "GSM9036159": -2.0956913753139226
+                },
+                "n": 3,
+                "mean": -3.5752616120688123,
+                "sd": 1.5253481291291269
+              },
+              "sijunb_PBS": {
+                "values": {
+                  "GSM9036166": -1.4296660895913804,
+                  "GSM9036167": -1.7376761063898205,
+                  "GSM9036168": -1.2733282251963491,
+                  "GSM9036162": -1.7494075728483245
+                },
+                "n": 4,
+                "mean": -1.5475194985064686,
+                "sd": 0.235222313592551
+              },
+              "sijunb_IL6": {
+                "values": {
+                  "GSM9036163": -5.823741016633672,
+                  "GSM9036164": -5.555958307287416,
+                  "GSM9036165": -5.783807206935669
+                },
+                "n": 3,
+                "mean": -5.721168843618919,
+                "sd": 0.1444630342871705
+              }
+            },
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 1.652123814346429,
+            "se": 1.5357350979114597,
+            "zero_variance_cells": [],
+            "df": 2.0292799084683906,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -4.8650820611212335,
+                "high": 8.169329689814091,
+                "half_width": 6.5172058754676625,
+                "includes_zero": true,
+                "ratio_low": 0.03431344861145859,
+                "ratio_high": 287.88118460551664
+              }
+            },
+            "ratio": 3.1429597888244163,
+            "position": "at_or_above_threshold"
+          },
+          "PCDH17": {
+            "cells": {
+              "nts_PBS": {
+                "values": {
+                  "GSM9036160": -1.6542755920532148,
+                  "GSM9036161": -1.572657990818035
+                },
+                "n": 2,
+                "mean": -1.6134667914356249,
+                "sd": 0.057712359297575254
+              },
+              "nts_IL6": {
+                "values": {
+                  "GSM9036157": -3.4589170289552174,
+                  "GSM9036158": -3.5191388792733034,
+                  "GSM9036159": -3.0238212009741
+                },
+                "n": 3,
+                "mean": -3.3339590364008735,
+                "sd": 0.2702698198769831
+              },
+              "sijunb_PBS": {
+                "values": {
+                  "GSM9036166": -2.847106079085529,
+                  "GSM9036167": -3.1114575777311533,
+                  "GSM9036168": -3.096035915422749,
+                  "GSM9036162": -3.408968663328924
+                },
+                "n": 4,
+                "mean": -3.1158920588920886,
+                "sd": 0.2298939828598096
+              },
+              "sijunb_IL6": {
+                "values": {
+                  "GSM9036163": -5.2471165484834446,
+                  "GSM9036164": -5.182695456302375,
+                  "GSM9036165": -5.185805411143355
+                },
+                "n": 3,
+                "mean": -5.205205805309725,
+                "sd": 0.03632906205516934
+              }
+            },
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 0.3688215014523877,
+            "se": 0.1991649930970498,
+            "zero_variance_cells": [],
+            "df": 4.4013732108908545,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -0.1648184131205832,
+                "high": 0.9024614160253586,
+                "half_width": 0.5336399145729709,
+                "includes_zero": true,
+                "ratio_low": 0.8920407903471864,
+                "ratio_high": 1.8692524397172052
+              }
+            },
+            "ratio": 1.291297573638138,
+            "position": "between_zero_and_threshold"
+          }
+        },
+        "finite_classification": "intermediate",
+        "both_estimates_positive": true,
+        "status": "completed",
+        "assignment": "GSM9036162 in sijunb_PBS"
+      },
+      "zero_offset": {
+        "status": "completed",
+        "computable_genes": [
+          "PTGS2",
+          "PCDH17"
+        ],
+        "not_computable": {},
+        "groups": {
+          "nts_PBS": [
+            "GSM9036160",
+            "GSM9036161"
+          ],
+          "nts_IL6": [
+            "GSM9036157",
+            "GSM9036158",
+            "GSM9036159"
+          ],
+          "sijunb_PBS": [
+            "GSM9036166",
+            "GSM9036167",
+            "GSM9036168"
+          ],
+          "sijunb_IL6": [
+            "GSM9036163",
+            "GSM9036164",
+            "GSM9036165"
+          ]
+        },
+        "genes": {
+          "PTGS2": {
+            "cells": {
+              "nts_PBS": {
+                "values": {
+                  "GSM9036160": -2.315775867905767,
+                  "GSM9036161": 0.19650978703327376
+                },
+                "n": 2,
+                "mean": -1.0596330404362466,
+                "sd": 1.7764542228850826
+              },
+              "nts_IL6": {
+                "values": {
+                  "GSM9036157": -3.4879338618057907,
+                  "GSM9036158": -5.145072497251872,
+                  "GSM9036159": -2.0961096220243527
+                },
+                "n": 3,
+                "mean": -3.5763719936940053,
+                "sd": 1.5264041506127477
+              },
+              "sijunb_PBS": {
+                "values": {
+                  "GSM9036166": -1.4311772019340967,
+                  "GSM9036167": -1.739336498628953,
+                  "GSM9036168": -1.2743825106195699
+                },
+                "n": 3,
+                "mean": -1.4816320703942065,
+                "sd": 0.2365477183465371
+              },
+              "sijunb_IL6": {
+                "values": {
+                  "GSM9036163": -5.825031171450623,
+                  "GSM9036164": -5.557170880491237,
+                  "GSM9036165": -5.785645656722374
+                },
+                "n": 3,
+                "mean": -5.722615902888077,
+                "sd": 0.14462657525337655
+              }
+            },
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 1.7242448792361122,
+            "se": 1.542775173655326,
+            "zero_variance_cells": [],
+            "df": 2.029401096772919,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -4.82246945396316,
+                "high": 8.270959212435384,
+                "half_width": 6.546714333199272,
+                "includes_zero": true,
+                "ratio_low": 0.03534207475707668,
+                "ratio_high": 308.8921103936048
+              }
+            },
+            "ratio": 3.304071436485895,
+            "position": "at_or_above_threshold"
+          },
+          "PCDH17": {
+            "cells": {
+              "nts_PBS": {
+                "values": {
+                  "GSM9036160": -1.6609113539544549,
+                  "GSM9036161": -1.578783925792032
+                },
+                "n": 2,
+                "mean": -1.6198476398732433,
+                "sd": 0.05807286137506028
+              },
+              "nts_IL6": {
+                "values": {
+                  "GSM9036157": -3.4593458383928453,
+                  "GSM9036158": -3.519892896454315,
+                  "GSM9036159": -3.024732520692919
+                },
+                "n": 3,
+                "mean": -3.3346570851800266,
+                "sd": 0.27010444889776813
+              },
+              "sijunb_PBS": {
+                "values": {
+                  "GSM9036166": -2.8526409703723736,
+                  "GSM9036167": -3.116899292489134,
+                  "GSM9036168": -3.101661974659302
+                },
+                "n": 3,
+                "mean": -3.0237340791736034,
+                "sd": 0.14836671753838146
+              },
+              "sijunb_IL6": {
+                "values": {
+                  "GSM9036163": -5.247973868814812,
+                  "GSM9036164": -5.183625510130857,
+                  "GSM9036165": -5.187008219104141
+                },
+                "n": 3,
+                "mean": -5.20620253268327,
+                "sd": 0.0362145560743218
+              }
+            },
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 0.46765900820288353,
+            "se": 0.18379270578704657,
+            "zero_variance_cells": [],
+            "df": 3.5049415576592016,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -0.07235334551048878,
+                "high": 1.0076713619162558,
+                "half_width": 0.5400123537133723,
+                "includes_zero": true,
+                "ratio_low": 0.9510853075674046,
+                "ratio_high": 2.01066309050959
+              }
+            },
+            "ratio": 1.3828637401608814,
+            "position": "between_zero_and_threshold"
+          }
+        },
+        "finite_classification": "intermediate",
+        "both_estimates_positive": true
+      },
+      "submitter_counts": {
+        "groups": {
+          "nts_PBS": [
+            "GSM9036160",
+            "GSM9036161"
+          ],
+          "nts_IL6": [
+            "GSM9036157",
+            "GSM9036158",
+            "GSM9036159"
+          ],
+          "sijunb_PBS": [
+            "GSM9036166",
+            "GSM9036167",
+            "GSM9036168"
+          ],
+          "sijunb_IL6": [
+            "GSM9036163",
+            "GSM9036164",
+            "GSM9036165"
+          ]
+        },
+        "genes": {
+          "PTGS2": {
+            "cells": {
+              "nts_PBS": {
+                "values": {
+                  "GSM9036160": -2.3159665366486455,
+                  "GSM9036161": 0.20686272304284362
+                },
+                "n": 2,
+                "mean": -1.054551906802901,
+                "sd": 1.7839096773036895
+              },
+              "nts_IL6": {
+                "values": {
+                  "GSM9036157": -3.4940856184678144,
+                  "GSM9036158": -5.168304193557074,
+                  "GSM9036159": -2.086730791464836
+                },
+                "n": 3,
+                "mean": -3.5830402011632416,
+                "sd": 1.5427113620044002
+              },
+              "sijunb_PBS": {
+                "values": {
+                  "GSM9036166": -1.4194724706191852,
+                  "GSM9036167": -1.6922539453598133,
+                  "GSM9036168": -1.2984984287525398
+                },
+                "n": 3,
+                "mean": -1.4700749482438462,
+                "sd": 0.2016960826862558
+              },
+              "sijunb_IL6": {
+                "values": {
+                  "GSM9036163": -5.833945185959177,
+                  "GSM9036164": -5.571169331022533,
+                  "GSM9036165": -5.792553122332916
+                },
+                "n": 3,
+                "mean": -5.732555879771542,
+                "sd": 0.14128885065937533
+              }
+            },
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 1.7339926371673555,
+            "se": 1.5507098160429338,
+            "zero_variance_cells": [],
+            "df": 2.0313983482337266,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -4.840313946785708,
+                "high": 8.308299221120418,
+                "half_width": 6.574306583953063,
+                "includes_zero": true,
+                "ratio_low": 0.034907625943290714,
+                "ratio_high": 316.9912529782414
+              }
+            },
+            "ratio": 3.326471416720651,
+            "position": "at_or_above_threshold"
+          },
+          "PCDH17": {
+            "cells": {
+              "nts_PBS": {
+                "values": {
+                  "GSM9036160": -1.8178472958752465,
+                  "GSM9036161": -1.3674328526264565
+                },
+                "n": 2,
+                "mean": -1.5926400742508515,
+                "sd": 0.31849110716558277
+              },
+              "nts_IL6": {
+                "values": {
+                  "GSM9036157": -3.2552253789113244,
+                  "GSM9036158": -3.452538182118499,
+                  "GSM9036159": -2.8521032640476647
+                },
+                "n": 3,
+                "mean": -3.1866222750258295,
+                "sd": 0.30603972308627747
+              },
+              "sijunb_PBS": {
+                "values": {
+                  "GSM9036166": -2.6308518992332153,
+                  "GSM9036167": -2.962077516856246,
+                  "GSM9036168": -2.8727742506764486
+                },
+                "n": 3,
+                "mean": -2.821901222255303,
+                "sd": 0.17137284267932754
+              },
+              "sijunb_IL6": {
+                "values": {
+                  "GSM9036163": -5.027524833501457,
+                  "GSM9036164": -4.959667189104886,
+                  "GSM9036165": -5.014480233218341
+                },
+                "n": 3,
+                "mean": -5.000557418608228,
+                "sd": 0.03600761795458779
+              }
+            },
+            "coefficients": {
+              "nts_PBS": -1,
+              "nts_IL6": 1,
+              "sijunb_PBS": 1,
+              "sijunb_IL6": -1
+            },
+            "estimate": 0.5846739955779467,
+            "se": 0.3035788694232086,
+            "zero_variance_cells": [],
+            "df": 2.733043551348979,
+            "intervals": {
+              "ordinary": {
+                "confidence": 0.95,
+                "low": -0.4370930762091476,
+                "high": 1.606441067365041,
+                "half_width": 1.0217670717870944,
+                "includes_zero": true,
+                "ratio_low": 0.7386213777177643,
+                "ratio_high": 3.0449975500485733
+              }
+            },
+            "ratio": 1.4997000652010701,
+            "position": "at_or_above_threshold"
+          }
+        },
+        "finite_classification": "supported",
+        "both_estimates_positive": true,
+        "status": "completed",
+        "columns": {
+          "GSM9036160": "PBS.NTS.exp2.BAM",
+          "GSM9036161": "PBS.NTS.exp3.BAM",
+          "GSM9036157": "IL6.NTS.exp1.BAM",
+          "GSM9036158": "IL6.NTS.exp2.BAM",
+          "GSM9036159": "IL6.NTS.exp3.BAM",
+          "GSM9036166": "sijunb.pbs.1.BAM",
+          "GSM9036167": "sijunb.pbs.2.BAM",
+          "GSM9036168": "sijunb.pbs.3.BAM",
+          "GSM9036163": "sijunb.IL6.1.BAM",
+          "GSM9036164": "sijunb.IL6.2.BAM",
+          "GSM9036165": "sijunb.IL6.3.BAM",
+          "GSM9036162": "PBS.si1.exp1.BAM"
+        },
+        "counts": {
+          "GSM9036160": {
+            "PTGS2": 48.0,
+            "PCDH17": 68.0,
+            "SOCS3": 241.0
+          },
+          "GSM9036161": {
+            "PTGS2": 269.0,
+            "PCDH17": 90.0,
+            "SOCS3": 233.0
+          },
+          "GSM9036157": {
+            "PTGS2": 1499.0,
+            "PCDH17": 1769.0,
+            "SOCS3": 16895.0
+          },
+          "GSM9036158": {
+            "PTGS2": 284.0,
+            "PCDH17": 934.0,
+            "SOCS3": 10230.0
+          },
+          "GSM9036159": {
+            "PTGS2": 1333.0,
+            "PCDH17": 784.0,
+            "SOCS3": 5664.0
+          },
+          "GSM9036166": {
+            "PTGS2": 304.0,
+            "PCDH17": 131.0,
+            "SOCS3": 814.0
+          },
+          "GSM9036167": {
+            "PTGS2": 319.0,
+            "PCDH17": 132.0,
+            "SOCS3": 1032.0
+          },
+          "GSM9036168": {
+            "PTGS2": 403.0,
+            "PCDH17": 135.0,
+            "SOCS3": 992.0
+          },
+          "GSM9036163": {
+            "PTGS2": 551.0,
+            "PCDH17": 964.0,
+            "SOCS3": 31458.0
+          },
+          "GSM9036164": {
+            "PTGS2": 583.0,
+            "PCDH17": 891.0,
+            "SOCS3": 27741.0
+          },
+          "GSM9036165": {
+            "PTGS2": 387.0,
+            "PCDH17": 664.0,
+            "SOCS3": 21478.0
+          }
+        },
+        "integer_valued": true
+      }
+    },
+    "classification_dependency": {
+      "disputed_as_control": {
+        "finite_classification": {
+          "primary": "intermediate",
+          "sensitivity": "supported",
+          "changed": true
+        }
+      },
+      "disputed_as_knockdown": {
+        "finite_classification": {
+          "primary": "intermediate",
+          "sensitivity": "intermediate",
+          "changed": false
+        }
+      },
+      "zero_offset": {
+        "finite_classification": {
+          "primary": "intermediate",
+          "sensitivity": "intermediate",
+          "changed": false
+        }
+      },
+      "submitter_counts": {
+        "finite_classification": {
+          "primary": "intermediate",
+          "sensitivity": "supported",
+          "changed": true
+        }
+      }
+    },
+    "failed_sections": []
+  }
+}

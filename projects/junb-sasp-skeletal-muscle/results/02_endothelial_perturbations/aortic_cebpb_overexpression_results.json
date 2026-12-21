@@ -1,0 +1,1514 @@
+{
+  "status": "completed",
+  "provenance": {
+    "script_sha256": "f65115a8e15c1d48306c2f95363852a08968ed118b74bb6b7832e164e24af2da",
+    "inputs": {
+      "soft": {
+        "path": "data/runs/iteration_109/inputs/GSE278347_family.soft.gz",
+        "expected_sha256": "89e4cb03de81a09e9b47741254dcdb9558ce318f90430c912361710db2b356b0",
+        "bytes": 3808,
+        "sha256": "89e4cb03de81a09e9b47741254dcdb9558ce318f90430c912361710db2b356b0",
+        "status": "verified"
+      },
+      "matrix": {
+        "path": "data/runs/iteration_109/inputs/GSE278347_1_genes_fpkm_expression.txt.gz",
+        "expected_sha256": "d8054c06f13dd7cd21d77d8316ee413baae4027d0889467191916150e0b34962",
+        "bytes": 9192821,
+        "sha256": "d8054c06f13dd7cd21d77d8316ee413baae4027d0889467191916150e0b34962",
+        "status": "verified"
+      },
+      "target_id": {
+        "path": "data/runs/iteration_109/inputs/CEBPB.hgnc.json",
+        "expected_sha256": "e0af4f274b4209505865bbcc47123434cb82d1022d5bad6835bdcfc0aa011a84",
+        "bytes": 1263,
+        "sha256": "e0af4f274b4209505865bbcc47123434cb82d1022d5bad6835bdcfc0aa011a84",
+        "status": "verified"
+      },
+      "panel_ids": {
+        "path": "data/runs/iteration_090/sources/hgnc_ids.json",
+        "expected_sha256": "fb362bc4726274ba3670bde2785c5102952384a0806aad933274b1c9dc7b392e",
+        "bytes": 418,
+        "sha256": "fb362bc4726274ba3670bde2785c5102952384a0806aad933274b1c9dc7b392e",
+        "status": "verified"
+      },
+      "heatmap": {
+        "path": "data/runs/iteration_109/inputs/Fan_heatmap.xlsx",
+        "expected_sha256": "76c2e22a2a44357a4e208dad4a4578e8580b552531b2595a723ac00e36870a3a",
+        "bytes": 11091,
+        "sha256": "76c2e22a2a44357a4e208dad4a4578e8580b552531b2595a723ac00e36870a3a",
+        "status": "verified"
+      }
+    },
+    "started_utc": "2026-11-19T21:29:00.444884+00:00",
+    "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "packages": {
+      "PyYAML": "6.0.2",
+      "openpyxl": "3.1.5"
+    },
+    "cpu_affinity": [
+      0
+    ],
+    "gpu": null,
+    "cuda": null,
+    "seeds": [],
+    "runs": 1,
+    "registration_files": {
+      "brief.md": "57e2585075af6b4076581bbfe6d76984ff462cbc8cdf3d2cbb41ee4c46a47650",
+      "design.yaml": "3b6bbf142c4ccaa93c774780b013ee25ed7ba9f726ce50d56376a76518224680",
+      "sources.md": "4f5bf6bf62dbc3d3b3dc0812a1d0862de3760a03f0417d89660b9dd8c884663a",
+      "inputs.sha256": "91f58664833fe1f2b0c6d41a0d7721641c0ade9af4451ce16f94c5ba0e44fb9f"
+    },
+    "finished_utc": "2026-11-19T21:29:01.033484+00:00",
+    "max_rss_kib": 50704
+  },
+  "exp_109_haec": {
+    "status": "completed",
+    "pattern": "POSITIVE",
+    "decision": "SUPPORTED",
+    "reasons": [],
+    "technical_errors": {},
+    "definitions": {
+      "valid_entries": "Finite nonnegative FPKM values; the denominator of every library summary. Other entries are listed in invalid_entries with their text and excluded.",
+      "usable_library": "SOFT-qualified, exactly one FPKM column, at least one positive FPKM.",
+      "identity": "resolved = exactly one row has the stable ID and exactly that row has the symbol.",
+      "difference": "Arithmetic mean overexpression minus arithmetic mean control at full precision; zero is nonpositive.",
+      "score": "Equal-weight mean of the members' log2(1 + FPKM) within each library."
+    },
+    "hypothesis": "H109A",
+    "source": "GSE278347",
+    "unit": "deposited expression library",
+    "scale": "log2(1 + FPKM) per gene and equal-weight mean across fixed genes per library",
+    "contrast": "unpaired arithmetic mean overexpression minus arithmetic mean control",
+    "libraries": {
+      "VC1": {
+        "gsm": "GSM8545172",
+        "arm": "control",
+        "soft": {
+          "title": [
+            "HAECs, AdControl, RNA-seq rep1"
+          ],
+          "description": [
+            "VC1"
+          ],
+          "source_name_ch1": [
+            "Human aortic endothelial cells"
+          ],
+          "organism_ch1": [
+            "Homo sapiens"
+          ],
+          "characteristics_ch1": [
+            "cell type: Human aortic endothelial cells",
+            "genotype: WT"
+          ]
+        },
+        "checks": {
+          "soft_record": true,
+          "accession": true,
+          "description_key": true,
+          "title_condition": true,
+          "source": true,
+          "organism": true,
+          "cell_type": true,
+          "genotype": true,
+          "grch38": true,
+          "fpkm_declared": true
+        },
+        "qc": {
+          "column": "FPKM.VC1",
+          "entries": 30872,
+          "valid_entries": 30872,
+          "invalid_entries": 0,
+          "zero_entries": 6405,
+          "positive_entries": 24467,
+          "fpkm_sum": 254771.57509468604
+        },
+        "problems": [],
+        "usable": true,
+        "targets_measured": 13,
+        "targets_detected": 13
+      },
+      "VC2": {
+        "gsm": "GSM8545173",
+        "arm": "control",
+        "soft": {
+          "title": [
+            "HAECs, AdControl, RNA-seq rep2"
+          ],
+          "description": [
+            "VC2"
+          ],
+          "source_name_ch1": [
+            "Human aortic endothelial cells"
+          ],
+          "organism_ch1": [
+            "Homo sapiens"
+          ],
+          "characteristics_ch1": [
+            "cell type: Human aortic endothelial cells",
+            "genotype: WT"
+          ]
+        },
+        "checks": {
+          "soft_record": true,
+          "accession": true,
+          "description_key": true,
+          "title_condition": true,
+          "source": true,
+          "organism": true,
+          "cell_type": true,
+          "genotype": true,
+          "grch38": true,
+          "fpkm_declared": true
+        },
+        "qc": {
+          "column": "FPKM.VC2",
+          "entries": 30872,
+          "valid_entries": 30872,
+          "invalid_entries": 0,
+          "zero_entries": 7324,
+          "positive_entries": 23548,
+          "fpkm_sum": 265468.62768564833
+        },
+        "problems": [],
+        "usable": true,
+        "targets_measured": 13,
+        "targets_detected": 12
+      },
+      "VC3": {
+        "gsm": "GSM8545174",
+        "arm": "control",
+        "soft": {
+          "title": [
+            "HAECs, AdControl, RNA-seq rep3"
+          ],
+          "description": [
+            "VC3"
+          ],
+          "source_name_ch1": [
+            "Human aortic endothelial cells"
+          ],
+          "organism_ch1": [
+            "Homo sapiens"
+          ],
+          "characteristics_ch1": [
+            "cell type: Human aortic endothelial cells",
+            "genotype: WT"
+          ]
+        },
+        "checks": {
+          "soft_record": true,
+          "accession": true,
+          "description_key": true,
+          "title_condition": true,
+          "source": true,
+          "organism": true,
+          "cell_type": true,
+          "genotype": true,
+          "grch38": true,
+          "fpkm_declared": true
+        },
+        "qc": {
+          "column": "FPKM.VC3",
+          "entries": 30872,
+          "valid_entries": 30872,
+          "invalid_entries": 0,
+          "zero_entries": 6573,
+          "positive_entries": 24299,
+          "fpkm_sum": 261550.22434477264
+        },
+        "problems": [],
+        "usable": true,
+        "targets_measured": 13,
+        "targets_detected": 12
+      },
+      "CEBPB1": {
+        "gsm": "GSM8545175",
+        "arm": "overexpression",
+        "soft": {
+          "title": [
+            "HAECs, AdCEBPB, RNA-seq rep1"
+          ],
+          "description": [
+            "CEBPB1"
+          ],
+          "source_name_ch1": [
+            "Human aortic endothelial cells"
+          ],
+          "organism_ch1": [
+            "Homo sapiens"
+          ],
+          "characteristics_ch1": [
+            "cell type: Human aortic endothelial cells",
+            "genotype: CEBPB overexpression"
+          ]
+        },
+        "checks": {
+          "soft_record": true,
+          "accession": true,
+          "description_key": true,
+          "title_condition": true,
+          "source": true,
+          "organism": true,
+          "cell_type": true,
+          "genotype": true,
+          "grch38": true,
+          "fpkm_declared": true
+        },
+        "qc": {
+          "column": "FPKM.CEBPB1",
+          "entries": 30872,
+          "valid_entries": 30872,
+          "invalid_entries": 0,
+          "zero_entries": 7541,
+          "positive_entries": 23331,
+          "fpkm_sum": 259204.20362793186
+        },
+        "problems": [],
+        "usable": true,
+        "targets_measured": 13,
+        "targets_detected": 13
+      },
+      "CEBPB2": {
+        "gsm": "GSM8545176",
+        "arm": "overexpression",
+        "soft": {
+          "title": [
+            "HAECs, AdCEBPB, RNA-seq rep2"
+          ],
+          "description": [
+            "CEBPB2"
+          ],
+          "source_name_ch1": [
+            "Human aortic endothelial cells"
+          ],
+          "organism_ch1": [
+            "Homo sapiens"
+          ],
+          "characteristics_ch1": [
+            "cell type: Human aortic endothelial cells",
+            "genotype: CEBPB overexpression"
+          ]
+        },
+        "checks": {
+          "soft_record": true,
+          "accession": true,
+          "description_key": true,
+          "title_condition": true,
+          "source": true,
+          "organism": true,
+          "cell_type": true,
+          "genotype": true,
+          "grch38": true,
+          "fpkm_declared": true
+        },
+        "qc": {
+          "column": "FPKM.CEBPB2",
+          "entries": 30872,
+          "valid_entries": 30872,
+          "invalid_entries": 0,
+          "zero_entries": 7190,
+          "positive_entries": 23682,
+          "fpkm_sum": 263341.0966004908
+        },
+        "problems": [],
+        "usable": true,
+        "targets_measured": 13,
+        "targets_detected": 13
+      },
+      "CEBPB3": {
+        "gsm": "GSM8545177",
+        "arm": "overexpression",
+        "soft": {
+          "title": [
+            "HAECs, AdCEBPB, RNA-seq rep3"
+          ],
+          "description": [
+            "CEBPB3"
+          ],
+          "source_name_ch1": [
+            "Human aortic endothelial cells"
+          ],
+          "organism_ch1": [
+            "Homo sapiens"
+          ],
+          "characteristics_ch1": [
+            "cell type: Human aortic endothelial cells",
+            "genotype: CEBPB overexpression"
+          ]
+        },
+        "checks": {
+          "soft_record": true,
+          "accession": true,
+          "description_key": true,
+          "title_condition": true,
+          "source": true,
+          "organism": true,
+          "cell_type": true,
+          "genotype": true,
+          "grch38": true,
+          "fpkm_declared": true
+        },
+        "qc": {
+          "column": "FPKM.CEBPB3",
+          "entries": 30872,
+          "valid_entries": 30872,
+          "invalid_entries": 0,
+          "zero_entries": 7744,
+          "positive_entries": 23128,
+          "fpkm_sum": 265164.02995579096
+        },
+        "problems": [],
+        "usable": true,
+        "targets_measured": 13,
+        "targets_detected": 13
+      }
+    },
+    "matrix": {
+      "rows": 30872,
+      "fields": 29,
+      "header": [
+        "gene_id",
+        "chr",
+        "start",
+        "end",
+        "strand",
+        "gene_name",
+        "EntrezID",
+        "transcript_id",
+        "GO",
+        "KEGG",
+        "KO_ENTRY",
+        "EC",
+        "TF_Family",
+        "Description",
+        "trans_type",
+        "DO",
+        "Reactome",
+        "FPKM.CEBPB1",
+        "FPKM.CEBPB2",
+        "FPKM.CEBPB3",
+        "FPKM.VC1",
+        "FPKM.VC2",
+        "FPKM.VC3",
+        "count.CEBPB1",
+        "count.CEBPB2",
+        "count.CEBPB3",
+        "count.VC1",
+        "count.VC2",
+        "count.VC3"
+      ],
+      "fpkm_columns": [
+        "FPKM.CEBPB1",
+        "FPKM.CEBPB2",
+        "FPKM.CEBPB3",
+        "FPKM.VC1",
+        "FPKM.VC2",
+        "FPKM.VC3"
+      ],
+      "count_columns_unused": [
+        "count.CEBPB1",
+        "count.CEBPB2",
+        "count.CEBPB3",
+        "count.VC1",
+        "count.VC2",
+        "count.VC3"
+      ],
+      "unique_gene_ids": 30872,
+      "duplicated_gene_ids": {},
+      "unversioned_ensembl_ids": 30872
+    },
+    "invalid_entries": [],
+    "usable_libraries_by_arm": {
+      "control": 3,
+      "overexpression": 3
+    },
+    "genes": {
+      "CEBPB": {
+        "ensembl_id": "ENSG00000172216",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 11419,
+            "gene_id": "ENSG00000172216",
+            "gene_name": "CEBPB"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "2.93958",
+          "VC2": "2.190656",
+          "VC3": "3.203467",
+          "CEBPB1": "60.159184",
+          "CEBPB2": "42.200283",
+          "CEBPB3": "59.082912"
+        },
+        "fpkm": {
+          "VC1": 2.93958,
+          "VC2": 2.190656,
+          "VC3": 3.203467,
+          "CEBPB1": 60.159184,
+          "CEBPB2": 42.200283,
+          "CEBPB3": 59.082912
+        },
+        "log2_1p_fpkm": {
+          "VC1": 1.9780418316574555,
+          "VC2": 1.673853073096493,
+          "VC3": 2.0715797470340096,
+          "CEBPB1": 5.934497252943064,
+          "CEBPB2": 5.4329688582334965,
+          "CEBPB3": 5.9088828316102315
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 2.777901,
+            "min": 2.190656,
+            "max": 3.203467
+          },
+          "overexpression": {
+            "mean": 53.81412633333334,
+            "min": 42.200283,
+            "max": 60.159184
+          }
+        },
+        "raw_difference": 51.03622533333334,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 1.9078248839293195,
+            "min": 1.673853073096493,
+            "max": 2.0715797470340096
+          },
+          "overexpression": {
+            "mean": 5.758782980928931,
+            "min": 5.4329688582334965,
+            "max": 5.934497252943064
+          }
+        },
+        "difference": 3.8509580969996113,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "CCL2": {
+        "ensembl_id": "ENSG00000108691",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 3242,
+            "gene_id": "ENSG00000108691",
+            "gene_name": "CCL2"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "72.015337648062",
+          "VC2": "62.4796942909561",
+          "VC3": "80.1995391074935",
+          "CEBPB1": "92.8675244444444",
+          "CEBPB2": "87.2711624511628",
+          "CEBPB3": "88.5889453167959"
+        },
+        "fpkm": {
+          "VC1": 72.015337648062,
+          "VC2": 62.4796942909561,
+          "VC3": 80.1995391074935,
+          "CEBPB1": 92.8675244444444,
+          "CEBPB2": 87.2711624511628,
+          "CEBPB3": 88.5889453167959
+        },
+        "log2_1p_fpkm": {
+          "VC1": 6.190127644148124,
+          "VC2": 5.988223275266135,
+          "VC3": 6.343399633514309,
+          "CEBPB1": 6.552554206687427,
+          "CEBPB2": 6.463870291721613,
+          "CEBPB3": 6.485248819128181
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 71.56485701550386,
+            "min": 62.4796942909561,
+            "max": 80.1995391074935
+          },
+          "overexpression": {
+            "mean": 89.57587740413436,
+            "min": 87.2711624511628,
+            "max": 92.8675244444444
+          }
+        },
+        "raw_difference": 18.0110203886305,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 6.173916850976188,
+            "min": 5.988223275266135,
+            "max": 6.343399633514309
+          },
+          "overexpression": {
+            "mean": 6.5005577725124075,
+            "min": 6.463870291721613,
+            "max": 6.552554206687427
+          }
+        },
+        "difference": 0.32664092153621915,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "CXCL1": {
+        "ensembl_id": "ENSG00000163739",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 9744,
+            "gene_id": "ENSG00000163739",
+            "gene_name": "CXCL1"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "1.9019343979442",
+          "VC2": "1.9168027958884",
+          "VC3": "2.10039357856094",
+          "CEBPB1": "83.927116938326",
+          "CEBPB2": "67.8974909045521",
+          "CEBPB3": "96.4542972378855"
+        },
+        "fpkm": {
+          "VC1": 1.9019343979442,
+          "VC2": 1.9168027958884,
+          "VC3": 2.10039357856094,
+          "CEBPB1": 83.927116938326,
+          "CEBPB2": 67.8974909045521,
+          "CEBPB3": 96.4542972378855
+        },
+        "log2_1p_fpkm": {
+          "VC1": 1.537014905748441,
+          "VC2": 1.5443878493792889,
+          "VC3": 1.6324513696272749,
+          "CEBPB1": 6.408153369821223,
+          "CEBPB2": 6.106379538985686,
+          "CEBPB3": 6.606653897272523
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 1.9730435907978467,
+            "min": 1.9019343979442,
+            "max": 2.10039357856094
+          },
+          "overexpression": {
+            "mean": 82.7596350269212,
+            "min": 67.8974909045521,
+            "max": 96.4542972378855
+          }
+        },
+        "raw_difference": 80.78659143612336,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 1.5712847082516683,
+            "min": 1.537014905748441,
+            "max": 1.6324513696272749
+          },
+          "overexpression": {
+            "mean": 6.373728935359811,
+            "min": 6.106379538985686,
+            "max": 6.606653897272523
+          }
+        },
+        "difference": 4.8024442271081424,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "CXCL2": {
+        "ensembl_id": "ENSG00000081041",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 1396,
+            "gene_id": "ENSG00000081041",
+            "gene_name": "CXCL2"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "1.78630960729614",
+          "VC2": "1.48935578111588",
+          "VC3": "1.44454746494993",
+          "CEBPB1": "9.97779681759657",
+          "CEBPB2": "8.472944481402",
+          "CEBPB3": "11.9597909856939"
+        },
+        "fpkm": {
+          "VC1": 1.78630960729614,
+          "VC2": 1.48935578111588,
+          "VC3": 1.44454746494993,
+          "CEBPB1": 9.97779681759657,
+          "CEBPB2": 8.472944481402,
+          "CEBPB3": 11.9597909856939
+        },
+        "log2_1p_fpkm": {
+          "VC1": 1.4783555752735218,
+          "VC2": 1.3157724364138779,
+          "VC3": 1.2895674179388399,
+          "CEBPB1": 3.4565166374579883,
+          "CEBPB2": 3.2438129292254145,
+          "CEBPB3": 3.6959705456458174
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 1.5734042844539833,
+            "min": 1.44454746494993,
+            "max": 1.78630960729614
+          },
+          "overexpression": {
+            "mean": 10.136844094897489,
+            "min": 8.472944481402,
+            "max": 11.9597909856939
+          }
+        },
+        "raw_difference": 8.563439810443505,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 1.361231809875413,
+            "min": 1.2895674179388399,
+            "max": 1.4783555752735218
+          },
+          "overexpression": {
+            "mean": 3.4654333707764065,
+            "min": 3.2438129292254145,
+            "max": 3.6959705456458174
+          }
+        },
+        "difference": 2.1042015609009934,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "CXCL3": {
+        "ensembl_id": "ENSG00000163734",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 9739,
+            "gene_id": "ENSG00000163734",
+            "gene_name": "CXCL3"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "0.133999754393871",
+          "VC2": "0.223261391167192",
+          "VC3": "0.121453845425867",
+          "CEBPB1": "4.47777355114917",
+          "CEBPB2": "3.95990357458315",
+          "CEBPB3": "5.38786191527715"
+        },
+        "fpkm": {
+          "VC1": 0.133999754393871,
+          "VC2": 0.223261391167192,
+          "VC3": 0.121453845425867,
+          "CEBPB1": 4.47777355114917,
+          "CEBPB2": 3.95990357458315,
+          "CEBPB3": 5.38786191527715
+        },
+        "log2_1p_fpkm": {
+          "VC1": 0.18142032781560666,
+          "VC2": 0.29073271739502854,
+          "VC3": 0.16537024606357473,
+          "CEBPB1": 2.453589626870826,
+          "CEBPB2": 2.310312073470429,
+          "CEBPB3": 2.675333126728788
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 0.15957166366231,
+            "min": 0.121453845425867,
+            "max": 0.223261391167192
+          },
+          "overexpression": {
+            "mean": 4.608513013669824,
+            "min": 3.95990357458315,
+            "max": 5.38786191527715
+          }
+        },
+        "raw_difference": 4.448941350007514,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 0.21250776375806998,
+            "min": 0.16537024606357473,
+            "max": 0.29073271739502854
+          },
+          "overexpression": {
+            "mean": 2.4797449423566813,
+            "min": 2.310312073470429,
+            "max": 2.675333126728788
+          }
+        },
+        "difference": 2.267237178598611,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "CXCL6": {
+        "ensembl_id": "ENSG00000124875",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 5001,
+            "gene_id": "ENSG00000124875",
+            "gene_name": "CXCL6"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "0.0720356632352941",
+          "VC2": "0.128278558333333",
+          "VC3": "0.0962968348039216",
+          "CEBPB1": "6.28008621911765",
+          "CEBPB2": "4.01834018186274",
+          "CEBPB3": "7.48434816960784"
+        },
+        "fpkm": {
+          "VC1": 0.0720356632352941,
+          "VC2": 0.128278558333333,
+          "VC3": 0.0962968348039216,
+          "CEBPB1": 6.28008621911765,
+          "CEBPB2": 4.01834018186274,
+          "CEBPB3": 7.48434816960784
+        },
+        "log2_1p_fpkm": {
+          "VC1": 0.10035290049426979,
+          "VC2": 0.1741232956737716,
+          "VC3": 0.13263847723880895,
+          "CEBPB1": 2.863955536571896,
+          "CEBPB2": 2.3272102710762237,
+          "CEBPB3": 3.0848038255195833
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 0.0988703521241829,
+            "min": 0.0720356632352941,
+            "max": 0.128278558333333
+          },
+          "overexpression": {
+            "mean": 5.9275915235294105,
+            "min": 4.01834018186274,
+            "max": 7.48434816960784
+          }
+        },
+        "raw_difference": 5.828721171405228,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 0.1357048911356168,
+            "min": 0.10035290049426979,
+            "max": 0.1741232956737716
+          },
+          "overexpression": {
+            "mean": 2.7586565443892344,
+            "min": 2.3272102710762237,
+            "max": 3.0848038255195833
+          }
+        },
+        "difference": 2.6229516532536175,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "IL6": {
+        "ensembl_id": "ENSG00000136244",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 6434,
+            "gene_id": "ENSG00000136244",
+            "gene_name": "IL6"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "0.241479660726684",
+          "VC2": "0.395144045591298",
+          "VC3": "0.372682714417959",
+          "CEBPB1": "7.5239386584124",
+          "CEBPB2": "6.04539230062486",
+          "CEBPB3": "10.4397758694747"
+        },
+        "fpkm": {
+          "VC1": 0.241479660726684,
+          "VC2": 0.395144045591298,
+          "VC3": 0.372682714417959,
+          "CEBPB1": 7.5239386584124,
+          "CEBPB2": 6.04539230062486,
+          "CEBPB3": 10.4397758694747
+        },
+        "log2_1p_fpkm": {
+          "VC1": 0.3120606259053181,
+          "VC2": 0.4804140848728812,
+          "VC3": 0.45699819559860316,
+          "CEBPB1": 3.0915202109616935,
+          "CEBPB2": 2.8166800407305956,
+          "CEBPB3": 3.5159868816920445
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 0.336435473578647,
+            "min": 0.241479660726684,
+            "max": 0.395144045591298
+          },
+          "overexpression": {
+            "mean": 8.003035609503987,
+            "min": 6.04539230062486,
+            "max": 10.4397758694747
+          }
+        },
+        "raw_difference": 7.66660013592534,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 0.4164909687922675,
+            "min": 0.3120606259053181,
+            "max": 0.4804140848728812
+          },
+          "overexpression": {
+            "mean": 3.141395711128111,
+            "min": 2.8166800407305956,
+            "max": 3.5159868816920445
+          }
+        },
+        "difference": 2.7249047423358435,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "CXCL8": {
+        "ensembl_id": "ENSG00000169429",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 10943,
+            "gene_id": "ENSG00000169429",
+            "gene_name": "CXCL8"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "0.991033767387944",
+          "VC2": "0.664725756955178",
+          "VC3": "0.719938580757342",
+          "CEBPB1": "25.0037810436631",
+          "CEBPB2": "23.7396770227975",
+          "CEBPB3": "31.323727994204"
+        },
+        "fpkm": {
+          "VC1": 0.991033767387944,
+          "VC2": 0.664725756955178,
+          "VC3": 0.719938580757342,
+          "CEBPB1": 25.0037810436631,
+          "CEBPB2": 23.7396770227975,
+          "CEBPB3": 31.323727994204
+        },
+        "log2_1p_fpkm": {
+          "VC1": 0.99351768897907,
+          "VC2": 0.7352845306490132,
+          "VC3": 0.7823570470094063,
+          "CEBPB1": 4.700649506461952,
+          "CEBPB2": 4.628754760898901,
+          "CEBPB3": 5.014521692995244
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 0.7918993683668214,
+            "min": 0.664725756955178,
+            "max": 0.991033767387944
+          },
+          "overexpression": {
+            "mean": 26.68906202022153,
+            "min": 23.7396770227975,
+            "max": 31.323727994204
+          }
+        },
+        "raw_difference": 25.89716265185471,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 0.8370530888791632,
+            "min": 0.7352845306490132,
+            "max": 0.99351768897907
+          },
+          "overexpression": {
+            "mean": 4.781308653452032,
+            "min": 4.628754760898901,
+            "max": 5.014521692995244
+          }
+        },
+        "difference": 3.944255564572869,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "SERPINE1": {
+        "ensembl_id": "ENSG00000106366",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 2986,
+            "gene_id": "ENSG00000106366",
+            "gene_name": "SERPINE1"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "777.887085",
+          "VC2": "890.011169",
+          "VC3": "912.153442",
+          "CEBPB1": "1304.596191",
+          "CEBPB2": "1177.906982",
+          "CEBPB3": "1374.009277"
+        },
+        "fpkm": {
+          "VC1": 777.887085,
+          "VC2": 890.011169,
+          "VC3": 912.153442,
+          "CEBPB1": 1304.596191,
+          "CEBPB2": 1177.906982,
+          "CEBPB3": 1374.009277
+        },
+        "log2_1p_fpkm": {
+          "VC1": 9.605270386203019,
+          "VC2": 9.799299706100955,
+          "VC3": 9.834713494028511,
+          "CEBPB1": 10.350493038112452,
+          "CEBPB2": 10.203234176091419,
+          "CEBPB3": 10.425225636998835
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 860.017232,
+            "min": 777.887085,
+            "max": 912.153442
+          },
+          "overexpression": {
+            "mean": 1285.50415,
+            "min": 1177.906982,
+            "max": 1374.009277
+          }
+        },
+        "raw_difference": 425.48691799999995,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 9.746427862110828,
+            "min": 9.605270386203019,
+            "max": 9.834713494028511
+          },
+          "overexpression": {
+            "mean": 10.326317617067568,
+            "min": 10.203234176091419,
+            "max": 10.425225636998835
+          }
+        },
+        "difference": 0.5798897549567403,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "MMP1": {
+        "ensembl_id": "ENSG00000196611",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 14172,
+            "gene_id": "ENSG00000196611",
+            "gene_name": "MMP1"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "708.903667307524",
+          "VC2": "844.082797644266",
+          "VC3": "719.873918399927",
+          "CEBPB1": "2067.62043617604",
+          "CEBPB2": "1883.39949286377",
+          "CEBPB3": "1888.7534532027"
+        },
+        "fpkm": {
+          "VC1": 708.903667307524,
+          "VC2": 844.082797644266,
+          "VC3": 719.873918399927,
+          "CEBPB1": 2067.62043617604,
+          "CEBPB2": 1883.39949286377,
+          "CEBPB3": 1888.7534532027
+        },
+        "log2_1p_fpkm": {
+          "VC1": 9.471479456466879,
+          "VC2": 9.72294888726292,
+          "VC3": 9.493603142437411,
+          "CEBPB1": 11.01445323914876,
+          "CEBPB2": 10.87988913351744,
+          "CEBPB3": 10.88398231009072
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 757.6201277839056,
+            "min": 708.903667307524,
+            "max": 844.082797644266
+          },
+          "overexpression": {
+            "mean": 1946.5911274141702,
+            "min": 1883.39949286377,
+            "max": 2067.62043617604
+          }
+        },
+        "raw_difference": 1188.9709996302645,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 9.562677162055737,
+            "min": 9.471479456466879,
+            "max": 9.72294888726292
+          },
+          "overexpression": {
+            "mean": 10.926108227585638,
+            "min": 10.87988913351744,
+            "max": 11.01445323914876
+          }
+        },
+        "difference": 1.3634310655299018,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "MMP3": {
+        "ensembl_id": "ENSG00000149968",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 8195,
+            "gene_id": "ENSG00000149968",
+            "gene_name": "MMP3"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "0.030731263214671",
+          "VC2": "0",
+          "VC3": "0",
+          "CEBPB1": "0.37776526429342",
+          "CEBPB2": "1.32133326860841",
+          "CEBPB3": "0.932487610571737"
+        },
+        "fpkm": {
+          "VC1": 0.030731263214671,
+          "VC2": 0.0,
+          "VC3": 0.0,
+          "CEBPB1": 0.37776526429342,
+          "CEBPB2": 1.32133326860841,
+          "CEBPB3": 0.932487610571737
+        },
+        "log2_1p_fpkm": {
+          "VC1": 0.04366823594053915,
+          "VC2": 0.0,
+          "VC3": 0.0,
+          "CEBPB1": 0.4623301109108865,
+          "CEBPB2": 1.2149536620416976,
+          "CEBPB3": 0.9504591648750846
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 0.010243754404890334,
+            "min": 0.0,
+            "max": 0.030731263214671
+          },
+          "overexpression": {
+            "mean": 0.8771953811578558,
+            "min": 0.37776526429342,
+            "max": 1.32133326860841
+          }
+        },
+        "raw_difference": 0.8669516267529654,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 0.014556078646846384,
+            "min": 0.0,
+            "max": 0.04366823594053915
+          },
+          "overexpression": {
+            "mean": 0.8759143126092229,
+            "min": 0.4623301109108865,
+            "max": 1.2149536620416976
+          }
+        },
+        "difference": 0.8613582339623765,
+        "sign": "positive",
+        "detected_libraries": 4,
+        "all_libraries_zero": false
+      },
+      "PLAU": {
+        "ensembl_id": "ENSG00000122861",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 4769,
+            "gene_id": "ENSG00000122861",
+            "gene_name": "PLAU"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "4.89343325839268",
+          "VC2": "6.70988562461852",
+          "VC3": "5.4232487802645",
+          "CEBPB1": "5.05529102848423",
+          "CEBPB2": "5.01925579857579",
+          "CEBPB3": "4.83463577314344"
+        },
+        "fpkm": {
+          "VC1": 4.89343325839268,
+          "VC2": 6.70988562461852,
+          "VC3": 5.4232487802645,
+          "CEBPB1": 5.05529102848423,
+          "CEBPB2": 5.01925579857579,
+          "CEBPB3": 4.83463577314344
+        },
+        "log2_1p_fpkm": {
+          "VC1": 2.5591083304620814,
+          "VC2": 2.9467094580625406,
+          "VC3": 2.683303174866373,
+          "CEBPB1": 2.598196300177414,
+          "CEBPB2": 2.589585127836628,
+          "CEBPB3": 2.544642598575204
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 5.675522554425233,
+            "min": 4.89343325839268,
+            "max": 6.70988562461852
+          },
+          "overexpression": {
+            "mean": 4.969727533401153,
+            "min": 4.83463577314344,
+            "max": 5.05529102848423
+          }
+        },
+        "raw_difference": -0.7057950210240795,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 2.729706987796998,
+            "min": 2.5591083304620814,
+            "max": 2.9467094580625406
+          },
+          "overexpression": {
+            "mean": 2.5774746755297486,
+            "min": 2.544642598575204,
+            "max": 2.598196300177414
+          }
+        },
+        "difference": -0.15223231226724954,
+        "sign": "negative",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      },
+      "PLAUR": {
+        "ensembl_id": "ENSG00000011422",
+        "identifier_problem": null,
+        "identity": "resolved",
+        "matrix_rows": [
+          {
+            "line": 270,
+            "gene_id": "ENSG00000011422",
+            "gene_name": "PLAUR"
+          }
+        ],
+        "fpkm_text": {
+          "VC1": "3.43323718442899",
+          "VC2": "4.34434354767781",
+          "VC3": "3.97310511218308",
+          "CEBPB1": "5.72210286201481",
+          "CEBPB2": "5.20271581938524",
+          "CEBPB3": "5.74067663652681"
+        },
+        "fpkm": {
+          "VC1": 3.43323718442899,
+          "VC2": 4.34434354767781,
+          "VC3": 3.97310511218308,
+          "CEBPB1": 5.72210286201481,
+          "CEBPB2": 5.20271581938524,
+          "CEBPB3": 5.74067663652681
+        },
+        "log2_1p_fpkm": {
+          "VC1": 2.148360550783266,
+          "VC2": 2.4180127508135434,
+          "VC3": 2.314146924449073,
+          "CEBPB1": 2.748912619019502,
+          "CEBPB2": 2.6329000286086277,
+          "CEBPB3": 2.752893417989486
+        },
+        "problems": [],
+        "valid": true,
+        "arms_fpkm": {
+          "control": {
+            "mean": 3.91689528142996,
+            "min": 3.43323718442899,
+            "max": 4.34434354767781
+          },
+          "overexpression": {
+            "mean": 5.555165105975621,
+            "min": 5.20271581938524,
+            "max": 5.74067663652681
+          }
+        },
+        "raw_difference": 1.6382698245456608,
+        "arms_log2_1p": {
+          "control": {
+            "mean": 2.293506742015294,
+            "min": 2.148360550783266,
+            "max": 2.4180127508135434
+          },
+          "overexpression": {
+            "mean": 2.7115686885392054,
+            "min": 2.6329000286086277,
+            "max": 2.752893417989486
+          }
+        },
+        "difference": 0.4180619465239115,
+        "sign": "positive",
+        "detected_libraries": 6,
+        "all_libraries_zero": false
+      }
+    },
+    "panel_score": {
+      "members": [
+        "CCL2",
+        "CXCL1",
+        "CXCL2",
+        "CXCL3",
+        "CXCL6",
+        "IL6",
+        "CXCL8",
+        "SERPINE1",
+        "MMP1",
+        "MMP3",
+        "PLAU",
+        "PLAUR"
+      ],
+      "valid": true,
+      "libraries": {
+        "VC1": 2.8850613856850114,
+        "VC2": 2.951325749324163,
+        "VC3": 2.927379093564349,
+        "CEBPB1": 4.725110366850168,
+        "CEBPB2": 4.618131836183723,
+        "CEBPB3": 4.886310159792626
+      },
+      "arms": {
+        "control": {
+          "mean": 2.9212554095245076,
+          "min": 2.8850613856850114,
+          "max": 2.951325749324163
+        },
+        "overexpression": {
+          "mean": 4.743184120942172,
+          "min": 4.618131836183723,
+          "max": 4.886310159792626
+        }
+      },
+      "difference": 1.8219287114176645,
+      "sign": "positive"
+    },
+    "primary": {
+      "CEBPB": {
+        "valid": true,
+        "difference": 3.8509580969996113,
+        "sign": "positive"
+      },
+      "panel": {
+        "valid": true,
+        "difference": 1.8219287114176645,
+        "sign": "positive"
+      }
+    },
+    "cebpb_increase_observed": true,
+    "secondary": {
+      "component_directions": {
+        "genes": {
+          "higher": [
+            "CCL2",
+            "CXCL1",
+            "CXCL2",
+            "CXCL3",
+            "CXCL6",
+            "IL6",
+            "CXCL8",
+            "SERPINE1",
+            "MMP1",
+            "MMP3",
+            "PLAUR"
+          ],
+          "lower": [
+            "PLAU"
+          ],
+          "tied": [],
+          "unavailable": []
+        },
+        "counts": {
+          "higher": 11,
+          "lower": 1,
+          "tied": 0,
+          "unavailable": 0
+        }
+      },
+      "leave_one_library_out": {
+        "CEBPB": {
+          "values": {
+            "VC1": 3.88606657086368,
+            "VC2": 3.7339721915831987,
+            "VC3": 3.9328355285519567,
+            "CEBPB1": 3.7631009609925448,
+            "CEBPB2": 4.013865158347328,
+            "CEBPB3": 3.775908171658961
+          },
+          "range": [
+            3.7339721915831987,
+            4.013865158347328
+          ]
+        },
+        "panel": {
+          "values": {
+            "VC1": 1.8038316994979162,
+            "VC2": 1.8369638813174918,
+            "VC3": 1.8249905534375852,
+            "CEBPB1": 1.8309655884636675,
+            "CEBPB2": 1.8844548537968895,
+            "CEBPB3": 1.7503656919924384
+          },
+          "range": [
+            1.7503656919924384,
+            1.8844548537968895
+          ]
+        }
+      },
+      "leave_one_gene_out": {
+        "values": {
+          "CCL2": 1.9578639650432508,
+          "CXCL1": 1.550972755445803,
+          "CXCL2": 1.7962675432828163,
+          "CXCL3": 1.7814461234921244,
+          "CXCL6": 1.7491084439780331,
+          "IL6": 1.7398399813341938,
+          "CXCL8": 1.6289899065853737,
+          "SERPINE1": 1.9348413438232037,
+          "MMP1": 1.8636103155892796,
+          "MMP3": 1.909253300277237,
+          "PLAU": 2.0013978953890206,
+          "PLAUR": 1.9495529627716426
+        },
+        "range": [
+          1.550972755445803,
+          2.0013978953890206
+        ]
+      },
+      "figure_4a_subsets": {
+        "five": {
+          "members": [
+            "SERPINE1",
+            "CXCL1",
+            "CXCL2",
+            "CXCL3",
+            "IL6"
+          ],
+          "valid": true,
+          "libraries": {
+            "VC1": 2.622824364189181,
+            "VC2": 2.6861213588324064,
+            "VC3": 2.6758201446513605,
+            "CEBPB1": 5.1520545766448365,
+            "CEBPB2": 4.936083751700709,
+            "CEBPB3": 5.383834017667601
+          },
+          "arms": {
+            "control": {
+              "mean": 2.6615886225576495,
+              "min": 2.622824364189181,
+              "max": 2.6861213588324064
+            },
+            "overexpression": {
+              "mean": 5.157324115337715,
+              "min": 4.936083751700709,
+              "max": 5.383834017667601
+            }
+          },
+          "difference": 2.495735492780066,
+          "sign": "positive"
+        },
+        "seven": {
+          "members": [
+            "CCL2",
+            "CXCL6",
+            "CXCL8",
+            "MMP1",
+            "MMP3",
+            "PLAU",
+            "PLAUR"
+          ],
+          "valid": true,
+          "libraries": {
+            "VC1": 3.0723735438963184,
+            "VC2": 3.1407574568182746,
+            "VC3": 3.1070640570736257,
+            "CEBPB1": 4.420150216996834,
+            "CEBPB2": 4.391023325100162,
+            "CEBPB3": 4.530935975596215
+          },
+          "arms": {
+            "control": {
+              "mean": 3.106731685929406,
+              "min": 3.0723735438963184,
+              "max": 3.1407574568182746
+            },
+            "overexpression": {
+              "mean": 4.44736983923107,
+              "min": 4.391023325100162,
+              "max": 4.530935975596215
+            }
+          },
+          "difference": 1.3406381533016636,
+          "sign": "positive"
+        },
+        "weighted_contributions": {
+          "five": 1.039889788658361,
+          "seven": 0.7820389227593038
+        },
+        "membership": {
+          "panel_rows_in_heatmap": [
+            "CXCL1",
+            "CXCL2",
+            "CXCL3",
+            "IL6",
+            "SERPINE1"
+          ],
+          "verified": true
+        }
+      }
+    }
+  }
+}

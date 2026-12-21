@@ -1,0 +1,1659 @@
+{
+  "exp_155_baseline_growth": {
+    "status": "completed",
+    "hypothesis": "H155A",
+    "study": "GSE163434",
+    "sensitivity_study": "GSE157585",
+    "target": {
+      "ensembl": "ENSG00000171223",
+      "symbol": "JUNB"
+    },
+    "assumptions": [
+      "One person per design-table SubjectID; one pretreatment vastus lateralis library per person.",
+      "featureCounts columns: GSM accession for the 29 GSE157585 libraries (GSE163434 'Reanalysis of' relations); the literal GEO title for the two new baseline libraries (GSE163434 SOFT title, time point 1).",
+      "The two new baseline libraries carry no GEO arm field; their placebo status rests on notebook Treatment code 1, which every GEO plaPRT-coded reused baseline also has.",
+      "Sex code 2 indicator; site code 2 (UK) indicator; codes are the notebook's, without relabelling.",
+      "CT gain = wide avg_area_w16 minus avg_area_w0 in Decimal at displayed precision, so equal displayed gains tie exactly; long-table areas are concordance checks only (0.01 cm2).",
+      "CPM = 1e6 * JUNB count / sum of all deposited feature rows in that library, before any filtering.",
+      "Bootstrap and permutation inference assume independent participants within fixed site-by-sex strata, a representative conditional sampling mechanism and exchangeability within strata under the null.",
+      "Percentile interval coverage is nominal only; strata of 5 to 12 people may under-cover.",
+      "Subset analyses re-rank midranks within the retained people."
+    ],
+    "inputs": {
+      "manifest": {
+        "path": "experiments/batch_155/inputs.sha256",
+        "sha256": "6fd9a8b60db0756149d24e0aeaabd6a2c8690136619049fc9abef5dab07bcc39",
+        "expected_sha256": "6fd9a8b60db0756149d24e0aeaabd6a2c8690136619049fc9abef5dab07bcc39"
+      },
+      "counts.txt.gz": {
+        "path": "data/runs/iteration_098/sources/counts.txt.gz",
+        "expected_sha256": "ddecbf4ac764eaa0b55c85eac2a43f5843abd7fa018c4f7dac8d7038bfb3d182",
+        "verified_in": "sensitivity.shared_29_rsem",
+        "sha256": "ddecbf4ac764eaa0b55c85eac2a43f5843abd7fa018c4f7dac8d7038bfb3d182",
+        "bytes": 5393058
+      },
+      "GSE157585_family.soft.gz": {
+        "path": "data/runs/iteration_098/sources/GSE157585_family.soft.gz",
+        "expected_sha256": "a932793c3fa364a1e26e4efbf1fb9aefa54dd10a9411ee8cb82698f180a1c61f",
+        "sha256": "a932793c3fa364a1e26e4efbf1fb9aefa54dd10a9411ee8cb82698f180a1c61f",
+        "bytes": 10229
+      },
+      "masters.html": {
+        "path": "data/runs/iteration_098/sources/masters.html",
+        "expected_sha256": "9c631d01f75141af2392af5d054360ab2f79edc2db1753cb1d5f2d92f2e6c22a",
+        "sha256": "9c631d01f75141af2392af5d054360ab2f79edc2db1753cb1d5f2d92f2e6c22a",
+        "bytes": 4945595
+      },
+      "GSE163434_featureCounts.txt.gz": {
+        "path": "data/runs/iteration_155/sources/GSE163434_featureCounts.txt.gz",
+        "expected_sha256": "b8f2a4ce6dbda28279758f3a57b1703ec28a02ec05cf42252524beb9b2ca9585",
+        "sha256": "b8f2a4ce6dbda28279758f3a57b1703ec28a02ec05cf42252524beb9b2ca9585",
+        "bytes": 2638951
+      },
+      "GSE163434_family.soft.gz": {
+        "path": "data/runs/iteration_155/sources/GSE163434_family.soft.gz",
+        "expected_sha256": "e4e4536884bc0f96035ef1807943555fc2e7383690c4b7c16a392cea925c83a2",
+        "sha256": "e4e4536884bc0f96035ef1807943555fc2e7383690c4b7c16a392cea925c83a2",
+        "bytes": 2308
+      }
+    },
+    "methods": {
+      "predictor": "baseline JUNB CPM, featureCounts (GSE163434)",
+      "outcome": "wide avg_area_w16 - avg_area_w0 (cm2)",
+      "primary": "Pearson of residuals after OLS of global midranks (average ties) of CPM and CT gain on intercept + site code 2 + sex code 2 indicators (batch_098 partial)",
+      "floor_cpm": 1.0,
+      "ct_tolerance_cm2": "0.01",
+      "threshold": 0.5,
+      "p_value": "(1 + #|r_perm| >= |r_obs| - 1e-12) / (B + 1)"
+    },
+    "provenance": {
+      "started_utc": "2026-11-26T01:43:04.527459+00:00",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.2",
+        "beautifulsoup4": "4.14.3"
+      },
+      "provider": "local",
+      "cpu_affinity": [
+        0
+      ],
+      "gpu": null,
+      "cuda": null,
+      "seeds": {
+        "bootstrap": 155,
+        "permutation": 156
+      },
+      "independent_runs": 1,
+      "source_sha256": {
+        "experiments/batch_155/measure.py": "0877a6b325190d48c73a4811b30db3ca4141d87ba7ffb5555c8c55e1af10b9bb",
+        "experiments/batch_098/implement.py": "1c0762c0b6f1168f2ec721960b92ad63c77960d636ecb828d908dc5aa5ebe49b",
+        "experiments/batch_155/design.yaml": "62fcaec88d6695be428326980858ea4bf69af1827fc6e5be5fcf5e7643c0a274",
+        "experiments/batch_155/brief.md": "bfaf32d150b8e4878826eacdbdd28d99547bdfba2b071c12bec53deb29c1d6ed"
+      },
+      "finished_utc": "2026-11-26T01:43:14.235940+00:00"
+    },
+    "census": {
+      "notebook_tables": {
+        "design": {
+          "position": 0,
+          "rows": 31
+        },
+        "ct_wide": {
+          "position": 3,
+          "rows": 77
+        },
+        "long": {
+          "position": 4,
+          "rows": 53
+        },
+        "gsm": {
+          "position": 24,
+          "rows": 49
+        }
+      },
+      "gse157585_libraries": 136,
+      "gse163434_new_samples": [
+        "P_5_1",
+        "P_5_3",
+        "P_8_1",
+        "P_8_3"
+      ],
+      "gse163434_reanalysed_gsms": 49,
+      "featurecounts_columns": 53,
+      "people": 31,
+      "by_site": {
+        "UAB": 20,
+        "UK": 11
+      },
+      "strata_site_sex_codes": [
+        {
+          "site_code": "1",
+          "sex_code": "1",
+          "n": 12
+        },
+        {
+          "site_code": "1",
+          "sex_code": "2",
+          "n": 8
+        },
+        {
+          "site_code": "2",
+          "sex_code": "1",
+          "n": 6
+        },
+        {
+          "site_code": "2",
+          "sex_code": "2",
+          "n": 5
+        }
+      ],
+      "by_batch": {
+        "1": 20,
+        "3": 2,
+        "2": 9
+      },
+      "featurecounts_column_kind": {
+        "GSM": 29,
+        "literal SeqID": 2
+      },
+      "rsem_shared": 29,
+      "long_week16_row": 22,
+      "paired_week16_rna": 20,
+      "featurecounts": {
+        "libraries_in_header": 53,
+        "feature_rows": 58721,
+        "target_label": "ENSG00000171223.5_JUNB",
+        "fractional_values_present": false
+      },
+      "distributions": {
+        "featurecounts_library_total": {
+          "min": 14911352.0,
+          "median": 34357804.0,
+          "max": 62327767.0,
+          "mean": 35652436.22580645
+        },
+        "featurecounts_target_count": {
+          "min": 88.0,
+          "median": 256.0,
+          "max": 1271.0,
+          "mean": 283.4516129032258
+        },
+        "featurecounts_cpm": {
+          "min": 3.0067554328135655,
+          "median": 7.916687574095247,
+          "max": 39.69939654418471,
+          "mean": 8.345455911462425
+        },
+        "ct_w0_cm2": {
+          "min": 60.97,
+          "median": 100.225,
+          "max": 150.11,
+          "mean": 105.55274193548385
+        },
+        "ct_gain_cm2": {
+          "min": -5.245,
+          "median": 5.545,
+          "max": 21.345,
+          "mean": 6.187096774193549
+        },
+        "tied_ct_gain_values": {
+          "10.680": 2
+        },
+        "featurecounts_cpm_below_floor": []
+      }
+    },
+    "participants": [
+      {
+        "SubjectID": "UABMAS008",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "2",
+        "notebook_age": "72",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_008_1",
+        "featurecounts_column": "GSM4771047",
+        "GSM": "GSM4771047",
+        "rsem_column": "P_008_1",
+        "geo_title": "P_008_1: plaPRT_Subject-008_Biopsy-1",
+        "ct_w0_cm2": 129.775,
+        "ct_w16_cm2": 134.935,
+        "ct_gain_cm2": 5.16,
+        "ct_gain_decimal": "5.160",
+        "ct_w0_long": "129.775",
+        "ct_w16_long": null,
+        "ct_w16_source": "wide only (no long week-16 row)",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 457.0,
+          "library_total": 33357718.0,
+          "cpm": 13.699977918153754
+        },
+        "global_midrank": {
+          "cpm": 29.0,
+          "ct_gain": 14.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS012",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "2",
+        "notebook_age": "66",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_012_1",
+        "featurecounts_column": "GSM4771048",
+        "GSM": "GSM4771048",
+        "rsem_column": "P_012_1",
+        "geo_title": "P_012_1: plaPRT_Subject-012_Biopsy-1",
+        "ct_w0_cm2": 144.39,
+        "ct_w16_cm2": 165.735,
+        "ct_gain_cm2": 21.345,
+        "ct_gain_decimal": "21.345",
+        "ct_w0_long": "144.390",
+        "ct_w16_long": "165.735",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 1271.0,
+          "library_total": 32015600.0,
+          "cpm": 39.69939654418471
+        },
+        "global_midrank": {
+          "cpm": 31.0,
+          "ct_gain": 31.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS015",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "66",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_015_1",
+        "featurecounts_column": "GSM4771052",
+        "GSM": "GSM4771052",
+        "rsem_column": "P_015_1",
+        "geo_title": "P_015_1: plaPRT_Subject-015_Biopsy-1",
+        "ct_w0_cm2": 79.63,
+        "ct_w16_cm2": 90.31,
+        "ct_gain_cm2": 10.68,
+        "ct_gain_decimal": "10.680",
+        "ct_w0_long": "79.630",
+        "ct_w16_long": null,
+        "ct_w16_source": "wide only (no long week-16 row)",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 257.0,
+          "library_total": 26204326.0,
+          "cpm": 9.807540938087856
+        },
+        "global_midrank": {
+          "cpm": 25.0,
+          "ct_gain": 26.5
+        }
+      },
+      {
+        "SubjectID": "UABMAS048",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "2",
+        "notebook_age": "72",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_048_1",
+        "featurecounts_column": "GSM4771056",
+        "GSM": "GSM4771056",
+        "rsem_column": "P_048_1",
+        "geo_title": "P_048_1: plaPRT_Subject-048_Biopsy-1",
+        "ct_w0_cm2": 143.775,
+        "ct_w16_cm2": 147.655,
+        "ct_gain_cm2": 3.88,
+        "ct_gain_decimal": "3.880",
+        "ct_w0_long": "143.775",
+        "ct_w16_long": "147.655",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 352.0,
+          "library_total": 32820095.0,
+          "cpm": 10.725136536015512
+        },
+        "global_midrank": {
+          "cpm": 28.0,
+          "ct_gain": 10.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS080",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "69",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_080_1",
+        "featurecounts_column": "GSM4771062",
+        "GSM": "GSM4771062",
+        "rsem_column": "P_080_1",
+        "geo_title": "P_080_1: plaPRT_Subject-080_Biopsy-1",
+        "ct_w0_cm2": 88.17,
+        "ct_w16_cm2": 90.6,
+        "ct_gain_cm2": 2.43,
+        "ct_gain_decimal": "2.430",
+        "ct_w0_long": "88.170",
+        "ct_w16_long": "90.600",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 489.0,
+          "library_total": 47093800.0,
+          "cpm": 10.383532439514331
+        },
+        "global_midrank": {
+          "cpm": 27.0,
+          "ct_gain": 7.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS081",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "67",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_081_1",
+        "featurecounts_column": "GSM4771064",
+        "GSM": "GSM4771064",
+        "rsem_column": "P_081_1",
+        "geo_title": "P_081_1: plaPRT_Subject-081_Biopsy-1",
+        "ct_w0_cm2": 68.105,
+        "ct_w16_cm2": 78.35,
+        "ct_gain_cm2": 10.245,
+        "ct_gain_decimal": "10.245",
+        "ct_w0_long": "68.105",
+        "ct_w16_long": "78.350",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 269.0,
+          "library_total": 44909303.0,
+          "cpm": 5.989850254411652
+        },
+        "global_midrank": {
+          "cpm": 13.0,
+          "ct_gain": 25.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS086",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "2",
+        "notebook_age": "76",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_086_1",
+        "featurecounts_column": "GSM4771066",
+        "GSM": "GSM4771066",
+        "rsem_column": "P_086_1",
+        "geo_title": "P_086_1: plaPRT_Subject-086_Biopsy-1",
+        "ct_w0_cm2": 104.715,
+        "ct_w16_cm2": 103.14,
+        "ct_gain_cm2": -1.575,
+        "ct_gain_decimal": "-1.575",
+        "ct_w0_long": "104.715",
+        "ct_w16_long": "103.140",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 190.0,
+          "library_total": 21633085.0,
+          "cpm": 8.782843501054057
+        },
+        "global_midrank": {
+          "cpm": 20.0,
+          "ct_gain": 2.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS169",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "78",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_169_1",
+        "featurecounts_column": "GSM4771073",
+        "GSM": "GSM4771073",
+        "rsem_column": "P_169_1",
+        "geo_title": "P_169_1: plaPRT_Subject-169_Biopsy-1",
+        "ct_w0_cm2": 78.745,
+        "ct_w16_cm2": 84.69,
+        "ct_gain_cm2": 5.945,
+        "ct_gain_decimal": "5.945",
+        "ct_w0_long": "78.745",
+        "ct_w16_long": null,
+        "ct_w16_source": "wide only (no long week-16 row)",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 299.0,
+          "library_total": 34363453.0,
+          "cpm": 8.701104629968356
+        },
+        "global_midrank": {
+          "cpm": 19.0,
+          "ct_gain": 17.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS198",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "69",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_198_1",
+        "featurecounts_column": "GSM4771074",
+        "GSM": "GSM4771074",
+        "rsem_column": "P_198_1",
+        "geo_title": "P_198_1: plaPRT_Subject-198_Biopsy-1",
+        "ct_w0_cm2": 104.38,
+        "ct_w16_cm2": 107.03,
+        "ct_gain_cm2": 2.65,
+        "ct_gain_decimal": "2.650",
+        "ct_w0_long": "104.380",
+        "ct_w16_long": null,
+        "ct_w16_source": "wide only (no long week-16 row)",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 308.0,
+          "library_total": 37276678.0,
+          "cpm": 8.262538845333804
+        },
+        "global_midrank": {
+          "cpm": 17.0,
+          "ct_gain": 8.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS206",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "74",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_206_1",
+        "featurecounts_column": "GSM4771075",
+        "GSM": "GSM4771075",
+        "rsem_column": "P_206_1",
+        "geo_title": "P_206_1: plaPRT_Subject-206_Biopsy-1",
+        "ct_w0_cm2": 73.76,
+        "ct_w16_cm2": 79.23,
+        "ct_gain_cm2": 5.47,
+        "ct_gain_decimal": "5.470",
+        "ct_w0_long": "73.760",
+        "ct_w16_long": null,
+        "ct_w16_source": "wide only (no long week-16 row)",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 128.0,
+          "library_total": 14911352.0,
+          "cpm": 8.584064007073268
+        },
+        "global_midrank": {
+          "cpm": 18.0,
+          "ct_gain": 15.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS270",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "68",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_270_1",
+        "featurecounts_column": "GSM4771079",
+        "GSM": "GSM4771079",
+        "rsem_column": "P_270_1",
+        "geo_title": "P_270_1: plaPRT_Subject-270_Biopsy-1",
+        "ct_w0_cm2": 95.415,
+        "ct_w16_cm2": 100.96,
+        "ct_gain_cm2": 5.545,
+        "ct_gain_decimal": "5.545",
+        "ct_w0_long": "95.415",
+        "ct_w16_long": null,
+        "ct_w16_source": "wide only (no long week-16 row)",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 260.0,
+          "library_total": 28516458.0,
+          "cpm": 9.117541877045179
+        },
+        "global_midrank": {
+          "cpm": 22.0,
+          "ct_gain": 16.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS284",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "69",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_284_1",
+        "featurecounts_column": "GSM4771080",
+        "GSM": "GSM4771080",
+        "rsem_column": "P_284_1",
+        "geo_title": "P_284_1: plaPRT_Subject-284_Biopsy-1",
+        "ct_w0_cm2": 98.03,
+        "ct_w16_cm2": 103.06,
+        "ct_gain_cm2": 5.03,
+        "ct_gain_decimal": "5.030",
+        "ct_w0_long": "98.030",
+        "ct_w16_long": "103.060",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 170.0,
+          "library_total": 33252026.0,
+          "cpm": 5.112470440147016
+        },
+        "global_midrank": {
+          "cpm": 10.0,
+          "ct_gain": 13.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS329",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "2",
+        "notebook_age": "74",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_329_1",
+        "featurecounts_column": "GSM4771084",
+        "GSM": "GSM4771084",
+        "rsem_column": "P_329_1",
+        "geo_title": "P_329_1: plaPRT_Subject-329_Biopsy-1",
+        "ct_w0_cm2": 150.11,
+        "ct_w16_cm2": 149.84,
+        "ct_gain_cm2": -0.27,
+        "ct_gain_decimal": "-0.270",
+        "ct_w0_long": "150.110",
+        "ct_w16_long": null,
+        "ct_w16_source": "wide only (no long week-16 row)",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 280.0,
+          "library_total": 28054808.0,
+          "cpm": 9.980463954698958
+        },
+        "global_midrank": {
+          "cpm": 26.0,
+          "ct_gain": 4.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS364",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "65",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_364_1",
+        "featurecounts_column": "GSM4771087",
+        "GSM": "GSM4771087",
+        "rsem_column": "P_364_1",
+        "geo_title": "P_364_1: plaPRT_Subject-364_Biopsy-1",
+        "ct_w0_cm2": 101.82,
+        "ct_w16_cm2": 112.5,
+        "ct_gain_cm2": 10.68,
+        "ct_gain_decimal": "10.680",
+        "ct_w0_long": "101.820",
+        "ct_w16_long": null,
+        "ct_w16_source": "wide only (no long week-16 row)",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 218.0,
+          "library_total": 40275295.0,
+          "cpm": 5.412747442321652
+        },
+        "global_midrank": {
+          "cpm": 12.0,
+          "ct_gain": 26.5
+        }
+      },
+      {
+        "SubjectID": "UABMAS394",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "65",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_394_1",
+        "featurecounts_column": "GSM4771091",
+        "GSM": "GSM4771091",
+        "rsem_column": "P_394_1",
+        "geo_title": "P_394_1: plaPRT_Subject-394_Biopsy-1",
+        "ct_w0_cm2": 100.225,
+        "ct_w16_cm2": 104.55,
+        "ct_gain_cm2": 4.325,
+        "ct_gain_decimal": "4.325",
+        "ct_w0_long": "100.225",
+        "ct_w16_long": "104.550",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 444.0,
+          "library_total": 60563174.0,
+          "cpm": 7.331187761064174
+        },
+        "global_midrank": {
+          "cpm": 15.0,
+          "ct_gain": 12.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS410",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "2",
+        "notebook_age": "64",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_410_1",
+        "featurecounts_column": "GSM4771093",
+        "GSM": "GSM4771093",
+        "rsem_column": "P_410_1",
+        "geo_title": "P_410_1: plaPRT_Subject-410_Biopsy-1",
+        "ct_w0_cm2": 145.91,
+        "ct_w16_cm2": 161.15,
+        "ct_gain_cm2": 15.24,
+        "ct_gain_decimal": "15.240",
+        "ct_w0_long": "145.910",
+        "ct_w16_long": "161.150",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 240.0,
+          "library_total": 62327767.0,
+          "cpm": 3.850611237203476
+        },
+        "global_midrank": {
+          "cpm": 4.0,
+          "ct_gain": 30.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS412",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "69",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_412_1",
+        "featurecounts_column": "GSM4771095",
+        "GSM": "GSM4771095",
+        "rsem_column": "P_412_1",
+        "geo_title": "P_412_1: plaPRT_Subject-412_Biopsy-1",
+        "ct_w0_cm2": 95.89,
+        "ct_w16_cm2": 103.47,
+        "ct_gain_cm2": 7.58,
+        "ct_gain_decimal": "7.580",
+        "ct_w0_long": "95.890",
+        "ct_w16_long": "103.470",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 432.0,
+          "library_total": 45458326.0,
+          "cpm": 9.503209599051228
+        },
+        "global_midrank": {
+          "cpm": 24.0,
+          "ct_gain": 21.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS413",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "2",
+        "notebook_age": "66",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_413_1",
+        "featurecounts_column": "GSM4771097",
+        "GSM": "GSM4771097",
+        "rsem_column": "P_413_1",
+        "geo_title": "P_413_1: plaPRT_Subject-413_Biopsy-1",
+        "ct_w0_cm2": 127.835,
+        "ct_w16_cm2": 136.4,
+        "ct_gain_cm2": 8.565,
+        "ct_gain_decimal": "8.565",
+        "ct_w0_long": "127.835",
+        "ct_w16_long": "136.400",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 233.0,
+          "library_total": 37268250.0,
+          "cpm": 6.251970511091881
+        },
+        "global_midrank": {
+          "cpm": 14.0,
+          "ct_gain": 23.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS450",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "1",
+        "notebook_age": "66",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_450_1",
+        "featurecounts_column": "GSM4771101",
+        "GSM": "GSM4771101",
+        "rsem_column": "P_450_1",
+        "geo_title": "P_450_1: plaPRT_Subject-450_Biopsy-1",
+        "ct_w0_cm2": 78.38,
+        "ct_w16_cm2": 82.59,
+        "ct_gain_cm2": 4.21,
+        "ct_gain_decimal": "4.210",
+        "ct_w0_long": "78.380",
+        "ct_w16_long": null,
+        "ct_w16_source": "wide only (no long week-16 row)",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 174.0,
+          "library_total": 34439416.0,
+          "cpm": 5.052350481204443
+        },
+        "global_midrank": {
+          "cpm": 9.0,
+          "ct_gain": 11.0
+        }
+      },
+      {
+        "SubjectID": "UABMAS464",
+        "site_code": "1",
+        "site": "UAB",
+        "sex_code": "2",
+        "notebook_age": "73",
+        "treatment_code": "1",
+        "batch": "1",
+        "baseline_SeqID": "P_464_1",
+        "featurecounts_column": "GSM4771106",
+        "GSM": "GSM4771106",
+        "rsem_column": "P_464_1",
+        "geo_title": "P_464_1: plaPRT_Subject-464_Biopsy-1",
+        "ct_w0_cm2": 133.4,
+        "ct_w16_cm2": 140.34,
+        "ct_gain_cm2": 6.94,
+        "ct_gain_decimal": "6.940",
+        "ct_w0_long": "133.400",
+        "ct_w16_long": "140.340",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 272.0,
+          "library_total": 34357804.0,
+          "cpm": 7.916687574095247
+        },
+        "global_midrank": {
+          "cpm": 16.0,
+          "ct_gain": 19.0
+        }
+      },
+      {
+        "SubjectID": "UKMET05",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "2",
+        "notebook_age": "82",
+        "treatment_code": "1",
+        "batch": "3",
+        "baseline_SeqID": "P_5_1",
+        "featurecounts_column": "P_5_1",
+        "GSM": "GSM4979258",
+        "rsem_column": null,
+        "geo_title": "P_5_1",
+        "ct_w0_cm2": 111.27,
+        "ct_w16_cm2": 119.645,
+        "ct_gain_cm2": 8.375,
+        "ct_gain_decimal": "8.375",
+        "ct_w0_long": "111.270",
+        "ct_w16_long": "119.645",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 341.0,
+          "library_total": 24764300.0,
+          "cpm": 13.769821880691156
+        },
+        "global_midrank": {
+          "cpm": 30.0,
+          "ct_gain": 22.0
+        }
+      },
+      {
+        "SubjectID": "UKMET08",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "2",
+        "notebook_age": "64",
+        "treatment_code": "1",
+        "batch": "3",
+        "baseline_SeqID": "P_8_1",
+        "featurecounts_column": "P_8_1",
+        "GSM": "GSM4979260",
+        "rsem_column": null,
+        "geo_title": "P_8_1",
+        "ct_w0_cm2": 141.17,
+        "ct_w16_cm2": 143.02,
+        "ct_gain_cm2": 1.85,
+        "ct_gain_decimal": "1.850",
+        "ct_w0_long": "141.170",
+        "ct_w16_long": "143.020",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": false,
+        "featurecounts": {
+          "target_count": 215.0,
+          "library_total": 23328935.0,
+          "cpm": 9.216022934608889
+        },
+        "global_midrank": {
+          "cpm": 23.0,
+          "ct_gain": 5.0
+        }
+      },
+      {
+        "SubjectID": "UKMET11",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "1",
+        "notebook_age": "67",
+        "treatment_code": "1",
+        "batch": "2",
+        "baseline_SeqID": "P_11_1",
+        "featurecounts_column": "GSM4771110",
+        "GSM": "GSM4771110",
+        "rsem_column": "P_11_1",
+        "geo_title": "P_11_1: plaPRT_Subject-11_Biopsy-1",
+        "ct_w0_cm2": 95.845,
+        "ct_w16_cm2": 103.0,
+        "ct_gain_cm2": 7.155,
+        "ct_gain_decimal": "7.155",
+        "ct_w0_long": "95.845",
+        "ct_w16_long": "103.000",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 156.0,
+          "library_total": 40149601.0,
+          "cpm": 3.885468251602301
+        },
+        "global_midrank": {
+          "cpm": 5.0,
+          "ct_gain": 20.0
+        }
+      },
+      {
+        "SubjectID": "UKMET17",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "2",
+        "notebook_age": "75",
+        "treatment_code": "1",
+        "batch": "2",
+        "baseline_SeqID": "P_17_1",
+        "featurecounts_column": "GSM4771121",
+        "GSM": "GSM4771121",
+        "rsem_column": "P_17_1",
+        "geo_title": "P_17_1: plaPRT_Subject-17_Biopsy-1",
+        "ct_w0_cm2": 133.875,
+        "ct_w16_cm2": 135.81,
+        "ct_gain_cm2": 1.935,
+        "ct_gain_decimal": "1.935",
+        "ct_w0_long": "133.875",
+        "ct_w16_long": "135.810",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 127.0,
+          "library_total": 29996259.0,
+          "cpm": 4.233861295836924
+        },
+        "global_midrank": {
+          "cpm": 6.0,
+          "ct_gain": 6.0
+        }
+      },
+      {
+        "SubjectID": "UKMET18",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "1",
+        "notebook_age": "68",
+        "treatment_code": "1",
+        "batch": "2",
+        "baseline_SeqID": "P_18_1",
+        "featurecounts_column": "GSM4771123",
+        "GSM": "GSM4771123",
+        "rsem_column": "P_18_1",
+        "geo_title": "P_18_1: plaPRT_Subject-18_Biopsy-1",
+        "ct_w0_cm2": 92.545,
+        "ct_w16_cm2": 104.705,
+        "ct_gain_cm2": 12.16,
+        "ct_gain_decimal": "12.160",
+        "ct_w0_long": "92.545",
+        "ct_w16_long": "104.705",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 134.0,
+          "library_total": 38224522.0,
+          "cpm": 3.505603026245822
+        },
+        "global_midrank": {
+          "cpm": 3.0,
+          "ct_gain": 28.0
+        }
+      },
+      {
+        "SubjectID": "UKMET26",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "1",
+        "notebook_age": "71",
+        "treatment_code": "1",
+        "batch": "2",
+        "baseline_SeqID": "P_26_1",
+        "featurecounts_column": "GSM4771138",
+        "GSM": "GSM4771138",
+        "rsem_column": "P_26_1",
+        "geo_title": "P_26_1: plaPRT_Subject-26_Biopsy-1",
+        "ct_w0_cm2": 62.74,
+        "ct_w16_cm2": 68.76,
+        "ct_gain_cm2": 6.02,
+        "ct_gain_decimal": "6.020",
+        "ct_w0_long": "62.740",
+        "ct_w16_long": "68.760",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 149.0,
+          "library_total": 49555078.0,
+          "cpm": 3.0067554328135655
+        },
+        "global_midrank": {
+          "cpm": 1.0,
+          "ct_gain": 18.0
+        }
+      },
+      {
+        "SubjectID": "UKMET27",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "1",
+        "notebook_age": "72",
+        "treatment_code": "1",
+        "batch": "2",
+        "baseline_SeqID": "P_27_1",
+        "featurecounts_column": "GSM4771140",
+        "GSM": "GSM4771140",
+        "rsem_column": "P_27_1",
+        "geo_title": "P_27_1: plaPRT_Subject-27_Biopsy-1",
+        "ct_w0_cm2": 60.97,
+        "ct_w16_cm2": 55.725,
+        "ct_gain_cm2": -5.245,
+        "ct_gain_decimal": "-5.245",
+        "ct_w0_long": "60.970",
+        "ct_w16_long": "55.725",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 149.0,
+          "library_total": 34541100.0,
+          "cpm": 4.313701648181442
+        },
+        "global_midrank": {
+          "cpm": 7.0,
+          "ct_gain": 1.0
+        }
+      },
+      {
+        "SubjectID": "UKMET31",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "1",
+        "notebook_age": "66",
+        "treatment_code": "1",
+        "batch": "2",
+        "baseline_SeqID": "P_31_1",
+        "featurecounts_column": "GSM4771146",
+        "GSM": "GSM4771146",
+        "rsem_column": "P_31_1",
+        "geo_title": "P_31_1: plaPRT_Subject-31_Biopsy-1",
+        "ct_w0_cm2": 95.82,
+        "ct_w16_cm2": 99.23,
+        "ct_gain_cm2": 3.41,
+        "ct_gain_decimal": "3.410",
+        "ct_w0_long": "95.820",
+        "ct_w16_long": "99.230",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 149.0,
+          "library_total": 29538039.0,
+          "cpm": 5.044342991083464
+        },
+        "global_midrank": {
+          "cpm": 8.0,
+          "ct_gain": 9.0
+        }
+      },
+      {
+        "SubjectID": "UKMET36",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "2",
+        "notebook_age": "68",
+        "treatment_code": "1",
+        "batch": "2",
+        "baseline_SeqID": "P_36_1",
+        "featurecounts_column": "GSM4771152",
+        "GSM": "GSM4771152",
+        "rsem_column": "P_36_1",
+        "geo_title": "P_36_1: plaPRT_Subject-36_Biopsy-1",
+        "ct_w0_cm2": 111.865,
+        "ct_w16_cm2": 124.805,
+        "ct_gain_cm2": 12.94,
+        "ct_gain_decimal": "12.940",
+        "ct_w0_long": "111.865",
+        "ct_w16_long": "124.805",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 280.0,
+          "library_total": 31337887.0,
+          "cpm": 8.934871709761415
+        },
+        "global_midrank": {
+          "cpm": 21.0,
+          "ct_gain": 29.0
+        }
+      },
+      {
+        "SubjectID": "UKMET37",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "2",
+        "notebook_age": "75",
+        "treatment_code": "1",
+        "batch": "2",
+        "baseline_SeqID": "P_37_1",
+        "featurecounts_column": "GSM4771154",
+        "GSM": "GSM4771154",
+        "rsem_column": "P_37_1",
+        "geo_title": "P_37_1: plaPRT_Subject-37_Biopsy-1",
+        "ct_w0_cm2": 134.055,
+        "ct_w16_cm2": 143.715,
+        "ct_gain_cm2": 9.66,
+        "ct_gain_decimal": "9.660",
+        "ct_w0_long": "134.055",
+        "ct_w16_long": "143.715",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 256.0,
+          "library_total": 48224703.0,
+          "cpm": 5.308482667067954
+        },
+        "global_midrank": {
+          "cpm": 11.0,
+          "ct_gain": 24.0
+        }
+      },
+      {
+        "SubjectID": "UKMET38",
+        "site_code": "2",
+        "site": "UK",
+        "sex_code": "1",
+        "notebook_age": "72",
+        "treatment_code": "1",
+        "batch": "2",
+        "baseline_SeqID": "P_38_1",
+        "featurecounts_column": "GSM4771156",
+        "GSM": "GSM4771156",
+        "rsem_column": "P_38_1",
+        "geo_title": "P_38_1: plaPRT_Subject-38_Biopsy-1",
+        "ct_w0_cm2": 89.52,
+        "ct_w16_cm2": 88.985,
+        "ct_gain_cm2": -0.535,
+        "ct_gain_decimal": "-0.535",
+        "ct_w0_long": "89.520",
+        "ct_w16_long": "88.985",
+        "ct_w16_source": "wide; long concordant",
+        "paired_rna": true,
+        "featurecounts": {
+          "target_count": 88.0,
+          "library_total": 26466365.0,
+          "cpm": 3.3249749257217602
+        },
+        "global_midrank": {
+          "cpm": 2.0,
+          "ct_gain": 3.0
+        }
+      }
+    ],
+    "primary": {
+      "status": "completed",
+      "n": 31,
+      "residual_df": 28,
+      "covariates": [
+        "site",
+        "sex"
+      ],
+      "partial_rank_correlation": -0.05791590680112389,
+      "coefficient": -0.05791590680112389,
+      "sample_prediction": "missed",
+      "registered_pattern": "NEGATIVE",
+      "inference": {
+        "status": "completed",
+        "bootstrap": {
+          "draws": 9999,
+          "seed": 155,
+          "generator": "numpy PCG64",
+          "strata": "site_by_sex",
+          "interval": {
+            "percentile_95": [
+              -0.42754954307071624,
+              0.3613513009788333
+            ],
+            "valid_draws": 9999,
+            "invalid_draws": 0,
+            "withheld_over_1pct_invalid": false
+          },
+          "valid_draw_quantiles_1_5_25_50_75_95_99": [
+            -0.49442253094416616,
+            -0.37318721037666974,
+            -0.18191731314482162,
+            -0.04472535783240902,
+            0.08979517096625891,
+            0.29838622094065914,
+            0.43992306947658666
+          ]
+        },
+        "permutation": {
+          "draws": 9999,
+          "seed": 156,
+          "generator": "numpy PCG64",
+          "strata": "site_by_sex",
+          "permuted": "baseline CPM across people within stratum",
+          "invalid_draws": 0,
+          "exceedances": 7747,
+          "tie_tolerance": 1e-12,
+          "two_sided_p_plus_one": 0.7748,
+          "monte_carlo_se": 0.004177348563874268
+        },
+        "population_decision": "excludes_large_positive",
+        "interval_excludes_zero": false,
+        "population_rule": "lower > +0.50 supports; upper < +0.50 excludes; spanning or touching unresolved"
+      }
+    },
+    "sensitivity": {
+      "fully_unadjusted": {
+        "status": "completed",
+        "result": {
+          "status": "completed",
+          "n": 31,
+          "residual_df": 30,
+          "covariates": [],
+          "partial_rank_correlation": 0.024397620851884516
+        }
+      },
+      "site_only": {
+        "status": "completed",
+        "result": {
+          "status": "completed",
+          "n": 31,
+          "residual_df": 29,
+          "covariates": [
+            "site"
+          ],
+          "partial_rank_correlation": -0.01398316451581611
+        }
+      },
+      "within_site": {
+        "status": "completed",
+        "result": {
+          "UAB": {
+            "unadjusted": {
+              "status": "completed",
+              "n": 20,
+              "residual_df": 19,
+              "covariates": [],
+              "partial_rank_correlation": -0.1978187428348852
+            },
+            "sex_adjusted": {
+              "status": "completed",
+              "n": 20,
+              "residual_df": 18,
+              "covariates": [
+                "sex"
+              ],
+              "partial_rank_correlation": -0.2062627735401672
+            }
+          },
+          "UK": {
+            "unadjusted": {
+              "status": "completed",
+              "n": 11,
+              "residual_df": 10,
+              "covariates": [],
+              "partial_rank_correlation": 0.2
+            },
+            "sex_adjusted": {
+              "status": "completed",
+              "n": 11,
+              "residual_df": 9,
+              "covariates": [
+                "sex"
+              ],
+              "partial_rank_correlation": -0.02634316848869161
+            }
+          }
+        }
+      },
+      "add_baseline_ct_rank": {
+        "status": "completed",
+        "result": {
+          "status": "completed",
+          "n": 31,
+          "residual_df": 27,
+          "covariates": [
+            "site",
+            "sex",
+            "ct0"
+          ],
+          "partial_rank_correlation": -0.05567887210964393
+        }
+      },
+      "add_batch3_indicator": {
+        "status": "completed",
+        "result": {
+          "status": "completed",
+          "n": 31,
+          "residual_df": 27,
+          "covariates": [
+            "site",
+            "sex",
+            "batch3"
+          ],
+          "partial_rank_correlation": -0.022663503868668125
+        }
+      },
+      "omit_published_influential": {
+        "status": "completed",
+        "result": {
+          "omitted": [
+            "UABMAS012",
+            "UKMET36"
+          ],
+          "status": "completed",
+          "n": 29,
+          "residual_df": 26,
+          "covariates": [
+            "site",
+            "sex"
+          ],
+          "partial_rank_correlation": -0.19056141341965846
+        }
+      },
+      "leave_one_out": {
+        "status": "completed",
+        "result": {
+          "coefficient_by_omitted_person": {
+            "UABMAS008": -0.06116473293951857,
+            "UABMAS012": -0.12427419451396295,
+            "UABMAS015": -0.10898672284269438,
+            "UABMAS048": -0.04465743503804568,
+            "UABMAS080": -0.012949410050402354,
+            "UABMAS081": -0.03919171553628596,
+            "UABMAS086": -0.09403323808376447,
+            "UABMAS169": -0.05385026927866496,
+            "UABMAS198": -0.049543628735513975,
+            "UABMAS206": -0.05553687124891798,
+            "UABMAS270": -0.055915387495149745,
+            "UABMAS284": -0.07910551052252617,
+            "UABMAS329": -0.04260992741447099,
+            "UABMAS364": -0.03584436281075091,
+            "UABMAS394": -0.053933896059232406,
+            "UABMAS410": 0.09412062179854992,
+            "UABMAS412": -0.08573785667113322,
+            "UABMAS413": -0.016662455413327656,
+            "UABMAS450": -0.08189156642450804,
+            "UABMAS464": -0.04722071645467892,
+            "UKMET05": -0.13116788311741087,
+            "UKMET08": -0.007376689548381,
+            "UKMET11": -0.04443233458143003,
+            "UKMET17": -0.10768948533612152,
+            "UKMET18": -0.02493675846734705,
+            "UKMET26": -0.042390515445907134,
+            "UKMET27": -0.06137862721520784,
+            "UKMET31": -0.05829397149933873,
+            "UKMET36": -0.11270404814507813,
+            "UKMET37": -0.044578846603368694,
+            "UKMET38": -0.0992898864442141
+          },
+          "undefined": 0,
+          "range": [
+            -0.13116788311741087,
+            0.09412062179854992
+          ],
+          "below_threshold": [
+            "UABMAS008",
+            "UABMAS012",
+            "UABMAS015",
+            "UABMAS048",
+            "UABMAS080",
+            "UABMAS081",
+            "UABMAS086",
+            "UABMAS169",
+            "UABMAS198",
+            "UABMAS206",
+            "UABMAS270",
+            "UABMAS284",
+            "UABMAS329",
+            "UABMAS364",
+            "UABMAS394",
+            "UABMAS410",
+            "UABMAS412",
+            "UABMAS413",
+            "UABMAS450",
+            "UABMAS464",
+            "UKMET05",
+            "UKMET08",
+            "UKMET11",
+            "UKMET17",
+            "UKMET18",
+            "UKMET26",
+            "UKMET27",
+            "UKMET31",
+            "UKMET36",
+            "UKMET37",
+            "UKMET38"
+          ],
+          "at_or_above_threshold": [],
+          "primary_meets_threshold": false
+        }
+      },
+      "shared_29_featurecounts": {
+        "status": "completed",
+        "result": {
+          "status": "completed",
+          "n": 29,
+          "residual_df": 26,
+          "covariates": [
+            "site",
+            "sex"
+          ],
+          "partial_rank_correlation": -0.06668517666278491
+        }
+      },
+      "shared_29_rsem": {
+        "status": "completed",
+        "result": {
+          "status": "completed",
+          "n": 29,
+          "residual_df": 26,
+          "covariates": [
+            "site",
+            "sex"
+          ],
+          "partial_rank_correlation": -0.06668517666278491,
+          "census": {
+            "libraries_in_header": 136,
+            "feature_rows": 58721,
+            "target_label": "ENSG00000171223.5_JUNB",
+            "fractional_values_present": false
+          },
+          "participants": {
+            "UABMAS008": {
+              "rsem_column": "P_008_1",
+              "target_count": 457.0,
+              "library_total": 33357718.0,
+              "cpm": 13.699977918153754
+            },
+            "UABMAS012": {
+              "rsem_column": "P_012_1",
+              "target_count": 1271.0,
+              "library_total": 32015600.0,
+              "cpm": 39.69939654418471
+            },
+            "UABMAS015": {
+              "rsem_column": "P_015_1",
+              "target_count": 257.0,
+              "library_total": 26204326.0,
+              "cpm": 9.807540938087856
+            },
+            "UABMAS048": {
+              "rsem_column": "P_048_1",
+              "target_count": 352.0,
+              "library_total": 32820095.0,
+              "cpm": 10.725136536015512
+            },
+            "UABMAS080": {
+              "rsem_column": "P_080_1",
+              "target_count": 489.0,
+              "library_total": 47093800.0,
+              "cpm": 10.383532439514331
+            },
+            "UABMAS081": {
+              "rsem_column": "P_081_1",
+              "target_count": 269.0,
+              "library_total": 44909303.0,
+              "cpm": 5.989850254411652
+            },
+            "UABMAS086": {
+              "rsem_column": "P_086_1",
+              "target_count": 190.0,
+              "library_total": 21633085.0,
+              "cpm": 8.782843501054057
+            },
+            "UABMAS169": {
+              "rsem_column": "P_169_1",
+              "target_count": 299.0,
+              "library_total": 34363453.0,
+              "cpm": 8.701104629968356
+            },
+            "UABMAS198": {
+              "rsem_column": "P_198_1",
+              "target_count": 308.0,
+              "library_total": 37276678.0,
+              "cpm": 8.262538845333804
+            },
+            "UABMAS206": {
+              "rsem_column": "P_206_1",
+              "target_count": 128.0,
+              "library_total": 14911352.0,
+              "cpm": 8.584064007073268
+            },
+            "UABMAS270": {
+              "rsem_column": "P_270_1",
+              "target_count": 260.0,
+              "library_total": 28516458.0,
+              "cpm": 9.117541877045179
+            },
+            "UABMAS284": {
+              "rsem_column": "P_284_1",
+              "target_count": 170.0,
+              "library_total": 33252026.0,
+              "cpm": 5.112470440147016
+            },
+            "UABMAS329": {
+              "rsem_column": "P_329_1",
+              "target_count": 280.0,
+              "library_total": 28054808.0,
+              "cpm": 9.980463954698958
+            },
+            "UABMAS364": {
+              "rsem_column": "P_364_1",
+              "target_count": 218.0,
+              "library_total": 40275295.0,
+              "cpm": 5.412747442321652
+            },
+            "UABMAS394": {
+              "rsem_column": "P_394_1",
+              "target_count": 444.0,
+              "library_total": 60563174.0,
+              "cpm": 7.331187761064174
+            },
+            "UABMAS410": {
+              "rsem_column": "P_410_1",
+              "target_count": 240.0,
+              "library_total": 62327767.0,
+              "cpm": 3.850611237203476
+            },
+            "UABMAS412": {
+              "rsem_column": "P_412_1",
+              "target_count": 432.0,
+              "library_total": 45458326.0,
+              "cpm": 9.503209599051228
+            },
+            "UABMAS413": {
+              "rsem_column": "P_413_1",
+              "target_count": 233.0,
+              "library_total": 37268250.0,
+              "cpm": 6.251970511091881
+            },
+            "UABMAS450": {
+              "rsem_column": "P_450_1",
+              "target_count": 174.0,
+              "library_total": 34439416.0,
+              "cpm": 5.052350481204443
+            },
+            "UABMAS464": {
+              "rsem_column": "P_464_1",
+              "target_count": 272.0,
+              "library_total": 34357804.0,
+              "cpm": 7.916687574095247
+            },
+            "UKMET11": {
+              "rsem_column": "P_11_1",
+              "target_count": 156.0,
+              "library_total": 40149601.0,
+              "cpm": 3.885468251602301
+            },
+            "UKMET17": {
+              "rsem_column": "P_17_1",
+              "target_count": 127.0,
+              "library_total": 29996259.0,
+              "cpm": 4.233861295836924
+            },
+            "UKMET18": {
+              "rsem_column": "P_18_1",
+              "target_count": 134.0,
+              "library_total": 38224522.0,
+              "cpm": 3.505603026245822
+            },
+            "UKMET26": {
+              "rsem_column": "P_26_1",
+              "target_count": 149.0,
+              "library_total": 49555078.0,
+              "cpm": 3.0067554328135655
+            },
+            "UKMET27": {
+              "rsem_column": "P_27_1",
+              "target_count": 149.0,
+              "library_total": 34541100.0,
+              "cpm": 4.313701648181442
+            },
+            "UKMET31": {
+              "rsem_column": "P_31_1",
+              "target_count": 149.0,
+              "library_total": 29538039.0,
+              "cpm": 5.044342991083464
+            },
+            "UKMET36": {
+              "rsem_column": "P_36_1",
+              "target_count": 280.0,
+              "library_total": 31337887.0,
+              "cpm": 8.934871709761415
+            },
+            "UKMET37": {
+              "rsem_column": "P_37_1",
+              "target_count": 256.0,
+              "library_total": 48224703.0,
+              "cpm": 5.308482667067954
+            },
+            "UKMET38": {
+              "rsem_column": "P_38_1",
+              "target_count": 88.0,
+              "library_total": 26466365.0,
+              "cpm": 3.3249749257217602
+            }
+          },
+          "rsem_cpm_shared": {
+            "min": 3.0067554328135655,
+            "median": 7.331187761064174,
+            "max": 39.69939654418471,
+            "mean": 8.128389256552937
+          },
+          "rsem_cpm_below_floor": []
+        }
+      },
+      "paired_rna_overlap": {
+        "status": "completed",
+        "result": {
+          "shared_with_week16_rna": 20,
+          "registered": 20,
+          "matches_registration": true,
+          "members": [
+            "UABMAS012",
+            "UABMAS048",
+            "UABMAS080",
+            "UABMAS081",
+            "UABMAS086",
+            "UABMAS284",
+            "UABMAS394",
+            "UABMAS410",
+            "UABMAS412",
+            "UABMAS413",
+            "UABMAS464",
+            "UKMET11",
+            "UKMET17",
+            "UKMET18",
+            "UKMET26",
+            "UKMET27",
+            "UKMET31",
+            "UKMET36",
+            "UKMET37",
+            "UKMET38"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1620 @@
+{
+  "exp_190_myobundle": {
+    "hypothesis": "H190A",
+    "status": "completed",
+    "donors": {
+      "C107": {
+        "arms": {
+          "untreated": {
+            "force_sources": [
+              {
+                "sheet": "Data 2 / Fig 1B Tetanus",
+                "bundle_rows": {
+                  "1": {
+                    "id_cell": "A4",
+                    "id": 1,
+                    "cells": {
+                      "raw_force_mN": "B4",
+                      "area_mm2": "C4",
+                      "specific_force_mN_per_mm2": "D4"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.4129999999999998,
+                      "area_mm2": 0.5410607947645021,
+                      "specific_force_mN_per_mm2": 0.7633153316528117
+                    },
+                    "ratio_formula": "=B4/C4"
+                  },
+                  "2": {
+                    "id_cell": "A5",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "B5",
+                      "area_mm2": "C5",
+                      "specific_force_mN_per_mm2": "D5"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3175499999999998,
+                      "area_mm2": 0.6432607307765951,
+                      "specific_force_mN_per_mm2": 0.49365674726736136
+                    },
+                    "ratio_formula": "=B5/C5"
+                  },
+                  "3": {
+                    "id_cell": "A6",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "B6",
+                      "area_mm2": "C6",
+                      "specific_force_mN_per_mm2": "D6"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.29605000000000004,
+                      "area_mm2": 0.6095954239007269,
+                      "specific_force_mN_per_mm2": 0.4856499710998684
+                    },
+                    "ratio_formula": "=B6/C6"
+                  },
+                  "4": {
+                    "id_cell": "A7",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "B7",
+                      "area_mm2": "C7",
+                      "specific_force_mN_per_mm2": "D7"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3253500000000001,
+                      "area_mm2": 0.5808804816487527,
+                      "specific_force_mN_per_mm2": 0.5600980068680169
+                    },
+                    "ratio_formula": "=B7/C7"
+                  },
+                  "5": {
+                    "id_cell": "A8",
+                    "id": 5,
+                    "cells": {
+                      "raw_force_mN": "B8",
+                      "area_mm2": "C8",
+                      "specific_force_mN_per_mm2": "D8"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.34875,
+                      "area_mm2": 0.5191238386626479,
+                      "specific_force_mN_per_mm2": 0.6718050184295906
+                    },
+                    "ratio_formula": "=B8/C8"
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "B9",
+                    "value": 0.34014
+                  },
+                  "area_mm2": {
+                    "cell": "C9",
+                    "value": 0.5787842539506449
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "D9",
+                    "formula": "=AVERAGE(D4:D8)",
+                    "value": 0.5949050150635298
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.34013999999999994,
+                  "area_mm2": 0.5787842539506449,
+                  "specific_force_mN_per_mm2": 0.5949050150635298
+                }
+              },
+              {
+                "sheet": "Data 3 / Suppl Fig 3",
+                "bundle_rows": {
+                  "1": {
+                    "id_cell": "P6",
+                    "id": 1,
+                    "cells": {
+                      "raw_force_mN": "Q6",
+                      "area_mm2": "R6",
+                      "specific_force_mN_per_mm2": "S6"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.4129999999999998,
+                      "area_mm2": 0.5410607947645021,
+                      "specific_force_mN_per_mm2": 0.7633153316528117
+                    }
+                  },
+                  "2": {
+                    "id_cell": "P7",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "Q7",
+                      "area_mm2": "R7",
+                      "specific_force_mN_per_mm2": "S7"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3175499999999998,
+                      "area_mm2": 0.6432607307765951,
+                      "specific_force_mN_per_mm2": 0.49365674726736136
+                    }
+                  },
+                  "3": {
+                    "id_cell": "P8",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "Q8",
+                      "area_mm2": "R8",
+                      "specific_force_mN_per_mm2": "S8"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.29605000000000004,
+                      "area_mm2": 0.6095954239007269,
+                      "specific_force_mN_per_mm2": 0.4856499710998684
+                    }
+                  },
+                  "4": {
+                    "id_cell": "P9",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "Q9",
+                      "area_mm2": "R9",
+                      "specific_force_mN_per_mm2": "S9"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3253500000000001,
+                      "area_mm2": 0.5808804816487527,
+                      "specific_force_mN_per_mm2": 0.5600980068680169
+                    }
+                  },
+                  "5": {
+                    "id_cell": "P10",
+                    "id": 5,
+                    "cells": {
+                      "raw_force_mN": "Q10",
+                      "area_mm2": "R10",
+                      "specific_force_mN_per_mm2": "S10"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.34875,
+                      "area_mm2": 0.5191238386626479,
+                      "specific_force_mN_per_mm2": 0.6718050184295906
+                    }
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "Q11",
+                    "value": 0.34014
+                  },
+                  "area_mm2": {
+                    "cell": "R11",
+                    "value": 0.5787842539506449
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "S11",
+                    "value": 0.5949050150635298
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.34013999999999994,
+                  "area_mm2": 0.5787842539506449,
+                  "specific_force_mN_per_mm2": 0.5949050150635298
+                }
+              }
+            ],
+            "verified_means": {
+              "raw_force_mN": 0.34013999999999994,
+              "area_mm2": 0.5787842539506449,
+              "specific_force_mN_per_mm2": 0.5949050150635298
+            },
+            "nuclear": {
+              "sheet": "Data 3 / Suppl Fig 6",
+              "cell": "B11",
+              "fraction": 0.919953
+            }
+          },
+          "exposed": {
+            "force_sources": [
+              {
+                "sheet": "Data 2 / Fig 1B Tetanus",
+                "bundle_rows": {
+                  "1": {
+                    "id_cell": "A13",
+                    "id": 1,
+                    "cells": {
+                      "raw_force_mN": "B13",
+                      "area_mm2": "C13",
+                      "specific_force_mN_per_mm2": "D13"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.31819999999999987,
+                      "area_mm2": 0.6822156942829452,
+                      "specific_force_mN_per_mm2": 0.46642140112952046
+                    },
+                    "ratio_formula": "=B13/C13"
+                  },
+                  "2": {
+                    "id_cell": "A14",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "B14",
+                      "area_mm2": "C14",
+                      "specific_force_mN_per_mm2": "D14"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3388,
+                      "area_mm2": 0.612366308621193,
+                      "specific_force_mN_per_mm2": 0.5532636188996807
+                    },
+                    "ratio_formula": "=B14/C14"
+                  },
+                  "3": {
+                    "id_cell": "A15",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "B15",
+                      "area_mm2": "C15",
+                      "specific_force_mN_per_mm2": "D15"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.2516999999999999,
+                      "area_mm2": 0.713305680581033,
+                      "specific_force_mN_per_mm2": 0.3528641462591104
+                    },
+                    "ratio_formula": "=B15/C15"
+                  },
+                  "4": {
+                    "id_cell": "A16",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "B16",
+                      "area_mm2": "C16",
+                      "specific_force_mN_per_mm2": "D16"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.26580000000000004,
+                      "area_mm2": 0.6333482205563559,
+                      "specific_force_mN_per_mm2": 0.4196743456017161
+                    },
+                    "ratio_formula": "=B16/C16"
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "B17",
+                    "value": 0.2936249999999999
+                  },
+                  "area_mm2": {
+                    "cell": "C17",
+                    "value": 0.6603089760103817
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "D17",
+                    "formula": "=AVERAGE(D13:D16)",
+                    "value": 0.4480558779725069
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.29362499999999997,
+                  "area_mm2": 0.6603089760103817,
+                  "specific_force_mN_per_mm2": 0.4480558779725069
+                }
+              },
+              {
+                "sheet": "Data 3 / Suppl Fig 3",
+                "bundle_rows": {
+                  "1": {
+                    "id_cell": "P17",
+                    "id": 1,
+                    "cells": {
+                      "raw_force_mN": "Q17",
+                      "area_mm2": "R17",
+                      "specific_force_mN_per_mm2": "S17"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.31819999999999987,
+                      "area_mm2": 0.6822156942829452,
+                      "specific_force_mN_per_mm2": 0.46642140112952046
+                    }
+                  },
+                  "2": {
+                    "id_cell": "P18",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "Q18",
+                      "area_mm2": "R18",
+                      "specific_force_mN_per_mm2": "S18"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3388,
+                      "area_mm2": 0.612366308621193,
+                      "specific_force_mN_per_mm2": 0.5532636188996807
+                    }
+                  },
+                  "3": {
+                    "id_cell": "P19",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "Q19",
+                      "area_mm2": "R19",
+                      "specific_force_mN_per_mm2": "S19"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.2516999999999999,
+                      "area_mm2": 0.713305680581033,
+                      "specific_force_mN_per_mm2": 0.3528641462591104
+                    }
+                  },
+                  "4": {
+                    "id_cell": "P20",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "Q20",
+                      "area_mm2": "R20",
+                      "specific_force_mN_per_mm2": "S20"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.26580000000000004,
+                      "area_mm2": 0.6333482205563559,
+                      "specific_force_mN_per_mm2": 0.4196743456017161
+                    }
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "Q21",
+                    "value": 0.2936249999999999
+                  },
+                  "area_mm2": {
+                    "cell": "R21",
+                    "value": 0.6603089760103817
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "S21",
+                    "value": 0.4480558779725069
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.29362499999999997,
+                  "area_mm2": 0.6603089760103817,
+                  "specific_force_mN_per_mm2": 0.4480558779725069
+                }
+              }
+            ],
+            "verified_means": {
+              "raw_force_mN": 0.29362499999999997,
+              "area_mm2": 0.6603089760103817,
+              "specific_force_mN_per_mm2": 0.4480558779725069
+            },
+            "nuclear": {
+              "sheet": "Data 3 / Suppl Fig 6",
+              "cell": "B12",
+              "fraction": 0.903175
+            }
+          }
+        },
+        "exposed_minus_untreated": {
+          "raw_force_mN": -0.04651499999999997,
+          "area_mm2": 0.08152472205973682,
+          "specific_force_mN_per_mm2": -0.14684913709102287,
+          "nuclear_fraction_change_pp": -1.677800000000007
+        },
+        "directions": {
+          "raw_force_mN": "decrease",
+          "area_mm2": "increase",
+          "specific_force_mN_per_mm2": "decrease",
+          "nuclear_fraction_change_pp": "decrease"
+        },
+        "sign_pair_force_then_nuclear": [
+          "decrease",
+          "decrease"
+        ],
+        "evaluable_pair": true,
+        "verified_counterexample": false,
+        "sensitivity": {
+          "median_force_change": -0.11705013350239862,
+          "median_sign_matches_primary": true,
+          "omissions": [
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "1",
+              "force_change": -0.10474655794370247,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "2",
+              "force_change": -0.17216120404006496,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "3",
+              "force_change": -0.1741628980819383,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "4",
+              "force_change": -0.15555088913990112,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "5",
+              "force_change": -0.12762413624950775,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "1",
+              "force_change": -0.15297097814336075,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "2",
+              "force_change": -0.18191838406674748,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "3",
+              "force_change": -0.11511855985322406,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "4",
+              "force_change": -0.13738862630075926,
+              "sign": "decrease",
+              "matches_primary": true
+            }
+          ],
+          "omission_range": [
+            -0.18191838406674748,
+            -0.10474655794370247
+          ],
+          "all_omission_signs_match_primary": true,
+          "force_change_percent": -24.68446783480904,
+          "threshold_joint_loss": false
+        }
+      },
+      "C109": {
+        "arms": {
+          "untreated": {
+            "force_sources": [
+              {
+                "sheet": "Data 2 / Fig 1B Tetanus",
+                "bundle_rows": {
+                  "1": {
+                    "id_cell": "G4",
+                    "id": 1,
+                    "cells": {
+                      "raw_force_mN": "H4",
+                      "area_mm2": "I4",
+                      "specific_force_mN_per_mm2": "J4"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.14874999999999883,
+                      "area_mm2": 0.612366308621193,
+                      "specific_force_mN_per_mm2": 0.24291016325657278
+                    },
+                    "ratio_formula": "=H4/I4"
+                  },
+                  "2": {
+                    "id_cell": "G5",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "H5",
+                      "area_mm2": "I5",
+                      "specific_force_mN_per_mm2": "J5"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.20740000000000025,
+                      "area_mm2": 0.5114897685144248,
+                      "specific_force_mN_per_mm2": 0.4054822066184717
+                    },
+                    "ratio_formula": "=H5/I5"
+                  },
+                  "3": {
+                    "id_cell": "G6",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "H6",
+                      "area_mm2": "I6",
+                      "specific_force_mN_per_mm2": "J6"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.18879999999999963,
+                      "area_mm2": 0.6589930413876094,
+                      "specific_force_mN_per_mm2": 0.28649771415256936
+                    },
+                    "ratio_formula": "=H6/I6"
+                  },
+                  "4": {
+                    "id_cell": "G7",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "H7",
+                      "area_mm2": "I7",
+                      "specific_force_mN_per_mm2": "J7"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.18059999999999965,
+                      "area_mm2": 0.5293905634545794,
+                      "specific_force_mN_per_mm2": 0.3411469951815542
+                    },
+                    "ratio_formula": "=H7/I7"
+                  },
+                  "5": {
+                    "id_cell": "G8",
+                    "id": 5,
+                    "cells": {
+                      "raw_force_mN": "H8",
+                      "area_mm2": "I8",
+                      "specific_force_mN_per_mm2": "J8"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.15839999999999987,
+                      "area_mm2": 0.49889198197352974,
+                      "specific_force_mN_per_mm2": 0.31750359942326006
+                    },
+                    "ratio_formula": "=H8/I8"
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "H9",
+                    "value": 0.17678999999999964
+                  },
+                  "area_mm2": {
+                    "cell": "I9",
+                    "value": 0.5622263327902672
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "J9",
+                    "formula": "=AVERAGE(J4:J8)",
+                    "value": 0.3187081357264856
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.17678999999999964,
+                  "area_mm2": 0.5622263327902672,
+                  "specific_force_mN_per_mm2": 0.3187081357264856
+                }
+              },
+              {
+                "sheet": "Data 3 / Suppl Fig 3",
+                "bundle_rows": {
+                  "1": {
+                    "id_cell": "U6",
+                    "id": 1,
+                    "cells": {
+                      "raw_force_mN": "V6",
+                      "area_mm2": "W6",
+                      "specific_force_mN_per_mm2": "X6"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.14874999999999883,
+                      "area_mm2": 0.612366308621193,
+                      "specific_force_mN_per_mm2": 0.24291016325657278
+                    }
+                  },
+                  "2": {
+                    "id_cell": "U7",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "V7",
+                      "area_mm2": "W7",
+                      "specific_force_mN_per_mm2": "X7"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.20740000000000025,
+                      "area_mm2": 0.5114897685144248,
+                      "specific_force_mN_per_mm2": 0.4054822066184717
+                    }
+                  },
+                  "3": {
+                    "id_cell": "U8",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "V8",
+                      "area_mm2": "W8",
+                      "specific_force_mN_per_mm2": "X8"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.18879999999999963,
+                      "area_mm2": 0.6589930413876094,
+                      "specific_force_mN_per_mm2": 0.28649771415256936
+                    }
+                  },
+                  "4": {
+                    "id_cell": "U9",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "V9",
+                      "area_mm2": "W9",
+                      "specific_force_mN_per_mm2": "X9"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.18059999999999965,
+                      "area_mm2": 0.5293905634545794,
+                      "specific_force_mN_per_mm2": 0.3411469951815542
+                    }
+                  },
+                  "5": {
+                    "id_cell": "U10",
+                    "id": 5,
+                    "cells": {
+                      "raw_force_mN": "V10",
+                      "area_mm2": "W10",
+                      "specific_force_mN_per_mm2": "X10"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.15839999999999987,
+                      "area_mm2": 0.49889198197352974,
+                      "specific_force_mN_per_mm2": 0.31750359942326006
+                    }
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "V11",
+                    "value": 0.17678999999999964
+                  },
+                  "area_mm2": {
+                    "cell": "W11",
+                    "value": 0.5622263327902672
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "X11",
+                    "value": 0.3187081357264856
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.17678999999999964,
+                  "area_mm2": 0.5622263327902672,
+                  "specific_force_mN_per_mm2": 0.3187081357264856
+                }
+              }
+            ],
+            "verified_means": {
+              "raw_force_mN": 0.17678999999999964,
+              "area_mm2": 0.5622263327902672,
+              "specific_force_mN_per_mm2": 0.3187081357264856
+            },
+            "nuclear": {
+              "sheet": "Data 3 / Suppl Fig 6",
+              "cell": "C11",
+              "fraction": 0.917383
+            }
+          },
+          "exposed": {
+            "force_sources": [
+              {
+                "sheet": "Data 2 / Fig 1B Tetanus",
+                "bundle_rows": {
+                  "1": {
+                    "id_cell": "G13",
+                    "id": 1,
+                    "cells": {
+                      "raw_force_mN": "H13",
+                      "area_mm2": "I13",
+                      "specific_force_mN_per_mm2": "J13"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.20965000000000034,
+                      "area_mm2": 0.5728034469363733,
+                      "specific_force_mN_per_mm2": 0.3660068756941125
+                    },
+                    "ratio_formula": "=H13/I13"
+                  },
+                  "2": {
+                    "id_cell": "G14",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "H14",
+                      "area_mm2": "I14",
+                      "specific_force_mN_per_mm2": "J14"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.21190000000000087,
+                      "area_mm2": 0.6305302119460859,
+                      "specific_force_mN_per_mm2": 0.3360663707865589
+                    },
+                    "ratio_formula": "=H14/I14"
+                  },
+                  "3": {
+                    "id_cell": "G15",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "H15",
+                      "area_mm2": "I15",
+                      "specific_force_mN_per_mm2": "J15"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.15985000000000005,
+                      "area_mm2": 0.7450883880592376,
+                      "specific_force_mN_per_mm2": 0.21453830520210887
+                    },
+                    "ratio_formula": "=H15/I15"
+                  },
+                  "4": {
+                    "id_cell": "G16",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "H16",
+                      "area_mm2": "I16",
+                      "specific_force_mN_per_mm2": "J16"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.20555000000000012,
+                      "area_mm2": 0.7420316184072947,
+                      "specific_force_mN_per_mm2": 0.27700975928922683
+                    },
+                    "ratio_formula": "=H16/I16"
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "H17",
+                    "value": 0.19673750000000034
+                  },
+                  "area_mm2": {
+                    "cell": "I17",
+                    "value": 0.6726134163372479
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "J17",
+                    "formula": "=AVERAGE(J13:J16)",
+                    "value": 0.29840532774300177
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.19673750000000034,
+                  "area_mm2": 0.6726134163372479,
+                  "specific_force_mN_per_mm2": 0.29840532774300177
+                }
+              },
+              {
+                "sheet": "Data 3 / Suppl Fig 3",
+                "bundle_rows": {
+                  "1": {
+                    "id_cell": "U17",
+                    "id": 1,
+                    "cells": {
+                      "raw_force_mN": "V17",
+                      "area_mm2": "W17",
+                      "specific_force_mN_per_mm2": "X17"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.20965000000000034,
+                      "area_mm2": 0.5728034469363733,
+                      "specific_force_mN_per_mm2": 0.3660068756941125
+                    }
+                  },
+                  "2": {
+                    "id_cell": "U18",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "V18",
+                      "area_mm2": "W18",
+                      "specific_force_mN_per_mm2": "X18"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.21190000000000087,
+                      "area_mm2": 0.6305302119460859,
+                      "specific_force_mN_per_mm2": 0.3360663707865589
+                    }
+                  },
+                  "3": {
+                    "id_cell": "U19",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "V19",
+                      "area_mm2": "W19",
+                      "specific_force_mN_per_mm2": "X19"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.15985000000000005,
+                      "area_mm2": 0.7450883880592376,
+                      "specific_force_mN_per_mm2": 0.21453830520210887
+                    }
+                  },
+                  "4": {
+                    "id_cell": "U20",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "V20",
+                      "area_mm2": "W20",
+                      "specific_force_mN_per_mm2": "X20"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.20555000000000012,
+                      "area_mm2": 0.7420316184072947,
+                      "specific_force_mN_per_mm2": 0.27700975928922683
+                    }
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "V21",
+                    "value": 0.19673750000000034
+                  },
+                  "area_mm2": {
+                    "cell": "W21",
+                    "value": 0.6726134163372479
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "X21",
+                    "value": 0.29840532774300177
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.19673750000000034,
+                  "area_mm2": 0.6726134163372479,
+                  "specific_force_mN_per_mm2": 0.29840532774300177
+                }
+              }
+            ],
+            "verified_means": {
+              "raw_force_mN": 0.19673750000000034,
+              "area_mm2": 0.6726134163372479,
+              "specific_force_mN_per_mm2": 0.29840532774300177
+            },
+            "nuclear": {
+              "sheet": "Data 3 / Suppl Fig 6",
+              "cell": "C12",
+              "fraction": 0.898724
+            }
+          }
+        },
+        "exposed_minus_untreated": {
+          "raw_force_mN": 0.0199475000000007,
+          "area_mm2": 0.11038708354698068,
+          "specific_force_mN_per_mm2": -0.020302807983483828,
+          "nuclear_fraction_change_pp": -1.8658999999999981
+        },
+        "directions": {
+          "raw_force_mN": "increase",
+          "area_mm2": "increase",
+          "specific_force_mN_per_mm2": "decrease",
+          "nuclear_fraction_change_pp": "decrease"
+        },
+        "sign_pair_force_then_nuclear": [
+          "decrease",
+          "decrease"
+        ],
+        "evaluable_pair": true,
+        "verified_counterexample": false,
+        "sensitivity": {
+          "median_force_change": -0.010965534385367237,
+          "median_sign_matches_primary": true,
+          "omissions": [
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "1",
+              "force_change": -0.03925230110096206,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "2",
+              "force_change": 0.0013907097395126633,
+              "sign": "increase",
+              "matches_primary": false
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "3",
+              "force_change": -0.0283554133769629,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "4",
+              "force_change": -0.014693093119716671,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "5",
+              "force_change": -0.020603942059290226,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "1",
+              "force_change": -0.04283665730052072,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "2",
+              "force_change": -0.032856488998002864,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "3",
+              "force_change": 0.007652866196813823,
+              "sign": "increase",
+              "matches_primary": false
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "4",
+              "force_change": -0.013170951832225553,
+              "sign": "decrease",
+              "matches_primary": true
+            }
+          ],
+          "omission_range": [
+            -0.04283665730052072,
+            0.007652866196813823
+          ],
+          "all_omission_signs_match_primary": false,
+          "force_change_percent": -6.370345061071061,
+          "threshold_joint_loss": false
+        }
+      },
+      "C111": {
+        "arms": {
+          "untreated": {
+            "force_sources": [
+              {
+                "sheet": "Data 2 / Fig 1B Tetanus",
+                "bundle_rows": {
+                  "1 take 1": {
+                    "id_cell": "M4",
+                    "id": "1 take 1",
+                    "cells": {
+                      "raw_force_mN": "N4",
+                      "area_mm2": "O4",
+                      "specific_force_mN_per_mm2": "P4"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3450000000000002,
+                      "area_mm2": 0.5568190235149084,
+                      "specific_force_mN_per_mm2": 0.6195909001495583
+                    },
+                    "ratio_formula": "=N4/O4"
+                  },
+                  "2": {
+                    "id_cell": "M5",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "N5",
+                      "area_mm2": "O5",
+                      "specific_force_mN_per_mm2": "P5"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.41629999999999967,
+                      "area_mm2": 0.5999468074633892,
+                      "specific_force_mN_per_mm2": 0.6938948500453579
+                    },
+                    "ratio_formula": "=N5/O5"
+                  },
+                  "3": {
+                    "id_cell": "M6",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "N6",
+                      "area_mm2": "O6",
+                      "specific_force_mN_per_mm2": "P6"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3836000000000004,
+                      "area_mm2": 0.48521584375428994,
+                      "specific_force_mN_per_mm2": 0.7905759981618672
+                    },
+                    "ratio_formula": "=N6/O6"
+                  },
+                  "4": {
+                    "id_cell": "M7",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "N7",
+                      "area_mm2": "O7",
+                      "specific_force_mN_per_mm2": "P7"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.36100000000000065,
+                      "area_mm2": 0.5319729526158302,
+                      "specific_force_mN_per_mm2": 0.678605929539994
+                    },
+                    "ratio_formula": "=N7/O7"
+                  },
+                  "5": {
+                    "id_cell": "M8",
+                    "id": 5,
+                    "cells": {
+                      "raw_force_mN": "N8",
+                      "area_mm2": "O8",
+                      "specific_force_mN_per_mm2": "P8"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.42379999999999995,
+                      "area_mm2": 0.566115781575044,
+                      "specific_force_mN_per_mm2": 0.7486101143849162
+                    },
+                    "ratio_formula": "=N8/O8"
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "N9",
+                    "value": 0.38594000000000017
+                  },
+                  "area_mm2": {
+                    "cell": "O9",
+                    "value": 0.5480140817846924
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "P9",
+                    "formula": "=AVERAGE(P4:P8)",
+                    "value": 0.7062555584563388
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.38594000000000017,
+                  "area_mm2": 0.5480140817846924,
+                  "specific_force_mN_per_mm2": 0.7062555584563388
+                }
+              },
+              {
+                "sheet": "Data 3 / Suppl Fig 3",
+                "bundle_rows": {
+                  "1 take 1": {
+                    "id_cell": "Z6",
+                    "id": "1 take 1",
+                    "cells": {
+                      "raw_force_mN": "AA6",
+                      "area_mm2": "AB6",
+                      "specific_force_mN_per_mm2": "AC6"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3450000000000002,
+                      "area_mm2": 0.5568190235149084,
+                      "specific_force_mN_per_mm2": 0.6195909001495583
+                    }
+                  },
+                  "2": {
+                    "id_cell": "Z7",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "AA7",
+                      "area_mm2": "AB7",
+                      "specific_force_mN_per_mm2": "AC7"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.41629999999999967,
+                      "area_mm2": 0.5999468074633892,
+                      "specific_force_mN_per_mm2": 0.6938948500453579
+                    }
+                  },
+                  "3": {
+                    "id_cell": "Z8",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "AA8",
+                      "area_mm2": "AB8",
+                      "specific_force_mN_per_mm2": "AC8"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.3836000000000004,
+                      "area_mm2": 0.48521584375428994,
+                      "specific_force_mN_per_mm2": 0.7905759981618672
+                    }
+                  },
+                  "4": {
+                    "id_cell": "Z9",
+                    "id": 4,
+                    "cells": {
+                      "raw_force_mN": "AA9",
+                      "area_mm2": "AB9",
+                      "specific_force_mN_per_mm2": "AC9"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.36100000000000065,
+                      "area_mm2": 0.5319729526158302,
+                      "specific_force_mN_per_mm2": 0.678605929539994
+                    }
+                  },
+                  "5": {
+                    "id_cell": "Z10",
+                    "id": 5,
+                    "cells": {
+                      "raw_force_mN": "AA10",
+                      "area_mm2": "AB10",
+                      "specific_force_mN_per_mm2": "AC10"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.42379999999999995,
+                      "area_mm2": 0.566115781575044,
+                      "specific_force_mN_per_mm2": 0.7486101143849162
+                    }
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "AA11",
+                    "value": 0.38594000000000017
+                  },
+                  "area_mm2": {
+                    "cell": "AB11",
+                    "value": 0.5480140817846924
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "AC11",
+                    "value": 0.7062555584563388
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.38594000000000017,
+                  "area_mm2": 0.5480140817846924,
+                  "specific_force_mN_per_mm2": 0.7062555584563388
+                }
+              }
+            ],
+            "verified_means": {
+              "raw_force_mN": 0.38594000000000017,
+              "area_mm2": 0.5480140817846924,
+              "specific_force_mN_per_mm2": 0.7062555584563388
+            },
+            "nuclear": {
+              "sheet": "Data 3 / Suppl Fig 6",
+              "cell": "D11",
+              "fraction": 0.892716
+            }
+          },
+          "exposed": {
+            "force_sources": [
+              {
+                "sheet": "Data 2 / Fig 1B Tetanus",
+                "bundle_rows": {
+                  "1 take 1": {
+                    "id_cell": "M13",
+                    "id": "1 take 1",
+                    "cells": {
+                      "raw_force_mN": "N13",
+                      "area_mm2": "O13",
+                      "specific_force_mN_per_mm2": "P13"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.21125000000000016,
+                      "area_mm2": 0.49889198197352974,
+                      "specific_force_mN_per_mm2": 0.42343835466012497
+                    },
+                    "ratio_formula": "=N13/O13"
+                  },
+                  "2": {
+                    "id_cell": "M14",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "N14",
+                      "area_mm2": "O14",
+                      "specific_force_mN_per_mm2": "P14"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.2734999999999994,
+                      "area_mm2": 0.5568190235149084,
+                      "specific_force_mN_per_mm2": 0.49118293098812676
+                    },
+                    "ratio_formula": "=N14/O14"
+                  },
+                  "3": {
+                    "id_cell": "M15",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "N15",
+                      "area_mm2": "O15",
+                      "specific_force_mN_per_mm2": "P15"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.276349999999999,
+                      "area_mm2": 0.6109800808627966,
+                      "specific_force_mN_per_mm2": 0.4523060712711793
+                    },
+                    "ratio_formula": "=N15/O15"
+                  },
+                  "4 take 1": {
+                    "id_cell": "M16",
+                    "id": "4 take 1",
+                    "cells": {
+                      "raw_force_mN": "N16",
+                      "area_mm2": "O16",
+                      "specific_force_mN_per_mm2": "P16"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.23844999999999983,
+                      "area_mm2": 0.5822321518879597,
+                      "specific_force_mN_per_mm2": 0.40954454202983503
+                    },
+                    "ratio_formula": "=N16/O16"
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "N17",
+                    "value": 0.2498874999999996
+                  },
+                  "area_mm2": {
+                    "cell": "O17",
+                    "value": 0.5622308095597986
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "P17",
+                    "formula": "=AVERAGE(P13:P16)",
+                    "value": 0.4441179747373165
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.2498874999999996,
+                  "area_mm2": 0.5622308095597986,
+                  "specific_force_mN_per_mm2": 0.4441179747373165
+                }
+              },
+              {
+                "sheet": "Data 3 / Suppl Fig 3",
+                "bundle_rows": {
+                  "1 take 1": {
+                    "id_cell": "Z17",
+                    "id": "1 take 1",
+                    "cells": {
+                      "raw_force_mN": "AA17",
+                      "area_mm2": "AB17",
+                      "specific_force_mN_per_mm2": "AC17"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.21125000000000016,
+                      "area_mm2": 0.49889198197352974,
+                      "specific_force_mN_per_mm2": 0.42343835466012497
+                    }
+                  },
+                  "2": {
+                    "id_cell": "Z18",
+                    "id": 2,
+                    "cells": {
+                      "raw_force_mN": "AA18",
+                      "area_mm2": "AB18",
+                      "specific_force_mN_per_mm2": "AC18"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.2734999999999994,
+                      "area_mm2": 0.5568190235149084,
+                      "specific_force_mN_per_mm2": 0.49118293098812676
+                    }
+                  },
+                  "3": {
+                    "id_cell": "Z19",
+                    "id": 3,
+                    "cells": {
+                      "raw_force_mN": "AA19",
+                      "area_mm2": "AB19",
+                      "specific_force_mN_per_mm2": "AC19"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.276349999999999,
+                      "area_mm2": 0.6109800808627966,
+                      "specific_force_mN_per_mm2": 0.4523060712711793
+                    }
+                  },
+                  "4 take 1": {
+                    "id_cell": "Z20",
+                    "id": "4 take 1",
+                    "cells": {
+                      "raw_force_mN": "AA20",
+                      "area_mm2": "AB20",
+                      "specific_force_mN_per_mm2": "AC20"
+                    },
+                    "values": {
+                      "raw_force_mN": 0.23844999999999983,
+                      "area_mm2": 0.5822321518879597,
+                      "specific_force_mN_per_mm2": 0.40954454202983503
+                    }
+                  }
+                },
+                "source_mean": {
+                  "raw_force_mN": {
+                    "cell": "AA21",
+                    "value": 0.2498874999999996
+                  },
+                  "area_mm2": {
+                    "cell": "AB21",
+                    "value": 0.5622308095597986
+                  },
+                  "specific_force_mN_per_mm2": {
+                    "cell": "AC21",
+                    "value": 0.4441179747373165
+                  }
+                },
+                "means": {
+                  "raw_force_mN": 0.2498874999999996,
+                  "area_mm2": 0.5622308095597986,
+                  "specific_force_mN_per_mm2": 0.4441179747373165
+                }
+              }
+            ],
+            "verified_means": {
+              "raw_force_mN": 0.2498874999999996,
+              "area_mm2": 0.5622308095597986,
+              "specific_force_mN_per_mm2": 0.4441179747373165
+            },
+            "nuclear": {
+              "sheet": "Data 3 / Suppl Fig 6",
+              "cell": "D12",
+              "fraction": 0.922319
+            }
+          }
+        },
+        "exposed_minus_untreated": {
+          "raw_force_mN": -0.13605250000000058,
+          "area_mm2": 0.014216727775106297,
+          "specific_force_mN_per_mm2": -0.2621375837190223,
+          "nuclear_fraction_change_pp": 2.9603000000000046
+        },
+        "directions": {
+          "raw_force_mN": "decrease",
+          "area_mm2": "increase",
+          "specific_force_mN_per_mm2": "decrease",
+          "nuclear_fraction_change_pp": "increase"
+        },
+        "sign_pair_force_then_nuclear": [
+          "decrease",
+          "increase"
+        ],
+        "evaluable_pair": true,
+        "verified_counterexample": true,
+        "sensitivity": {
+          "median_force_change": -0.25602263707970574,
+          "median_sign_matches_primary": true,
+          "omissions": [
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "1 take 1",
+              "force_change": -0.2838037482957173,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "2",
+              "force_change": -0.26522776082176747,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "3",
+              "force_change": -0.2410574737926401,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "4",
+              "force_change": -0.26904999094810833,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "untreated",
+              "omitted_id": "5",
+              "force_change": -0.25154894473687783,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "1 take 1",
+              "force_change": -0.2552443770266251,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "2",
+              "force_change": -0.2778259024692924,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "3",
+              "force_change": -0.2648669492303099,
+              "sign": "decrease",
+              "matches_primary": true
+            },
+            {
+              "omitted_arm": "exposed",
+              "omitted_id": "4 take 1",
+              "force_change": -0.2506131061498618,
+              "sign": "decrease",
+              "matches_primary": true
+            }
+          ],
+          "omission_range": [
+            -0.2838037482957173,
+            -0.2410574737926401
+          ],
+          "all_omission_signs_match_primary": true,
+          "force_change_percent": -37.116533892062506,
+          "threshold_joint_loss": false
+        }
+      }
+    },
+    "errors": [],
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "machine": "x86_64",
+      "device": "local CPU",
+      "gpu_used": null,
+      "cuda_version_used": null,
+      "seeds": [],
+      "versions": {
+        "openpyxl": "3.1.5",
+        "scipy": "1.16.2",
+        "numpy": "2.4.6"
+      }
+    },
+    "provenance": {
+      "registration_sha256": {
+        "brief.md": "e6142de302adcbc14a361232947ac41203ec5b9a257b7e502b841607fae2611f",
+        "design.yaml": "822fed1bbef6da89faf353493f158be20cc5c19c9add03d10e74af03d7f88851",
+        "workbook.md": "de0cbd746f6aeecb02719710245d4ec545055ca65bdc6cd0cb2e98a3350e764b"
+      },
+      "members_sha256": {
+        "Supplementary Data/Supplementary Data 2.xlsx": "1ded5d5b2a0b31358b1f765ef7592486e91ea19d20fe3577bfa51005eda2943e",
+        "Supplementary Data/Supplementary Data 3.xlsx": "c78450a2385d40e9223238065dc72cd7bbaafa9dcac3fae410613a004a0386ac"
+      },
+      "script_sha256": "f5ee91ec2f6b8ce67dbc4966e9d8b9b1783a30567002b27887f2d56daefe6eb3",
+      "archive": "experiments/batch_189/storage/discovery/oliver-data.zip",
+      "expected_archive_sha256": "1059b049e0f3cf74a2964d0bc8da593ba1ce5335915bbd47d66ed9b0c07932dc",
+      "archive_sha256": "1059b049e0f3cf74a2964d0bc8da593ba1ce5335915bbd47d66ed9b0c07932dc"
+    },
+    "design": {
+      "unit": "donor",
+      "donors": [
+        "C107",
+        "C109",
+        "C111"
+      ],
+      "condition_labels": {
+        "untreated": "No treatment",
+        "exposed": "5 ng/mL IFN-γ"
+      },
+      "day": 14,
+      "force_statistic": "arithmetic mean of individual unscaled specific tetanic forces",
+      "contrast": "exposed minus untreated",
+      "tolerances": {
+        "relative": 1e-07,
+        "absolute": 1e-09
+      },
+      "thresholds": {
+        "force_loss_percent": 10,
+        "nuclear_loss_pp": 5
+      },
+      "threshold_scope": "Descriptive cutoffs without validated materiality or assay-error limits.",
+      "limitations": "Unlinked bundles across arms and assays. One deposited nuclear fraction per donor-arm precludes image-level sensitivity. Three pairs cannot give a finite two-sided distribution-free 95% population median interval."
+    },
+    "primary": {
+      "decision": "refuted",
+      "verified_pairs": [
+        "C107",
+        "C109",
+        "C111"
+      ],
+      "unresolved_donors": [],
+      "verified_counterexamples": [
+        "C111"
+      ],
+      "verified_pairs_only": {
+        "force_then_nuclear_sign_counts": {
+          "decrease": {
+            "decrease": 2,
+            "increase": 1,
+            "tie": 0
+          },
+          "increase": {
+            "decrease": 0,
+            "increase": 0,
+            "tie": 0
+          },
+          "tie": {
+            "decrease": 0,
+            "increase": 0,
+            "tie": 0
+          }
+        },
+        "joint_losses": 2,
+        "joint_increases": 0,
+        "strict_agreement": 2,
+        "opposing": 1,
+        "ties": 0
+      },
+      "roster_joint_loss_count": 2,
+      "roster_joint_loss_fraction": 0.6666666666666666,
+      "clopper_pearson_95": [
+        0.09429932405024613,
+        0.9915962413403874
+      ],
+      "interval_scope": "Hypothetical independent exchangeable donors and error-free signs. The released roster is a census with no population sampling design."
+    },
+    "equal_donor_contrasts": {
+      "raw_force_mN": {
+        "verified_donors": [
+          "C107",
+          "C109",
+          "C111"
+        ],
+        "mean": -0.05420666666666662,
+        "observed_range": [
+          -0.13605250000000058,
+          0.0199475000000007
+        ]
+      },
+      "area_mm2": {
+        "verified_donors": [
+          "C107",
+          "C109",
+          "C111"
+        ],
+        "mean": 0.0687095111272746,
+        "observed_range": [
+          0.014216727775106297,
+          0.11038708354698068
+        ]
+      },
+      "specific_force_mN_per_mm2": {
+        "verified_donors": [
+          "C107",
+          "C109",
+          "C111"
+        ],
+        "mean": -0.143096509597843,
+        "observed_range": [
+          -0.2621375837190223,
+          -0.020302807983483828
+        ]
+      },
+      "nuclear_fraction_change_pp": {
+        "verified_donors": [
+          "C107",
+          "C109",
+          "C111"
+        ],
+        "mean": -0.19446666666666687,
+        "observed_range": [
+          -1.8658999999999981,
+          2.9603000000000046
+        ]
+      }
+    },
+    "threshold_sensitivity": {
+      "verified_donors": [
+        "C107",
+        "C109",
+        "C111"
+      ],
+      "joint_loss_donors": [],
+      "roster_count": 0
+    }
+  }
+}

@@ -1,0 +1,1288 @@
+{
+  "exp_132_myotube_yield": {
+    "status": "complete",
+    "hypothesis": "H132A",
+    "pursuit": "G3AM",
+    "unit": "identified human donor line",
+    "donors": {
+      "E": {
+        "age": 90,
+        "panels": {
+          "nuclei": {
+            "status": "complete",
+            "arms": {
+              "Veh.": {
+                "column": "D",
+                "header": "90 y.o.",
+                "n": 28,
+                "mean": {
+                  "float": 0.5176728734871079,
+                  "exact": "1449484045763902137/2800000000000000000"
+                },
+                "sample_sd": 0.03948677031914453,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "D3",
+                  "D4",
+                  "D5",
+                  "D6",
+                  "D7",
+                  "D8",
+                  "D9",
+                  "D10",
+                  "D11",
+                  "D12",
+                  "D13",
+                  "D14",
+                  "D15",
+                  "D16",
+                  "D17",
+                  "D18",
+                  "D19",
+                  "D20",
+                  "D21",
+                  "D22",
+                  "D23",
+                  "D24",
+                  "D25",
+                  "D26",
+                  "D27",
+                  "D28",
+                  "D29",
+                  "D30"
+                ]
+              },
+              "NAM/PN": {
+                "column": "J",
+                "header": "90 y.o.",
+                "n": 28,
+                "mean": {
+                  "float": 0.9409586785714286,
+                  "exact": "2634684299999999993/2800000000000000000"
+                },
+                "sample_sd": 0.04969718686878198,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "J3",
+                  "J4",
+                  "J5",
+                  "J6",
+                  "J7",
+                  "J8",
+                  "J9",
+                  "J10",
+                  "J11",
+                  "J12",
+                  "J13",
+                  "J14",
+                  "J15",
+                  "J16",
+                  "J17",
+                  "J18",
+                  "J19",
+                  "J20",
+                  "J21",
+                  "J22",
+                  "J23",
+                  "J24",
+                  "J25",
+                  "J26",
+                  "J27",
+                  "J28",
+                  "J29",
+                  "J30"
+                ]
+              }
+            },
+            "difference_treated_minus_vehicle": {
+              "float": 0.4232858050843207,
+              "exact": "18518753972439029/43750000000000000"
+            },
+            "percent_change_vs_own_vehicle": {
+              "float": 81.76704377670316,
+              "exact": "118520025423609785600/1449484045763902137"
+            },
+            "deletion_range_pct": {
+              "status": "complete",
+              "arm_pairs": 784,
+              "min": {
+                "float": 79.91324998948228,
+                "exact": "112393772602327723000/1406447273976722753"
+              },
+              "max": {
+                "float": 83.73185711116398,
+                "exact": "116252845381715563300/1388394446182844363"
+              }
+            }
+          },
+          "area": {
+            "status": "complete",
+            "arms": {
+              "Veh.": {
+                "column": "D",
+                "header": "90 y.o.",
+                "n": 28,
+                "mean": {
+                  "float": 0.5270063214285714,
+                  "exact": "184452212499999999/350000000000000000"
+                },
+                "sample_sd": 0.039080916920375616,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "D3",
+                  "D4",
+                  "D5",
+                  "D6",
+                  "D7",
+                  "D8",
+                  "D9",
+                  "D10",
+                  "D11",
+                  "D12",
+                  "D13",
+                  "D14",
+                  "D15",
+                  "D16",
+                  "D17",
+                  "D18",
+                  "D19",
+                  "D20",
+                  "D21",
+                  "D22",
+                  "D23",
+                  "D24",
+                  "D25",
+                  "D26",
+                  "D27",
+                  "D28",
+                  "D29",
+                  "D30"
+                ]
+              },
+              "NAM/PN": {
+                "column": "J",
+                "header": "90 y.o.",
+                "n": 28,
+                "mean": {
+                  "float": 0.8272462500000001,
+                  "exact": "1158144750000000023/1400000000000000000"
+                },
+                "sample_sd": 0.06084778608932475,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "J3",
+                  "J4",
+                  "J5",
+                  "J6",
+                  "J7",
+                  "J8",
+                  "J9",
+                  "J10",
+                  "J11",
+                  "J12",
+                  "J13",
+                  "J14",
+                  "J15",
+                  "J16",
+                  "J17",
+                  "J18",
+                  "J19",
+                  "J20",
+                  "J21",
+                  "J22",
+                  "J23",
+                  "J24",
+                  "J25",
+                  "J26",
+                  "J27",
+                  "J28",
+                  "J29",
+                  "J30"
+                ]
+              }
+            },
+            "difference_treated_minus_vehicle": {
+              "float": 0.3002399285714286,
+              "exact": "420335900000000027/1400000000000000000"
+            },
+            "percent_change_vs_own_vehicle": {
+              "float": 56.97084007598988,
+              "exact": "10508397500000000675/184452212499999999"
+            },
+            "deletion_range_pct": {
+              "status": "complete",
+              "arm_pairs": 784,
+              "min": {
+                "float": 54.89879929523851,
+                "exact": "9843063750000000625/179294699999999999"
+              },
+              "max": {
+                "float": 58.81671916703736,
+                "exact": "83128910000000005400/1413355099999999991"
+              }
+            }
+          },
+          "fusion": {
+            "status": "complete",
+            "arms": {
+              "Veh.": {
+                "column": "D",
+                "header": "90 y.o.",
+                "n": 28,
+                "mean": {
+                  "float": 0.7284096785714286,
+                  "exact": "2039547100000000023/2800000000000000000"
+                },
+                "sample_sd": 0.04055933051903245,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "D3",
+                  "D4",
+                  "D5",
+                  "D6",
+                  "D7",
+                  "D8",
+                  "D9",
+                  "D10",
+                  "D11",
+                  "D12",
+                  "D13",
+                  "D14",
+                  "D15",
+                  "D16",
+                  "D17",
+                  "D18",
+                  "D19",
+                  "D20",
+                  "D21",
+                  "D22",
+                  "D23",
+                  "D24",
+                  "D25",
+                  "D26",
+                  "D27",
+                  "D28",
+                  "D29",
+                  "D30"
+                ]
+              },
+              "NAM/PN": {
+                "column": "J",
+                "header": "90 y.o.",
+                "n": 28,
+                "mean": {
+                  "float": 0.8791627142857142,
+                  "exact": "1230827799999999989/1400000000000000000"
+                },
+                "sample_sd": 0.028984760336549197,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "J3",
+                  "J4",
+                  "J5",
+                  "J6",
+                  "J7",
+                  "J8",
+                  "J9",
+                  "J10",
+                  "J11",
+                  "J12",
+                  "J13",
+                  "J14",
+                  "J15",
+                  "J16",
+                  "J17",
+                  "J18",
+                  "J19",
+                  "J20",
+                  "J21",
+                  "J22",
+                  "J23",
+                  "J24",
+                  "J25",
+                  "J26",
+                  "J27",
+                  "J28",
+                  "J29",
+                  "J30"
+                ]
+              }
+            },
+            "difference_treated_minus_vehicle": {
+              "float": 0.1507530357142857,
+              "exact": "84421699999999991/560000000000000000"
+            },
+            "percent_change_vs_own_vehicle": {
+              "float": 20.69618789387114,
+              "exact": "42210849999999995500/2039547100000000023"
+            },
+            "deletion_range_pct": {
+              "status": "complete",
+              "arm_pairs": 784,
+              "min": {
+                "float": 19.99181059215761,
+                "exact": "1578563999999999820/78960532000000001"
+              },
+              "max": {
+                "float": 21.786435902546646,
+                "exact": "42563039999999995500/1953648600000000023"
+              }
+            }
+          }
+        },
+        "archive": {
+          "fusion": {
+            "status": "complete",
+            "pct": {
+              "float": 20.69618789387114,
+              "exact": "42210849999999995500/2039547100000000023"
+            }
+          }
+        },
+        "fusion_readback": {
+          "status": "complete",
+          "delta_pp": {
+            "float": 0.0,
+            "exact": "0/1"
+          },
+          "tolerance_pp": {
+            "float": 1e-10,
+            "exact": "1/10000000000"
+          }
+        },
+        "comparisons": {
+          "nuclei": {
+            "status": "complete",
+            "gap_vs_fusion_pp": {
+              "float": 61.070855882832014,
+              "exact": "20060357834612934497906011186731631700/328476775781559324615587305841083239"
+            },
+            "threshold_pct": {
+              "float": 20.69618789387114,
+              "exact": "42210849999999995500/2039547100000000023"
+            },
+            "margin_pp": {
+              "float": 61.070855882832014,
+              "exact": "20060357834612934497906011186731631700/328476775781559324615587305841083239"
+            },
+            "clears_threshold": true,
+            "independent_deletion_margin_pp": {
+              "status": "complete",
+              "lower": {
+                "float": 58.12681408693563,
+                "exact": "159715264913093712089358182748790017500/2747703747778440871334883101464623319"
+              },
+              "upper": {
+                "float": 63.74004651900636,
+                "exact": "6987717027309828787976789294627548640/109628364096442761564075562182844363"
+              },
+              "classification": "certified_exceedance"
+            }
+          },
+          "area": {
+            "status": "complete",
+            "gap_vs_fusion_pp": {
+              "float": 36.274652182118736,
+              "exact": "4548828990922209163544413750000003675/125399658364319584067617929166666659"
+            },
+            "threshold_pct": {
+              "float": 20.69618789387114,
+              "exact": "42210849999999995500/2039547100000000023"
+            },
+            "margin_pp": {
+              "float": 36.274652182118736,
+              "exact": "4548828990922209163544413750000003675/125399658364319584067617929166666659"
+            },
+            "clears_threshold": true,
+            "independent_deletion_margin_pp": {
+              "status": "complete",
+              "lower": {
+                "float": 33.11236339269187,
+                "exact": "11598560227010252296810031250000009875/350278839642420002170129499999999977"
+              },
+              "upper": {
+                "float": 38.82490857487975,
+                "exact": "4332831478103720778126776800000003780/111599270600913200702710311999999991"
+              },
+              "classification": "certified_exceedance"
+            }
+          }
+        },
+        "joint_status": "complete",
+        "call": "both",
+        "endpoints_clearing_threshold": [
+          "nuclei",
+          "area"
+        ]
+      },
+      "F": {
+        "age": 92,
+        "panels": {
+          "nuclei": {
+            "status": "complete",
+            "arms": {
+              "Veh.": {
+                "column": "E",
+                "header": "92 y.o.",
+                "n": 25,
+                "mean": {
+                  "float": 0.1852353322204793,
+                  "exact": "7235755164862473/39062500000000000"
+                },
+                "sample_sd": 0.015889717626415296,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "E3",
+                  "E4",
+                  "E5",
+                  "E6",
+                  "E7",
+                  "E8",
+                  "E9",
+                  "E10",
+                  "E11",
+                  "E12",
+                  "E13",
+                  "E14",
+                  "E15",
+                  "E16",
+                  "E17",
+                  "E18",
+                  "E19",
+                  "E20",
+                  "E21",
+                  "E22",
+                  "E23",
+                  "E24",
+                  "E25",
+                  "E26",
+                  "E27"
+                ]
+              },
+              "NAM/PN": {
+                "column": "K",
+                "header": "92 y.o.",
+                "n": 27,
+                "mean": {
+                  "float": 0.2360802962962963,
+                  "exact": "637416799999999999/2700000000000000000"
+                },
+                "sample_sd": 0.02173799254551422,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "K3",
+                  "K4",
+                  "K5",
+                  "K6",
+                  "K7",
+                  "K8",
+                  "K9",
+                  "K10",
+                  "K11",
+                  "K12",
+                  "K13",
+                  "K14",
+                  "K15",
+                  "K16",
+                  "K17",
+                  "K18",
+                  "K19",
+                  "K20",
+                  "K21",
+                  "K22",
+                  "K23",
+                  "K24",
+                  "K25",
+                  "K26",
+                  "K27",
+                  "K28",
+                  "K29"
+                ]
+              }
+            },
+            "difference_treated_minus_vehicle": {
+              "float": 0.050844964075816984,
+              "exact": "3432035075117646631/67500000000000000000"
+            },
+            "percent_change_vs_own_vehicle": {
+              "float": 27.448847617957657,
+              "exact": "85800876877941165775/3125846231220588336"
+            },
+            "deletion_range_pct": {
+              "status": "complete",
+              "arm_pairs": 675,
+              "min": {
+                "float": 25.625148623042133,
+                "exact": "16552536586048981300/645948900806176851"
+              },
+              "max": {
+                "float": 29.101126834805694,
+                "exact": "83401185519887157500/2865909144801128413"
+              }
+            }
+          },
+          "area": {
+            "status": "complete",
+            "arms": {
+              "Veh.": {
+                "column": "E",
+                "header": "92 y.o.",
+                "n": 25,
+                "mean": {
+                  "float": 0.49757128,
+                  "exact": "124392819999999997/250000000000000000"
+                },
+                "sample_sd": 0.05335070195767499,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "E3",
+                  "E4",
+                  "E5",
+                  "E6",
+                  "E7",
+                  "E8",
+                  "E9",
+                  "E10",
+                  "E11",
+                  "E12",
+                  "E13",
+                  "E14",
+                  "E15",
+                  "E16",
+                  "E17",
+                  "E18",
+                  "E19",
+                  "E20",
+                  "E21",
+                  "E22",
+                  "E23",
+                  "E24",
+                  "E25",
+                  "E26",
+                  "E27"
+                ]
+              },
+              "NAM/PN": {
+                "column": "K",
+                "header": "92 y.o.",
+                "n": 27,
+                "mean": {
+                  "float": 0.5761387407407408,
+                  "exact": "28806937037037037/50000000000000000"
+                },
+                "sample_sd": 0.05924020577445212,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "K3",
+                  "K4",
+                  "K5",
+                  "K6",
+                  "K7",
+                  "K8",
+                  "K9",
+                  "K10",
+                  "K11",
+                  "K12",
+                  "K13",
+                  "K14",
+                  "K15",
+                  "K16",
+                  "K17",
+                  "K18",
+                  "K19",
+                  "K20",
+                  "K21",
+                  "K22",
+                  "K23",
+                  "K24",
+                  "K25",
+                  "K26",
+                  "K27",
+                  "K28",
+                  "K29"
+                ]
+              }
+            },
+            "difference_treated_minus_vehicle": {
+              "float": 0.07856746074074075,
+              "exact": "4910466296296297/62500000000000000"
+            },
+            "percent_change_vs_own_vehicle": {
+              "float": 15.790192058661576,
+              "exact": "1964186518518518800/124392819999999997"
+            },
+            "deletion_range_pct": {
+              "status": "complete",
+              "arm_pairs": 675,
+              "min": {
+                "float": 14.125388327262261,
+                "exact": "55256177500000009400/3911834224999999909"
+              },
+              "max": {
+                "float": 17.901577724383205,
+                "exact": "11021101600000001204/615649735999999987"
+              }
+            }
+          },
+          "fusion": {
+            "status": "complete",
+            "arms": {
+              "Veh.": {
+                "column": "E",
+                "header": "92 y.o.",
+                "n": 25,
+                "mean": {
+                  "float": 0.67409644,
+                  "exact": "842620550000000001/1250000000000000000"
+                },
+                "sample_sd": 0.03302148570385651,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "E3",
+                  "E4",
+                  "E5",
+                  "E6",
+                  "E7",
+                  "E8",
+                  "E9",
+                  "E10",
+                  "E11",
+                  "E12",
+                  "E13",
+                  "E14",
+                  "E15",
+                  "E16",
+                  "E17",
+                  "E18",
+                  "E19",
+                  "E20",
+                  "E21",
+                  "E22",
+                  "E23",
+                  "E24",
+                  "E25",
+                  "E26",
+                  "E27"
+                ]
+              },
+              "NAM/PN": {
+                "column": "K",
+                "header": "92 y.o.",
+                "n": 27,
+                "mean": {
+                  "float": 0.6865197777777777,
+                  "exact": "1853603399999999977/2700000000000000000"
+                },
+                "sample_sd": 0.04211923017169724,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "K3",
+                  "K4",
+                  "K5",
+                  "K6",
+                  "K7",
+                  "K8",
+                  "K9",
+                  "K10",
+                  "K11",
+                  "K12",
+                  "K13",
+                  "K14",
+                  "K15",
+                  "K16",
+                  "K17",
+                  "K18",
+                  "K19",
+                  "K20",
+                  "K21",
+                  "K22",
+                  "K23",
+                  "K24",
+                  "K25",
+                  "K26",
+                  "K27",
+                  "K28",
+                  "K29"
+                ]
+              }
+            },
+            "difference_treated_minus_vehicle": {
+              "float": 0.012423337777777769,
+              "exact": "838575299999999371/67500000000000000000"
+            },
+            "percent_change_vs_own_vehicle": {
+              "float": 1.8429614874954343,
+              "exact": "41928764999999968550/22750754850000000027"
+            },
+            "deletion_range_pct": {
+              "status": "complete",
+              "arm_pairs": 675,
+              "min": {
+                "float": 1.0279791822878783,
+                "exact": "5421882499999991500/5274311575000000013"
+              },
+              "max": {
+                "float": 2.8367047361137967,
+                "exact": "59331679999999965700/20915705200000000091"
+              }
+            }
+          }
+        },
+        "archive": {
+          "fusion": {
+            "status": "complete",
+            "pct": {
+              "float": 1.8429614874954343,
+              "exact": "41928764999999968550/22750754850000000027"
+            }
+          },
+          "MYOD": {
+            "status": "complete",
+            "pct": {
+              "float": 28.983433088252447,
+              "exact": "23434441778946772800/808546099683588283"
+            }
+          }
+        },
+        "fusion_readback": {
+          "status": "complete",
+          "delta_pp": {
+            "float": 0.0,
+            "exact": "0/1"
+          },
+          "tolerance_pp": {
+            "float": 1e-10,
+            "exact": "1/10000000000"
+          }
+        },
+        "comparisons": {
+          "nuclei": {
+            "status": "complete",
+            "gap_vs_fusion_pp": {
+              "float": 25.605886130462224,
+              "exact": "7493711290988021499559003565193064375/292655807840724368681083447913398704"
+            },
+            "threshold_pct": {
+              "float": 1.8429614874954343,
+              "exact": "41928764999999968550/22750754850000000027"
+            },
+            "margin_pp": {
+              "float": 25.605886130462224,
+              "exact": "7493711290988021499559003565193064375/292655807840724368681083447913398704"
+            },
+            "clears_threshold": true,
+            "independent_deletion_margin_pp": {
+              "status": "complete",
+              "lower": {
+                "float": 22.788443886928334,
+                "exact": "23683287851310086334346246690947945200/1039267444886618262566282705643237957"
+              },
+              "upper": {
+                "float": 28.073147652517818,
+                "exact": "32641939655190465293680287120624966000/1162745982717149438384930719801128413"
+              },
+              "classification": "certified_exceedance"
+            }
+          },
+          "area": {
+            "status": "complete",
+            "gap_vs_fusion_pp": {
+              "float": 13.947230571166141,
+              "exact": "39471088645022510494889699999999913250/2830030552920176935106341589999999919"
+            },
+            "threshold_pct": {
+              "float": 1.8429614874954343,
+              "exact": "41928764999999968550/22750754850000000027"
+            },
+            "margin_pp": {
+              "float": 13.947230571166141,
+              "exact": "39471088645022510494889699999999913250/2830030552920176935106341589999999919"
+            },
+            "clears_threshold": true,
+            "independent_deletion_margin_pp": {
+              "status": "complete",
+              "lower": {
+                "float": 11.288683591148464,
+                "exact": "71048170970625026247002909999999825700/6293751649336189880972903174999999363"
+              },
+              "upper": {
+                "float": 16.873598542095326,
+                "exact": "4214672554491000907465591199999992704/249779117594653395341338160999999987"
+              },
+              "classification": "certified_exceedance"
+            }
+          }
+        },
+        "MYOD_benchmark": {
+          "nuclei": {
+            "status": "complete",
+            "gap_pp": {
+              "float": -1.5345854702947885,
+              "exact": "-3878497166387966579825301432371446475/2527390778464050565679804238856067088"
+            },
+            "reaches_reference": false
+          },
+          "area": {
+            "status": "complete",
+            "gap_pp": {
+              "float": -13.193241029590869,
+              "exact": "-1326940949409771103503987492964461200/100577329439642651815689760949235151"
+            },
+            "reaches_reference": false
+          }
+        },
+        "joint_status": "complete",
+        "call": "both",
+        "endpoints_clearing_threshold": [
+          "nuclei",
+          "area"
+        ]
+      },
+      "G": {
+        "age": 81,
+        "panels": {
+          "nuclei": {
+            "status": "complete",
+            "arms": {
+              "Veh.": {
+                "column": "C",
+                "header": "81 y.o.",
+                "n": 19,
+                "mean": {
+                  "float": 0.3678442105263158,
+                  "exact": "349452000000000001/950000000000000000"
+                },
+                "sample_sd": 0.07356644340139731,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "C3",
+                  "C4",
+                  "C5",
+                  "C6",
+                  "C7",
+                  "C8",
+                  "C9",
+                  "C10",
+                  "C11",
+                  "C12",
+                  "C13",
+                  "C14",
+                  "C15",
+                  "C16",
+                  "C17",
+                  "C18",
+                  "C19",
+                  "C20",
+                  "C21"
+                ]
+              },
+              "NAM/PN": {
+                "column": "I",
+                "header": "81 y.o.",
+                "n": 28,
+                "mean": {
+                  "float": 0.919494,
+                  "exact": "514916640000000003/560000000000000000"
+                },
+                "sample_sd": 0.07060164257873054,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "I3",
+                  "I4",
+                  "I5",
+                  "I6",
+                  "I7",
+                  "I8",
+                  "I9",
+                  "I10",
+                  "I11",
+                  "I12",
+                  "I13",
+                  "I14",
+                  "I15",
+                  "I16",
+                  "I17",
+                  "I18",
+                  "I19",
+                  "I20",
+                  "I21",
+                  "I22",
+                  "I23",
+                  "I24",
+                  "I25",
+                  "I26",
+                  "I27",
+                  "I28",
+                  "I29",
+                  "I30"
+                ]
+              }
+            },
+            "difference_treated_minus_vehicle": {
+              "float": 0.5516497894736843,
+              "exact": "29347768800000000229/53200000000000000000"
+            },
+            "percent_change_vs_own_vehicle": {
+              "float": 149.9683218296075,
+              "exact": "733694220000000005725/4892328000000000014"
+            },
+            "deletion_range_pct": {
+              "status": "complete",
+              "arm_pairs": 532,
+              "min": {
+                "float": 143.80321113784424,
+                "exact": "145597300000000001200/1012476000000000003"
+              },
+              "max": {
+                "float": 158.67031073392835,
+                "exact": "153337830000000001100/966392700000000009"
+              }
+            }
+          },
+          "area": {
+            "status": "complete",
+            "arms": {
+              "Veh.": {
+                "column": "C",
+                "header": "81 y.o.",
+                "n": 19,
+                "mean": {
+                  "float": 0.40507073684210526,
+                  "exact": "7696344000000000041/19000000000000000000"
+                },
+                "sample_sd": 0.11251355125585841,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "C3",
+                  "C4",
+                  "C5",
+                  "C6",
+                  "C7",
+                  "C8",
+                  "C9",
+                  "C10",
+                  "C11",
+                  "C12",
+                  "C13",
+                  "C14",
+                  "C15",
+                  "C16",
+                  "C17",
+                  "C18",
+                  "C19",
+                  "C20",
+                  "C21"
+                ]
+              },
+              "NAM/PN": {
+                "column": "I",
+                "header": "81 y.o.",
+                "n": 28,
+                "mean": {
+                  "float": 0.8421111785714286,
+                  "exact": "1178955649999999983/1400000000000000000"
+                },
+                "sample_sd": 0.08276724797757713,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "I3",
+                  "I4",
+                  "I5",
+                  "I6",
+                  "I7",
+                  "I8",
+                  "I9",
+                  "I10",
+                  "I11",
+                  "I12",
+                  "I13",
+                  "I14",
+                  "I15",
+                  "I16",
+                  "I17",
+                  "I18",
+                  "I19",
+                  "I20",
+                  "I21",
+                  "I22",
+                  "I23",
+                  "I24",
+                  "I25",
+                  "I26",
+                  "I27",
+                  "I28",
+                  "I29",
+                  "I30"
+                ]
+              }
+            },
+            "difference_treated_minus_vehicle": {
+              "float": 0.43704044172932327,
+              "exact": "29063189374999999049/66500000000000000000"
+            },
+            "percent_change_vs_own_vehicle": {
+              "float": 107.89237581970274,
+              "exact": "5812637874999999809800/53874408000000000287"
+            },
+            "deletion_range_pct": {
+              "status": "complete",
+              "arm_pairs": 532,
+              "min": {
+                "float": 96.84049083360907,
+                "exact": "6177860833333333100/63794191666666667"
+              },
+              "max": {
+                "float": 113.24143277143504,
+                "exact": "813000333333333302900/7179354000000000091"
+              }
+            }
+          },
+          "fusion": {
+            "status": "complete",
+            "arms": {
+              "Veh.": {
+                "column": "C",
+                "header": "81 y.o.",
+                "n": 19,
+                "mean": {
+                  "float": 0.6322748947368421,
+                  "exact": "48052891999999999/76000000000000000"
+                },
+                "sample_sd": 0.060948563041938845,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "C3",
+                  "C4",
+                  "C5",
+                  "C6",
+                  "C7",
+                  "C8",
+                  "C9",
+                  "C10",
+                  "C11",
+                  "C12",
+                  "C13",
+                  "C14",
+                  "C15",
+                  "C16",
+                  "C17",
+                  "C18",
+                  "C19",
+                  "C20",
+                  "C21"
+                ]
+              },
+              "NAM/PN": {
+                "column": "I",
+                "header": "81 y.o.",
+                "n": 28,
+                "mean": {
+                  "float": 0.9042304642857143,
+                  "exact": "2531845299999999953/2800000000000000000"
+                },
+                "sample_sd": 0.03601364303569386,
+                "cached_formula_cells": 0,
+                "source_cells": [
+                  "I3",
+                  "I4",
+                  "I5",
+                  "I6",
+                  "I7",
+                  "I8",
+                  "I9",
+                  "I10",
+                  "I11",
+                  "I12",
+                  "I13",
+                  "I14",
+                  "I15",
+                  "I16",
+                  "I17",
+                  "I18",
+                  "I19",
+                  "I20",
+                  "I21",
+                  "I22",
+                  "I23",
+                  "I24",
+                  "I25",
+                  "I26",
+                  "I27",
+                  "I28",
+                  "I29",
+                  "I30"
+                ]
+              }
+            },
+            "difference_treated_minus_vehicle": {
+              "float": 0.2719555695488722,
+              "exact": "14468036299999999807/53200000000000000000"
+            },
+            "percent_change_vs_own_vehicle": {
+              "float": 43.012235945579064,
+              "exact": "14468036299999999807/336370243999999993"
+            },
+            "deletion_range_pct": {
+              "status": "complete",
+              "arm_pairs": 532,
+              "min": {
+                "float": 40.80258826384489,
+                "exact": "23493673333333332900/575788799999999989"
+              },
+              "max": {
+                "float": 45.35632902121942,
+                "exact": "51000330000000000100/1124436899999999971"
+              }
+            }
+          }
+        },
+        "archive": {
+          "fusion": {
+            "status": "complete",
+            "pct": {
+              "float": 43.012235945579064,
+              "exact": "14468036299999999807/336370243999999993"
+            }
+          }
+        },
+        "fusion_readback": {
+          "status": "complete",
+          "delta_pp": {
+            "float": 0.0,
+            "exact": "0/1"
+          },
+          "tolerance_pp": {
+            "float": 1e-10,
+            "exact": "1/10000000000"
+          }
+        },
+        "comparisons": {
+          "nuclei": {
+            "status": "complete",
+            "gap_vs_fusion_pp": {
+              "float": 106.95608588402844,
+              "exact": "25144360672469039647360986099999994661/235090509012575995780412487999999986"
+            },
+            "threshold_pct": {
+              "float": 43.012235945579064,
+              "exact": "14468036299999999807/336370243999999993"
+            },
+            "margin_pp": {
+              "float": 106.95608588402844,
+              "exact": "25144360672469039647360986099999994661/235090509012575995780412487999999986"
+            },
+            "clears_threshold": true,
+            "independent_deletion_margin_pp": {
+              "status": "complete",
+              "lower": {
+                "float": 98.44688211662483,
+                "exact": "112078366543289996872753989999999964900/1138465374764399974011506699999999913"
+              },
+              "upper": {
+                "float": 117.86772247008346,
+                "exact": "65586090724785999153978659999999991800/556438093061759994551779499999999901"
+              },
+              "classification": "certified_exceedance"
+            }
+          },
+          "area": {
+            "status": "complete",
+            "gap_vs_fusion_pp": {
+              "float": 64.88013987412367,
+              "exact": "167963075673197285939906970300000198113/2588821109187935959916772003999999713"
+            },
+            "threshold_pct": {
+              "float": 43.012235945579064,
+              "exact": "14468036299999999807/336370243999999993"
+            },
+            "margin_pp": {
+              "float": 64.88013987412367,
+              "exact": "167963075673197285939906970300000198113/2588821109187935959916772003999999713"
+            },
+            "clears_threshold": true,
+            "independent_deletion_margin_pp": {
+              "status": "complete",
+              "lower": {
+                "float": 51.484161812389644,
+                "exact": "3693089856981499535093896666666673400/71732543115672498524780741666666657"
+              },
+              "upper": {
+                "float": 72.43884450759016,
+                "exact": "23034391439172305731304075384615413400/317983971110399997955683599999999923"
+              },
+              "classification": "certified_exceedance"
+            }
+          }
+        },
+        "joint_status": "complete",
+        "call": "both",
+        "endpoints_clearing_threshold": [
+          "nuclei",
+          "area"
+        ]
+      }
+    },
+    "primary": {
+      "status": "complete",
+      "outcome": "supported",
+      "observed_nonexceedances": [],
+      "registered_rule": "All six yield percentages must strictly exceed max(0, within-line fusion percent change).",
+      "minimum_margin_pp": {
+        "float": 13.947230571166141,
+        "exact": "39471088645022510494889699999999913250/2830030552920176935106341589999999919"
+      },
+      "minimum_margin_at": [
+        [
+          "F",
+          "area"
+        ]
+      ],
+      "independent_deletion": {
+        "status": "complete",
+        "outcome": "certified_support"
+      }
+    },
+    "units": "Each panel uses its own normalized young-vehicle scale. Gaps and margins are percentage points of own-vehicle change.",
+    "influence": "Independent single deletions per arm and panel give outer bounds; well matching and population intervals are unavailable.",
+    "provenance": {
+      "design_sha256": "75c5444773dff217b7928e85e73d2a029957bbaa91203cd2a3b71bb3a03c0fba",
+      "reader_sha256": "119f24559c5c0581fcd36cd9828577668b87d3b315a1b44938875474b56bbe52",
+      "script_sha256": "63f4ce991ef7d2889b9b34753ecef8a9ec71d14ab4899354bb482bbb7bce28a1",
+      "sheets": {
+        "nuclei": "FigS6. L",
+        "area": "FigS6. M",
+        "fusion": "FigS6. N"
+      },
+      "inputs": {
+        "values": {
+          "registered_sha256": "af05ac278ce88dc2f688b01296590393237a8481423f911e448075e9bb31667d",
+          "sha256": "af05ac278ce88dc2f688b01296590393237a8481423f911e448075e9bb31667d",
+          "status": "complete"
+        },
+        "donors": {
+          "registered_sha256": "c7c9337d61d14dd4dfb21c1b3a96ab639062d822e1d3b33d40952af737c0ab1c",
+          "sha256": "c7c9337d61d14dd4dfb21c1b3a96ab639062d822e1d3b33d40952af737c0ab1c",
+          "status": "complete"
+        },
+        "supplement": {
+          "registered_sha256": "48aa55ce1045e6476b9ce7cb385bd9230fbad3edb83b5af2857d26e51b5f904a",
+          "sha256": "48aa55ce1045e6476b9ce7cb385bd9230fbad3edb83b5af2857d26e51b5f904a",
+          "status": "complete"
+        },
+        "prior": {
+          "registered_sha256": "df54b0419dc7e2504eaaf0b1fbefc4b94ad331c67f3143433b2db7edfbb4d162",
+          "sha256": "df54b0419dc7e2504eaaf0b1fbefc4b94ad331c67f3143433b2db7edfbb4d162",
+          "status": "complete"
+        }
+      },
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "openpyxl": "3.1.5",
+      "pyyaml": "6.0.2",
+      "runs": 1,
+      "seeds": [],
+      "gpu": "unused",
+      "cuda": "unused"
+    }
+  }
+}

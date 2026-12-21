@@ -1,0 +1,456 @@
+{
+  "exp_171_label_disagreement": {
+    "environment": {
+      "python": "3.13.12",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "provider": "local CPU",
+      "cores_requested": 1,
+      "seeds": []
+    },
+    "inputs": {
+      "experiments/batch_168/results.json": "939f1eb482acc49c8bd1f41e5619fdf82104408277960f7e462b100ea35c11d2",
+      "experiments/batch_169/results.json": "19bcdf75dfcf52a6e9a1114e70340e85973d822fea04c917b6d15b95298b1fe4",
+      "experiments/batch_170/results.json": "9d9fb2610d76eb9eaac0b31707e66d02a7660ba1b6a6822f26cb6cbb44a35d65"
+    },
+    "status": "completed",
+    "metrics": {
+      "hypothesis": "H171A",
+      "units": "Count and fraction of all records within each fixed stratum. Bounds are inclusive.",
+      "bounds_basis": "Recordwise completions of missing states. The bounds for Vienna can be conservative under shared score-field or visit conventions.",
+      "strata": {
+        "vienna": {
+          "n": 35,
+          "F_only": {
+            "count_bounds": [
+              17,
+              19
+            ],
+            "fraction_bounds": [
+              0.4857142857142857,
+              0.5428571428571428
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              5,
+              6
+            ],
+            "fraction_bounds": [
+              0.14285714285714285,
+              0.17142857142857143
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              22,
+              24
+            ],
+            "fraction_bounds": [
+              0.6285714285714286,
+              0.6857142857142857
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        },
+        "masters": {
+          "n": 48,
+          "F_only": {
+            "count_bounds": [
+              4,
+              13
+            ],
+            "fraction_bounds": [
+              0.08333333333333333,
+              0.2708333333333333
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              10,
+              18
+            ],
+            "fraction_bounds": [
+              0.20833333333333334,
+              0.375
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              14,
+              31
+            ],
+            "fraction_bounds": [
+              0.2916666666666667,
+              0.6458333333333334
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        },
+        "rooks_active": {
+          "n": 63,
+          "F_only": {
+            "count_bounds": [
+              19,
+              19
+            ],
+            "fraction_bounds": [
+              0.30158730158730157,
+              0.30158730158730157
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              11,
+              11
+            ],
+            "fraction_bounds": [
+              0.1746031746031746,
+              0.1746031746031746
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              30,
+              30
+            ],
+            "fraction_bounds": [
+              0.47619047619047616,
+              0.47619047619047616
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        },
+        "rooks_placebo": {
+          "n": 37,
+          "F_only": {
+            "count_bounds": [
+              18,
+              18
+            ],
+            "fraction_bounds": [
+              0.4864864864864865,
+              0.4864864864864865
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              4,
+              4
+            ],
+            "fraction_bounds": [
+              0.10810810810810811,
+              0.10810810810810811
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              22,
+              22
+            ],
+            "fraction_bounds": [
+              0.5945945945945946,
+              0.5945945945945946
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        },
+        "liu_AS": {
+          "n": 30,
+          "F_only": {
+            "count_bounds": [
+              0,
+              0
+            ],
+            "fraction_bounds": [
+              0.0,
+              0.0
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              5,
+              5
+            ],
+            "fraction_bounds": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              5,
+              5
+            ],
+            "fraction_bounds": [
+              0.16666666666666666,
+              0.16666666666666666
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        },
+        "liu_PLA": {
+          "n": 31,
+          "F_only": {
+            "count_bounds": [
+              0,
+              0
+            ],
+            "fraction_bounds": [
+              0.0,
+              0.0
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              24,
+              24
+            ],
+            "fraction_bounds": [
+              0.7741935483870968,
+              0.7741935483870968
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              24,
+              24
+            ],
+            "fraction_bounds": [
+              0.7741935483870968,
+              0.7741935483870968
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        }
+      },
+      "masters_primary": "gait_min_0.10_stain_max_0",
+      "masters_threshold_sensitivity": {
+        "gait_min_0.05_stain_max_0": {
+          "n": 48,
+          "F_only": {
+            "count_bounds": [
+              4,
+              14
+            ],
+            "fraction_bounds": [
+              0.08333333333333333,
+              0.2916666666666667
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              7,
+              14
+            ],
+            "fraction_bounds": [
+              0.14583333333333334,
+              0.2916666666666667
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              11,
+              28
+            ],
+            "fraction_bounds": [
+              0.22916666666666666,
+              0.5833333333333334
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        },
+        "gait_min_0.05_stain_max_0.5": {
+          "n": 48,
+          "F_only": {
+            "count_bounds": [
+              2,
+              12
+            ],
+            "fraction_bounds": [
+              0.041666666666666664,
+              0.25
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              7,
+              14
+            ],
+            "fraction_bounds": [
+              0.14583333333333334,
+              0.2916666666666667
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              9,
+              26
+            ],
+            "fraction_bounds": [
+              0.1875,
+              0.5416666666666666
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        },
+        "gait_min_0.10_stain_max_0": {
+          "n": 48,
+          "F_only": {
+            "count_bounds": [
+              4,
+              13
+            ],
+            "fraction_bounds": [
+              0.08333333333333333,
+              0.2708333333333333
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              10,
+              18
+            ],
+            "fraction_bounds": [
+              0.20833333333333334,
+              0.375
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              14,
+              31
+            ],
+            "fraction_bounds": [
+              0.2916666666666667,
+              0.6458333333333334
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        },
+        "gait_min_0.10_stain_max_0.5": {
+          "n": 48,
+          "F_only": {
+            "count_bounds": [
+              2,
+              11
+            ],
+            "fraction_bounds": [
+              0.041666666666666664,
+              0.22916666666666666
+            ]
+          },
+          "T_only": {
+            "count_bounds": [
+              10,
+              18
+            ],
+            "fraction_bounds": [
+              0.20833333333333334,
+              0.375
+            ]
+          },
+          "disagreement": {
+            "count_bounds": [
+              12,
+              29
+            ],
+            "fraction_bounds": [
+              0.25,
+              0.6041666666666666
+            ]
+          },
+          "decision": {
+            "actual_roster_decision": "supported",
+            "guaranteed_above_under_recordwise_completions": true,
+            "at_or_below_attainable_under_recordwise_completions": false,
+            "guarantee_with_shared_conventions": "supported"
+          }
+        }
+      },
+      "primary": {
+        "strict_tolerance": "1/10",
+        "actual_roster_decision": "supported",
+        "guaranteed_above_in_all_strata_under_recordwise_completions": true,
+        "strata_attaining_at_or_below_under_recordwise_completions": [],
+        "guarantee_with_shared_conventions": "supported",
+        "tolerance_envelope": {
+          "minimum_lower": {
+            "exact": "1/6",
+            "fraction": 0.16666666666666666,
+            "strata": [
+              "liu_AS"
+            ]
+          },
+          "minimum_upper": {
+            "exact": "1/6",
+            "fraction": 0.16666666666666666,
+            "strata": [
+              "liu_AS"
+            ]
+          },
+          "interpretation": "For strict exceedance in every stratum, tolerances below minimum_lower are guaranteed. From minimum_lower inclusive to minimum_upper exclusive, the actual roster decision is unresolved under recordwise completions. At or above minimum_upper it is refuted."
+        }
+      }
+    },
+    "validation": {
+      "completed_inputs": [
+        "exp_168_function_agreement",
+        "exp_169_joint_recovery",
+        "exp_170_joint_response"
+      ],
+      "reconciled_rosters": {
+        "vienna": 35,
+        "masters": 48,
+        "rooks_active": 63,
+        "rooks_placebo": 37,
+        "liu_AS": 30,
+        "liu_PLA": 31
+      }
+    }
+  }
+}

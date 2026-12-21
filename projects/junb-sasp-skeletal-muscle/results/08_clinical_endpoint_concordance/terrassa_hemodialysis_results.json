@@ -1,0 +1,3054 @@
+{
+  "exp_181_terrassa": {
+    "status": "completed",
+    "hypothesis": "H181A",
+    "expected_source_sha256": "5e28939db330126a9293a4b75efb1b13353fd4c21128f7975d68b6ce267aa64c",
+    "source_sha256": "5e28939db330126a9293a4b75efb1b13353fd4c21128f7975d68b6ce267aa64c",
+    "code_sha256": "c25539c742a0160c5a0a17816a222808a40f55427342c4661aaf9995184efb20",
+    "environment": {
+      "python": "3.13.12",
+      "openpyxl": "3.1.5",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "cpu_affinity": [
+        0
+      ],
+      "gpu": null,
+      "cuda": null,
+      "seed": null
+    },
+    "mode": "production",
+    "primary": {
+      "crossers": 5,
+      "cases": 1,
+      "kes_only": 0,
+      "thickness_only": 1,
+      "both_declined": 0,
+      "bounds": [
+        1,
+        2
+      ],
+      "enrolled_older": 18,
+      "complete_older": 17,
+      "verdict": "SUPPORTED"
+    },
+    "joint_by_stratum": {
+      "CPE": {
+        "all": {
+          "enrolled": 12,
+          "complete": 10,
+          "crossers": 6,
+          "cases": 1,
+          "kes_only": 0,
+          "thickness_only": 1,
+          "both_declined": 0,
+          "noncase_or_unassessed": {
+            "incomplete_triad": 2,
+            "below_tug_reference": 4,
+            "crossed_without_muscle_decline": 5
+          },
+          "bounds": [
+            1,
+            3
+          ],
+          "complete_case_fraction": 0.1,
+          "fraction_among_crossers": 0.16666666666666666,
+          "enrollment_fraction_bounds": [
+            0.08333333333333333,
+            0.25
+          ],
+          "wilson_95_complete": [
+            0.01787621309507294,
+            0.40415002679523837
+          ],
+          "withdrawn": 2,
+          "age_range_years": [
+            39.0,
+            87.0
+          ]
+        },
+        "older": {
+          "enrolled": 9,
+          "complete": 8,
+          "crossers": 5,
+          "cases": 1,
+          "kes_only": 0,
+          "thickness_only": 1,
+          "both_declined": 0,
+          "noncase_or_unassessed": {
+            "incomplete_triad": 1,
+            "below_tug_reference": 3,
+            "crossed_without_muscle_decline": 4
+          },
+          "bounds": [
+            1,
+            2
+          ],
+          "complete_case_fraction": 0.125,
+          "fraction_among_crossers": 0.2,
+          "enrollment_fraction_bounds": [
+            0.1111111111111111,
+            0.2222222222222222
+          ],
+          "wilson_95_complete": [
+            0.02241749145005667,
+            0.4708881822128534
+          ],
+          "withdrawn": 1,
+          "age_range_years": [
+            66.0,
+            87.0
+          ]
+        },
+        "younger": {
+          "enrolled": 3,
+          "complete": 2,
+          "crossers": 1,
+          "cases": 0,
+          "kes_only": 0,
+          "thickness_only": 0,
+          "both_declined": 0,
+          "noncase_or_unassessed": {
+            "incomplete_triad": 1,
+            "below_tug_reference": 1,
+            "crossed_without_muscle_decline": 1
+          },
+          "bounds": [
+            0,
+            1
+          ],
+          "complete_case_fraction": 0.0,
+          "fraction_among_crossers": 0.0,
+          "enrollment_fraction_bounds": [
+            0.0,
+            0.3333333333333333
+          ],
+          "wilson_95_complete": [
+            0.0,
+            0.6576197724933468
+          ],
+          "withdrawn": 1,
+          "age_range_years": [
+            39.0,
+            59.0
+          ]
+        }
+      },
+      "NIVR": {
+        "all": {
+          "enrolled": 12,
+          "complete": 11,
+          "crossers": 0,
+          "cases": 0,
+          "kes_only": 0,
+          "thickness_only": 0,
+          "both_declined": 0,
+          "noncase_or_unassessed": {
+            "incomplete_triad": 1,
+            "below_tug_reference": 11,
+            "crossed_without_muscle_decline": 0
+          },
+          "bounds": [
+            0,
+            1
+          ],
+          "complete_case_fraction": 0.0,
+          "fraction_among_crossers": null,
+          "enrollment_fraction_bounds": [
+            0.0,
+            0.08333333333333333
+          ],
+          "wilson_95_complete": [
+            0.0,
+            0.2588329669680316
+          ],
+          "withdrawn": 1,
+          "age_range_years": [
+            50.0,
+            85.0
+          ]
+        },
+        "older": {
+          "enrolled": 9,
+          "complete": 9,
+          "crossers": 0,
+          "cases": 0,
+          "kes_only": 0,
+          "thickness_only": 0,
+          "both_declined": 0,
+          "noncase_or_unassessed": {
+            "incomplete_triad": 0,
+            "below_tug_reference": 9,
+            "crossed_without_muscle_decline": 0
+          },
+          "bounds": [
+            0,
+            0
+          ],
+          "complete_case_fraction": 0.0,
+          "fraction_among_crossers": null,
+          "enrollment_fraction_bounds": [
+            0.0,
+            0.0
+          ],
+          "wilson_95_complete": [
+            0.0,
+            0.299145048419544
+          ],
+          "withdrawn": 0,
+          "age_range_years": [
+            68.0,
+            85.0
+          ]
+        },
+        "younger": {
+          "enrolled": 3,
+          "complete": 2,
+          "crossers": 0,
+          "cases": 0,
+          "kes_only": 0,
+          "thickness_only": 0,
+          "both_declined": 0,
+          "noncase_or_unassessed": {
+            "incomplete_triad": 1,
+            "below_tug_reference": 2,
+            "crossed_without_muscle_decline": 0
+          },
+          "bounds": [
+            0,
+            1
+          ],
+          "complete_case_fraction": 0.0,
+          "fraction_among_crossers": null,
+          "enrollment_fraction_bounds": [
+            0.0,
+            0.3333333333333333
+          ],
+          "wilson_95_complete": [
+            0.0,
+            0.6576197724933468
+          ],
+          "withdrawn": 1,
+          "age_range_years": [
+            50.0,
+            63.0
+          ]
+        }
+      },
+      "pooled": {
+        "all": {
+          "enrolled": 24,
+          "complete": 21,
+          "crossers": 6,
+          "cases": 1,
+          "kes_only": 0,
+          "thickness_only": 1,
+          "both_declined": 0,
+          "noncase_or_unassessed": {
+            "incomplete_triad": 3,
+            "below_tug_reference": 15,
+            "crossed_without_muscle_decline": 5
+          },
+          "bounds": [
+            1,
+            4
+          ],
+          "complete_case_fraction": 0.047619047619047616,
+          "fraction_among_crossers": 0.16666666666666666,
+          "enrollment_fraction_bounds": [
+            0.041666666666666664,
+            0.16666666666666666
+          ],
+          "wilson_95_complete": [
+            0.008455987809826393,
+            0.22669360074122558
+          ],
+          "withdrawn": 3,
+          "age_range_years": [
+            39.0,
+            87.0
+          ]
+        },
+        "older": {
+          "enrolled": 18,
+          "complete": 17,
+          "crossers": 5,
+          "cases": 1,
+          "kes_only": 0,
+          "thickness_only": 1,
+          "both_declined": 0,
+          "noncase_or_unassessed": {
+            "incomplete_triad": 1,
+            "below_tug_reference": 12,
+            "crossed_without_muscle_decline": 4
+          },
+          "bounds": [
+            1,
+            2
+          ],
+          "complete_case_fraction": 0.058823529411764705,
+          "fraction_among_crossers": 0.2,
+          "enrollment_fraction_bounds": [
+            0.05555555555555555,
+            0.1111111111111111
+          ],
+          "wilson_95_complete": [
+            0.010460400984997592,
+            0.269820306375754
+          ],
+          "withdrawn": 1,
+          "age_range_years": [
+            66.0,
+            87.0
+          ]
+        },
+        "younger": {
+          "enrolled": 6,
+          "complete": 4,
+          "crossers": 1,
+          "cases": 0,
+          "kes_only": 0,
+          "thickness_only": 0,
+          "both_declined": 0,
+          "noncase_or_unassessed": {
+            "incomplete_triad": 2,
+            "below_tug_reference": 3,
+            "crossed_without_muscle_decline": 1
+          },
+          "bounds": [
+            0,
+            2
+          ],
+          "complete_case_fraction": 0.0,
+          "fraction_among_crossers": 0.0,
+          "enrollment_fraction_bounds": [
+            0.0,
+            0.3333333333333333
+          ],
+          "wilson_95_complete": [
+            0.0,
+            0.4898908364545972
+          ],
+          "withdrawn": 2,
+          "age_range_years": [
+            39.0,
+            63.0
+          ]
+        }
+      }
+    },
+    "secondary": {
+      "tug_s": {
+        "status": "completed",
+        "result": {
+          "CPE": {
+            "all": {
+              "enrolled": 12,
+              "withdrawn": 2,
+              "paired_n": 10,
+              "change": {
+                "quartiles": [
+                  1.2525,
+                  3.725,
+                  9.2775
+                ],
+                "range": [
+                  0.65,
+                  19.75
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 6.018,
+              "positive_change": 10,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 11,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "NR": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    14.335,
+                    15.89,
+                    29.75
+                  ],
+                  "range": [
+                    13.56,
+                    55.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              },
+              "final": {
+                "available": 10,
+                "numeric_text_parsed": 1,
+                "missing_by_reason": {
+                  "blank": 2
+                },
+                "missing": 2,
+                "missing_in_withdrawn": 2,
+                "paired_distribution": {
+                  "quartiles": [
+                    12.7725,
+                    13.745,
+                    19.8825
+                  ],
+                  "range": [
+                    10.92,
+                    35.95
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              }
+            },
+            "older": {
+              "enrolled": 9,
+              "withdrawn": 1,
+              "paired_n": 8,
+              "change": {
+                "quartiles": [
+                  0.945,
+                  3.735,
+                  11.645
+                ],
+                "range": [
+                  0.65,
+                  19.75
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 6.77125,
+              "positive_change": 8,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 8,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "NR": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    14.585,
+                    20.695,
+                    32.2725
+                  ],
+                  "range": [
+                    13.56,
+                    55.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 8,
+                "numeric_text_parsed": 1,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    13.425,
+                    16.03,
+                    21.28
+                  ],
+                  "range": [
+                    12.56,
+                    35.95
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              }
+            },
+            "younger": {
+              "enrolled": 3,
+              "withdrawn": 1,
+              "paired_n": 2,
+              "change": {
+                "quartiles": [
+                  2.5075,
+                  3.005,
+                  3.5025
+                ],
+                "range": [
+                  2.01,
+                  4.0
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 3.005,
+              "positive_change": 2,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 3,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    14.02,
+                    14.32,
+                    14.62
+                  ],
+                  "range": [
+                    13.72,
+                    14.92
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 2,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    11.1175,
+                    11.315,
+                    11.5125
+                  ],
+                  "range": [
+                    10.92,
+                    11.71
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            }
+          },
+          "NIVR": {
+            "all": {
+              "enrolled": 12,
+              "withdrawn": 1,
+              "paired_n": 11,
+              "change": {
+                "quartiles": [
+                  -1.655,
+                  -0.17,
+                  0.665
+                ],
+                "range": [
+                  -8.35,
+                  2.48
+                ],
+                "below_lower_fence": 1,
+                "above_upper_fence": 0
+              },
+              "mean_change": -1.0018181818181817,
+              "positive_change": 5,
+              "tied": 0,
+              "negative_change": 6,
+              "initial": {
+                "available": 12,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.115,
+                    11.01,
+                    15.75
+                  ],
+                  "range": [
+                    7.37,
+                    26.18
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              },
+              "final": {
+                "available": 11,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    9.19,
+                    10.21,
+                    16.5
+                  ],
+                  "range": [
+                    6.83,
+                    31.84
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 2
+                }
+              }
+            },
+            "older": {
+              "enrolled": 9,
+              "withdrawn": 0,
+              "paired_n": 9,
+              "change": {
+                "quartiles": [
+                  -1.98,
+                  -1.24,
+                  0.41
+                ],
+                "range": [
+                  -8.35,
+                  2.48
+                ],
+                "below_lower_fence": 1,
+                "above_upper_fence": 0
+              },
+              "mean_change": -1.4633333333333334,
+              "positive_change": 3,
+              "tied": 0,
+              "negative_change": 6,
+              "initial": {
+                "available": 9,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.8,
+                    13.31,
+                    17.47
+                  ],
+                  "range": [
+                    8.23,
+                    26.18
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 9,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.01,
+                    14.55,
+                    17.64
+                  ],
+                  "range": [
+                    8.53,
+                    31.84
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 2
+                }
+              }
+            },
+            "younger": {
+              "enrolled": 3,
+              "withdrawn": 1,
+              "paired_n": 2,
+              "change": {
+                "quartiles": [
+                  0.8075,
+                  1.075,
+                  1.3425
+                ],
+                "range": [
+                  0.54,
+                  1.61
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 1.075,
+              "positive_change": 2,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 3,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    8.02,
+                    8.67,
+                    9.32
+                  ],
+                  "range": [
+                    7.37,
+                    9.97
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 2,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    7.2125,
+                    7.595,
+                    7.9775
+                  ],
+                  "range": [
+                    6.83,
+                    8.36
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            }
+          },
+          "pooled": {
+            "all": {
+              "enrolled": 24,
+              "withdrawn": 3,
+              "paired_n": 21,
+              "change": {
+                "quartiles": [
+                  -0.17,
+                  0.79,
+                  3.45
+                ],
+                "range": [
+                  -8.35,
+                  19.75
+                ],
+                "below_lower_fence": 1,
+                "above_upper_fence": 3
+              },
+              "mean_change": 2.340952380952381,
+              "positive_change": 15,
+              "tied": 0,
+              "negative_change": 6,
+              "initial": {
+                "available": 23,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "NR": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    11.01,
+                    14.21,
+                    23.49
+                  ],
+                  "range": [
+                    7.37,
+                    55.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              },
+              "final": {
+                "available": 21,
+                "numeric_text_parsed": 1,
+                "missing_by_reason": {
+                  "blank": 3
+                },
+                "missing": 3,
+                "missing_in_withdrawn": 3,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.21,
+                    13.43,
+                    18.0
+                  ],
+                  "range": [
+                    6.83,
+                    35.95
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 3
+                }
+              }
+            },
+            "older": {
+              "enrolled": 18,
+              "withdrawn": 1,
+              "paired_n": 17,
+              "change": {
+                "quartiles": [
+                  -1.24,
+                  0.78,
+                  3.45
+                ],
+                "range": [
+                  -8.35,
+                  19.75
+                ],
+                "below_lower_fence": 1,
+                "above_upper_fence": 3
+              },
+              "mean_change": 2.411764705882353,
+              "positive_change": 11,
+              "tied": 0,
+              "negative_change": 6,
+              "initial": {
+                "available": 17,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "NR": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    13.31,
+                    14.71,
+                    24.53
+                  ],
+                  "range": [
+                    8.23,
+                    55.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              },
+              "final": {
+                "available": 17,
+                "numeric_text_parsed": 1,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    12.56,
+                    14.55,
+                    20.51
+                  ],
+                  "range": [
+                    8.53,
+                    35.95
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              }
+            },
+            "younger": {
+              "enrolled": 6,
+              "withdrawn": 2,
+              "paired_n": 4,
+              "change": {
+                "quartiles": [
+                  1.3425,
+                  1.81,
+                  2.5075
+                ],
+                "range": [
+                  0.54,
+                  4.0
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 2.04,
+              "positive_change": 4,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 6,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    9.32,
+                    11.845,
+                    14.02
+                  ],
+                  "range": [
+                    7.37,
+                    14.92
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 4,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 2
+                },
+                "missing": 2,
+                "missing_in_withdrawn": 2,
+                "paired_distribution": {
+                  "quartiles": [
+                    7.9775,
+                    9.64,
+                    11.1175
+                  ],
+                  "range": [
+                    6.83,
+                    11.71
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "kes_kg": {
+        "status": "completed",
+        "result": {
+          "CPE": {
+            "all": {
+              "enrolled": 12,
+              "withdrawn": 2,
+              "paired_n": 10,
+              "change": {
+                "quartiles": [
+                  2.6075,
+                  3.88,
+                  7.055
+                ],
+                "range": [
+                  -5.0,
+                  10.58
+                ],
+                "below_lower_fence": 1,
+                "above_upper_fence": 0
+              },
+              "mean_change": 4.19,
+              "positive_change": 9,
+              "tied": 0,
+              "negative_change": 1,
+              "initial": {
+                "available": 12,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    6.275,
+                    8.515,
+                    11.6075
+                  ],
+                  "range": [
+                    0.45,
+                    26.4
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              },
+              "final": {
+                "available": 10,
+                "numeric_text_parsed": 1,
+                "missing_by_reason": {
+                  "blank": 2
+                },
+                "missing": 2,
+                "missing_in_withdrawn": 2,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.6325,
+                    13.0,
+                    15.525
+                  ],
+                  "range": [
+                    9.37,
+                    21.4
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "older": {
+              "enrolled": 9,
+              "withdrawn": 1,
+              "paired_n": 8,
+              "change": {
+                "quartiles": [
+                  3.4775,
+                  4.025,
+                  8.1925
+                ],
+                "range": [
+                  -5.0,
+                  10.58
+                ],
+                "below_lower_fence": 1,
+                "above_upper_fence": 0
+              },
+              "mean_change": 4.58125,
+              "positive_change": 7,
+              "tied": 0,
+              "negative_change": 1,
+              "initial": {
+                "available": 9,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    5.045,
+                    7.025,
+                    12.3725
+                  ],
+                  "range": [
+                    0.45,
+                    26.4
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              },
+              "final": {
+                "available": 8,
+                "numeric_text_parsed": 1,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.395,
+                    13.165,
+                    16.225
+                  ],
+                  "range": [
+                    9.37,
+                    21.4
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "younger": {
+              "enrolled": 3,
+              "withdrawn": 1,
+              "paired_n": 2,
+              "change": {
+                "quartiles": [
+                  2.5775,
+                  2.625,
+                  2.6725
+                ],
+                "range": [
+                  2.53,
+                  2.72
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 2.625,
+              "positive_change": 2,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 3,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.0775,
+                    10.375,
+                    10.6725
+                  ],
+                  "range": [
+                    9.78,
+                    10.97
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 2,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    12.75,
+                    13.0,
+                    13.25
+                  ],
+                  "range": [
+                    12.5,
+                    13.5
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            }
+          },
+          "NIVR": {
+            "all": {
+              "enrolled": 12,
+              "withdrawn": 1,
+              "paired_n": 11,
+              "change": {
+                "quartiles": [
+                  1.49,
+                  4.8,
+                  6.945
+                ],
+                "range": [
+                  -24.3,
+                  18.5
+                ],
+                "below_lower_fence": 1,
+                "above_upper_fence": 1
+              },
+              "mean_change": 3.2009090909090907,
+              "positive_change": 8,
+              "tied": 0,
+              "negative_change": 3,
+              "initial": {
+                "available": 12,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    12.255,
+                    20.2,
+                    21.25
+                  ],
+                  "range": [
+                    6.0,
+                    36.9
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              },
+              "final": {
+                "available": 11,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    17.2,
+                    24.0,
+                    27.335
+                  ],
+                  "range": [
+                    9.48,
+                    32.4
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "older": {
+              "enrolled": 9,
+              "withdrawn": 0,
+              "paired_n": 9,
+              "change": {
+                "quartiles": [
+                  -0.4,
+                  3.8,
+                  6.52
+                ],
+                "range": [
+                  -24.3,
+                  18.5
+                ],
+                "below_lower_fence": 1,
+                "above_upper_fence": 1
+              },
+              "mean_change": 2.56,
+              "positive_change": 6,
+              "tied": 0,
+              "negative_change": 3,
+              "initial": {
+                "available": 9,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.68,
+                    17.6,
+                    20.3
+                  ],
+                  "range": [
+                    6.0,
+                    36.9
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              },
+              "final": {
+                "available": 9,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    17.2,
+                    19.8,
+                    24.5
+                  ],
+                  "range": [
+                    9.48,
+                    32.4
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "younger": {
+              "enrolled": 3,
+              "withdrawn": 1,
+              "paired_n": 2,
+              "change": {
+                "quartiles": [
+                  5.4425,
+                  6.085,
+                  6.7275
+                ],
+                "range": [
+                  4.8,
+                  7.37
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 6.085,
+              "positive_change": 2,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 3,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    21.075,
+                    21.25,
+                    21.425
+                  ],
+                  "range": [
+                    20.9,
+                    21.6
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 2,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    26.5175,
+                    27.335,
+                    28.1525
+                  ],
+                  "range": [
+                    25.7,
+                    28.97
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            }
+          },
+          "pooled": {
+            "all": {
+              "enrolled": 24,
+              "withdrawn": 3,
+              "paired_n": 21,
+              "change": {
+                "quartiles": [
+                  2.57,
+                  3.98,
+                  7.37
+                ],
+                "range": [
+                  -24.3,
+                  18.5
+                ],
+                "below_lower_fence": 2,
+                "above_upper_fence": 1
+              },
+              "mean_change": 3.671904761904762,
+              "positive_change": 17,
+              "tied": 0,
+              "negative_change": 4,
+              "initial": {
+                "available": 24,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    6.8,
+                    11.82,
+                    20.3
+                  ],
+                  "range": [
+                    0.45,
+                    36.9
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 21,
+                "numeric_text_parsed": 1,
+                "missing_by_reason": {
+                  "blank": 3
+                },
+                "missing": 3,
+                "missing_in_withdrawn": 3,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    12.5,
+                    17.2,
+                    24.0
+                  ],
+                  "range": [
+                    9.37,
+                    32.4
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "older": {
+              "enrolled": 18,
+              "withdrawn": 1,
+              "paired_n": 17,
+              "change": {
+                "quartiles": [
+                  2.57,
+                  3.98,
+                  8.05
+                ],
+                "range": [
+                  -24.3,
+                  18.5
+                ],
+                "below_lower_fence": 1,
+                "above_upper_fence": 1
+              },
+              "mean_change": 3.5111764705882353,
+              "positive_change": 13,
+              "tied": 0,
+              "negative_change": 4,
+              "initial": {
+                "available": 18,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    6.1,
+                    11.82,
+                    20.2
+                  ],
+                  "range": [
+                    0.45,
+                    36.9
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 17,
+                "numeric_text_parsed": 1,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    11.03,
+                    17.2,
+                    21.4
+                  ],
+                  "range": [
+                    9.37,
+                    32.4
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "younger": {
+              "enrolled": 6,
+              "withdrawn": 2,
+              "paired_n": 4,
+              "change": {
+                "quartiles": [
+                  2.6725,
+                  3.76,
+                  5.4425
+                ],
+                "range": [
+                  2.53,
+                  7.37
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 4.355,
+              "positive_change": 4,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 6,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.6725,
+                    15.935,
+                    21.075
+                  ],
+                  "range": [
+                    9.78,
+                    21.6
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 4,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 2
+                },
+                "missing": 2,
+                "missing_in_withdrawn": 2,
+                "zero_kes": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    13.25,
+                    19.6,
+                    26.5175
+                  ],
+                  "range": [
+                    12.5,
+                    28.97
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "thickness_mm": {
+        "status": "completed",
+        "result": {
+          "CPE": {
+            "all": {
+              "enrolled": 12,
+              "withdrawn": 2,
+              "paired_n": 10,
+              "change": {
+                "quartiles": [
+                  1.115,
+                  3.935,
+                  6.0375
+                ],
+                "range": [
+                  -2.46,
+                  7.1
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 3.462,
+              "positive_change": 8,
+              "tied": 0,
+              "negative_change": 2,
+              "initial": {
+                "available": 12,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    5.665,
+                    6.58,
+                    8.43
+                  ],
+                  "range": [
+                    4.63,
+                    9.73
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 10,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 2
+                },
+                "missing": 2,
+                "missing_in_withdrawn": 2,
+                "paired_distribution": {
+                  "quartiles": [
+                    8.875,
+                    10.05,
+                    11.9
+                  ],
+                  "range": [
+                    7.27,
+                    13.9
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "older": {
+              "enrolled": 9,
+              "withdrawn": 1,
+              "paired_n": 8,
+              "change": {
+                "quartiles": [
+                  1.92,
+                  3.935,
+                  5.9725
+                ],
+                "range": [
+                  -2.46,
+                  6.93
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 3.36125,
+              "positive_change": 6,
+              "tied": 0,
+              "negative_change": 2,
+              "initial": {
+                "available": 9,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    5.44,
+                    6.065,
+                    7.83
+                  ],
+                  "range": [
+                    4.63,
+                    9.73
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 8,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    8.6175,
+                    10.05,
+                    11.1
+                  ],
+                  "range": [
+                    7.27,
+                    12.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "younger": {
+              "enrolled": 3,
+              "withdrawn": 1,
+              "paired_n": 2,
+              "change": {
+                "quartiles": [
+                  2.2475,
+                  3.865,
+                  5.4825
+                ],
+                "range": [
+                  0.63,
+                  7.1
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 3.865,
+              "positive_change": 2,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 3,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    7.2925,
+                    7.785,
+                    8.2775
+                  ],
+                  "range": [
+                    6.8,
+                    8.77
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 2,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.525,
+                    11.65,
+                    12.775
+                  ],
+                  "range": [
+                    9.4,
+                    13.9
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            }
+          },
+          "NIVR": {
+            "all": {
+              "enrolled": 12,
+              "withdrawn": 1,
+              "paired_n": 11,
+              "change": {
+                "quartiles": [
+                  1.085,
+                  2.33,
+                  4.935
+                ],
+                "range": [
+                  -0.8,
+                  10.8
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 1
+              },
+              "mean_change": 3.5854545454545454,
+              "positive_change": 9,
+              "tied": 0,
+              "negative_change": 2,
+              "initial": {
+                "available": 12,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    5.45,
+                    8.3,
+                    12.465
+                  ],
+                  "range": [
+                    4.27,
+                    17.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 11,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    9.55,
+                    13.1,
+                    16.3
+                  ],
+                  "range": [
+                    6.6,
+                    20.0
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "older": {
+              "enrolled": 9,
+              "withdrawn": 0,
+              "paired_n": 9,
+              "change": {
+                "quartiles": [
+                  0.57,
+                  2.33,
+                  4.8
+                ],
+                "range": [
+                  -0.8,
+                  10.34
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 3.0044444444444443,
+              "positive_change": 7,
+              "tied": 0,
+              "negative_change": 2,
+              "initial": {
+                "available": 9,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    5.13,
+                    7.36,
+                    10.83
+                  ],
+                  "range": [
+                    4.27,
+                    17.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 9,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    8.9,
+                    11.4,
+                    15.0
+                  ],
+                  "range": [
+                    6.6,
+                    17.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "younger": {
+              "enrolled": 3,
+              "withdrawn": 1,
+              "paired_n": 2,
+              "change": {
+                "quartiles": [
+                  3.9,
+                  6.2,
+                  8.5
+                ],
+                "range": [
+                  1.6,
+                  10.8
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 6.2,
+              "positive_change": 2,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 3,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    10.425,
+                    11.65,
+                    12.875
+                  ],
+                  "range": [
+                    9.2,
+                    14.1
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              },
+              "final": {
+                "available": 2,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    16.775,
+                    17.85,
+                    18.925
+                  ],
+                  "range": [
+                    15.7,
+                    20.0
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            }
+          },
+          "pooled": {
+            "all": {
+              "enrolled": 24,
+              "withdrawn": 3,
+              "paired_n": 21,
+              "change": {
+                "quartiles": [
+                  0.63,
+                  2.74,
+                  5.94
+                ],
+                "range": [
+                  -2.46,
+                  10.8
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 3.526666666666667,
+              "positive_change": 17,
+              "tied": 0,
+              "negative_change": 4,
+              "initial": {
+                "available": 24,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    5.63,
+                    7.36,
+                    9.2
+                  ],
+                  "range": [
+                    4.27,
+                    17.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 2
+                }
+              },
+              "final": {
+                "available": 21,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 3
+                },
+                "missing": 3,
+                "missing_in_withdrawn": 3,
+                "paired_distribution": {
+                  "quartiles": [
+                    8.9,
+                    10.7,
+                    13.9
+                  ],
+                  "range": [
+                    6.6,
+                    20.0
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "older": {
+              "enrolled": 18,
+              "withdrawn": 1,
+              "paired_n": 17,
+              "change": {
+                "quartiles": [
+                  0.57,
+                  2.74,
+                  5.13
+                ],
+                "range": [
+                  -2.46,
+                  10.34
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 3.1723529411764706,
+              "positive_change": 13,
+              "tied": 0,
+              "negative_change": 4,
+              "initial": {
+                "available": 18,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    5.13,
+                    6.36,
+                    8.73
+                  ],
+                  "range": [
+                    4.27,
+                    17.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 2
+                }
+              },
+              "final": {
+                "available": 17,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 1
+                },
+                "missing": 1,
+                "missing_in_withdrawn": 1,
+                "paired_distribution": {
+                  "quartiles": [
+                    8.7,
+                    10.2,
+                    12.7
+                  ],
+                  "range": [
+                    6.6,
+                    17.7
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            },
+            "younger": {
+              "enrolled": 6,
+              "withdrawn": 2,
+              "paired_n": 4,
+              "change": {
+                "quartiles": [
+                  1.3575,
+                  4.35,
+                  8.025
+                ],
+                "range": [
+                  0.63,
+                  10.8
+                ],
+                "below_lower_fence": 0,
+                "above_upper_fence": 0
+              },
+              "mean_change": 5.0325,
+              "positive_change": 4,
+              "tied": 0,
+              "negative_change": 0,
+              "initial": {
+                "available": 6,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {},
+                "missing": 0,
+                "missing_in_withdrawn": 0,
+                "paired_distribution": {
+                  "quartiles": [
+                    8.2775,
+                    8.985,
+                    10.425
+                  ],
+                  "range": [
+                    6.8,
+                    14.1
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 1
+                }
+              },
+              "final": {
+                "available": 4,
+                "numeric_text_parsed": 0,
+                "missing_by_reason": {
+                  "blank": 2
+                },
+                "missing": 2,
+                "missing_in_withdrawn": 2,
+                "paired_distribution": {
+                  "quartiles": [
+                    12.775,
+                    14.8,
+                    16.775
+                  ],
+                  "range": [
+                    9.4,
+                    20.0
+                  ],
+                  "below_lower_fence": 0,
+                  "above_upper_fence": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "direction_tug_kes_thickness": {
+        "status": "completed",
+        "result": {
+          "CPE": {
+            "all": {
+              "slower": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "tied": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "faster": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 1
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 2,
+                  "tied": 0,
+                  "increased": 7
+                }
+              }
+            },
+            "older": {
+              "slower": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "tied": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "faster": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 1
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 2,
+                  "tied": 0,
+                  "increased": 5
+                }
+              }
+            },
+            "younger": {
+              "slower": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "tied": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "faster": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 2
+                }
+              }
+            }
+          },
+          "NIVR": {
+            "all": {
+              "slower": {
+                "decreased": {
+                  "decreased": 1,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 1,
+                  "tied": 0,
+                  "increased": 4
+                }
+              },
+              "tied": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "faster": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 2
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 3
+                }
+              }
+            },
+            "older": {
+              "slower": {
+                "decreased": {
+                  "decreased": 1,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 1,
+                  "tied": 0,
+                  "increased": 4
+                }
+              },
+              "tied": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "faster": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 2
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 1
+                }
+              }
+            },
+            "younger": {
+              "slower": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "tied": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "faster": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 2
+                }
+              }
+            }
+          },
+          "pooled": {
+            "all": {
+              "slower": {
+                "decreased": {
+                  "decreased": 1,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 1,
+                  "tied": 0,
+                  "increased": 4
+                }
+              },
+              "tied": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "faster": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 3
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 2,
+                  "tied": 0,
+                  "increased": 10
+                }
+              }
+            },
+            "older": {
+              "slower": {
+                "decreased": {
+                  "decreased": 1,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 1,
+                  "tied": 0,
+                  "increased": 4
+                }
+              },
+              "tied": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "faster": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 3
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 2,
+                  "tied": 0,
+                  "increased": 6
+                }
+              }
+            },
+            "younger": {
+              "slower": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "tied": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                }
+              },
+              "faster": {
+                "decreased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "tied": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 0
+                },
+                "increased": {
+                  "decreased": 0,
+                  "tied": 0,
+                  "increased": 4
+                }
+              }
+            }
+          }
+        }
+      },
+      "case_change_ranges": {
+        "status": "completed",
+        "result": {
+          "CPE": {
+            "all": {
+              "cases": 1,
+              "change_ranges": null
+            },
+            "older": {
+              "cases": 1,
+              "change_ranges": null
+            },
+            "younger": {
+              "cases": 0,
+              "change_ranges": null
+            }
+          },
+          "NIVR": {
+            "all": {
+              "cases": 0,
+              "change_ranges": null
+            },
+            "older": {
+              "cases": 0,
+              "change_ranges": null
+            },
+            "younger": {
+              "cases": 0,
+              "change_ranges": null
+            }
+          },
+          "pooled": {
+            "all": {
+              "cases": 1,
+              "change_ranges": null
+            },
+            "older": {
+              "cases": 1,
+              "change_ranges": null
+            },
+            "younger": {
+              "cases": 0,
+              "change_ranges": null
+            }
+          }
+        }
+      },
+      "kes_trial_sensitivity": {
+        "status": "completed",
+        "result": {
+          "CPE": {
+            "all": {
+              "recorded_complete": 10,
+              "recomputed_complete": 10,
+              "recorded_cases": 1,
+              "recomputed_cases": 1,
+              "lost_eligibility": 0,
+              "gained_eligibility": 0,
+              "neither_eligible": 2,
+              "common_complete": 10,
+              "common_recorded_cases": 1,
+              "common_recomputed_cases": 1,
+              "common_lost_case": 0,
+              "common_gained_case": 0,
+              "initial": {
+                "comparable_averages": 12,
+                "differ_over_0.01_kg": 6,
+                "largest_absolute_difference_kg": 0.67,
+                "trial_fields": {
+                  "available": 36,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {}
+                },
+                "zero_trials": 0
+              },
+              "final": {
+                "comparable_averages": 10,
+                "differ_over_0.01_kg": 2,
+                "largest_absolute_difference_kg": 0.03,
+                "trial_fields": {
+                  "available": 30,
+                  "numeric_text_parsed": 3,
+                  "missing_by_reason": {
+                    "blank": 6
+                  }
+                },
+                "zero_trials": 0
+              }
+            },
+            "older": {
+              "recorded_complete": 8,
+              "recomputed_complete": 8,
+              "recorded_cases": 1,
+              "recomputed_cases": 1,
+              "lost_eligibility": 0,
+              "gained_eligibility": 0,
+              "neither_eligible": 1,
+              "common_complete": 8,
+              "common_recorded_cases": 1,
+              "common_recomputed_cases": 1,
+              "common_lost_case": 0,
+              "common_gained_case": 0,
+              "initial": {
+                "comparable_averages": 9,
+                "differ_over_0.01_kg": 5,
+                "largest_absolute_difference_kg": 0.67,
+                "trial_fields": {
+                  "available": 27,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {}
+                },
+                "zero_trials": 0
+              },
+              "final": {
+                "comparable_averages": 8,
+                "differ_over_0.01_kg": 1,
+                "largest_absolute_difference_kg": 0.03,
+                "trial_fields": {
+                  "available": 24,
+                  "numeric_text_parsed": 3,
+                  "missing_by_reason": {
+                    "blank": 3
+                  }
+                },
+                "zero_trials": 0
+              }
+            },
+            "younger": {
+              "recorded_complete": 2,
+              "recomputed_complete": 2,
+              "recorded_cases": 0,
+              "recomputed_cases": 0,
+              "lost_eligibility": 0,
+              "gained_eligibility": 0,
+              "neither_eligible": 1,
+              "common_complete": 2,
+              "common_recorded_cases": 0,
+              "common_recomputed_cases": 0,
+              "common_lost_case": 0,
+              "common_gained_case": 0,
+              "initial": {
+                "comparable_averages": 3,
+                "differ_over_0.01_kg": 1,
+                "largest_absolute_difference_kg": 0.2,
+                "trial_fields": {
+                  "available": 9,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {}
+                },
+                "zero_trials": 0
+              },
+              "final": {
+                "comparable_averages": 2,
+                "differ_over_0.01_kg": 1,
+                "largest_absolute_difference_kg": 0.02,
+                "trial_fields": {
+                  "available": 6,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {
+                    "blank": 3
+                  }
+                },
+                "zero_trials": 0
+              }
+            }
+          },
+          "NIVR": {
+            "all": {
+              "recorded_complete": 11,
+              "recomputed_complete": 11,
+              "recorded_cases": 0,
+              "recomputed_cases": 0,
+              "lost_eligibility": 0,
+              "gained_eligibility": 0,
+              "neither_eligible": 1,
+              "common_complete": 11,
+              "common_recorded_cases": 0,
+              "common_recomputed_cases": 0,
+              "common_lost_case": 0,
+              "common_gained_case": 0,
+              "initial": {
+                "comparable_averages": 12,
+                "differ_over_0.01_kg": 7,
+                "largest_absolute_difference_kg": 1.7,
+                "trial_fields": {
+                  "available": 35,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {
+                    "dash": 1
+                  }
+                },
+                "zero_trials": 0
+              },
+              "final": {
+                "comparable_averages": 11,
+                "differ_over_0.01_kg": 7,
+                "largest_absolute_difference_kg": 1.67,
+                "trial_fields": {
+                  "available": 33,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {
+                    "blank": 3
+                  }
+                },
+                "zero_trials": 0
+              }
+            },
+            "older": {
+              "recorded_complete": 9,
+              "recomputed_complete": 9,
+              "recorded_cases": 0,
+              "recomputed_cases": 0,
+              "lost_eligibility": 0,
+              "gained_eligibility": 0,
+              "neither_eligible": 0,
+              "common_complete": 9,
+              "common_recorded_cases": 0,
+              "common_recomputed_cases": 0,
+              "common_lost_case": 0,
+              "common_gained_case": 0,
+              "initial": {
+                "comparable_averages": 9,
+                "differ_over_0.01_kg": 4,
+                "largest_absolute_difference_kg": 1.7,
+                "trial_fields": {
+                  "available": 26,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {
+                    "dash": 1
+                  }
+                },
+                "zero_trials": 0
+              },
+              "final": {
+                "comparable_averages": 9,
+                "differ_over_0.01_kg": 6,
+                "largest_absolute_difference_kg": 1.67,
+                "trial_fields": {
+                  "available": 27,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {}
+                },
+                "zero_trials": 0
+              }
+            },
+            "younger": {
+              "recorded_complete": 2,
+              "recomputed_complete": 2,
+              "recorded_cases": 0,
+              "recomputed_cases": 0,
+              "lost_eligibility": 0,
+              "gained_eligibility": 0,
+              "neither_eligible": 1,
+              "common_complete": 2,
+              "common_recorded_cases": 0,
+              "common_recomputed_cases": 0,
+              "common_lost_case": 0,
+              "common_gained_case": 0,
+              "initial": {
+                "comparable_averages": 3,
+                "differ_over_0.01_kg": 3,
+                "largest_absolute_difference_kg": 0.98,
+                "trial_fields": {
+                  "available": 9,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {}
+                },
+                "zero_trials": 0
+              },
+              "final": {
+                "comparable_averages": 2,
+                "differ_over_0.01_kg": 1,
+                "largest_absolute_difference_kg": 0.05,
+                "trial_fields": {
+                  "available": 6,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {
+                    "blank": 3
+                  }
+                },
+                "zero_trials": 0
+              }
+            }
+          },
+          "pooled": {
+            "all": {
+              "recorded_complete": 21,
+              "recomputed_complete": 21,
+              "recorded_cases": 1,
+              "recomputed_cases": 1,
+              "lost_eligibility": 0,
+              "gained_eligibility": 0,
+              "neither_eligible": 3,
+              "common_complete": 21,
+              "common_recorded_cases": 1,
+              "common_recomputed_cases": 1,
+              "common_lost_case": 0,
+              "common_gained_case": 0,
+              "initial": {
+                "comparable_averages": 24,
+                "differ_over_0.01_kg": 13,
+                "largest_absolute_difference_kg": 1.7,
+                "trial_fields": {
+                  "available": 71,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {
+                    "dash": 1
+                  }
+                },
+                "zero_trials": 0
+              },
+              "final": {
+                "comparable_averages": 21,
+                "differ_over_0.01_kg": 9,
+                "largest_absolute_difference_kg": 1.67,
+                "trial_fields": {
+                  "available": 63,
+                  "numeric_text_parsed": 3,
+                  "missing_by_reason": {
+                    "blank": 9
+                  }
+                },
+                "zero_trials": 0
+              }
+            },
+            "older": {
+              "recorded_complete": 17,
+              "recomputed_complete": 17,
+              "recorded_cases": 1,
+              "recomputed_cases": 1,
+              "lost_eligibility": 0,
+              "gained_eligibility": 0,
+              "neither_eligible": 1,
+              "common_complete": 17,
+              "common_recorded_cases": 1,
+              "common_recomputed_cases": 1,
+              "common_lost_case": 0,
+              "common_gained_case": 0,
+              "initial": {
+                "comparable_averages": 18,
+                "differ_over_0.01_kg": 9,
+                "largest_absolute_difference_kg": 1.7,
+                "trial_fields": {
+                  "available": 53,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {
+                    "dash": 1
+                  }
+                },
+                "zero_trials": 0
+              },
+              "final": {
+                "comparable_averages": 17,
+                "differ_over_0.01_kg": 7,
+                "largest_absolute_difference_kg": 1.67,
+                "trial_fields": {
+                  "available": 51,
+                  "numeric_text_parsed": 3,
+                  "missing_by_reason": {
+                    "blank": 3
+                  }
+                },
+                "zero_trials": 0
+              }
+            },
+            "younger": {
+              "recorded_complete": 4,
+              "recomputed_complete": 4,
+              "recorded_cases": 0,
+              "recomputed_cases": 0,
+              "lost_eligibility": 0,
+              "gained_eligibility": 0,
+              "neither_eligible": 2,
+              "common_complete": 4,
+              "common_recorded_cases": 0,
+              "common_recomputed_cases": 0,
+              "common_lost_case": 0,
+              "common_gained_case": 0,
+              "initial": {
+                "comparable_averages": 6,
+                "differ_over_0.01_kg": 4,
+                "largest_absolute_difference_kg": 0.98,
+                "trial_fields": {
+                  "available": 18,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {}
+                },
+                "zero_trials": 0
+              },
+              "final": {
+                "comparable_averages": 4,
+                "differ_over_0.01_kg": 2,
+                "largest_absolute_difference_kg": 0.05,
+                "trial_fields": {
+                  "available": 12,
+                  "numeric_text_parsed": 0,
+                  "missing_by_reason": {
+                    "blank": 6
+                  }
+                },
+                "zero_trials": 0
+              }
+            }
+          }
+        }
+      },
+      "published_means": {
+        "status": "completed",
+        "result": {
+          "source": "https://data.mendeley.com/datasets/zwrp3hvb5n/1",
+          "sign": "final minus initial",
+          "arms": {
+            "CPE": {
+              "tug_s": {
+                "paired_n": 10,
+                "published_mean": -6.092,
+                "observed_mean": -6.018,
+                "observed_minus_published": 0.074
+              },
+              "kes_kg": {
+                "paired_n": 10,
+                "published_mean": 3.98,
+                "observed_mean": 4.19,
+                "observed_minus_published": 0.21
+              },
+              "thickness_mm": {
+                "paired_n": 10,
+                "published_mean": 3.46,
+                "observed_mean": 3.462,
+                "observed_minus_published": 0.002
+              }
+            },
+            "NIVR": {
+              "thickness_mm": {
+                "paired_n": 11,
+                "published_mean": 3.58,
+                "observed_mean": 3.5854545454545454,
+                "observed_minus_published": 0.005454545454545455
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

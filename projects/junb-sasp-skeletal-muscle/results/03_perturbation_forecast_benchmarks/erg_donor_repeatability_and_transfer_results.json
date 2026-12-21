@@ -1,0 +1,1795 @@
+{
+  "exp_166_donor_repeatability": {
+    "status": "completed",
+    "hypothesis": "H166A",
+    "outcome": "Leave-one-donor-out gain over zero in three aortic donors",
+    "run_count": 1,
+    "seeds": [],
+    "environment": {
+      "python": "3.13.12",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "PyYAML": "6.0.2",
+      "device": "CPU only",
+      "gpu": null,
+      "cuda": null,
+      "cpu_threads": 1
+    },
+    "provenance": {
+      "design.yaml": "60b4f72b5d577d4b8dcc8051c09be08b76faef5347fb38b4cc9b1829005e41ab",
+      "brief.md": "04c9420a74a2eb2a10f92e88eebb8d84cd1fc69ce3acc1304dbdba45e39d99ea",
+      "measure.py": "17051417577a895e70073ea3a03b5ba4727e6257727b18b6b63466c3b3b28646"
+    },
+    "minimum_gain": 0.01,
+    "source": {
+      "status": "completed",
+      "input_checks": {
+        "data/runs/iteration_157/production/experiments/batch_157/primary_genes.tsv.gz": {
+          "expected_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+          "bytes": 1657098,
+          "observed_sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700",
+          "verified": true
+        },
+        "experiments/batch_157/results.json": {
+          "expected_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+          "bytes": 132714,
+          "observed_sha256": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+          "verified": true
+        }
+      },
+      "source_proof": {
+        "artifact": {
+          "file": "primary_genes.tsv.gz",
+          "rows": 11435,
+          "sha256": "c32e2eb35379c7df3564ac67d9f01f3bbc27b63e1eb352d46b2caaf50e0ed700"
+        },
+        "target_geneid": "2078",
+        "donors": {
+          "donor1": {
+            "libraries": {
+              "treated": [
+                "GSM2394445"
+              ],
+              "control": [
+                "GSM2394456"
+              ]
+            },
+            "erg_arm_means": {
+              "treated": 4.711632485735327,
+              "control": 7.679642129667373
+            },
+            "erg_difference": -2.968009643932046,
+            "native_erg_difference": -2.968009643932046,
+            "contrast_max_abs_error": 3.635980405647388e-15
+          },
+          "donor2": {
+            "libraries": {
+              "treated": [
+                "GSM2394446",
+                "GSM2394447"
+              ],
+              "control": [
+                "GSM2394457"
+              ]
+            },
+            "erg_arm_means": {
+              "treated": 4.372103842055853,
+              "control": 6.563540973543881
+            },
+            "erg_difference": -2.191437131488028,
+            "native_erg_difference": -2.191437131488028,
+            "contrast_max_abs_error": 3.497202527569243e-15
+          },
+          "donor3": {
+            "libraries": {
+              "treated": [
+                "GSM2394448",
+                "GSM2394449"
+              ],
+              "control": [
+                "GSM2394458",
+                "GSM2394459"
+              ]
+            },
+            "erg_arm_means": {
+              "treated": 4.345183885463051,
+              "control": 6.795301724134276
+            },
+            "erg_difference": -2.4501178386712255,
+            "native_erg_difference": -2.4501178386712255,
+            "contrast_max_abs_error": 3.552713678800501e-15
+          }
+        },
+        "mean_contrast_max_abs_error": 8.881784197001252e-16,
+        "source_genes": 11435,
+        "target_rows_excluded": 0,
+        "scored_genes": 11435
+      }
+    },
+    "repeatability": {
+      "status": "completed",
+      "folds": {
+        "donor1": {
+          "training_donors": [
+            "donor2",
+            "donor3"
+          ],
+          "genes": 11435,
+          "zero_mse": 0.1692775748662072,
+          "empirical_mse": 0.07383390965723496,
+          "gain_vs_zero": 0.09544366520897224,
+          "gain_positive": true,
+          "decomposition": {
+            "twice_mean_forecast_times_observed": 0.20604412601674585,
+            "mean_forecast_squared": 0.11060046080777362,
+            "gain": 0.09544366520897224
+          }
+        },
+        "donor2": {
+          "training_donors": [
+            "donor1",
+            "donor3"
+          ],
+          "genes": 11435,
+          "zero_mse": 0.12391306877677838,
+          "empirical_mse": 0.08432829141943217,
+          "gain_vs_zero": 0.03958477735734621,
+          "gain_positive": true,
+          "decomposition": {
+            "twice_mean_forecast_times_observed": 0.1763656184639,
+            "mean_forecast_squared": 0.13678084110655375,
+            "gain": 0.03958477735734621
+          }
+        },
+        "donor3": {
+          "training_donors": [
+            "donor1",
+            "donor2"
+          ],
+          "genes": 11435,
+          "zero_mse": 0.1458003560321612,
+          "empirical_mse": 0.06174179559431815,
+          "gain_vs_zero": 0.08405856043784306,
+          "gain_positive": true,
+          "decomposition": {
+            "twice_mean_forecast_times_observed": 0.20236692597500072,
+            "mean_forecast_squared": 0.11830836553715766,
+            "gain": 0.08405856043784306
+          }
+        }
+      },
+      "mean_gain": 0.07302900100138716,
+      "gain_range": [
+        0.03958477735734621,
+        0.09544366520897224
+      ],
+      "finite_decision": "pass",
+      "population": "No interval or test for this census of three donors with overlapping training folds."
+    }
+  },
+  "exp_166_isolate_transfer": {
+    "status": "completed",
+    "hypothesis": "H166B",
+    "outcome": "Gain over four fixed comparators in GSE32984 at 24 hours",
+    "run_count": 1,
+    "seeds": [],
+    "environment": {
+      "python": "3.13.12",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "PyYAML": "6.0.2",
+      "device": "CPU only",
+      "gpu": null,
+      "cuda": null,
+      "cpu_threads": 1
+    },
+    "provenance": {
+      "design.yaml": "60b4f72b5d577d4b8dcc8051c09be08b76faef5347fb38b4cc9b1829005e41ab",
+      "brief.md": "04c9420a74a2eb2a10f92e88eebb8d84cd1fc69ce3acc1304dbdba45e39d99ea",
+      "measure.py": "17051417577a895e70073ea3a03b5ba4727e6257727b18b6b63466c3b3b28646"
+    },
+    "minimum_gain": 0.01,
+    "comparators": [
+      "zero",
+      "mean",
+      "ridge",
+      "knn"
+    ],
+    "alpha": 0.05,
+    "external_minimum_genes": 1000,
+    "source_receipt": "exp_166_donor_repeatability.source",
+    "external_inputs": {
+      "status": "completed",
+      "input_checks": {
+        "experiments/batch_166/storage/sources/GSE32984_series_matrix.txt.gz": {
+          "expected_sha256": "fc6da380ccc8ed7f34109a905b53090e963df438c89ba7871bc62c962e804f85",
+          "bytes": 3242885,
+          "observed_sha256": "fc6da380ccc8ed7f34109a905b53090e963df438c89ba7871bc62c962e804f85",
+          "verified": true
+        },
+        "experiments/batch_166/storage/sources/GPL570.annot.gz": {
+          "expected_sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+          "bytes": 8471521,
+          "observed_sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394",
+          "verified": true
+        }
+      },
+      "annotation": {
+        "total_probes": 54675,
+        "controls": 62,
+        "noncontrol_unannotated": 9505,
+        "noncontrol_ambiguous_gene_id": 2214,
+        "noncontrol_other_invalid_gene_id": 0,
+        "noncontrol_single_gene": 42894
+      }
+    },
+    "primary_24h": {
+      "status": "completed",
+      "hours": 24,
+      "role": "primary",
+      "roster": {
+        "GSM816979": {
+          "title": "HUVEC_Erg antisense_24hr_rep1",
+          "platform": "GPL570",
+          "source": "HUVEC treated with Erg antisense for 24 hours",
+          "arm": "treated",
+          "hours": 24,
+          "replicate": 1
+        },
+        "GSM816980": {
+          "title": "HUVEC_Erg antisense_24hr_rep2",
+          "platform": "GPL570",
+          "source": "HUVEC treated with Erg antisense for 24 hours",
+          "arm": "treated",
+          "hours": 24,
+          "replicate": 2
+        },
+        "GSM816981": {
+          "title": "HUVEC_Erg antisense_24hr_rep3",
+          "platform": "GPL570",
+          "source": "HUVEC treated with Erg antisense for 24 hours",
+          "arm": "treated",
+          "hours": 24,
+          "replicate": 3
+        },
+        "GSM816982": {
+          "title": "HUVEC_control antisense_24hr_rep1",
+          "platform": "GPL570",
+          "source": "HUVEC treated with control antisense for 24 hours",
+          "arm": "control",
+          "hours": 24,
+          "replicate": 1
+        },
+        "GSM816983": {
+          "title": "HUVEC_control antisense_24hr_rep2",
+          "platform": "GPL570",
+          "source": "HUVEC treated with control antisense for 24 hours",
+          "arm": "control",
+          "hours": 24,
+          "replicate": 2
+        },
+        "GSM816984": {
+          "title": "HUVEC_control antisense_24hr_rep3",
+          "platform": "GPL570",
+          "source": "HUVEC treated with control antisense for 24 hours",
+          "arm": "control",
+          "hours": 24,
+          "replicate": 3
+        }
+      },
+      "array_qc": {
+        "GSM816979": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0578634,
+            "0.25": 4.6073249999999994,
+            "0.5": 17.4598,
+            "0.75": 113.27,
+            "0.99": 4349.793200000026,
+            "1": 16308.3
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816980": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0229716,
+            "0.25": 3.781495,
+            "0.5": 15.3835,
+            "0.75": 102.325,
+            "0.99": 4180.578200000001,
+            "1": 15790.3
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816981": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0525626,
+            "0.25": 4.74301,
+            "0.5": 18.2657,
+            "0.75": 115.92,
+            "0.99": 4317.888800000014,
+            "1": 15364.9
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816982": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0442161,
+            "0.25": 3.14834,
+            "0.5": 12.5664,
+            "0.75": 84.72105,
+            "0.99": 3542.190800000002,
+            "1": 16374.8
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816983": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0430569,
+            "0.25": 4.309555,
+            "0.5": 17.8174,
+            "0.75": 123.804,
+            "0.99": 4710.957800000009,
+            "1": 16447.9
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816984": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0541279,
+            "0.25": 4.625920000000001,
+            "0.5": 18.4245,
+            "0.75": 124.7625,
+            "0.99": 4597.649400000002,
+            "1": 16047.5
+          },
+          "raw_scale_pass": true
+        }
+      },
+      "coverage": {
+        "matrix_probes": 54675,
+        "matrix_controls": 62,
+        "matrix_probes_without_annotation_row": 0,
+        "matrix_probes_passing_mapping": 42894,
+        "mapped_probes_with_invalid_signal": 0,
+        "retained_probes": 42894,
+        "genes_after_probe_collapse": 20848,
+        "external_genes_outside_score": 10303,
+        "source_genes": 11435,
+        "source_genes_lost": 890,
+        "scored_genes": 10545
+      },
+      "engagement": {
+        "GeneID": "2078",
+        "retained_probes": 4,
+        "log2_signal_by_array": {
+          "GSM816979": 6.283180987127977,
+          "GSM816980": 6.299698823049653,
+          "GSM816981": 6.262032360401848,
+          "GSM816982": 7.255869066311431,
+          "GSM816983": 8.438167761197919,
+          "GSM816984": 8.230081018157598
+        },
+        "arm_means": {
+          "treated": 6.281637390193159,
+          "control": 7.974705948555649
+        },
+        "difference": -1.6930685583624907
+      },
+      "group_mean_mse": {
+        "empirical": 0.3586855556863557,
+        "zero": 0.27788867342849277,
+        "mean": 0.27955525257932007,
+        "ridge": 0.27965057470926574,
+        "knn": 0.2861034881570862
+      },
+      "group_mean_gains": {
+        "zero": -0.08079688225786291,
+        "mean": -0.07913030310703562,
+        "ridge": -0.07903498097708994,
+        "knn": -0.07258206752926949
+      },
+      "zero_decomposition": {
+        "twice_mean_forecast_times_observed": 0.03681761283450313,
+        "mean_forecast_squared": 0.11761449509236603,
+        "gain": -0.08079688225786291
+      },
+      "descriptive_gene_correlations": {
+        "empirical": {
+          "genes": 10545,
+          "pearson": 0.09378819029045345,
+          "spearman": 0.09262902805582175
+        },
+        "zero": {
+          "genes": 10545,
+          "pearson": null,
+          "spearman": null,
+          "reason": "constant gene profile"
+        },
+        "mean": {
+          "genes": 10545,
+          "pearson": 0.0014470047658337226,
+          "spearman": -0.006499171079466626
+        },
+        "ridge": {
+          "genes": 10545,
+          "pearson": 0.006555191154758992,
+          "spearman": -0.003002242295035258
+        },
+        "knn": {
+          "genes": 10545,
+          "pearson": 0.0039693894802444495,
+          "spearman": -0.00481542184601092
+        }
+      },
+      "comparator_clears_margin": {
+        "zero": false,
+        "mean": false,
+        "ridge": false,
+        "knn": false
+      },
+      "finite_decision": "miss",
+      "pairings": [
+        {
+          "label_matched": true,
+          "treated_control_pairs": [
+            [
+              "GSM816979",
+              "GSM816982"
+            ],
+            [
+              "GSM816980",
+              "GSM816983"
+            ],
+            [
+              "GSM816981",
+              "GSM816984"
+            ]
+          ],
+          "individual_mse": {
+            "empirical": [
+              0.982494562483919,
+              0.8384275504214647,
+              0.7718240515934759
+            ],
+            "zero": [
+              0.9325518653532624,
+              0.7501348437427358,
+              0.667668808629273
+            ],
+            "mean": [
+              0.9422288332626368,
+              0.7461976953763291,
+              0.6669287265387811
+            ],
+            "ridge": [
+              0.9421416506186384,
+              0.7463062518594021,
+              0.6671933190895486
+            ],
+            "knn": [
+              0.9506917751861826,
+              0.752560716612098,
+              0.6717474701127659
+            ]
+          },
+          "mean_individual_mse": {
+            "empirical": 0.8642487214996198,
+            "zero": 0.783451839241757,
+            "mean": 0.7851184183925822,
+            "ridge": 0.7852137405225297,
+            "knn": 0.7916666539703489
+          },
+          "comparisons": {
+            "zero": {
+              "individual_gains": [
+                -0.04994269713065658,
+                -0.0882927066787289,
+                -0.10415524296420287
+              ],
+              "mean_gain": -0.08079688225786279,
+              "gain_variance": 0.0007768905692500054,
+              "interval": {
+                "estimate": -0.08079688225786288,
+                "se": 0.01609234361686747,
+                "df": 2,
+                "ordinary_95": [
+                  -0.15003664844818598,
+                  -0.011557116067539785
+                ],
+                "familywise_95": [
+                  -0.22337826572970024,
+                  0.06178450121397447
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "mean": {
+              "individual_gains": [
+                -0.04026572922128213,
+                -0.09222985504513559,
+                -0.10489532505469479
+              ],
+              "mean_gain": -0.0791303031070375,
+              "gain_variance": 0.0011729448601319119,
+              "interval": {
+                "estimate": -0.07913030310703566,
+                "se": 0.01977325517065844,
+                "df": 2,
+                "ordinary_95": [
+                  -0.16420775344204752,
+                  0.005947147227976221
+                ],
+                "familywise_95": [
+                  -0.25432529925533104,
+                  0.09606469304125971
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "ridge": {
+              "individual_gains": [
+                -0.04035291186528056,
+                -0.09212129856206253,
+                -0.10463073250392729
+              ],
+              "mean_gain": -0.07903498097709012,
+              "gain_variance": 0.0011613483374648735,
+              "interval": {
+                "estimate": -0.07903498097708993,
+                "se": 0.019675266516321732,
+                "df": 2,
+                "ordinary_95": [
+                  -0.16369082016104072,
+                  0.005620858206860868
+                ],
+                "familywise_95": [
+                  -0.25336177804683546,
+                  0.09529181609265562
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "knn": {
+              "individual_gains": [
+                -0.031802787297736335,
+                -0.08586683380936666,
+                -0.10007658148070997
+              ],
+              "mean_gain": -0.07258206752927099,
+              "gain_variance": 0.0012976915043725187,
+              "interval": {
+                "estimate": -0.0725820675292694,
+                "se": 0.020798169024960816,
+                "df": 2,
+                "ordinary_95": [
+                  -0.1620693662571988,
+                  0.016905231198659998
+                ],
+                "familywise_95": [
+                  -0.25685800544497234,
+                  0.11169387038643352
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            }
+          }
+        },
+        {
+          "label_matched": false,
+          "treated_control_pairs": [
+            [
+              "GSM816979",
+              "GSM816982"
+            ],
+            [
+              "GSM816980",
+              "GSM816984"
+            ],
+            [
+              "GSM816981",
+              "GSM816983"
+            ]
+          ],
+          "individual_mse": {
+            "empirical": [
+              0.982494562483919,
+              0.9217869690026504,
+              0.8154419285458554
+            ],
+            "zero": [
+              0.9325518653532624,
+              0.8312062813577397,
+              0.7135746665478346
+            ],
+            "mean": [
+              0.9422288332626368,
+              0.8269328675662444,
+              0.7131708498824353
+            ],
+            "ridge": [
+              0.9421416506186384,
+              0.8275101715484164,
+              0.7129666949340946
+            ],
+            "knn": [
+              0.9506917751861826,
+              0.8311668649734498,
+              0.7201186172849823
+            ]
+          },
+          "mean_individual_mse": {
+            "empirical": 0.9065744866774749,
+            "zero": 0.8257776044196122,
+            "mean": 0.8274441835704388,
+            "ridge": 0.8275395057003831,
+            "knn": 0.833992419148205
+          },
+          "comparisons": {
+            "zero": {
+              "individual_gains": [
+                -0.04994269713065658,
+                -0.09058068764491078,
+                -0.10186726199802076
+              ],
+              "mean_gain": -0.0807968822578627,
+              "gain_variance": 0.0007458322450550528,
+              "interval": {
+                "estimate": -0.08079688225786284,
+                "se": 0.01576739510355735,
+                "df": 2,
+                "ordinary_95": [
+                  -0.14863850784038146,
+                  -0.012955256675344223
+                ],
+                "familywise_95": [
+                  -0.22049915690080907,
+                  0.05890539238508337
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "mean": {
+              "individual_gains": [
+                -0.04026572922128213,
+                -0.09485410143640605,
+                -0.10227107866342011
+              ],
+              "mean_gain": -0.0791303031070361,
+              "gain_variance": 0.0011465942152876357,
+              "interval": {
+                "estimate": -0.07913030310703568,
+                "se": 0.019549886745517102,
+                "df": 2,
+                "ordinary_95": [
+                  -0.16324667667788528,
+                  0.004986070463813899
+                ],
+                "familywise_95": [
+                  -0.2523462103271531,
+                  0.09408560411308174
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "ridge": {
+              "individual_gains": [
+                -0.04035291186528056,
+                -0.09427679745423401,
+                -0.10247523361176081
+              ],
+              "mean_gain": -0.07903498097709179,
+              "gain_variance": 0.0011390304419356227,
+              "interval": {
+                "estimate": -0.07903498097708993,
+                "se": 0.01948529737978204,
+                "df": 2,
+                "ordinary_95": [
+                  -0.16287344893715022,
+                  0.004803486982970354
+                ],
+                "familywise_95": [
+                  -0.2516786134966833,
+                  0.09360865154250343
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "knn": {
+              "individual_gains": [
+                -0.031802787297736335,
+                -0.09062010402920062,
+                -0.09532331126087312
+              ],
+              "mean_gain": -0.07258206752927003,
+              "gain_variance": 0.0012527423117177348,
+              "interval": {
+                "estimate": -0.07258206752926948,
+                "se": 0.020434793137503942,
+                "df": 2,
+                "ordinary_95": [
+                  -0.16050588600312682,
+                  0.015341750944587854
+                ],
+                "familywise_95": [
+                  -0.2536384223943345,
+                  0.10847428733579552
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            }
+          }
+        },
+        {
+          "label_matched": false,
+          "treated_control_pairs": [
+            [
+              "GSM816979",
+              "GSM816983"
+            ],
+            [
+              "GSM816980",
+              "GSM816982"
+            ],
+            [
+              "GSM816981",
+              "GSM816984"
+            ]
+          ],
+          "individual_mse": {
+            "empirical": [
+              0.7935559517188401,
+              0.936000865269538,
+              0.7718240515934759
+            ],
+            "zero": [
+              0.6903749652488614,
+              0.9009464479301361,
+              0.667668808629273
+            ],
+            "mean": [
+              0.6900577360812049,
+              0.9070034966407576,
+              0.6669287265387811
+            ],
+            "ridge": [
+              0.6898455708929143,
+              0.9072370356681239,
+              0.6671933190895486
+            ],
+            "knn": [
+              0.6960820670133919,
+              0.9158051288678856,
+              0.6717474701127659
+            ]
+          },
+          "mean_individual_mse": {
+            "empirical": 0.8337936228606179,
+            "zero": 0.7529967406027568,
+            "mean": 0.7546633197535813,
+            "ridge": 0.7547586418835289,
+            "knn": 0.7612115553313478
+          },
+          "comparisons": {
+            "zero": {
+              "individual_gains": [
+                -0.10318098646997864,
+                -0.035054417339401844,
+                -0.10415524296420287
+              ],
+              "mean_gain": -0.08079688225786112,
+              "gain_variance": 0.00156951711654149,
+              "interval": {
+                "estimate": -0.0807968822578629,
+                "se": 0.022872961596183752,
+                "df": 2,
+                "ordinary_95": [
+                  -0.17921129290591795,
+                  0.01761752839019215
+                ],
+                "familywise_95": [
+                  -0.2834558973850157,
+                  0.12186213286928989
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "mean": {
+              "individual_gains": [
+                -0.10349821563763517,
+                -0.02899736862878033,
+                -0.10489532505469479
+              ],
+              "mean_gain": -0.07913030310703677,
+              "gain_variance": 0.0018854713182316508,
+              "interval": {
+                "estimate": -0.07913030310703568,
+                "se": 0.02506971159408401,
+                "df": 2,
+                "ordinary_95": [
+                  -0.18699656613001625,
+                  0.028735959915944895
+                ],
+                "familywise_95": [
+                  -0.30125296264171103,
+                  0.1429923564276397
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "ridge": {
+              "individual_gains": [
+                -0.10371038082592576,
+                -0.028763829601414104,
+                -0.10463073250392729
+              ],
+              "mean_gain": -0.07903498097708905,
+              "gain_variance": 0.0018956032572797496,
+              "interval": {
+                "estimate": -0.07903498097708975,
+                "se": 0.025136979779332744,
+                "df": 2,
+                "ordinary_95": [
+                  -0.1871906756409525,
+                  0.029120713686773006
+                ],
+                "familywise_95": [
+                  -0.3017536500890371,
+                  0.1436836881348576
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "knn": {
+              "individual_gains": [
+                -0.09747388470544815,
+                -0.020195736401652398,
+                -0.10007658148070997
+              ],
+              "mean_gain": -0.07258206752927017,
+              "gain_variance": 0.0020599392743850496,
+              "interval": {
+                "estimate": -0.07258206752926942,
+                "se": 0.02620393910836721,
+                "df": 2,
+                "ordinary_95": [
+                  -0.18532851766267708,
+                  0.04016438260413824
+                ],
+                "familywise_95": [
+                  -0.3047542097253026,
+                  0.15959007466676378
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            }
+          }
+        },
+        {
+          "label_matched": false,
+          "treated_control_pairs": [
+            [
+              "GSM816979",
+              "GSM816983"
+            ],
+            [
+              "GSM816980",
+              "GSM816984"
+            ],
+            [
+              "GSM816981",
+              "GSM816982"
+            ]
+          ],
+          "individual_mse": {
+            "empirical": [
+              0.7935559517188401,
+              0.9217869690026504,
+              1.0705231765902303
+            ],
+            "zero": [
+              0.6903749652488614,
+              0.8312062813577397,
+              1.0218942039315333
+            ],
+            "mean": [
+              0.6900577360812049,
+              0.8269328675662444,
+              1.0314845843431695
+            ],
+            "ridge": [
+              0.6898455708929143,
+              0.8275101715484164,
+              1.0314054119391265
+            ],
+            "knn": [
+              0.6960820670133919,
+              0.8311668649734498,
+              1.0408709627370782
+            ]
+          },
+          "mean_individual_mse": {
+            "empirical": 0.9286220324372403,
+            "zero": 0.8478251501793782,
+            "mean": 0.8494917293302061,
+            "ridge": 0.8495870514601526,
+            "knn": 0.8560399649079734
+          },
+          "comparisons": {
+            "zero": {
+              "individual_gains": [
+                -0.10318098646997864,
+                -0.09058068764491078,
+                -0.048628972658697034
+              ],
+              "mean_gain": -0.08079688225786215,
+              "gain_variance": 0.0008157726886053207,
+              "interval": {
+                "estimate": -0.08079688225786287,
+                "se": 0.016490125212838953,
+                "df": 2,
+                "ordinary_95": [
+                  -0.15174816451791556,
+                  -0.009845599997810178
+                ],
+                "familywise_95": [
+                  -0.22690269024011162,
+                  0.06530892572438586
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "mean": {
+              "individual_gains": [
+                -0.10349821563763517,
+                -0.09485410143640605,
+                -0.039038592247060855
+              ],
+              "mean_gain": -0.07913030310703402,
+              "gain_variance": 0.0012241891373407608,
+              "interval": {
+                "estimate": -0.07913030310703545,
+                "se": 0.020200570432051014,
+                "df": 2,
+                "ordinary_95": [
+                  -0.1660463426179189,
+                  0.007785736403848012
+                ],
+                "familywise_95": [
+                  -0.25811139794912963,
+                  0.0998507917350587
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "ridge": {
+              "individual_gains": [
+                -0.10371038082592576,
+                -0.09427679745423401,
+                -0.03911776465110384
+              ],
+              "mean_gain": -0.07903498097708787,
+              "gain_variance": 0.001217286243219002,
+              "interval": {
+                "estimate": -0.07903498097709,
+                "se": 0.02014353695538598,
+                "df": 2,
+                "ordinary_95": [
+                  -0.16570562524391658,
+                  0.007635663289736597
+                ],
+                "familywise_95": [
+                  -0.25751074780726013,
+                  0.09944078585308017
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "knn": {
+              "individual_gains": [
+                -0.09747388470544815,
+                -0.09062010402920062,
+                -0.029652213853152087
+              ],
+              "mean_gain": -0.07258206752926695,
+              "gain_variance": 0.001393972829878697,
+              "interval": {
+                "estimate": -0.0725820675292695,
+                "se": 0.021555918211933485,
+                "df": 2,
+                "ordinary_95": [
+                  -0.16532969786495189,
+                  0.02016556280641288
+                ],
+                "familywise_95": [
+                  -0.2635718148176469,
+                  0.11840767975910789
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            }
+          }
+        },
+        {
+          "label_matched": false,
+          "treated_control_pairs": [
+            [
+              "GSM816979",
+              "GSM816984"
+            ],
+            [
+              "GSM816980",
+              "GSM816982"
+            ],
+            [
+              "GSM816981",
+              "GSM816983"
+            ]
+          ],
+          "individual_mse": {
+            "empirical": [
+              0.7973930777638611,
+              0.936000865269538,
+              0.8154419285458554
+            ],
+            "zero": [
+              0.6919241103277013,
+              0.9009464479301361,
+              0.7135746665478346
+            ],
+            "mean": [
+              0.6912706157349545,
+              0.9070034966407576,
+              0.7131708498824353
+            ],
+            "ridge": [
+              0.6915271980457687,
+              0.9072370356681239,
+              0.7129666949340946
+            ],
+            "knn": [
+              0.6951659228385845,
+              0.9158051288678856,
+              0.7201186172849823
+            ]
+          },
+          "mean_individual_mse": {
+            "empirical": 0.8496119571930848,
+            "zero": 0.7688150749352239,
+            "mean": 0.7704816540860492,
+            "ridge": 0.7705769762159957,
+            "knn": 0.7770298896638174
+          },
+          "comparisons": {
+            "zero": {
+              "individual_gains": [
+                -0.10546896743615986,
+                -0.035054417339401844,
+                -0.10186726199802076
+              ],
+              "mean_gain": -0.08079688225786082,
+              "gain_variance": 0.0015725228931281407,
+              "interval": {
+                "estimate": -0.0807968822578629,
+                "se": 0.02289485308337619,
+                "df": 2,
+                "ordinary_95": [
+                  -0.1793054843730436,
+                  0.0177117198573178
+                ],
+                "familywise_95": [
+                  -0.28364986034059675,
+                  0.12205609582487097
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "mean": {
+              "individual_gains": [
+                -0.10612246202890663,
+                -0.02899736862878033,
+                -0.10227107866342011
+              ],
+              "mean_gain": -0.07913030310703568,
+              "gain_variance": 0.0018886916280078355,
+              "interval": {
+                "estimate": -0.07913030310703566,
+                "se": 0.025091111493965583,
+                "df": 2,
+                "ordinary_95": [
+                  -0.1870886424676569,
+                  0.0288280362535856
+                ],
+                "familywise_95": [
+                  -0.30144257003538333,
+                  0.14318196382131204
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "ridge": {
+              "individual_gains": [
+                -0.10586587971809247,
+                -0.028763829601414104,
+                -0.10247523361176081
+              ],
+              "mean_gain": -0.07903498097708912,
+              "gain_variance": 0.0018982656157315574,
+              "interval": {
+                "estimate": -0.07903498097708976,
+                "se": 0.025154625921365883,
+                "df": 2,
+                "ordinary_95": [
+                  -0.18726660086214,
+                  0.02919663890796048
+                ],
+                "familywise_95": [
+                  -0.3019099984372906,
+                  0.1438400364831111
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "knn": {
+              "individual_gains": [
+                -0.10222715492527668,
+                -0.020195736401652398,
+                -0.09532331126087312
+              ],
+              "mean_gain": -0.0725820675292674,
+              "gain_variance": 0.0020701615310947112,
+              "interval": {
+                "estimate": -0.07258206752926946,
+                "se": 0.026268875950413963,
+                "df": 2,
+                "ordinary_95": [
+                  -0.18560791834336743,
+                  0.040443783284828505
+                ],
+                "familywise_95": [
+                  -0.3053295631354557,
+                  0.16016542807691672
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            }
+          }
+        },
+        {
+          "label_matched": false,
+          "treated_control_pairs": [
+            [
+              "GSM816979",
+              "GSM816984"
+            ],
+            [
+              "GSM816980",
+              "GSM816983"
+            ],
+            [
+              "GSM816981",
+              "GSM816982"
+            ]
+          ],
+          "individual_mse": {
+            "empirical": [
+              0.7973930777638611,
+              0.8384275504214647,
+              1.0705231765902303
+            ],
+            "zero": [
+              0.6919241103277013,
+              0.7501348437427358,
+              1.0218942039315333
+            ],
+            "mean": [
+              0.6912706157349545,
+              0.7461976953763291,
+              1.0314845843431695
+            ],
+            "ridge": [
+              0.6915271980457687,
+              0.7463062518594021,
+              1.0314054119391265
+            ],
+            "knn": [
+              0.6951659228385845,
+              0.752560716612098,
+              1.0408709627370782
+            ]
+          },
+          "mean_individual_mse": {
+            "empirical": 0.902114601591852,
+            "zero": 0.8213177193339902,
+            "mean": 0.8229842984848177,
+            "ridge": 0.8230796206147657,
+            "knn": 0.8295325340625869
+          },
+          "comparisons": {
+            "zero": {
+              "individual_gains": [
+                -0.10546896743615986,
+                -0.0882927066787289,
+                -0.048628972658697034
+              ],
+              "mean_gain": -0.08079688225786193,
+              "gain_variance": 0.000849836789386924,
+              "interval": {
+                "estimate": -0.08079688225786291,
+                "se": 0.01683089212714648,
+                "df": 2,
+                "ordinary_95": [
+                  -0.153214366211951,
+                  -0.008379398303774807
+                ],
+                "familywise_95": [
+                  -0.22992195326606824,
+                  0.06832818875034241
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "mean": {
+              "individual_gains": [
+                -0.10612246202890663,
+                -0.09222985504513559,
+                -0.039038592247060855
+              ],
+              "mean_gain": -0.07913030310703435,
+              "gain_variance": 0.0012537600919612217,
+              "interval": {
+                "estimate": -0.07913030310703538,
+                "se": 0.020443092492422484,
+                "df": 2,
+                "ordinary_95": [
+                  -0.16708983082298767,
+                  0.008829224608916927
+                ],
+                "familywise_95": [
+                  -0.26026019191683725,
+                  0.1019995857027665
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "ridge": {
+              "individual_gains": [
+                -0.10586587971809247,
+                -0.09212129856206253,
+                -0.03911776465110384
+              ],
+              "mean_gain": -0.07903498097708628,
+              "gain_variance": 0.0012422664972000603,
+              "interval": {
+                "estimate": -0.07903498097709,
+                "se": 0.020349172769427756,
+                "df": 2,
+                "ordinary_95": [
+                  -0.16659040474052672,
+                  0.00852044278634674
+                ],
+                "familywise_95": [
+                  -0.25933272225395926,
+                  0.10126276029977926
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            },
+            "knn": {
+              "individual_gains": [
+                -0.10222715492527668,
+                -0.08586683380936666,
+                -0.029652213853152087
+              ],
+              "mean_gain": -0.07258206752926515,
+              "gain_variance": 0.0014491442792431424,
+              "interval": {
+                "estimate": -0.07258206752926949,
+                "se": 0.021978355104080183,
+                "df": 2,
+                "ordinary_95": [
+                  -0.1671472971120712,
+                  0.02198316205353225
+                ],
+                "familywise_95": [
+                  -0.26731469018408427,
+                  0.12215055512554532
+                ],
+                "family_margin_decision": "inconclusive"
+              }
+            }
+          }
+        }
+      ],
+      "population_by_comparator": {
+        "zero": {
+          "pairing_envelope": {
+            "pairings": 6,
+            "defined_pairings": 6,
+            "ordinary_95": [
+              -0.1793054843730436,
+              0.0177117198573178
+            ],
+            "familywise_95": [
+              -0.28364986034059675,
+              0.12205609582487097
+            ],
+            "family_margin_decision": "inconclusive"
+          },
+          "conditional_disjoint_welch": {
+            "estimate": -0.08079688225786445,
+            "se": 0.01875332904071357,
+            "df": 2.274018265841297,
+            "ordinary_95": [
+              -0.15284864406037924,
+              -0.00874512045534967
+            ],
+            "familywise_95": [
+              -0.21867515588091802,
+              0.057081391365189124
+            ],
+            "family_margin_decision": "inconclusive",
+            "amplitude_offset": -0.11761449509236603,
+            "treated_projections": [
+              0.43218494458222884,
+              0.44707322437348246,
+              0.43349866905418843
+            ],
+            "control_projections": [
+              0.3645131466205213,
+              0.41775143595984554,
+              0.42003941692602814
+            ],
+            "treated_variance": 6.794254987457504e-05,
+            "control_variance": 0.000987119500453238
+          },
+          "both_lower_bounds_above_margin": false
+        },
+        "mean": {
+          "pairing_envelope": {
+            "pairings": 6,
+            "defined_pairings": 6,
+            "ordinary_95": [
+              -0.1870886424676569,
+              0.0288280362535856
+            ],
+            "familywise_95": [
+              -0.30144257003538333,
+              0.14318196382131204
+            ],
+            "family_margin_decision": "inconclusive"
+          },
+          "conditional_disjoint_welch": {
+            "estimate": -0.07913030310703374,
+            "se": 0.021822072478928378,
+            "df": 2.1098659489987144,
+            "ordinary_95": [
+              -0.16848996570464472,
+              0.010229359490577239
+            ],
+            "familywise_95": [
+              -0.25734258723318665,
+              0.09908198101911915
+            ],
+            "family_margin_decision": "inconclusive",
+            "amplitude_offset": -0.11700709898487606,
+            "treated_projections": [
+              0.5561382397916675,
+              0.5674066003841636,
+              0.5573653767658847
+            ],
+            "control_projections": [
+              0.479396870028067,
+              0.5426293564444231,
+              0.5452536028356987
+            ],
+            "treated_variance": 3.82179978913816e-05,
+            "control_variance": 0.0013903905439354282
+          },
+          "both_lower_bounds_above_margin": false
+        },
+        "ridge": {
+          "pairing_envelope": {
+            "pairings": 6,
+            "defined_pairings": 6,
+            "ordinary_95": [
+              -0.18726660086214,
+              0.02919663890796048
+            ],
+            "familywise_95": [
+              -0.3019099984372906,
+              0.1438400364831111
+            ],
+            "family_margin_decision": "inconclusive"
+          },
+          "conditional_disjoint_welch": {
+            "estimate": -0.07903498097709102,
+            "se": 0.021799337901298874,
+            "df": 2.11687432030618,
+            "ordinary_95": [
+              -0.16803811127484652,
+              0.009968149320664477
+            ],
+            "familywise_95": [
+              -0.2561966520437893,
+              0.0981266900896072
+            ],
+            "family_margin_decision": "inconclusive",
+            "amplitude_offset": -0.11675463378318271,
+            "treated_projections": [
+              0.5582419101101065,
+              0.5698309923739682,
+              0.5594770573242748
+            ],
+            "control_projections": [
+              0.48184018819220376,
+              0.5451976571528482,
+              0.5473531560450222
+            ],
+            "treated_variance": 4.0506064562081756e-05,
+            "control_variance": 0.001385127334242935
+          },
+          "both_lower_bounds_above_margin": false
+        },
+        "knn": {
+          "pairing_envelope": {
+            "pairings": 6,
+            "defined_pairings": 6,
+            "ordinary_95": [
+              -0.18560791834336743,
+              0.040443783284828505
+            ],
+            "familywise_95": [
+              -0.3053295631354557,
+              0.16016542807691672
+            ],
+            "family_margin_decision": "inconclusive"
+          },
+          "conditional_disjoint_welch": {
+            "estimate": -0.07258206752926967,
+            "se": 0.023001994757328306,
+            "df": 2.0983918466813547,
+            "ordinary_95": [
+              -0.1672349594217995,
+              0.02207082436326016
+            ],
+            "familywise_95": [
+              -0.26194949236020276,
+              0.11678535730166344
+            ],
+            "family_margin_decision": "inconclusive",
+            "amplitude_offset": -0.11051874816661934,
+            "treated_projections": [
+              0.604903371381501,
+              0.6165104222775751,
+              0.6070539448260714
+            ],
+            "control_projections": [
+              0.5261874105126141,
+              0.5918585079203249,
+              0.5966117781401598
+            ],
+            "treated_variance": 3.812892707255758e-05,
+            "control_variance": 0.001549146361375919
+          },
+          "both_lower_bounds_above_margin": false
+        }
+      },
+      "population_qualified": false,
+      "population_assumptions": "Paired envelopes assume the same three isolates in both arms, one of the six pairings, and independent approximately normal gains at the correct pairing. Welch assumes disjoint independent isolates with approximately normal arm projections. Both condition on the frozen source and exclude systematic batch effects. An upper bound excludes the margin only under its stated sampling model."
+    },
+    "descriptive_48h": {
+      "status": "completed",
+      "hours": 48,
+      "role": "descriptive time sensitivity",
+      "roster": {
+        "GSM816985": {
+          "title": "HUVEC_Erg antisense_48hr_rep1",
+          "platform": "GPL570",
+          "source": "HUVEC treated with Erg antisense for 48 hours",
+          "arm": "treated",
+          "hours": 48,
+          "replicate": 1
+        },
+        "GSM816986": {
+          "title": "HUVEC_Erg antisense_48hr_rep2",
+          "platform": "GPL570",
+          "source": "HUVEC treated with Erg antisense for 48 hours",
+          "arm": "treated",
+          "hours": 48,
+          "replicate": 2
+        },
+        "GSM816987": {
+          "title": "HUVEC_Erg antisense_48hr_rep3",
+          "platform": "GPL570",
+          "source": "HUVEC treated with Erg antisense for 48 hours",
+          "arm": "treated",
+          "hours": 48,
+          "replicate": 3
+        },
+        "GSM816988": {
+          "title": "HUVEC_control antisense_48hr_rep1",
+          "platform": "GPL570",
+          "source": "HUVEC treated with control antisense for 48 hours",
+          "arm": "control",
+          "hours": 48,
+          "replicate": 1
+        },
+        "GSM816989": {
+          "title": "HUVEC_control antisense_48hr_rep2",
+          "platform": "GPL570",
+          "source": "HUVEC treated with control antisense for 48 hours",
+          "arm": "control",
+          "hours": 48,
+          "replicate": 2
+        },
+        "GSM816990": {
+          "title": "HUVEC_control antisense_48hr_rep3",
+          "platform": "GPL570",
+          "source": "HUVEC treated with control antisense for 48 hours",
+          "arm": "control",
+          "hours": 48,
+          "replicate": 3
+        }
+      },
+      "array_qc": {
+        "GSM816985": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0765834,
+            "0.25": 4.495075,
+            "0.5": 18.0442,
+            "0.75": 113.90100000000001,
+            "0.99": 3965.977000000014,
+            "1": 15286.4
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816986": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0714266,
+            "0.25": 5.16244,
+            "0.5": 21.7132,
+            "0.75": 141.9035,
+            "0.99": 4689.881400000026,
+            "1": 15257.9
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816987": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0361871,
+            "0.25": 5.08931,
+            "0.5": 20.0263,
+            "0.75": 131.9565,
+            "0.99": 4331.327000000018,
+            "1": 16781.7
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816988": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0247482,
+            "0.25": 4.248305,
+            "0.5": 17.0943,
+            "0.75": 115.28999999999999,
+            "0.99": 4218.034400000006,
+            "1": 16200.2
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816989": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0404395,
+            "0.25": 5.84851,
+            "0.5": 22.2528,
+            "0.75": 146.6335,
+            "0.99": 5052.768200000045,
+            "1": 16691.7
+          },
+          "raw_scale_pass": true
+        },
+        "GSM816990": {
+          "probes": 54675,
+          "invalid_probes": 0,
+          "positive_quantiles": {
+            "0": 0.0642179,
+            "0.25": 4.568555,
+            "0.5": 17.7804,
+            "0.75": 118.35499999999999,
+            "0.99": 4213.2980000000125,
+            "1": 16214.2
+          },
+          "raw_scale_pass": true
+        }
+      },
+      "coverage": {
+        "matrix_probes": 54675,
+        "matrix_controls": 62,
+        "matrix_probes_without_annotation_row": 0,
+        "matrix_probes_passing_mapping": 42894,
+        "mapped_probes_with_invalid_signal": 0,
+        "retained_probes": 42894,
+        "genes_after_probe_collapse": 20848,
+        "external_genes_outside_score": 10303,
+        "source_genes": 11435,
+        "source_genes_lost": 890,
+        "scored_genes": 10545
+      },
+      "engagement": {
+        "GeneID": "2078",
+        "retained_probes": 4,
+        "log2_signal_by_array": {
+          "GSM816985": 6.63166856664503,
+          "GSM816986": 6.873872994572254,
+          "GSM816987": 6.987903494443171,
+          "GSM816988": 8.092983147972097,
+          "GSM816989": 8.72361261511734,
+          "GSM816990": 8.255812190911268
+        },
+        "arm_means": {
+          "treated": 6.831148351886818,
+          "control": 8.357469318000236
+        },
+        "difference": -1.5263209661134178
+      },
+      "group_mean_mse": {
+        "empirical": 0.33121969460374817,
+        "zero": 0.26728457358055485,
+        "mean": 0.2685937378787753,
+        "ridge": 0.26869074219672734,
+        "knn": 0.2747035320850978
+      },
+      "group_mean_gains": {
+        "zero": -0.06393512102319332,
+        "mean": -0.0626259567249729,
+        "ridge": -0.06252895240702083,
+        "knn": -0.05651616251865038
+      },
+      "zero_decomposition": {
+        "twice_mean_forecast_times_observed": 0.05367937406917274,
+        "mean_forecast_squared": 0.11761449509236603,
+        "gain": -0.06393512102319332
+      },
+      "descriptive_gene_correlations": {
+        "empirical": {
+          "genes": 10545,
+          "pearson": 0.1458911696550617,
+          "spearman": 0.14552900267872348
+        },
+        "zero": {
+          "genes": 10545,
+          "pearson": null,
+          "spearman": null,
+          "reason": "constant gene profile"
+        },
+        "mean": {
+          "genes": 10545,
+          "pearson": 0.0030730030751080894,
+          "spearman": -0.011669651913248438
+        },
+        "ridge": {
+          "genes": 10545,
+          "pearson": 0.007930006513576044,
+          "spearman": -0.0067455251658114015
+        },
+        "knn": {
+          "genes": 10545,
+          "pearson": 0.008314304545516819,
+          "spearman": -0.002400594400891214
+        }
+      },
+      "pairings": [
+        {
+          "label_matched": true,
+          "treated_control_pairs": [
+            [
+              "GSM816985",
+              "GSM816988"
+            ],
+            [
+              "GSM816986",
+              "GSM816989"
+            ],
+            [
+              "GSM816987",
+              "GSM816990"
+            ]
+          ],
+          "individual_mse": {
+            "empirical": [
+              0.72117077460483,
+              0.7082959820656571,
+              0.7338703945306675
+            ],
+            "zero": [
+              0.655621187229991,
+              0.64549268159677,
+              0.670417919304812
+            ],
+            "mean": [
+              0.6561331185749192,
+              0.6450502906757658,
+              0.6742758717755529
+            ],
+            "ridge": [
+              0.6561114842075869,
+              0.6452875652166042,
+              0.6743512445559018
+            ],
+            "knn": [
+              0.662535556271498,
+              0.6506225948943951,
+              0.6806305124793127
+            ]
+          },
+          "mean_individual_mse": {
+            "empirical": 0.7211123837337183,
+            "zero": 0.6571772627105243,
+            "mean": 0.6584864270087459,
+            "ridge": 0.6585834313266976,
+            "knn": 0.6645962212150686
+          },
+          "comparisons": {
+            "zero": {
+              "individual_gains": [
+                -0.06554958737483907,
+                -0.06280330046888716,
+                -0.06345247522585551
+              ],
+              "mean_gain": -0.06393512102319392
+            },
+            "mean": {
+              "individual_gains": [
+                -0.06503765602991085,
+                -0.06324569138989133,
+                -0.059594522755114565
+              ],
+              "mean_gain": -0.06262595672497225
+            },
+            "ridge": {
+              "individual_gains": [
+                -0.06505929039724312,
+                -0.0630084168490529,
+                -0.059519149974765706
+              ],
+              "mean_gain": -0.06252895240702057
+            },
+            "knn": {
+              "individual_gains": [
+                -0.05863521833333207,
+                -0.057673387171262025,
+                -0.05323988205135477
+              ],
+              "mean_gain": -0.056516162518649625
+            }
+          }
+        }
+      ]
+    }
+  }
+}

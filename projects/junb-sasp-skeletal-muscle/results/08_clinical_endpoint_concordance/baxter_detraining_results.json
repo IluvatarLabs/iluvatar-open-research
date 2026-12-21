@@ -1,0 +1,2721 @@
+{
+  "exp_178_baxter": {
+    "status": "completed",
+    "hypothesis": "H178A",
+    "decision": "SUPPORTED",
+    "arms": {
+      "primary": {
+        "status": "completed",
+        "retention_fraction": "0.5",
+        "minimum_relative_gain": null,
+        "by_id": {
+          "1": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "6": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "8": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "12": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "17": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "18": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "20": {
+            "classification": "unresolved",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible",
+              "below",
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained",
+              "ineligible",
+              "torque_only"
+            ],
+            "lower": 0,
+            "upper": 1
+          },
+          "21": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "25": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "27": {
+            "classification": "thickness_only",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "thickness_only"
+            ],
+            "lower": -1,
+            "upper": -1
+          },
+          "4": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "9": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "10": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "14": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "16": {
+            "classification": "both_retained",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "19": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "22": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "23": {
+            "classification": "both_retained",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "24": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "28": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "29": {
+            "classification": "thickness_only",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "thickness_only"
+            ],
+            "lower": -1,
+            "upper": -1
+          }
+        },
+        "pooled": {
+          "roster_n": 21,
+          "confirmed_double_gainer_n": 15,
+          "retention_cells": {
+            "torque_only": 7,
+            "thickness_only": 2,
+            "both_retained": 2,
+            "neither_retained": 4
+          },
+          "confirmed_double_gainers_with_unresolved_retention": 0,
+          "confirmed_ineligible_n": 5,
+          "eligibility_unknown_n": 1,
+          "unresolved_ids": [
+            20
+          ],
+          "S": null,
+          "conservative_S_bounds": {
+            "lower": 5,
+            "upper": 6
+          },
+          "percentage_point_bounds_per_roster": {
+            "lower": 23.80952380952381,
+            "upper": 28.571428571428573
+          }
+        },
+        "by_group": {
+          "G1X": {
+            "roster_n": 10,
+            "confirmed_double_gainer_n": 6,
+            "retention_cells": {
+              "torque_only": 3,
+              "thickness_only": 1,
+              "both_retained": 0,
+              "neither_retained": 2
+            },
+            "confirmed_double_gainers_with_unresolved_retention": 0,
+            "confirmed_ineligible_n": 3,
+            "eligibility_unknown_n": 1,
+            "unresolved_ids": [
+              20
+            ],
+            "S": null,
+            "conservative_S_bounds": {
+              "lower": 2,
+              "upper": 3
+            },
+            "percentage_point_bounds_per_roster": {
+              "lower": 20.0,
+              "upper": 30.0
+            }
+          },
+          "G2X": {
+            "roster_n": 11,
+            "confirmed_double_gainer_n": 9,
+            "retention_cells": {
+              "torque_only": 4,
+              "thickness_only": 1,
+              "both_retained": 2,
+              "neither_retained": 2
+            },
+            "confirmed_double_gainers_with_unresolved_retention": 0,
+            "confirmed_ineligible_n": 2,
+            "eligibility_unknown_n": 0,
+            "unresolved_ids": [],
+            "S": 3,
+            "conservative_S_bounds": {
+              "lower": 3,
+              "upper": 3
+            },
+            "percentage_point_bounds_per_roster": {
+              "lower": 27.272727272727273,
+              "upper": 27.272727272727273
+            }
+          }
+        },
+        "decision": "SUPPORTED"
+      },
+      "quarter": {
+        "status": "completed",
+        "retention_fraction": "0.25",
+        "minimum_relative_gain": null,
+        "by_id": {
+          "1": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "6": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "8": {
+            "classification": "both_retained",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "12": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "17": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "18": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "20": {
+            "classification": "unresolved",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible",
+              "below",
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained",
+              "ineligible",
+              "torque_only"
+            ],
+            "lower": 0,
+            "upper": 1
+          },
+          "21": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "25": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "27": {
+            "classification": "thickness_only",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "thickness_only"
+            ],
+            "lower": -1,
+            "upper": -1
+          },
+          "4": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "9": {
+            "classification": "both_retained",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "10": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "14": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "16": {
+            "classification": "both_retained",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "19": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "22": {
+            "classification": "thickness_only",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "thickness_only"
+            ],
+            "lower": -1,
+            "upper": -1
+          },
+          "23": {
+            "classification": "both_retained",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "24": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "28": {
+            "classification": "both_retained",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "29": {
+            "classification": "thickness_only",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "thickness_only"
+            ],
+            "lower": -1,
+            "upper": -1
+          }
+        },
+        "pooled": {
+          "roster_n": 21,
+          "confirmed_double_gainer_n": 15,
+          "retention_cells": {
+            "torque_only": 4,
+            "thickness_only": 3,
+            "both_retained": 5,
+            "neither_retained": 3
+          },
+          "confirmed_double_gainers_with_unresolved_retention": 0,
+          "confirmed_ineligible_n": 5,
+          "eligibility_unknown_n": 1,
+          "unresolved_ids": [
+            20
+          ],
+          "S": null,
+          "conservative_S_bounds": {
+            "lower": 1,
+            "upper": 2
+          },
+          "percentage_point_bounds_per_roster": {
+            "lower": 4.761904761904762,
+            "upper": 9.523809523809524
+          }
+        },
+        "by_group": {
+          "G1X": {
+            "roster_n": 10,
+            "confirmed_double_gainer_n": 6,
+            "retention_cells": {
+              "torque_only": 2,
+              "thickness_only": 1,
+              "both_retained": 1,
+              "neither_retained": 2
+            },
+            "confirmed_double_gainers_with_unresolved_retention": 0,
+            "confirmed_ineligible_n": 3,
+            "eligibility_unknown_n": 1,
+            "unresolved_ids": [
+              20
+            ],
+            "S": null,
+            "conservative_S_bounds": {
+              "lower": 1,
+              "upper": 2
+            },
+            "percentage_point_bounds_per_roster": {
+              "lower": 10.0,
+              "upper": 20.0
+            }
+          },
+          "G2X": {
+            "roster_n": 11,
+            "confirmed_double_gainer_n": 9,
+            "retention_cells": {
+              "torque_only": 2,
+              "thickness_only": 2,
+              "both_retained": 4,
+              "neither_retained": 1
+            },
+            "confirmed_double_gainers_with_unresolved_retention": 0,
+            "confirmed_ineligible_n": 2,
+            "eligibility_unknown_n": 0,
+            "unresolved_ids": [],
+            "S": 0,
+            "conservative_S_bounds": {
+              "lower": 0,
+              "upper": 0
+            },
+            "percentage_point_bounds_per_roster": {
+              "lower": 0.0,
+              "upper": 0.0
+            }
+          }
+        }
+      },
+      "three_quarters": {
+        "status": "completed",
+        "retention_fraction": "0.75",
+        "minimum_relative_gain": null,
+        "by_id": {
+          "1": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "6": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "8": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "12": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "17": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "18": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "20": {
+            "classification": "unresolved",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "ineligible",
+              "below",
+              "retained"
+            ],
+            "possible_categories": [
+              "ineligible",
+              "neither_retained",
+              "thickness_only"
+            ],
+            "lower": -1,
+            "upper": 0
+          },
+          "21": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "25": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "27": {
+            "classification": "thickness_only",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "thickness_only"
+            ],
+            "lower": -1,
+            "upper": -1
+          },
+          "4": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "9": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "10": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "14": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "16": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "19": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "22": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "23": {
+            "classification": "thickness_only",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "thickness_only"
+            ],
+            "lower": -1,
+            "upper": -1
+          },
+          "24": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "28": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "29": {
+            "classification": "thickness_only",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "thickness_only"
+            ],
+            "lower": -1,
+            "upper": -1
+          }
+        },
+        "pooled": {
+          "roster_n": 21,
+          "confirmed_double_gainer_n": 15,
+          "retention_cells": {
+            "torque_only": 7,
+            "thickness_only": 3,
+            "both_retained": 0,
+            "neither_retained": 5
+          },
+          "confirmed_double_gainers_with_unresolved_retention": 0,
+          "confirmed_ineligible_n": 5,
+          "eligibility_unknown_n": 1,
+          "unresolved_ids": [
+            20
+          ],
+          "S": null,
+          "conservative_S_bounds": {
+            "lower": 3,
+            "upper": 4
+          },
+          "percentage_point_bounds_per_roster": {
+            "lower": 14.285714285714286,
+            "upper": 19.047619047619047
+          }
+        },
+        "by_group": {
+          "G1X": {
+            "roster_n": 10,
+            "confirmed_double_gainer_n": 6,
+            "retention_cells": {
+              "torque_only": 3,
+              "thickness_only": 1,
+              "both_retained": 0,
+              "neither_retained": 2
+            },
+            "confirmed_double_gainers_with_unresolved_retention": 0,
+            "confirmed_ineligible_n": 3,
+            "eligibility_unknown_n": 1,
+            "unresolved_ids": [
+              20
+            ],
+            "S": null,
+            "conservative_S_bounds": {
+              "lower": 1,
+              "upper": 2
+            },
+            "percentage_point_bounds_per_roster": {
+              "lower": 10.0,
+              "upper": 20.0
+            }
+          },
+          "G2X": {
+            "roster_n": 11,
+            "confirmed_double_gainer_n": 9,
+            "retention_cells": {
+              "torque_only": 4,
+              "thickness_only": 2,
+              "both_retained": 0,
+              "neither_retained": 3
+            },
+            "confirmed_double_gainers_with_unresolved_retention": 0,
+            "confirmed_ineligible_n": 2,
+            "eligibility_unknown_n": 0,
+            "unresolved_ids": [],
+            "S": 2,
+            "conservative_S_bounds": {
+              "lower": 2,
+              "upper": 2
+            },
+            "percentage_point_bounds_per_roster": {
+              "lower": 18.181818181818183,
+              "upper": 18.181818181818183
+            }
+          }
+        }
+      },
+      "half_with_10pct_gain": {
+        "status": "completed",
+        "retention_fraction": "0.5",
+        "minimum_relative_gain": "0.10",
+        "by_id": {
+          "1": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "6": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "8": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "12": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "17": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "18": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "20": {
+            "classification": "unresolved",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible",
+              "below",
+              "retained"
+            ],
+            "possible_categories": [
+              "both_retained",
+              "ineligible",
+              "torque_only"
+            ],
+            "lower": 0,
+            "upper": 1
+          },
+          "21": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "25": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "27": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "4": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "9": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "10": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "14": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "16": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "19": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "22": {
+            "classification": "neither_retained",
+            "MVIC_states": [
+              "below"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "neither_retained"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "23": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "ineligible"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "24": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          },
+          "28": {
+            "classification": "torque_only",
+            "MVIC_states": [
+              "retained"
+            ],
+            "VLThick_states": [
+              "below"
+            ],
+            "possible_categories": [
+              "torque_only"
+            ],
+            "lower": 1,
+            "upper": 1
+          },
+          "29": {
+            "classification": "ineligible",
+            "MVIC_states": [
+              "ineligible"
+            ],
+            "VLThick_states": [
+              "retained"
+            ],
+            "possible_categories": [
+              "ineligible"
+            ],
+            "lower": 0,
+            "upper": 0
+          }
+        },
+        "pooled": {
+          "roster_n": 21,
+          "confirmed_double_gainer_n": 7,
+          "retention_cells": {
+            "torque_only": 4,
+            "thickness_only": 0,
+            "both_retained": 0,
+            "neither_retained": 3
+          },
+          "confirmed_double_gainers_with_unresolved_retention": 0,
+          "confirmed_ineligible_n": 13,
+          "eligibility_unknown_n": 1,
+          "unresolved_ids": [
+            20
+          ],
+          "S": null,
+          "conservative_S_bounds": {
+            "lower": 4,
+            "upper": 5
+          },
+          "percentage_point_bounds_per_roster": {
+            "lower": 19.047619047619047,
+            "upper": 23.80952380952381
+          }
+        },
+        "by_group": {
+          "G1X": {
+            "roster_n": 10,
+            "confirmed_double_gainer_n": 3,
+            "retention_cells": {
+              "torque_only": 2,
+              "thickness_only": 0,
+              "both_retained": 0,
+              "neither_retained": 1
+            },
+            "confirmed_double_gainers_with_unresolved_retention": 0,
+            "confirmed_ineligible_n": 6,
+            "eligibility_unknown_n": 1,
+            "unresolved_ids": [
+              20
+            ],
+            "S": null,
+            "conservative_S_bounds": {
+              "lower": 2,
+              "upper": 3
+            },
+            "percentage_point_bounds_per_roster": {
+              "lower": 20.0,
+              "upper": 30.0
+            }
+          },
+          "G2X": {
+            "roster_n": 11,
+            "confirmed_double_gainer_n": 4,
+            "retention_cells": {
+              "torque_only": 2,
+              "thickness_only": 0,
+              "both_retained": 0,
+              "neither_retained": 2
+            },
+            "confirmed_double_gainers_with_unresolved_retention": 0,
+            "confirmed_ineligible_n": 7,
+            "eligibility_unknown_n": 0,
+            "unresolved_ids": [],
+            "S": 2,
+            "conservative_S_bounds": {
+              "lower": 2,
+              "upper": 2
+            },
+            "percentage_point_bounds_per_roster": {
+              "lower": 18.181818181818183,
+              "upper": 18.181818181818183
+            }
+          }
+        }
+      }
+    },
+    "errors": {},
+    "provenance": {
+      "document_sha256": {
+        "brief.md": "8c54f46253dd93e5516bde9532a88d2214f1c8618e4396c0079ef63a4afff7f4",
+        "source.md": "996462b6489ed7918407aaf64237ad885f6b5e50393f873ad6bcc687a8388b20",
+        "design.yaml": "c0fb1cf4fe220684141606c5a985dac217ffc30f54f0c4b0edb2f4e86f2f6866"
+      },
+      "script_sha256": "91425de8809fa6f2adb8656989dc366a3fde966eeefa0bca086f69d6356ebadd",
+      "BAXTER_MODE": "production",
+      "job_id": "04074d8c4b6f",
+      "provider": "local",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "gpu_used": null,
+      "cuda_used": null,
+      "seeds": [],
+      "stochastic": false,
+      "sheet": "RAW",
+      "columns": {
+        "MVIC": {
+          "BL": "S",
+          "PT": "T",
+          "PDT": "V"
+        },
+        "VLThick": {
+          "BL": "K",
+          "PT": "L",
+          "PDT": "N"
+        }
+      },
+      "units": {
+        "MVIC": "N·m",
+        "VLThick": "mm"
+      },
+      "source_doi": "10.24339/df144f2b-b9be-4b65-9c6f-65d4934b5df4",
+      "started_utc": "2026-12-03T08:53:53.654789+00:00",
+      "address_space_limit_bytes": 70000000000,
+      "expected_sha256": "70c05d9aec91daa1e7d3d7924e4e986c39800ab2d2d53e35837a604211f61bfa",
+      "input_bytes": 58798,
+      "input_sha256": "70c05d9aec91daa1e7d3d7924e4e986c39800ab2d2d53e35837a604211f61bfa",
+      "openpyxl": "3.1.5",
+      "finished_utc": "2026-12-03T08:53:54.023247+00:00"
+    },
+    "participants": {
+      "1": {
+        "group": "G1X",
+        "sheet_row": 2,
+        "MVIC": {
+          "BL": {
+            "cell": "S2",
+            "type": "n",
+            "raw": "122.18",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T2",
+            "type": "n",
+            "raw": "210.98",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V2",
+            "type": "n",
+            "raw": "143.44999999999999",
+            "status": "observed"
+          },
+          "PT_minus_BL": "88.80",
+          "PDT_minus_PT": "-67.53000000000001",
+          "PDT_minus_BL": "21.26999999999999"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K2",
+            "type": "n",
+            "raw": "21",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L2",
+            "type": "n",
+            "raw": "22.2",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N2",
+            "type": "n",
+            "raw": "20.5",
+            "status": "observed"
+          },
+          "PT_minus_BL": "1.2",
+          "PDT_minus_PT": "-1.7",
+          "PDT_minus_BL": "-0.5"
+        }
+      },
+      "6": {
+        "group": "G1X",
+        "sheet_row": 3,
+        "MVIC": {
+          "BL": {
+            "cell": "S3",
+            "type": "n",
+            "raw": "127.82",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T3",
+            "type": "n",
+            "raw": "115.06",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V3",
+            "type": "n",
+            "raw": "100.33",
+            "status": "observed"
+          },
+          "PT_minus_BL": "-12.76",
+          "PDT_minus_PT": "-14.73",
+          "PDT_minus_BL": "-27.49"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K3",
+            "type": "n",
+            "raw": "21",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L3",
+            "type": "n",
+            "raw": "23.2",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N3",
+            "type": "n",
+            "raw": "20.2",
+            "status": "observed"
+          },
+          "PT_minus_BL": "2.2",
+          "PDT_minus_PT": "-3.0",
+          "PDT_minus_BL": "-0.8"
+        }
+      },
+      "8": {
+        "group": "G1X",
+        "sheet_row": 4,
+        "MVIC": {
+          "BL": {
+            "cell": "S4",
+            "type": "n",
+            "raw": "95.85",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T4",
+            "type": "n",
+            "raw": "121.78",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V4",
+            "type": "n",
+            "raw": "122.59",
+            "status": "observed"
+          },
+          "PT_minus_BL": "25.93",
+          "PDT_minus_PT": "0.81",
+          "PDT_minus_BL": "26.74"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K4",
+            "type": "n",
+            "raw": "20.2",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L4",
+            "type": "n",
+            "raw": "23.2",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N4",
+            "type": "n",
+            "raw": "21.5",
+            "status": "observed"
+          },
+          "PT_minus_BL": "3.0",
+          "PDT_minus_PT": "-1.7",
+          "PDT_minus_BL": "1.3"
+        }
+      },
+      "12": {
+        "group": "G1X",
+        "sheet_row": 5,
+        "MVIC": {
+          "BL": {
+            "cell": "S5",
+            "type": "n",
+            "raw": "41.94",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T5",
+            "type": "n",
+            "raw": "64.19",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V5",
+            "type": "n",
+            "raw": "63.98",
+            "status": "observed"
+          },
+          "PT_minus_BL": "22.25",
+          "PDT_minus_PT": "-0.21",
+          "PDT_minus_BL": "22.04"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K5",
+            "type": "n",
+            "raw": "15.9",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L5",
+            "type": "n",
+            "raw": "18.100000000000001",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N5",
+            "type": "n",
+            "raw": "14.9",
+            "status": "observed"
+          },
+          "PT_minus_BL": "2.200000000000001",
+          "PDT_minus_PT": "-3.200000000000001",
+          "PDT_minus_BL": "-1.0"
+        }
+      },
+      "17": {
+        "group": "G1X",
+        "sheet_row": 6,
+        "MVIC": {
+          "BL": {
+            "cell": "S6",
+            "type": "n",
+            "raw": "138.38999999999999",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T6",
+            "type": "n",
+            "raw": "182.04",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V6",
+            "type": "n",
+            "raw": "165.05",
+            "status": "observed"
+          },
+          "PT_minus_BL": "43.65000000000001",
+          "PDT_minus_PT": "-16.99",
+          "PDT_minus_BL": "26.66000000000001"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K6",
+            "type": "n",
+            "raw": "16.5",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L6",
+            "type": "n",
+            "raw": "16.3",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N6",
+            "type": "n",
+            "raw": "15.3",
+            "status": "observed"
+          },
+          "PT_minus_BL": "-0.2",
+          "PDT_minus_PT": "-1.0",
+          "PDT_minus_BL": "-1.2"
+        }
+      },
+      "18": {
+        "group": "G1X",
+        "sheet_row": 7,
+        "MVIC": {
+          "BL": {
+            "cell": "S7",
+            "type": "n",
+            "raw": "125.89",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T7",
+            "type": "n",
+            "raw": "198.25",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V7",
+            "type": "n",
+            "raw": "121.19",
+            "status": "observed"
+          },
+          "PT_minus_BL": "72.36",
+          "PDT_minus_PT": "-77.06",
+          "PDT_minus_BL": "-4.70"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K7",
+            "type": "n",
+            "raw": "19.3",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L7",
+            "type": "n",
+            "raw": "23.7",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N7",
+            "type": "n",
+            "raw": "20.3",
+            "status": "observed"
+          },
+          "PT_minus_BL": "4.4",
+          "PDT_minus_PT": "-3.4",
+          "PDT_minus_BL": "1.0"
+        }
+      },
+      "20": {
+        "group": "G1X",
+        "sheet_row": 8,
+        "MVIC": {
+          "BL": {
+            "cell": "S8",
+            "type": "n",
+            "raw": "104.02",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T8",
+            "type": "n",
+            "raw": "139.9",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V8",
+            "type": "n",
+            "raw": "130.33000000000001",
+            "status": "observed"
+          },
+          "PT_minus_BL": "35.88",
+          "PDT_minus_PT": "-9.56999999999999",
+          "PDT_minus_BL": "26.31000000000001"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K8",
+            "type": null,
+            "raw": null,
+            "status": "blank"
+          },
+          "PT": {
+            "cell": "L8",
+            "type": null,
+            "raw": null,
+            "status": "blank"
+          },
+          "PDT": {
+            "cell": "N8",
+            "type": null,
+            "raw": null,
+            "status": "blank"
+          },
+          "PT_minus_BL": null,
+          "PDT_minus_PT": null,
+          "PDT_minus_BL": null
+        }
+      },
+      "21": {
+        "group": "G1X",
+        "sheet_row": 9,
+        "MVIC": {
+          "BL": {
+            "cell": "S9",
+            "type": "n",
+            "raw": "149.49",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T9",
+            "type": "n",
+            "raw": "194.97",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V9",
+            "type": "n",
+            "raw": "228.67",
+            "status": "observed"
+          },
+          "PT_minus_BL": "45.48",
+          "PDT_minus_PT": "33.70",
+          "PDT_minus_BL": "79.18"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K9",
+            "type": "n",
+            "raw": "26.7",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L9",
+            "type": "n",
+            "raw": "27.6",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N9",
+            "type": "n",
+            "raw": "21.5",
+            "status": "observed"
+          },
+          "PT_minus_BL": "0.9",
+          "PDT_minus_PT": "-6.1",
+          "PDT_minus_BL": "-5.2"
+        }
+      },
+      "25": {
+        "group": "G1X",
+        "sheet_row": 10,
+        "MVIC": {
+          "BL": {
+            "cell": "S10",
+            "type": "n",
+            "raw": "68.7",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T10",
+            "type": "n",
+            "raw": "97.7",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V10",
+            "type": "n",
+            "raw": "98.95",
+            "status": "observed"
+          },
+          "PT_minus_BL": "29.0",
+          "PDT_minus_PT": "1.25",
+          "PDT_minus_BL": "30.25"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K10",
+            "type": "n",
+            "raw": "25",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L10",
+            "type": "n",
+            "raw": "24.5",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N10",
+            "type": "n",
+            "raw": "21",
+            "status": "observed"
+          },
+          "PT_minus_BL": "-0.5",
+          "PDT_minus_PT": "-3.5",
+          "PDT_minus_BL": "-4"
+        }
+      },
+      "27": {
+        "group": "G1X",
+        "sheet_row": 11,
+        "MVIC": {
+          "BL": {
+            "cell": "S11",
+            "type": "n",
+            "raw": "197.29",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T11",
+            "type": "n",
+            "raw": "213.88",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V11",
+            "type": "n",
+            "raw": "182.19",
+            "status": "observed"
+          },
+          "PT_minus_BL": "16.59",
+          "PDT_minus_PT": "-31.69",
+          "PDT_minus_BL": "-15.10"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K11",
+            "type": "n",
+            "raw": "19.8",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L11",
+            "type": "n",
+            "raw": "23",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N11",
+            "type": "n",
+            "raw": "22.8",
+            "status": "observed"
+          },
+          "PT_minus_BL": "3.2",
+          "PDT_minus_PT": "-0.2",
+          "PDT_minus_BL": "3.0"
+        }
+      },
+      "4": {
+        "group": "G2X",
+        "sheet_row": 18,
+        "MVIC": {
+          "BL": {
+            "cell": "S18",
+            "type": "n",
+            "raw": "103.31",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T18",
+            "type": "n",
+            "raw": "127.1",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V18",
+            "type": "n",
+            "raw": "126.57",
+            "status": "observed"
+          },
+          "PT_minus_BL": "23.79",
+          "PDT_minus_PT": "-0.53",
+          "PDT_minus_BL": "23.26"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K18",
+            "type": "n",
+            "raw": "17.2",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L18",
+            "type": "n",
+            "raw": "18.100000000000001",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N18",
+            "type": "n",
+            "raw": "14.8",
+            "status": "observed"
+          },
+          "PT_minus_BL": "0.900000000000001",
+          "PDT_minus_PT": "-3.300000000000001",
+          "PDT_minus_BL": "-2.4"
+        }
+      },
+      "9": {
+        "group": "G2X",
+        "sheet_row": 19,
+        "MVIC": {
+          "BL": {
+            "cell": "S19",
+            "type": "n",
+            "raw": "217.42",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T19",
+            "type": "n",
+            "raw": "250.8",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V19",
+            "type": "n",
+            "raw": "269.62",
+            "status": "observed"
+          },
+          "PT_minus_BL": "33.38",
+          "PDT_minus_PT": "18.82",
+          "PDT_minus_BL": "52.20"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K19",
+            "type": "n",
+            "raw": "15.7",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L19",
+            "type": "n",
+            "raw": "22.9",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N19",
+            "type": "n",
+            "raw": "18.989999999999998",
+            "status": "observed"
+          },
+          "PT_minus_BL": "7.2",
+          "PDT_minus_PT": "-3.910000000000002",
+          "PDT_minus_BL": "3.289999999999998"
+        }
+      },
+      "10": {
+        "group": "G2X",
+        "sheet_row": 20,
+        "MVIC": {
+          "BL": {
+            "cell": "S20",
+            "type": "n",
+            "raw": "129.1",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T20",
+            "type": "n",
+            "raw": "150.36000000000001",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V20",
+            "type": "n",
+            "raw": "123.41",
+            "status": "observed"
+          },
+          "PT_minus_BL": "21.26000000000001",
+          "PDT_minus_PT": "-26.95000000000001",
+          "PDT_minus_BL": "-5.69"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K20",
+            "type": "n",
+            "raw": "18.5",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L20",
+            "type": "n",
+            "raw": "20.6",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N20",
+            "type": "n",
+            "raw": "19",
+            "status": "observed"
+          },
+          "PT_minus_BL": "2.1",
+          "PDT_minus_PT": "-1.6",
+          "PDT_minus_BL": "0.5"
+        }
+      },
+      "14": {
+        "group": "G2X",
+        "sheet_row": 21,
+        "MVIC": {
+          "BL": {
+            "cell": "S21",
+            "type": "n",
+            "raw": "94.26",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T21",
+            "type": "n",
+            "raw": "109.56",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V21",
+            "type": "n",
+            "raw": "128.59",
+            "status": "observed"
+          },
+          "PT_minus_BL": "15.30",
+          "PDT_minus_PT": "19.03",
+          "PDT_minus_BL": "34.33"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K21",
+            "type": "n",
+            "raw": "17.399999999999999",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L21",
+            "type": "n",
+            "raw": "18.7",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N21",
+            "type": "n",
+            "raw": "15.3",
+            "status": "observed"
+          },
+          "PT_minus_BL": "1.300000000000001",
+          "PDT_minus_PT": "-3.4",
+          "PDT_minus_BL": "-2.099999999999999"
+        }
+      },
+      "16": {
+        "group": "G2X",
+        "sheet_row": 22,
+        "MVIC": {
+          "BL": {
+            "cell": "S22",
+            "type": "n",
+            "raw": "122.57",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T22",
+            "type": "n",
+            "raw": "131.69",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V22",
+            "type": "n",
+            "raw": "151.47999999999999",
+            "status": "observed"
+          },
+          "PT_minus_BL": "9.12",
+          "PDT_minus_PT": "19.78999999999999",
+          "PDT_minus_BL": "28.90999999999999"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K22",
+            "type": "n",
+            "raw": "15.1",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L22",
+            "type": "n",
+            "raw": "18.100000000000001",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N22",
+            "type": "n",
+            "raw": "16.75",
+            "status": "observed"
+          },
+          "PT_minus_BL": "3.000000000000001",
+          "PDT_minus_PT": "-1.350000000000001",
+          "PDT_minus_BL": "1.65"
+        }
+      },
+      "19": {
+        "group": "G2X",
+        "sheet_row": 23,
+        "MVIC": {
+          "BL": {
+            "cell": "S23",
+            "type": "n",
+            "raw": "79.69",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T23",
+            "type": "n",
+            "raw": "79.69",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V23",
+            "type": "n",
+            "raw": "68.8",
+            "status": "observed"
+          },
+          "PT_minus_BL": "0.00",
+          "PDT_minus_PT": "-10.89",
+          "PDT_minus_BL": "-10.89"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K23",
+            "type": "n",
+            "raw": "12.1",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L23",
+            "type": "n",
+            "raw": "13.6",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N23",
+            "type": "n",
+            "raw": "14.76",
+            "status": "observed"
+          },
+          "PT_minus_BL": "1.5",
+          "PDT_minus_PT": "1.16",
+          "PDT_minus_BL": "2.66"
+        }
+      },
+      "22": {
+        "group": "G2X",
+        "sheet_row": 24,
+        "MVIC": {
+          "BL": {
+            "cell": "S24",
+            "type": "n",
+            "raw": "89.22",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T24",
+            "type": "n",
+            "raw": "128.06",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V24",
+            "type": "n",
+            "raw": "97.26",
+            "status": "observed"
+          },
+          "PT_minus_BL": "38.84",
+          "PDT_minus_PT": "-30.80",
+          "PDT_minus_BL": "8.04"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K24",
+            "type": "n",
+            "raw": "13.9",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L24",
+            "type": "n",
+            "raw": "18.5",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N24",
+            "type": "n",
+            "raw": "16.100000000000001",
+            "status": "observed"
+          },
+          "PT_minus_BL": "4.6",
+          "PDT_minus_PT": "-2.399999999999999",
+          "PDT_minus_BL": "2.200000000000001"
+        }
+      },
+      "23": {
+        "group": "G2X",
+        "sheet_row": 25,
+        "MVIC": {
+          "BL": {
+            "cell": "S25",
+            "type": "n",
+            "raw": "125.47",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T25",
+            "type": "n",
+            "raw": "175.85",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V25",
+            "type": "n",
+            "raw": "151.61000000000001",
+            "status": "observed"
+          },
+          "PT_minus_BL": "50.38",
+          "PDT_minus_PT": "-24.23999999999999",
+          "PDT_minus_BL": "26.14000000000001"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K25",
+            "type": "n",
+            "raw": "19.2",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L25",
+            "type": "n",
+            "raw": "21",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N25",
+            "type": "n",
+            "raw": "20.9",
+            "status": "observed"
+          },
+          "PT_minus_BL": "1.8",
+          "PDT_minus_PT": "-0.1",
+          "PDT_minus_BL": "1.7"
+        }
+      },
+      "24": {
+        "group": "G2X",
+        "sheet_row": 26,
+        "MVIC": {
+          "BL": {
+            "cell": "S26",
+            "type": "n",
+            "raw": "219.52",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T26",
+            "type": "n",
+            "raw": "214.74",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V26",
+            "type": "n",
+            "raw": "232.81",
+            "status": "observed"
+          },
+          "PT_minus_BL": "-4.78",
+          "PDT_minus_PT": "18.07",
+          "PDT_minus_BL": "13.29"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K26",
+            "type": "n",
+            "raw": "19",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L26",
+            "type": "n",
+            "raw": "21.1",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N26",
+            "type": "n",
+            "raw": "19.239999999999998",
+            "status": "observed"
+          },
+          "PT_minus_BL": "2.1",
+          "PDT_minus_PT": "-1.860000000000002",
+          "PDT_minus_BL": "0.239999999999998"
+        }
+      },
+      "28": {
+        "group": "G2X",
+        "sheet_row": 27,
+        "MVIC": {
+          "BL": {
+            "cell": "S27",
+            "type": "n",
+            "raw": "120.1",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T27",
+            "type": "n",
+            "raw": "142.25",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V27",
+            "type": "n",
+            "raw": "134.28",
+            "status": "observed"
+          },
+          "PT_minus_BL": "22.15",
+          "PDT_minus_PT": "-7.97",
+          "PDT_minus_BL": "14.18"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K27",
+            "type": "n",
+            "raw": "21",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L27",
+            "type": "n",
+            "raw": "25",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N27",
+            "type": "n",
+            "raw": "22",
+            "status": "observed"
+          },
+          "PT_minus_BL": "4",
+          "PDT_minus_PT": "-3",
+          "PDT_minus_BL": "1"
+        }
+      },
+      "29": {
+        "group": "G2X",
+        "sheet_row": 28,
+        "MVIC": {
+          "BL": {
+            "cell": "S28",
+            "type": "n",
+            "raw": "149.88",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "T28",
+            "type": "n",
+            "raw": "163.58000000000001",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "V28",
+            "type": "n",
+            "raw": "149.66999999999999",
+            "status": "observed"
+          },
+          "PT_minus_BL": "13.70000000000001",
+          "PDT_minus_PT": "-13.91000000000002",
+          "PDT_minus_BL": "-0.21000000000001"
+        },
+        "VLThick": {
+          "BL": {
+            "cell": "K28",
+            "type": "n",
+            "raw": "17.2",
+            "status": "observed"
+          },
+          "PT": {
+            "cell": "L28",
+            "type": "n",
+            "raw": "20.5",
+            "status": "observed"
+          },
+          "PDT": {
+            "cell": "N28",
+            "type": "n",
+            "raw": "20.2",
+            "status": "observed"
+          },
+          "PT_minus_BL": "3.3",
+          "PDT_minus_PT": "-0.3",
+          "PDT_minus_BL": "3.0"
+        }
+      }
+    },
+    "source_checks": {
+      "G1X": {
+        "roster_n": 10,
+        "cells_by_measure_visit": {
+          "MVIC_BL": {
+            "observed": 10,
+            "blank": 0,
+            "invalid": 0
+          },
+          "MVIC_PT": {
+            "observed": 10,
+            "blank": 0,
+            "invalid": 0
+          },
+          "MVIC_PDT": {
+            "observed": 10,
+            "blank": 0,
+            "invalid": 0
+          },
+          "VLThick_BL": {
+            "observed": 9,
+            "blank": 1,
+            "invalid": 0
+          },
+          "VLThick_PT": {
+            "observed": 9,
+            "blank": 1,
+            "invalid": 0
+          },
+          "VLThick_PDT": {
+            "observed": 9,
+            "blank": 1,
+            "invalid": 0
+          }
+        },
+        "all_six_observed_ids": [
+          1,
+          6,
+          8,
+          12,
+          17,
+          18,
+          21,
+          25,
+          27
+        ]
+      },
+      "G2X": {
+        "roster_n": 11,
+        "cells_by_measure_visit": {
+          "MVIC_BL": {
+            "observed": 11,
+            "blank": 0,
+            "invalid": 0
+          },
+          "MVIC_PT": {
+            "observed": 11,
+            "blank": 0,
+            "invalid": 0
+          },
+          "MVIC_PDT": {
+            "observed": 11,
+            "blank": 0,
+            "invalid": 0
+          },
+          "VLThick_BL": {
+            "observed": 11,
+            "blank": 0,
+            "invalid": 0
+          },
+          "VLThick_PT": {
+            "observed": 11,
+            "blank": 0,
+            "invalid": 0
+          },
+          "VLThick_PDT": {
+            "observed": 11,
+            "blank": 0,
+            "invalid": 0
+          }
+        },
+        "all_six_observed_ids": [
+          4,
+          9,
+          10,
+          14,
+          16,
+          19,
+          22,
+          23,
+          24,
+          28,
+          29
+        ]
+      }
+    }
+  }
+}

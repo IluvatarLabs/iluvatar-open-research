@@ -1,0 +1,1165 @@
+{
+  "status": "completed",
+  "exp_114_c1q": {
+    "status": "completed",
+    "experiment": "exp_114_c1q",
+    "hypothesis": "H114A",
+    "pattern": "NEGATIVE",
+    "decision": "REFUTED",
+    "rank_rule": "100 x (rows strictly below + rows equal / 2) / N within one library column over all N released Gene IDs; 'equal' counts every row with a numerically equal deposited value, the target row included.",
+    "estimand": "Within-library percentile of Col1a1 (12842) and Axin2 (12006) in each of six labeled GSE309478 columns (3 C1q, 3 vehicle); per gene, minimum treated minus maximum vehicle. A census of the deposited release: no sampling interval, no animal-level inference.",
+    "input_validation": {
+      "family.soft.gz": {
+        "path": "data/runs/iteration_114/inputs/family.soft.gz",
+        "bytes": 2775,
+        "expected_sha256": "4c412a2bb74eb22a2619f878db83e67c06074a3582f6b305663fec85078f2dbd",
+        "sha256": "4c412a2bb74eb22a2619f878db83e67c06074a3582f6b305663fec85078f2dbd",
+        "status": "verified"
+      },
+      "matrix.txt.gz": {
+        "path": "data/runs/iteration_114/inputs/matrix.txt.gz",
+        "bytes": 512430,
+        "expected_sha256": "9beb2578e50bddbd29e7f5a079372f9b52880bb1a9c1b11768dd5a43bd0250ec",
+        "sha256": "9beb2578e50bddbd29e7f5a079372f9b52880bb1a9c1b11768dd5a43bd0250ec",
+        "status": "verified"
+      },
+      "ena.tsv": {
+        "path": "data/runs/iteration_114/inputs/ena.tsv",
+        "bytes": 565,
+        "expected_sha256": "ac2cdd875d736a4219340abbd2a981f1f609ec473e59ad7d661f629280cc67e3",
+        "sha256": "ac2cdd875d736a4219340abbd2a981f1f609ec473e59ad7d661f629280cc67e3",
+        "status": "verified"
+      },
+      "runinfo.tsv": {
+        "path": "data/runs/iteration_114/inputs/runinfo.tsv",
+        "bytes": 458,
+        "expected_sha256": "6f9aebe17e84ac4ed6d9bf65e46b42a75cd4e1f7a3734815a3a1aba9dbed462d",
+        "sha256": "6f9aebe17e84ac4ed6d9bf65e46b42a75cd4e1f7a3734815a3a1aba9dbed462d",
+        "status": "verified"
+      },
+      "geneinfo.gz": {
+        "path": "data/runs/iteration_114/inputs/geneinfo.gz",
+        "bytes": 3936604,
+        "expected_sha256": "7ccfec083ce19e8ca3548f35fcac223f07c314787768eeb0e6d7e94a533117e1",
+        "sha256": "7ccfec083ce19e8ca3548f35fcac223f07c314787768eeb0e6d7e94a533117e1",
+        "status": "verified"
+      }
+    },
+    "qualification": {
+      "failures": []
+    },
+    "targets": {
+      "Col1a1": {
+        "gene_id": "12842",
+        "line": 2622,
+        "raw_row": [
+          "12842",
+          "254562.475",
+          "330202.1252",
+          "228338.0146",
+          "144212.6606",
+          "159893.3626",
+          "166383.4189"
+        ],
+        "libraries": {
+          "C1q1": {
+            "arm": "treated",
+            "raw": "254562.475",
+            "value": {
+              "exact": "254562.475",
+              "value": 254562.475
+            },
+            "rows_below": 16668,
+            "rows_equal_including_target": 1,
+            "rows_above": 2,
+            "N": 16671,
+            "percentile": {
+              "exact": "1666850/16671",
+              "value": 99.98500389898626
+            }
+          },
+          "C1q2": {
+            "arm": "treated",
+            "raw": "330202.1252",
+            "value": {
+              "exact": "330202.1252",
+              "value": 330202.1252
+            },
+            "rows_below": 16668,
+            "rows_equal_including_target": 1,
+            "rows_above": 2,
+            "N": 16671,
+            "percentile": {
+              "exact": "1666850/16671",
+              "value": 99.98500389898626
+            }
+          },
+          "C1q3": {
+            "arm": "treated",
+            "raw": "228338.0146",
+            "value": {
+              "exact": "228338.0146",
+              "value": 228338.0146
+            },
+            "rows_below": 16668,
+            "rows_equal_including_target": 1,
+            "rows_above": 2,
+            "N": 16671,
+            "percentile": {
+              "exact": "1666850/16671",
+              "value": 99.98500389898626
+            }
+          },
+          "CONTROL1": {
+            "arm": "vehicle",
+            "raw": "144212.6606",
+            "value": {
+              "exact": "144212.6606",
+              "value": 144212.6606
+            },
+            "rows_below": 16664,
+            "rows_equal_including_target": 1,
+            "rows_above": 6,
+            "N": 16671,
+            "percentile": {
+              "exact": "1666450/16671",
+              "value": 99.96101013736428
+            }
+          },
+          "CONTROL2": {
+            "arm": "vehicle",
+            "raw": "159893.3626",
+            "value": {
+              "exact": "159893.3626",
+              "value": 159893.3626
+            },
+            "rows_below": 16664,
+            "rows_equal_including_target": 1,
+            "rows_above": 6,
+            "N": 16671,
+            "percentile": {
+              "exact": "1666450/16671",
+              "value": 99.96101013736428
+            }
+          },
+          "CONTROL3": {
+            "arm": "vehicle",
+            "raw": "166383.4189",
+            "value": {
+              "exact": "166383.4189",
+              "value": 166383.4189
+            },
+            "rows_below": 16665,
+            "rows_equal_including_target": 1,
+            "rows_above": 5,
+            "N": 16671,
+            "percentile": {
+              "exact": "1666550/16671",
+              "value": 99.96700857776978
+            }
+          }
+        },
+        "treated_minimum": {
+          "exact": "1666850/16671",
+          "value": 99.98500389898626
+        },
+        "treated_maximum": {
+          "exact": "1666850/16671",
+          "value": 99.98500389898626
+        },
+        "vehicle_minimum": {
+          "exact": "1666450/16671",
+          "value": 99.96101013736428
+        },
+        "vehicle_maximum": {
+          "exact": "1666550/16671",
+          "value": 99.96700857776978
+        },
+        "gap_min_treated_minus_max_vehicle": {
+          "exact": "100/5557",
+          "value": 0.017995321216483715
+        },
+        "gap_positive": true,
+        "ordering": "separated",
+        "diagnostics": {
+          "labeled_pairs": [
+            {
+              "treated": "C1q1",
+              "vehicle": "CONTROL1",
+              "difference": {
+                "exact": "400/16671",
+                "value": 0.023993761621978287
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q1",
+              "vehicle": "CONTROL2",
+              "difference": {
+                "exact": "400/16671",
+                "value": 0.023993761621978287
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q1",
+              "vehicle": "CONTROL3",
+              "difference": {
+                "exact": "100/5557",
+                "value": 0.017995321216483715
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q2",
+              "vehicle": "CONTROL1",
+              "difference": {
+                "exact": "400/16671",
+                "value": 0.023993761621978287
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q2",
+              "vehicle": "CONTROL2",
+              "difference": {
+                "exact": "400/16671",
+                "value": 0.023993761621978287
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q2",
+              "vehicle": "CONTROL3",
+              "difference": {
+                "exact": "100/5557",
+                "value": 0.017995321216483715
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q3",
+              "vehicle": "CONTROL1",
+              "difference": {
+                "exact": "400/16671",
+                "value": 0.023993761621978287
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q3",
+              "vehicle": "CONTROL2",
+              "difference": {
+                "exact": "400/16671",
+                "value": 0.023993761621978287
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q3",
+              "vehicle": "CONTROL3",
+              "difference": {
+                "exact": "100/5557",
+                "value": 0.017995321216483715
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            }
+          ],
+          "pair_counts": {
+            "n": 9,
+            "registered": {
+              "treated_higher": 9,
+              "equal": 0,
+              "vehicle_higher": 0
+            },
+            "double_zero_as_tie": {
+              "treated_higher": 9,
+              "equal": 0,
+              "vehicle_higher": 0
+            },
+            "double_zero_pairs": [],
+            "note": "Nine between-group differences share libraries; not nine independent comparisons."
+          },
+          "percentile_means": {
+            "treated": {
+              "exact": "1666850/16671",
+              "value": 99.98500389898626
+            },
+            "vehicle": {
+              "exact": "4999450/50013",
+              "value": 99.96300961749945
+            },
+            "treated_minus_vehicle_points": {
+              "exact": "1100/50013",
+              "value": 0.021994281486813427
+            }
+          },
+          "deposited_scale_means": {
+            "treated": {
+              "exact": "2032756537/7500",
+              "value": 271034.2049333333
+            },
+            "vehicle": {
+              "exact": "4704894421/30000",
+              "value": 156829.81403333333
+            },
+            "treated_minus_vehicle": {
+              "exact": "1142043909/10000",
+              "value": 114204.3909
+            },
+            "direction": "treated_higher",
+            "note": "Deposited unit unverified; descriptive only."
+          },
+          "extreme_contributors": {
+            "treated_minimum": [
+              "C1q1",
+              "C1q2",
+              "C1q3"
+            ],
+            "treated_maximum": [
+              "C1q1",
+              "C1q2",
+              "C1q3"
+            ],
+            "vehicle_minimum": [
+              "CONTROL1",
+              "CONTROL2"
+            ],
+            "vehicle_maximum": [
+              "CONTROL3"
+            ],
+            "gap_setting_pairs": [
+              "C1q1|CONTROL3",
+              "C1q2|CONTROL3",
+              "C1q3|CONTROL3"
+            ],
+            "zero_target_libraries": []
+          },
+          "rank_ceiling": {
+            "vehicle_maximum_libraries": {
+              "CONTROL3": {
+                "rows_above": 5,
+                "rows_equal": 1,
+                "N": 16671
+              }
+            },
+            "highest_attainable_percentile": {
+              "exact": "1667050/16671",
+              "value": 99.99700077979725
+            },
+            "vehicle_maximum_headroom_points": {
+              "exact": "500/16671",
+              "value": 0.029992202027472856
+            }
+          },
+          "CONTROL3": {
+            "percentile": {
+              "exact": "1666550/16671",
+              "value": 99.96700857776978
+            },
+            "sets_vehicle_maximum": true,
+            "sets_vehicle_minimum": false
+          }
+        }
+      },
+      "Axin2": {
+        "gene_id": "12006",
+        "line": 2898,
+        "raw_row": [
+          "12006",
+          "161.3505016",
+          "131.5728813",
+          "118.7863601",
+          "94.97948893",
+          "102.6962078",
+          "110.5283449"
+        ],
+        "libraries": {
+          "C1q1": {
+            "arm": "treated",
+            "raw": "161.3505016",
+            "value": {
+              "exact": "161.3505016",
+              "value": 161.3505016
+            },
+            "rows_below": 6688,
+            "rows_equal_including_target": 13,
+            "rows_above": 9970,
+            "N": 16671,
+            "percentile": {
+              "exact": "223150/5557",
+              "value": 40.15655929458341
+            }
+          },
+          "C1q2": {
+            "arm": "treated",
+            "raw": "131.5728813",
+            "value": {
+              "exact": "131.5728813",
+              "value": 131.5728813
+            },
+            "rows_below": 6215,
+            "rows_equal_including_target": 13,
+            "rows_above": 10443,
+            "N": 16671,
+            "percentile": {
+              "exact": "622150/16671",
+              "value": 37.31929698278448
+            }
+          },
+          "C1q3": {
+            "arm": "treated",
+            "raw": "118.7863601",
+            "value": {
+              "exact": "118.7863601",
+              "value": 118.7863601
+            },
+            "rows_below": 6006,
+            "rows_equal_including_target": 11,
+            "rows_above": 10654,
+            "N": 16671,
+            "percentile": {
+              "exact": "601150/16671",
+              "value": 36.059624497630615
+            }
+          },
+          "CONTROL1": {
+            "arm": "vehicle",
+            "raw": "94.97948893",
+            "value": {
+              "exact": "94.97948893",
+              "value": 94.97948893
+            },
+            "rows_below": 5748,
+            "rows_equal_including_target": 7,
+            "rows_above": 10916,
+            "N": 16671,
+            "percentile": {
+              "exact": "575150/16671",
+              "value": 34.50002999220203
+            }
+          },
+          "CONTROL2": {
+            "arm": "vehicle",
+            "raw": "102.6962078",
+            "value": {
+              "exact": "102.6962078",
+              "value": 102.6962078
+            },
+            "rows_below": 5831,
+            "rows_equal_including_target": 14,
+            "rows_above": 10826,
+            "N": 16671,
+            "percentile": {
+              "exact": "194600/5557",
+              "value": 35.01889508727731
+            }
+          },
+          "CONTROL3": {
+            "arm": "vehicle",
+            "raw": "110.5283449",
+            "value": {
+              "exact": "110.5283449",
+              "value": 110.5283449
+            },
+            "rows_below": 6045,
+            "rows_equal_including_target": 78,
+            "rows_above": 10548,
+            "N": 16671,
+            "percentile": {
+              "exact": "202800/5557",
+              "value": 36.494511427028975
+            }
+          }
+        },
+        "treated_minimum": {
+          "exact": "601150/16671",
+          "value": 36.059624497630615
+        },
+        "treated_maximum": {
+          "exact": "223150/5557",
+          "value": 40.15655929458341
+        },
+        "vehicle_minimum": {
+          "exact": "575150/16671",
+          "value": 34.50002999220203
+        },
+        "vehicle_maximum": {
+          "exact": "202800/5557",
+          "value": 36.494511427028975
+        },
+        "gap_min_treated_minus_max_vehicle": {
+          "exact": "-7250/16671",
+          "value": -0.43488692939835644
+        },
+        "gap_positive": false,
+        "ordering": "overlapping",
+        "diagnostics": {
+          "labeled_pairs": [
+            {
+              "treated": "C1q1",
+              "vehicle": "CONTROL1",
+              "difference": {
+                "exact": "94300/16671",
+                "value": 5.656529302381381
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q1",
+              "vehicle": "CONTROL2",
+              "difference": {
+                "exact": "28550/5557",
+                "value": 5.1376642073061
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q1",
+              "vehicle": "CONTROL3",
+              "difference": {
+                "exact": "20350/5557",
+                "value": 3.6620478675544357
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q2",
+              "vehicle": "CONTROL1",
+              "difference": {
+                "exact": "47000/16671",
+                "value": 2.819266990582449
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q2",
+              "vehicle": "CONTROL2",
+              "difference": {
+                "exact": "38350/16671",
+                "value": 2.3004018955071683
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q2",
+              "vehicle": "CONTROL3",
+              "difference": {
+                "exact": "13750/16671",
+                "value": 0.8247855557555036
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q3",
+              "vehicle": "CONTROL1",
+              "difference": {
+                "exact": "26000/16671",
+                "value": 1.5595945054285885
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q3",
+              "vehicle": "CONTROL2",
+              "difference": {
+                "exact": "17350/16671",
+                "value": 1.0407294103533082
+              },
+              "result": "treated_higher",
+              "double_zero": false
+            },
+            {
+              "treated": "C1q3",
+              "vehicle": "CONTROL3",
+              "difference": {
+                "exact": "-7250/16671",
+                "value": -0.43488692939835644
+              },
+              "result": "vehicle_higher",
+              "double_zero": false
+            }
+          ],
+          "pair_counts": {
+            "n": 9,
+            "registered": {
+              "treated_higher": 8,
+              "equal": 0,
+              "vehicle_higher": 1
+            },
+            "double_zero_as_tie": {
+              "treated_higher": 8,
+              "equal": 0,
+              "vehicle_higher": 1
+            },
+            "double_zero_pairs": [],
+            "note": "Nine between-group differences share libraries; not nine independent comparisons."
+          },
+          "percentile_means": {
+            "treated": {
+              "exact": "1892750/50013",
+              "value": 37.84516025833283
+            },
+            "vehicle": {
+              "exact": "1767350/50013",
+              "value": 35.3378121688361
+            },
+            "treated_minus_vehicle_points": {
+              "exact": "41800/16671",
+              "value": 2.507348089496731
+            }
+          },
+          "deposited_scale_means": {
+            "treated": {
+              "exact": "137236581/1000000",
+              "value": 137.236581
+            },
+            "vehicle": {
+              "exact": "30820404163/300000000",
+              "value": 102.73468054333334
+            },
+            "treated_minus_vehicle": {
+              "exact": "10350570137/300000000",
+              "value": 34.50190045666667
+            },
+            "direction": "treated_higher",
+            "note": "Deposited unit unverified; descriptive only."
+          },
+          "extreme_contributors": {
+            "treated_minimum": [
+              "C1q3"
+            ],
+            "treated_maximum": [
+              "C1q1"
+            ],
+            "vehicle_minimum": [
+              "CONTROL1"
+            ],
+            "vehicle_maximum": [
+              "CONTROL3"
+            ],
+            "gap_setting_pairs": [
+              "C1q3|CONTROL3"
+            ],
+            "zero_target_libraries": []
+          },
+          "rank_ceiling": {
+            "vehicle_maximum_libraries": {
+              "CONTROL3": {
+                "rows_above": 10548,
+                "rows_equal": 78,
+                "N": 16671
+              }
+            },
+            "highest_attainable_percentile": {
+              "exact": "1667050/16671",
+              "value": 99.99700077979725
+            },
+            "vehicle_maximum_headroom_points": {
+              "exact": "1058650/16671",
+              "value": 63.50248935276828
+            }
+          },
+          "CONTROL3": {
+            "percentile": {
+              "exact": "202800/5557",
+              "value": 36.494511427028975
+            },
+            "sets_vehicle_maximum": true,
+            "sets_vehicle_minimum": false
+          }
+        }
+      }
+    },
+    "errors": {},
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": "standard library only",
+      "compute": "local CPU",
+      "gpu_used": null,
+      "cuda_used": null,
+      "runs": 1,
+      "seeds": [],
+      "randomness": "none; deterministic census",
+      "started_utc": "2026-11-20T08:42:27.563211+00:00",
+      "script_sha256": "b1a471a7f246e65e9859137b863ff5802e68159680da0b3bcee4226d9c4e0d10",
+      "finished_utc": "2026-11-20T08:42:30.003962+00:00"
+    },
+    "matrix_qc": {
+      "header": [
+        "",
+        "featureCounts on C1q1: Counts",
+        "featureCounts on C1q2: Counts",
+        "featureCounts on C1q3: Counts",
+        "featureCounts on CONTROL1: Counts",
+        "featureCounts on CONTROL2: Counts",
+        "featureCounts on CONTROL3: Counts"
+      ],
+      "columns": [
+        "C1q1",
+        "C1q2",
+        "C1q3",
+        "CONTROL1",
+        "CONTROL2",
+        "CONTROL3"
+      ],
+      "feature_rows": 16671,
+      "malformed_rows": 0,
+      "invalid_id_rows": 0,
+      "duplicated_ids": 0,
+      "distinct_gene_ids": 16671,
+      "target_rows": {
+        "Col1a1": 1,
+        "Axin2": 1
+      },
+      "libraries": {
+        "C1q1": {
+          "arm": "treated",
+          "valid": 16671,
+          "positive": 16499,
+          "zero": 172,
+          "zero_fraction": {
+            "exact": "172/16671",
+            "value": 0.010317317497450663
+          },
+          "fractional": 16499,
+          "fractional_fraction": {
+            "exact": "16499/16671",
+            "value": 0.9896826825025493
+          },
+          "distinct_values": 4441,
+          "min": {
+            "exact": "0",
+            "value": 0.0
+          },
+          "max": {
+            "exact": "330960.1761",
+            "value": 330960.1761
+          },
+          "min_positive": {
+            "exact": "0.704587343",
+            "value": 0.704587343
+          }
+        },
+        "C1q2": {
+          "arm": "treated",
+          "valid": 16671,
+          "positive": 16413,
+          "zero": 258,
+          "zero_fraction": {
+            "exact": "86/5557",
+            "value": 0.015475976246175993
+          },
+          "fractional": 16412,
+          "fractional_fraction": {
+            "exact": "16412/16671",
+            "value": 0.9844640393497691
+          },
+          "distinct_values": 3761,
+          "min": {
+            "exact": "0",
+            "value": 0.0
+          },
+          "max": {
+            "exact": "407334.0467",
+            "value": 407334.0467
+          },
+          "min_positive": {
+            "exact": "0.974613936",
+            "value": 0.974613936
+          }
+        },
+        "C1q3": {
+          "arm": "treated",
+          "valid": 16671,
+          "positive": 16520,
+          "zero": 151,
+          "zero_fraction": {
+            "exact": "151/16671",
+            "value": 0.009057645012296802
+          },
+          "fractional": 16520,
+          "fractional_fraction": {
+            "exact": "16520/16671",
+            "value": 0.9909423549877032
+          },
+          "distinct_values": 4270,
+          "min": {
+            "exact": "0",
+            "value": 0.0
+          },
+          "max": {
+            "exact": "321944.6547",
+            "value": 321944.6547
+          },
+          "min_positive": {
+            "exact": "0.747084026",
+            "value": 0.747084026
+          }
+        },
+        "CONTROL1": {
+          "arm": "vehicle",
+          "valid": 16671,
+          "positive": 16549,
+          "zero": 122,
+          "zero_fraction": {
+            "exact": "122/16671",
+            "value": 0.007318097294703377
+          },
+          "fractional": 16549,
+          "fractional_fraction": {
+            "exact": "16549/16671",
+            "value": 0.9926819027052967
+          },
+          "distinct_values": 4844,
+          "min": {
+            "exact": "0",
+            "value": 0.0
+          },
+          "max": {
+            "exact": "486670.2397",
+            "value": 486670.2397
+          },
+          "min_positive": {
+            "exact": "0.582696251",
+            "value": 0.582696251
+          }
+        },
+        "CONTROL2": {
+          "arm": "vehicle",
+          "valid": 16671,
+          "positive": 16511,
+          "zero": 160,
+          "zero_fraction": {
+            "exact": "160/16671",
+            "value": 0.009597504648791314
+          },
+          "fractional": 16511,
+          "fractional_fraction": {
+            "exact": "16511/16671",
+            "value": 0.9904024953512087
+          },
+          "distinct_values": 4202,
+          "min": {
+            "exact": "0",
+            "value": 0.0
+          },
+          "max": {
+            "exact": "420820.4899",
+            "value": 420820.4899
+          },
+          "min_positive": {
+            "exact": "0.772151938",
+            "value": 0.772151938
+          }
+        },
+        "CONTROL3": {
+          "arm": "vehicle",
+          "valid": 16671,
+          "positive": 15255,
+          "zero": 1416,
+          "zero_fraction": {
+            "exact": "472/5557",
+            "value": 0.08493791614180313
+          },
+          "fractional": 15255,
+          "fractional_fraction": {
+            "exact": "5085/5557",
+            "value": 0.9150620838581969
+          },
+          "distinct_values": 1712,
+          "min": {
+            "exact": "0",
+            "value": 0.0
+          },
+          "max": {
+            "exact": "396180.3501",
+            "value": 396180.3501
+          },
+          "min_positive": {
+            "exact": "4.251090188",
+            "value": 4.251090188
+          }
+        }
+      },
+      "note": "Released feature universe only; no exclusion, imputation or correction. Fractions are of all feature rows."
+    },
+    "gene_mapping": {
+      "targets": {
+        "Col1a1": {
+          "gene_id": "12842",
+          "gene_info_rows": [
+            [
+              "10090",
+              "Col1a1"
+            ]
+          ],
+          "mouse_ids_for_symbol": [
+            "12842"
+          ]
+        },
+        "Axin2": {
+          "gene_id": "12006",
+          "gene_info_rows": [
+            [
+              "10090",
+              "Axin2"
+            ]
+          ],
+          "mouse_ids_for_symbol": [
+            "12006"
+          ]
+        }
+      },
+      "matrix_ids": 16671,
+      "matrix_ids_in_current_mouse_gene_info": 16297,
+      "note": "Descriptive coverage; IDs absent from the current NCBI file stay in the released universe."
+    },
+    "libraries": {
+      "C1q1": {
+        "arm": "treated",
+        "replicate_label": "C1q1",
+        "gsm": "GSM9267923",
+        "title": [
+          "C1q_1"
+        ],
+        "geo_library_name": [
+          "Library name: Sample 4"
+        ],
+        "treatment": [
+          "C1q"
+        ],
+        "cell_type": [
+          "Fibroadipogenic progenitors"
+        ],
+        "tissue": [
+          "hind limb muscles"
+        ],
+        "genotype": [
+          "wild type"
+        ],
+        "biosample": "SAMN52039734",
+        "srs": "SRS26736928",
+        "srx": "SRX30719412",
+        "srr": "SRR35667495",
+        "study": "PRJNA1336144",
+        "layout": "PAIRED",
+        "instrument": "NextSeq 500",
+        "read_count": "39589866"
+      },
+      "C1q2": {
+        "arm": "treated",
+        "replicate_label": "C1q2",
+        "gsm": "GSM9267924",
+        "title": [
+          "C1q_2"
+        ],
+        "geo_library_name": [
+          "Library name: Sample 5"
+        ],
+        "treatment": [
+          "C1q"
+        ],
+        "cell_type": [
+          "Fibroadipogenic progenitors"
+        ],
+        "tissue": [
+          "hind limb muscles"
+        ],
+        "genotype": [
+          "wild type"
+        ],
+        "biosample": "SAMN52039733",
+        "srs": "SRS26736930",
+        "srx": "SRX30719413",
+        "srr": "SRR35667494",
+        "study": "PRJNA1336144",
+        "layout": "PAIRED",
+        "instrument": "NextSeq 500",
+        "read_count": "30202510"
+      },
+      "C1q3": {
+        "arm": "treated",
+        "replicate_label": "C1q3",
+        "gsm": "GSM9267925",
+        "title": [
+          "C1q_3"
+        ],
+        "geo_library_name": [
+          "Library name: Sample 6"
+        ],
+        "treatment": [
+          "C1q"
+        ],
+        "cell_type": [
+          "Fibroadipogenic progenitors"
+        ],
+        "tissue": [
+          "hind limb muscles"
+        ],
+        "genotype": [
+          "wild type"
+        ],
+        "biosample": "SAMN52039732",
+        "srs": "SRS26736931",
+        "srx": "SRX30719414",
+        "srr": "SRR35667493",
+        "study": "PRJNA1336144",
+        "layout": "PAIRED",
+        "instrument": "NextSeq 500",
+        "read_count": "37447753"
+      },
+      "CONTROL1": {
+        "arm": "vehicle",
+        "replicate_label": "CONTROL1",
+        "gsm": "GSM9267920",
+        "title": [
+          "Control 1"
+        ],
+        "geo_library_name": [
+          "Library name: Sample 1"
+        ],
+        "treatment": [
+          "vehicle control"
+        ],
+        "cell_type": [
+          "Fibroadipogenic progenitors"
+        ],
+        "tissue": [
+          "hind limb muscles"
+        ],
+        "genotype": [
+          "wild type"
+        ],
+        "biosample": "SAMN52039737",
+        "srs": "SRS26736926",
+        "srx": "SRX30719409",
+        "srr": "SRR35667498",
+        "study": "PRJNA1336144",
+        "layout": "PAIRED",
+        "instrument": "NextSeq 500",
+        "read_count": "50054371"
+      },
+      "CONTROL2": {
+        "arm": "vehicle",
+        "replicate_label": "CONTROL2",
+        "gsm": "GSM9267921",
+        "title": [
+          "Control 2"
+        ],
+        "geo_library_name": [
+          "Library name: Sample 2"
+        ],
+        "treatment": [
+          "vehicle control"
+        ],
+        "cell_type": [
+          "Fibroadipogenic progenitors"
+        ],
+        "tissue": [
+          "hind limb muscles"
+        ],
+        "genotype": [
+          "wild type"
+        ],
+        "biosample": "SAMN52039736",
+        "srs": "SRS26736927",
+        "srx": "SRX30719410",
+        "srr": "SRR35667497",
+        "study": "PRJNA1336144",
+        "layout": "PAIRED",
+        "instrument": "NextSeq 500",
+        "read_count": "38624787"
+      },
+      "CONTROL3": {
+        "arm": "vehicle",
+        "replicate_label": "CONTROL3",
+        "gsm": "GSM9267922",
+        "title": [
+          "Control 3"
+        ],
+        "geo_library_name": [
+          "Library name: Sample 3"
+        ],
+        "treatment": [
+          "vehicle control"
+        ],
+        "cell_type": [
+          "Fibroadipogenic progenitors"
+        ],
+        "tissue": [
+          "hind limb muscles"
+        ],
+        "genotype": [
+          "wild type"
+        ],
+        "biosample": "SAMN52039735",
+        "srs": "SRS26736929",
+        "srx": "SRX30719411",
+        "srr": "SRR35667496",
+        "study": "PRJNA1336144",
+        "layout": "PAIRED",
+        "instrument": "NextSeq 500",
+        "read_count": "43640866"
+      }
+    },
+    "provenance": {
+      "series_title": [
+        "Targeting C1q signaling in fibro-adipogenic progenitors prevents regenerative fibrosis of aged muscle"
+      ],
+      "series_supplementary_files": [
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE309nnn/GSE309478/suppl/GSE309478_Processed_data_FAP_control_C1q.txt.gz"
+      ],
+      "bioproject": [
+        "PRJNA1336144"
+      ],
+      "sample_fields": {
+        "Sample_source_name_ch1": [
+          "hind limb muscles"
+        ],
+        "Sample_growth_protocol_ch1": [
+          "FAPs were FACS-purified from hindlimb muscle of mice at 4-5 months of age."
+        ],
+        "Sample_extract_protocol_ch1": [
+          "Reverse transcription was performed with 10ng of total RNA with Clontech SMART-SEQ v4 Ultra Low Input RNA Kit for Sequencing. Sequencing libraries were generated with Nugen Ovation Ultralow System v2.",
+          "Total RNA was extracted from FACS-purified MuSCs with Qiagen Rneasy Plus Micro Kit"
+        ],
+        "Sample_treatment_protocol_ch1": [
+          "FAPs were either treated with vehicle control or C1q (100 ug/ml)."
+        ],
+        "Sample_data_processing": [
+          "Assembly: mm10",
+          "Exonic reads uniquely mapped were summarized over genes with the featureCounts module",
+          "Raw counts were analyzed with DESeq2",
+          "Reads were adapter- and quality-trimmed with trimmomatic (quality cutoff 20).",
+          "Supplementary files format and content: Processed data FAP control C1q",
+          "Trimmed reads were mapped to mm10 mouse genome with HISAT2"
+        ]
+      },
+      "join": "matrix label to GEO title and treatment only; GEO library names are recorded, not used",
+      "independent_mice": "unknown",
+      "pairing": "none; all nine cross-arm label pairs, never by numeric suffix",
+      "field_conflicts": "recorded as deposited (sources.md); not registered gates"
+    },
+    "non_positive_targets": [
+      "Axin2"
+    ]
+  }
+}

@@ -1,0 +1,5554 @@
+{
+  "iteration": 83,
+  "hypothesis": "H083A",
+  "experiment_ids": [
+    "exp_083_older_vascular",
+    "exp_083_per_gene"
+  ],
+  "status": "completed",
+  "seeds": [],
+  "runs": 1,
+  "inputs": {
+    "data/Vascular_scsn_RNA.h5ad": {
+      "bytes": 834547704,
+      "sha256": "caf18e345913214378535911afdb9feb1c038e1064552a402b6bbdff2069671f",
+      "expected_sha256": "caf18e345913214378535911afdb9feb1c038e1064552a402b6bbdff2069671f",
+      "match": true,
+      "unchanged_during_hash": true
+    },
+    "data/NA_Endothelium_SMC.h5ad": {
+      "bytes": 168747680,
+      "sha256": "0342150f1a902591d7acbde13561939170150a95aa23ae4cb100740fbe102bb3",
+      "expected_sha256": "0342150f1a902591d7acbde13561939170150a95aa23ae4cb100740fbe102bb3",
+      "match": true,
+      "unchanged_during_hash": true
+    },
+    "data/SKM_fibroblasts_Schwann_human_2023-06-22.h5ad": {
+      "bytes": 325448911,
+      "sha256": "7a5555044cde1b8a0411fe22fa76ec0686e3418ac1fed7c3598acc3b83b27207",
+      "expected_sha256": "7a5555044cde1b8a0411fe22fa76ec0686e3418ac1fed7c3598acc3b83b27207",
+      "match": true,
+      "unchanged_during_hash": true
+    },
+    "experiments/batch_036/run_t1.py": {
+      "bytes": 8187,
+      "sha256": "1f489d43cba83a98179158a7122717a6b1a8e068e6b2d12b7e098ae9ac4c7cd3",
+      "expected_sha256": "1f489d43cba83a98179158a7122717a6b1a8e068e6b2d12b7e098ae9ac4c7cd3",
+      "match": true,
+      "unchanged_during_hash": true
+    },
+    "experiments/batch_036/t1_results.json": {
+      "bytes": 1171,
+      "sha256": "a96582a11a564be64a56922ca3562eb0044c744aa697415a69afe714ecf5f5b1",
+      "expected_sha256": "a96582a11a564be64a56922ca3562eb0044c744aa697415a69afe714ecf5f5b1",
+      "match": true,
+      "unchanged_during_hash": true
+    }
+  },
+  "input_reads": {
+    "data/Vascular_scsn_RNA.h5ad": {
+      "file": "data/Vascular_scsn_RNA.h5ad",
+      "n_obs": 28160,
+      "n_vars": 48355,
+      "obs_columns_in_file": [
+        "orig.ident",
+        "nCount_RNA",
+        "nFeature_RNA",
+        "sample",
+        "percent.mt",
+        "age",
+        "tech",
+        "Sex",
+        "Country",
+        "age_pop",
+        "Annotation"
+      ],
+      "obs_columns_read": [
+        "Annotation",
+        "sample",
+        "tech"
+      ],
+      "X": {
+        "encoding": "csr_matrix",
+        "stored_dtype": "float32"
+      },
+      "read": "X only (no raw, layers or normalization); anndata.io.sparse_dataset CSR row slices of 4096",
+      "feature_rule": "var index as gene symbols (0 of 48355 entries Ensembl-form)",
+      "genes": {
+        "CCL2": {
+          "status": "mapped",
+          "var_positions": [
+            13195
+          ],
+          "var_index": [
+            "CCL2"
+          ]
+        },
+        "CCL7": {
+          "status": "mapped",
+          "var_positions": [
+            43298
+          ],
+          "var_index": [
+            "CCL7"
+          ]
+        },
+        "CCL8": {
+          "status": "mapped",
+          "var_positions": [
+            13196
+          ],
+          "var_index": [
+            "CCL8"
+          ]
+        },
+        "CXCL1": {
+          "status": "mapped",
+          "var_positions": [
+            32813
+          ],
+          "var_index": [
+            "CXCL1"
+          ]
+        },
+        "CXCL2": {
+          "status": "mapped",
+          "var_positions": [
+            4059
+          ],
+          "var_index": [
+            "CXCL2"
+          ]
+        },
+        "CXCL3": {
+          "status": "mapped",
+          "var_positions": [
+            4058
+          ],
+          "var_index": [
+            "CXCL3"
+          ]
+        },
+        "CXCL6": {
+          "status": "mapped",
+          "var_positions": [
+            30054
+          ],
+          "var_index": [
+            "CXCL6"
+          ]
+        },
+        "CXCL8": {
+          "status": "mapped",
+          "var_positions": [
+            4057
+          ],
+          "var_index": [
+            "CXCL8"
+          ]
+        },
+        "IL1B": {
+          "status": "mapped",
+          "var_positions": [
+            16942
+          ],
+          "var_index": [
+            "IL1B"
+          ]
+        },
+        "IL6": {
+          "status": "mapped",
+          "var_positions": [
+            17833
+          ],
+          "var_index": [
+            "IL6"
+          ]
+        },
+        "JUNB": {
+          "status": "mapped",
+          "var_positions": [
+            14293
+          ],
+          "var_index": [
+            "JUNB"
+          ]
+        },
+        "MMP1": {
+          "status": "mapped",
+          "var_positions": [
+            35122
+          ],
+          "var_index": [
+            "MMP1"
+          ]
+        },
+        "MMP3": {
+          "status": "mapped",
+          "var_positions": [
+            32829
+          ],
+          "var_index": [
+            "MMP3"
+          ]
+        },
+        "PLAU": {
+          "status": "mapped",
+          "var_positions": [
+            8636
+          ],
+          "var_index": [
+            "PLAU"
+          ]
+        },
+        "PLAUR": {
+          "status": "mapped",
+          "var_positions": [
+            14639
+          ],
+          "var_index": [
+            "PLAUR"
+          ]
+        },
+        "SERPINE1": {
+          "status": "mapped",
+          "var_positions": [
+            6716
+          ],
+          "var_index": [
+            "SERPINE1"
+          ]
+        }
+      },
+      "nonfinite_values": {
+        "CCL2": 0,
+        "CCL7": 0,
+        "CCL8": 0,
+        "CXCL1": 0,
+        "CXCL2": 0,
+        "CXCL3": 0,
+        "CXCL6": 0,
+        "CXCL8": 0,
+        "IL1B": 0,
+        "IL6": 0,
+        "JUNB": 0,
+        "MMP1": 0,
+        "MMP3": 0,
+        "PLAU": 0,
+        "PLAUR": 0,
+        "SERPINE1": 0
+      }
+    },
+    "data/NA_Endothelium_SMC.h5ad": {
+      "file": "data/NA_Endothelium_SMC.h5ad",
+      "n_obs": 19317,
+      "n_vars": 32375,
+      "obs_columns_in_file": [
+        "SampleID",
+        "Age_group",
+        "Age_bin",
+        "batch",
+        "annotation_level1",
+        "annotation_level2",
+        "n_counts",
+        "n_genes",
+        "percent_mito",
+        "percent_ribo",
+        "scrublet_score",
+        "assay_ontology_term_id",
+        "cell_type_ontology_term_id",
+        "development_stage_ontology_term_id",
+        "disease_ontology_term_id",
+        "self_reported_ethnicity_ontology_term_id",
+        "is_primary_data",
+        "sex_ontology_term_id",
+        "tissue_ontology_term_id",
+        "donor_id",
+        "suspension_type",
+        "tissue_type",
+        "cell_type",
+        "assay",
+        "disease",
+        "sex",
+        "tissue",
+        "self_reported_ethnicity",
+        "development_stage",
+        "observation_joinid"
+      ],
+      "obs_columns_read": [
+        "annotation_level2",
+        "assay",
+        "cell_type",
+        "donor_id",
+        "suspension_type"
+      ],
+      "X": {
+        "encoding": "csr_matrix",
+        "stored_dtype": "float32"
+      },
+      "read": "X only (no raw, layers or normalization); anndata.io.sparse_dataset CSR row slices of 4096",
+      "feature_rule": "var.SYMBOL (var index is Ensembl)",
+      "genes": {
+        "CCL2": {
+          "status": "mapped",
+          "var_positions": [
+            26364
+          ],
+          "var_index": [
+            "ENSG00000108691"
+          ]
+        },
+        "CXCL1": {
+          "status": "mapped",
+          "var_positions": [
+            7445
+          ],
+          "var_index": [
+            "ENSG00000163739"
+          ]
+        },
+        "CXCL2": {
+          "status": "mapped",
+          "var_positions": [
+            7450
+          ],
+          "var_index": [
+            "ENSG00000081041"
+          ]
+        },
+        "CXCL3": {
+          "status": "mapped",
+          "var_positions": [
+            7449
+          ],
+          "var_index": [
+            "ENSG00000163734"
+          ]
+        },
+        "CXCL6": {
+          "status": "mapped",
+          "var_positions": [
+            7443
+          ],
+          "var_index": [
+            "ENSG00000124875"
+          ]
+        },
+        "CXCL8": {
+          "status": "mapped",
+          "var_positions": [
+            7442
+          ],
+          "var_index": [
+            "ENSG00000169429"
+          ]
+        },
+        "IL6": {
+          "status": "mapped",
+          "var_positions": [
+            11574
+          ],
+          "var_index": [
+            "ENSG00000136244"
+          ]
+        },
+        "JUNB": {
+          "status": "mapped",
+          "var_positions": [
+            29495
+          ],
+          "var_index": [
+            "ENSG00000171223"
+          ]
+        },
+        "MMP1": {
+          "status": "mapped",
+          "var_positions": [
+            17820
+          ],
+          "var_index": [
+            "ENSG00000196611"
+          ]
+        },
+        "MMP3": {
+          "status": "mapped",
+          "var_positions": [
+            17821
+          ],
+          "var_index": [
+            "ENSG00000149968"
+          ]
+        },
+        "PLAU": {
+          "status": "mapped",
+          "var_positions": [
+            18800
+          ],
+          "var_index": [
+            "ENSG00000122861"
+          ]
+        },
+        "PLAUR": {
+          "status": "mapped",
+          "var_positions": [
+            30267
+          ],
+          "var_index": [
+            "ENSG00000011422"
+          ]
+        },
+        "SERPINE1": {
+          "status": "mapped",
+          "var_positions": [
+            12222
+          ],
+          "var_index": [
+            "ENSG00000106366"
+          ]
+        }
+      },
+      "nonfinite_values": {
+        "CCL2": 0,
+        "CXCL1": 0,
+        "CXCL2": 0,
+        "CXCL3": 0,
+        "CXCL6": 0,
+        "CXCL8": 0,
+        "IL6": 0,
+        "JUNB": 0,
+        "MMP1": 0,
+        "MMP3": 0,
+        "PLAU": 0,
+        "PLAUR": 0,
+        "SERPINE1": 0
+      }
+    },
+    "data/SKM_fibroblasts_Schwann_human_2023-06-22.h5ad": {
+      "file": "data/SKM_fibroblasts_Schwann_human_2023-06-22.h5ad",
+      "n_obs": 20611,
+      "n_vars": 20772,
+      "obs_columns_in_file": [
+        "SampleID",
+        "DonorID",
+        "Age_group",
+        "Age_bin",
+        "Sex",
+        "batch",
+        "10X_version",
+        "annotation_level1",
+        "annotation_level2",
+        "n_counts",
+        "n_genes",
+        "percent_mito",
+        "percent_ribo",
+        "scrublet_score"
+      ],
+      "obs_columns_read": [
+        "10X_version",
+        "DonorID",
+        "annotation_level1",
+        "annotation_level2",
+        "batch"
+      ],
+      "X": {
+        "encoding": "csr_matrix",
+        "stored_dtype": "float32"
+      },
+      "read": "X only (no raw, layers or normalization); anndata.io.sparse_dataset CSR row slices of 4096",
+      "feature_rule": "var index as gene symbols (0 of 20772 entries Ensembl-form)",
+      "genes": {
+        "CCL2": {
+          "status": "mapped",
+          "var_positions": [
+            16911
+          ],
+          "var_index": [
+            "CCL2"
+          ]
+        },
+        "CXCL1": {
+          "status": "mapped",
+          "var_positions": [
+            4967
+          ],
+          "var_index": [
+            "CXCL1"
+          ]
+        },
+        "CXCL2": {
+          "status": "mapped",
+          "var_positions": [
+            4971
+          ],
+          "var_index": [
+            "CXCL2"
+          ]
+        },
+        "CXCL3": {
+          "status": "mapped",
+          "var_positions": [
+            4970
+          ],
+          "var_index": [
+            "CXCL3"
+          ]
+        },
+        "CXCL6": {
+          "status": "mapped",
+          "var_positions": [
+            4965
+          ],
+          "var_index": [
+            "CXCL6"
+          ]
+        },
+        "CXCL8": {
+          "status": "mapped",
+          "var_positions": [
+            4964
+          ],
+          "var_index": [
+            "CXCL8"
+          ]
+        },
+        "IL6": {
+          "status": "mapped",
+          "var_positions": [
+            7578
+          ],
+          "var_index": [
+            "IL6"
+          ]
+        },
+        "JUNB": {
+          "status": "mapped",
+          "var_positions": [
+            18961
+          ],
+          "var_index": [
+            "JUNB"
+          ]
+        },
+        "MMP1": {
+          "status": "mapped",
+          "var_positions": [
+            11489
+          ],
+          "var_index": [
+            "MMP1"
+          ]
+        },
+        "MMP3": {
+          "status": "mapped",
+          "var_positions": [
+            11490
+          ],
+          "var_index": [
+            "MMP3"
+          ]
+        },
+        "PLAU": {
+          "status": "mapped",
+          "var_positions": [
+            12124
+          ],
+          "var_index": [
+            "PLAU"
+          ]
+        },
+        "PLAUR": {
+          "status": "mapped",
+          "var_positions": [
+            19497
+          ],
+          "var_index": [
+            "PLAUR"
+          ]
+        },
+        "SERPINE1": {
+          "status": "mapped",
+          "var_positions": [
+            8034
+          ],
+          "var_index": [
+            "SERPINE1"
+          ]
+        }
+      },
+      "nonfinite_values": {
+        "CCL2": 0,
+        "CXCL1": 0,
+        "CXCL2": 0,
+        "CXCL3": 0,
+        "CXCL6": 0,
+        "CXCL8": 0,
+        "IL6": 0,
+        "JUNB": 0,
+        "MMP1": 0,
+        "MMP3": 0,
+        "PLAU": 0,
+        "PLAUR": 0,
+        "SERPINE1": 0
+      }
+    }
+  },
+  "exp_083_older_vascular": {
+    "hypothesis": "H083A",
+    "input": "data/Vascular_scsn_RNA.h5ad",
+    "archive": "experiments/batch_036/t1_results.json",
+    "producer": "experiments/batch_036/run_t1.py, reimplemented (never imported or executed)",
+    "panel": {
+      "source": "run_t1.py line 18 literal list",
+      "genes": [
+        "CCL2",
+        "CCL7",
+        "CCL8",
+        "CXCL6",
+        "CXCL8",
+        "IL6",
+        "IL1B",
+        "MMP1",
+        "MMP3",
+        "SERPINE1",
+        "PLAU"
+      ],
+      "present": [
+        "CCL2",
+        "CCL7",
+        "CCL8",
+        "CXCL6",
+        "CXCL8",
+        "IL6",
+        "IL1B",
+        "MMP1",
+        "MMP3",
+        "SERPINE1",
+        "PLAU"
+      ],
+      "absent": [],
+      "nonunique": [],
+      "feature_rule": "var index as gene symbols (0 of 48355 entries Ensembl-form)",
+      "mapping": {
+        "JUNB": {
+          "status": "mapped",
+          "var_positions": [
+            14293
+          ],
+          "var_index": [
+            "JUNB"
+          ]
+        },
+        "CCL2": {
+          "status": "mapped",
+          "var_positions": [
+            13195
+          ],
+          "var_index": [
+            "CCL2"
+          ]
+        },
+        "CCL7": {
+          "status": "mapped",
+          "var_positions": [
+            43298
+          ],
+          "var_index": [
+            "CCL7"
+          ]
+        },
+        "CCL8": {
+          "status": "mapped",
+          "var_positions": [
+            13196
+          ],
+          "var_index": [
+            "CCL8"
+          ]
+        },
+        "CXCL6": {
+          "status": "mapped",
+          "var_positions": [
+            30054
+          ],
+          "var_index": [
+            "CXCL6"
+          ]
+        },
+        "CXCL8": {
+          "status": "mapped",
+          "var_positions": [
+            4057
+          ],
+          "var_index": [
+            "CXCL8"
+          ]
+        },
+        "IL6": {
+          "status": "mapped",
+          "var_positions": [
+            17833
+          ],
+          "var_index": [
+            "IL6"
+          ]
+        },
+        "IL1B": {
+          "status": "mapped",
+          "var_positions": [
+            16942
+          ],
+          "var_index": [
+            "IL1B"
+          ]
+        },
+        "MMP1": {
+          "status": "mapped",
+          "var_positions": [
+            35122
+          ],
+          "var_index": [
+            "MMP1"
+          ]
+        },
+        "MMP3": {
+          "status": "mapped",
+          "var_positions": [
+            32829
+          ],
+          "var_index": [
+            "MMP3"
+          ]
+        },
+        "SERPINE1": {
+          "status": "mapped",
+          "var_positions": [
+            6716
+          ],
+          "var_index": [
+            "SERPINE1"
+          ]
+        },
+        "PLAU": {
+          "status": "mapped",
+          "var_positions": [
+            8636
+          ],
+          "var_index": [
+            "PLAU"
+          ]
+        }
+      }
+    },
+    "group_identity": {
+      "field": "sample",
+      "unit": "recorded sample identifier within this file; not verified as one independent person (brief.md UNIT OF ANALYSIS)",
+      "annotation_field": "Annotation",
+      "annotations": [
+        "CapEC",
+        "VenEC",
+        "ArtEC"
+      ],
+      "annotation_counts_all_rows": {
+        "ArtEC": 1274,
+        "CD44+ MC": 551,
+        "CapEC": 11857,
+        "IL6+ VenEC": 1542,
+        "Pericyte": 5632,
+        "SMC": 4278,
+        "VenEC": 3026
+      },
+      "n_file_observations": 28160,
+      "n_selected_rows": 16157,
+      "n_selected_rows_without_sample": 0,
+      "labels_in_appearance_order": [
+        "OM3",
+        "OM8",
+        "YM1",
+        "YM3",
+        "OM1",
+        "OM2",
+        "OM7",
+        "OM5",
+        "OM6",
+        "OM9",
+        "P17",
+        "P21",
+        "P23",
+        "P27",
+        "P29",
+        "P3",
+        "P13",
+        "P26",
+        "P5",
+        "YM2",
+        "YM4",
+        "OM4",
+        "YM5"
+      ],
+      "older_labels": [
+        "OM3",
+        "OM8",
+        "OM1",
+        "OM2",
+        "OM7",
+        "OM5",
+        "OM6",
+        "OM9",
+        "P17",
+        "P21",
+        "P23",
+        "P27",
+        "P29",
+        "P3",
+        "P13",
+        "P26",
+        "P5",
+        "OM4"
+      ],
+      "minimum_observations": 10,
+      "eligible_labels": [
+        "OM3",
+        "OM8",
+        "OM1",
+        "OM2",
+        "OM7",
+        "OM5",
+        "OM6",
+        "OM9",
+        "P17",
+        "P21",
+        "P23",
+        "P27",
+        "P29",
+        "P3",
+        "P13",
+        "P26",
+        "P5",
+        "OM4"
+      ],
+      "ineligible_older_labels": {}
+    },
+    "census": {
+      "scope": "present sha256-pinned file; valid whether or not the archive gate passes",
+      "technology_field": "tech",
+      "technology_labels_in_contributing_rows": [
+        "scRNA",
+        "snRNA"
+      ],
+      "technology_assignment_complete": true,
+      "per_label": [
+        {
+          "label": "OM3",
+          "eligible": true,
+          "n_total": 3115,
+          "n_scRNA": 3079,
+          "n_snRNA": 36,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "OM8",
+          "eligible": true,
+          "n_total": 110,
+          "n_scRNA": 0,
+          "n_snRNA": 110,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "OM1",
+          "eligible": true,
+          "n_total": 3875,
+          "n_scRNA": 3868,
+          "n_snRNA": 7,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "OM2",
+          "eligible": true,
+          "n_total": 2293,
+          "n_scRNA": 2195,
+          "n_snRNA": 98,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "OM7",
+          "eligible": true,
+          "n_total": 277,
+          "n_scRNA": 0,
+          "n_snRNA": 277,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "OM5",
+          "eligible": true,
+          "n_total": 249,
+          "n_scRNA": 0,
+          "n_snRNA": 249,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "OM6",
+          "eligible": true,
+          "n_total": 217,
+          "n_scRNA": 0,
+          "n_snRNA": 217,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "OM9",
+          "eligible": true,
+          "n_total": 897,
+          "n_scRNA": 0,
+          "n_snRNA": 897,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "P17",
+          "eligible": true,
+          "n_total": 37,
+          "n_scRNA": 0,
+          "n_snRNA": 37,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "P21",
+          "eligible": true,
+          "n_total": 452,
+          "n_scRNA": 0,
+          "n_snRNA": 452,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "P23",
+          "eligible": true,
+          "n_total": 289,
+          "n_scRNA": 0,
+          "n_snRNA": 289,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "P27",
+          "eligible": true,
+          "n_total": 55,
+          "n_scRNA": 0,
+          "n_snRNA": 55,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "P29",
+          "eligible": true,
+          "n_total": 301,
+          "n_scRNA": 0,
+          "n_snRNA": 301,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "P3",
+          "eligible": true,
+          "n_total": 753,
+          "n_scRNA": 0,
+          "n_snRNA": 753,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "P13",
+          "eligible": true,
+          "n_total": 72,
+          "n_scRNA": 0,
+          "n_snRNA": 72,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "P26",
+          "eligible": true,
+          "n_total": 155,
+          "n_scRNA": 0,
+          "n_snRNA": 155,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "P5",
+          "eligible": true,
+          "n_total": 134,
+          "n_scRNA": 0,
+          "n_snRNA": 134,
+          "n_other_or_missing_tech": 0
+        },
+        {
+          "label": "OM4",
+          "eligible": true,
+          "n_total": 935,
+          "n_scRNA": 935,
+          "n_snRNA": 0,
+          "n_other_or_missing_tech": 0
+        }
+      ],
+      "contributing_totals": {
+        "n_total": 14216,
+        "n_scRNA": 10077,
+        "n_snRNA": 4139,
+        "n_other_or_missing_tech": 0
+      },
+      "labels_with_scRNA_rows": [
+        "OM3",
+        "OM1",
+        "OM2",
+        "OM4"
+      ],
+      "selected_rows_by_technology": {
+        "scRNA": 11166,
+        "snRNA": 4991
+      }
+    },
+    "correlations": {
+      "original": {
+        "N": 18,
+        "field_degeneracy": {
+          "JUNB": {
+            "n_nonfinite": 0,
+            "n_distinct": 16
+          },
+          "SASP": {
+            "n_nonfinite": 0,
+            "n_distinct": 18
+          }
+        },
+        "status": "estimated",
+        "rho": 0.8945210445679528,
+        "ci95": [
+          0.7343181856365681,
+          0.9603329805608636
+        ],
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "labels": [
+          "OM3",
+          "OM8",
+          "OM1",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9",
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3",
+          "P13",
+          "P26",
+          "P5",
+          "OM4"
+        ],
+        "tied_labels": {
+          "JUNB": [
+            [
+              "P17",
+              "P27",
+              "P26"
+            ]
+          ],
+          "SASP": []
+        },
+        "value_dtypes": {
+          "JUNB": "float32",
+          "SASP": "float32"
+        },
+        "per_label": [
+          {
+            "label": "OM3",
+            "n_rows": 3115,
+            "JUNB": 2.32134747505188,
+            "SASP": 0.1504976898431778,
+            "gene_means": {
+              "CCL2": 0.7347624897956848,
+              "CCL7": 0.0,
+              "CCL8": 0.016809538006782532,
+              "CXCL6": 0.0,
+              "CXCL8": 0.06160647049546242,
+              "IL6": 0.2743757665157318,
+              "IL1B": 0.0025140377692878246,
+              "MMP1": 0.0004886617534793913,
+              "MMP3": 0.009730260819196701,
+              "SERPINE1": 0.30183884501457214,
+              "PLAU": 0.2533486783504486
+            }
+          },
+          {
+            "label": "OM8",
+            "n_rows": 110,
+            "JUNB": 1.7938483953475952,
+            "SASP": 0.06021773815155029,
+            "gene_means": {
+              "CCL2": 0.16695795953273773,
+              "CCL7": 0.0,
+              "CCL8": 0.02025756984949112,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.19715839624404907,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2780212163925171,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "OM1",
+            "n_rows": 3875,
+            "JUNB": 2.3113462924957275,
+            "SASP": 0.3159930408000946,
+            "gene_means": {
+              "CCL2": 1.7459182739257812,
+              "CCL7": 0.0020466616842895746,
+              "CCL8": 0.068428635597229,
+              "CXCL6": 0.0010534586617723107,
+              "CXCL8": 0.2211761623620987,
+              "IL6": 0.5181882381439209,
+              "IL1B": 0.04091650992631912,
+              "MMP1": 0.026199733838438988,
+              "MMP3": 0.012725024484097958,
+              "SERPINE1": 0.27188840508461,
+              "PLAU": 0.5673818588256836
+            }
+          },
+          {
+            "label": "OM2",
+            "n_rows": 2293,
+            "JUNB": 2.264043092727661,
+            "SASP": 0.24970212578773499,
+            "gene_means": {
+              "CCL2": 1.5105905532836914,
+              "CCL7": 0.0,
+              "CCL8": 0.0429263599216938,
+              "CXCL6": 0.0,
+              "CXCL8": 0.13879086077213287,
+              "IL6": 0.599205493927002,
+              "IL1B": 0.009432920254766941,
+              "MMP1": 0.004613897297531366,
+              "MMP3": 0.0,
+              "SERPINE1": 0.1973569244146347,
+              "PLAU": 0.24380643665790558
+            }
+          },
+          {
+            "label": "OM7",
+            "n_rows": 277,
+            "JUNB": 1.4045301675796509,
+            "SASP": 0.1452273279428482,
+            "gene_means": {
+              "CCL2": 0.3727477490901947,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.033519987016916275,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 1.1682989597320557,
+              "PLAU": 0.02293378859758377
+            }
+          },
+          {
+            "label": "OM5",
+            "n_rows": 249,
+            "JUNB": 0.6533244848251343,
+            "SASP": 0.05861647054553032,
+            "gene_means": {
+              "CCL2": 0.13233411312103271,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.09080943465232849,
+              "IL1B": 0.0,
+              "MMP1": 0.016499152407050133,
+              "MMP3": 0.0,
+              "SERPINE1": 0.22780199348926544,
+              "PLAU": 0.17733648419380188
+            }
+          },
+          {
+            "label": "OM6",
+            "n_rows": 217,
+            "JUNB": 1.2136952877044678,
+            "SASP": 0.06223718822002411,
+            "gene_means": {
+              "CCL2": 0.14540165662765503,
+              "CCL7": 0.0,
+              "CCL8": 0.010761106386780739,
+              "CXCL6": 0.0,
+              "CXCL8": 0.008857748471200466,
+              "IL6": 0.027857840061187744,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2437211126089096,
+              "PLAU": 0.2480095773935318
+            }
+          },
+          {
+            "label": "OM9",
+            "n_rows": 897,
+            "JUNB": 0.2790796458721161,
+            "SASP": 0.039483312517404556,
+            "gene_means": {
+              "CCL2": 0.15456317365169525,
+              "CCL7": 0.0,
+              "CCL8": 0.0038764027412980795,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0015164987416937947,
+              "IL6": 0.021398894488811493,
+              "IL1B": 0.0016556988703086972,
+              "MMP1": 0.0020242049358785152,
+              "MMP3": 0.0,
+              "SERPINE1": 0.058554623275995255,
+              "PLAU": 0.19072698056697845
+            }
+          },
+          {
+            "label": "P17",
+            "n_rows": 37,
+            "JUNB": 0.0,
+            "SASP": 0.01310183759778738,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0747707188129425,
+              "PLAU": 0.0693494901061058
+            }
+          },
+          {
+            "label": "P21",
+            "n_rows": 452,
+            "JUNB": 0.06667817384004593,
+            "SASP": 0.02079855650663376,
+            "gene_means": {
+              "CCL2": 0.05041474103927612,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.005183624103665352,
+              "CXCL8": 0.0,
+              "IL6": 0.018605614081025124,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.05239790678024292,
+              "PLAU": 0.10218224674463272
+            }
+          },
+          {
+            "label": "P23",
+            "n_rows": 289,
+            "JUNB": 0.04120025411248207,
+            "SASP": 0.03368254750967026,
+            "gene_means": {
+              "CCL2": 0.18016928434371948,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0941513255238533,
+              "PLAU": 0.09618741273880005
+            }
+          },
+          {
+            "label": "P27",
+            "n_rows": 55,
+            "JUNB": 0.0,
+            "SASP": 0.0038127207662910223,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.041939929127693176,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P29",
+            "n_rows": 301,
+            "JUNB": 0.16489821672439575,
+            "SASP": 0.009973417967557907,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.03037939965724945,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.04361768066883087,
+              "PLAU": 0.03571050986647606
+            }
+          },
+          {
+            "label": "P3",
+            "n_rows": 753,
+            "JUNB": 0.3387872576713562,
+            "SASP": 0.11549074947834015,
+            "gene_means": {
+              "CCL2": 0.37564942240715027,
+              "CCL7": 0.0,
+              "CCL8": 0.04010501503944397,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.12402363121509552,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23664000630378723,
+              "PLAU": 0.49398013949394226
+            }
+          },
+          {
+            "label": "P13",
+            "n_rows": 72,
+            "JUNB": 0.06587110459804535,
+            "SASP": 0.0,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P26",
+            "n_rows": 155,
+            "JUNB": 0.0,
+            "SASP": 0.012021264061331749,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0,
+              "PLAU": 0.1322339028120041
+            }
+          },
+          {
+            "label": "P5",
+            "n_rows": 134,
+            "JUNB": 0.07726322114467621,
+            "SASP": 0.017014801502227783,
+            "gene_means": {
+              "CCL2": 0.020715909078717232,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.017653120681643486,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.053083404898643494,
+              "PLAU": 0.0957103818655014
+            }
+          },
+          {
+            "label": "OM4",
+            "n_rows": 935,
+            "JUNB": 2.5229272842407227,
+            "SASP": 0.27168703079223633,
+            "gene_means": {
+              "CCL2": 1.7808778285980225,
+              "CCL7": 0.0,
+              "CCL8": 0.14939972758293152,
+              "CXCL6": 0.0,
+              "CXCL8": 0.18317577242851257,
+              "IL6": 0.22696267068386078,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.31393229961395264,
+              "PLAU": 0.33420899510383606
+            }
+          }
+        ]
+      },
+      "all_rows_on_strict_labels": {
+        "N": 16,
+        "field_degeneracy": {
+          "JUNB": {
+            "n_nonfinite": 0,
+            "n_distinct": 14
+          },
+          "SASP": {
+            "n_nonfinite": 0,
+            "n_distinct": 16
+          }
+        },
+        "status": "estimated",
+        "rho": 0.8613606797824314,
+        "ci95": [
+          0.6381149801491282,
+          0.951005862144431
+        ],
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "labels": [
+          "OM3",
+          "OM8",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9",
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3",
+          "P13",
+          "P26",
+          "P5"
+        ],
+        "tied_labels": {
+          "JUNB": [
+            [
+              "P17",
+              "P27",
+              "P26"
+            ]
+          ],
+          "SASP": []
+        },
+        "value_dtypes": {
+          "JUNB": "float32",
+          "SASP": "float32"
+        },
+        "per_label": [
+          {
+            "label": "OM3",
+            "n_rows": 3115,
+            "JUNB": 2.32134747505188,
+            "SASP": 0.1504976898431778,
+            "gene_means": {
+              "CCL2": 0.7347624897956848,
+              "CCL7": 0.0,
+              "CCL8": 0.016809538006782532,
+              "CXCL6": 0.0,
+              "CXCL8": 0.06160647049546242,
+              "IL6": 0.2743757665157318,
+              "IL1B": 0.0025140377692878246,
+              "MMP1": 0.0004886617534793913,
+              "MMP3": 0.009730260819196701,
+              "SERPINE1": 0.30183884501457214,
+              "PLAU": 0.2533486783504486
+            }
+          },
+          {
+            "label": "OM8",
+            "n_rows": 110,
+            "JUNB": 1.7938483953475952,
+            "SASP": 0.06021773815155029,
+            "gene_means": {
+              "CCL2": 0.16695795953273773,
+              "CCL7": 0.0,
+              "CCL8": 0.02025756984949112,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.19715839624404907,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2780212163925171,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "OM2",
+            "n_rows": 2293,
+            "JUNB": 2.264043092727661,
+            "SASP": 0.24970212578773499,
+            "gene_means": {
+              "CCL2": 1.5105905532836914,
+              "CCL7": 0.0,
+              "CCL8": 0.0429263599216938,
+              "CXCL6": 0.0,
+              "CXCL8": 0.13879086077213287,
+              "IL6": 0.599205493927002,
+              "IL1B": 0.009432920254766941,
+              "MMP1": 0.004613897297531366,
+              "MMP3": 0.0,
+              "SERPINE1": 0.1973569244146347,
+              "PLAU": 0.24380643665790558
+            }
+          },
+          {
+            "label": "OM7",
+            "n_rows": 277,
+            "JUNB": 1.4045301675796509,
+            "SASP": 0.1452273279428482,
+            "gene_means": {
+              "CCL2": 0.3727477490901947,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.033519987016916275,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 1.1682989597320557,
+              "PLAU": 0.02293378859758377
+            }
+          },
+          {
+            "label": "OM5",
+            "n_rows": 249,
+            "JUNB": 0.6533244848251343,
+            "SASP": 0.05861647054553032,
+            "gene_means": {
+              "CCL2": 0.13233411312103271,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.09080943465232849,
+              "IL1B": 0.0,
+              "MMP1": 0.016499152407050133,
+              "MMP3": 0.0,
+              "SERPINE1": 0.22780199348926544,
+              "PLAU": 0.17733648419380188
+            }
+          },
+          {
+            "label": "OM6",
+            "n_rows": 217,
+            "JUNB": 1.2136952877044678,
+            "SASP": 0.06223718822002411,
+            "gene_means": {
+              "CCL2": 0.14540165662765503,
+              "CCL7": 0.0,
+              "CCL8": 0.010761106386780739,
+              "CXCL6": 0.0,
+              "CXCL8": 0.008857748471200466,
+              "IL6": 0.027857840061187744,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2437211126089096,
+              "PLAU": 0.2480095773935318
+            }
+          },
+          {
+            "label": "OM9",
+            "n_rows": 897,
+            "JUNB": 0.2790796458721161,
+            "SASP": 0.039483312517404556,
+            "gene_means": {
+              "CCL2": 0.15456317365169525,
+              "CCL7": 0.0,
+              "CCL8": 0.0038764027412980795,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0015164987416937947,
+              "IL6": 0.021398894488811493,
+              "IL1B": 0.0016556988703086972,
+              "MMP1": 0.0020242049358785152,
+              "MMP3": 0.0,
+              "SERPINE1": 0.058554623275995255,
+              "PLAU": 0.19072698056697845
+            }
+          },
+          {
+            "label": "P17",
+            "n_rows": 37,
+            "JUNB": 0.0,
+            "SASP": 0.01310183759778738,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0747707188129425,
+              "PLAU": 0.0693494901061058
+            }
+          },
+          {
+            "label": "P21",
+            "n_rows": 452,
+            "JUNB": 0.06667817384004593,
+            "SASP": 0.02079855650663376,
+            "gene_means": {
+              "CCL2": 0.05041474103927612,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.005183624103665352,
+              "CXCL8": 0.0,
+              "IL6": 0.018605614081025124,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.05239790678024292,
+              "PLAU": 0.10218224674463272
+            }
+          },
+          {
+            "label": "P23",
+            "n_rows": 289,
+            "JUNB": 0.04120025411248207,
+            "SASP": 0.03368254750967026,
+            "gene_means": {
+              "CCL2": 0.18016928434371948,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0941513255238533,
+              "PLAU": 0.09618741273880005
+            }
+          },
+          {
+            "label": "P27",
+            "n_rows": 55,
+            "JUNB": 0.0,
+            "SASP": 0.0038127207662910223,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.041939929127693176,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P29",
+            "n_rows": 301,
+            "JUNB": 0.16489821672439575,
+            "SASP": 0.009973417967557907,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.03037939965724945,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.04361768066883087,
+              "PLAU": 0.03571050986647606
+            }
+          },
+          {
+            "label": "P3",
+            "n_rows": 753,
+            "JUNB": 0.3387872576713562,
+            "SASP": 0.11549074947834015,
+            "gene_means": {
+              "CCL2": 0.37564942240715027,
+              "CCL7": 0.0,
+              "CCL8": 0.04010501503944397,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.12402363121509552,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23664000630378723,
+              "PLAU": 0.49398013949394226
+            }
+          },
+          {
+            "label": "P13",
+            "n_rows": 72,
+            "JUNB": 0.06587110459804535,
+            "SASP": 0.0,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P26",
+            "n_rows": 155,
+            "JUNB": 0.0,
+            "SASP": 0.012021264061331749,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0,
+              "PLAU": 0.1322339028120041
+            }
+          },
+          {
+            "label": "P5",
+            "n_rows": 134,
+            "JUNB": 0.07726322114467621,
+            "SASP": 0.017014801502227783,
+            "gene_means": {
+              "CCL2": 0.020715909078717232,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.017653120681643486,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.053083404898643494,
+              "PLAU": 0.0957103818655014
+            }
+          }
+        ]
+      },
+      "nuclear_rows_on_strict_labels": {
+        "N": 16,
+        "field_degeneracy": {
+          "JUNB": {
+            "n_nonfinite": 0,
+            "n_distinct": 14
+          },
+          "SASP": {
+            "n_nonfinite": 0,
+            "n_distinct": 16
+          }
+        },
+        "status": "estimated",
+        "rho": 0.8023633729480182,
+        "ci95": [
+          0.5091678819017318,
+          0.9286952673719907
+        ],
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "labels": [
+          "OM3",
+          "OM8",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9",
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3",
+          "P13",
+          "P26",
+          "P5"
+        ],
+        "tied_labels": {
+          "JUNB": [
+            [
+              "P17",
+              "P27",
+              "P26"
+            ]
+          ],
+          "SASP": []
+        },
+        "value_dtypes": {
+          "JUNB": "float32",
+          "SASP": "float32"
+        },
+        "per_label": [
+          {
+            "label": "OM3",
+            "n_rows": 36,
+            "JUNB": 0.849890947341919,
+            "SASP": 0.09765682369470596,
+            "gene_means": {
+              "CCL2": 0.5631210803985596,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.37685251235961914,
+              "PLAU": 0.13425149023532867
+            }
+          },
+          {
+            "label": "OM8",
+            "n_rows": 110,
+            "JUNB": 1.7938483953475952,
+            "SASP": 0.06021773815155029,
+            "gene_means": {
+              "CCL2": 0.16695795953273773,
+              "CCL7": 0.0,
+              "CCL8": 0.02025756984949112,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.19715839624404907,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2780212163925171,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "OM2",
+            "n_rows": 98,
+            "JUNB": 1.257989764213562,
+            "SASP": 0.04503820091485977,
+            "gene_means": {
+              "CCL2": 0.12613198161125183,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.11026239395141602,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23352229595184326,
+              "PLAU": 0.025503531098365784
+            }
+          },
+          {
+            "label": "OM7",
+            "n_rows": 277,
+            "JUNB": 1.4045301675796509,
+            "SASP": 0.1452273279428482,
+            "gene_means": {
+              "CCL2": 0.3727477490901947,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.033519987016916275,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 1.1682989597320557,
+              "PLAU": 0.02293378859758377
+            }
+          },
+          {
+            "label": "OM5",
+            "n_rows": 249,
+            "JUNB": 0.6533244848251343,
+            "SASP": 0.05861647054553032,
+            "gene_means": {
+              "CCL2": 0.13233411312103271,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.09080943465232849,
+              "IL1B": 0.0,
+              "MMP1": 0.016499152407050133,
+              "MMP3": 0.0,
+              "SERPINE1": 0.22780199348926544,
+              "PLAU": 0.17733648419380188
+            }
+          },
+          {
+            "label": "OM6",
+            "n_rows": 217,
+            "JUNB": 1.2136952877044678,
+            "SASP": 0.06223718822002411,
+            "gene_means": {
+              "CCL2": 0.14540165662765503,
+              "CCL7": 0.0,
+              "CCL8": 0.010761106386780739,
+              "CXCL6": 0.0,
+              "CXCL8": 0.008857748471200466,
+              "IL6": 0.027857840061187744,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2437211126089096,
+              "PLAU": 0.2480095773935318
+            }
+          },
+          {
+            "label": "OM9",
+            "n_rows": 897,
+            "JUNB": 0.2790796458721161,
+            "SASP": 0.039483312517404556,
+            "gene_means": {
+              "CCL2": 0.15456317365169525,
+              "CCL7": 0.0,
+              "CCL8": 0.0038764027412980795,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0015164987416937947,
+              "IL6": 0.021398894488811493,
+              "IL1B": 0.0016556988703086972,
+              "MMP1": 0.0020242049358785152,
+              "MMP3": 0.0,
+              "SERPINE1": 0.058554623275995255,
+              "PLAU": 0.19072698056697845
+            }
+          },
+          {
+            "label": "P17",
+            "n_rows": 37,
+            "JUNB": 0.0,
+            "SASP": 0.01310183759778738,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0747707188129425,
+              "PLAU": 0.0693494901061058
+            }
+          },
+          {
+            "label": "P21",
+            "n_rows": 452,
+            "JUNB": 0.06667817384004593,
+            "SASP": 0.02079855650663376,
+            "gene_means": {
+              "CCL2": 0.05041474103927612,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.005183624103665352,
+              "CXCL8": 0.0,
+              "IL6": 0.018605614081025124,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.05239790678024292,
+              "PLAU": 0.10218224674463272
+            }
+          },
+          {
+            "label": "P23",
+            "n_rows": 289,
+            "JUNB": 0.04120025411248207,
+            "SASP": 0.03368254750967026,
+            "gene_means": {
+              "CCL2": 0.18016928434371948,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0941513255238533,
+              "PLAU": 0.09618741273880005
+            }
+          },
+          {
+            "label": "P27",
+            "n_rows": 55,
+            "JUNB": 0.0,
+            "SASP": 0.0038127207662910223,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.041939929127693176,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P29",
+            "n_rows": 301,
+            "JUNB": 0.16489821672439575,
+            "SASP": 0.009973417967557907,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.03037939965724945,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.04361768066883087,
+              "PLAU": 0.03571050986647606
+            }
+          },
+          {
+            "label": "P3",
+            "n_rows": 753,
+            "JUNB": 0.3387872576713562,
+            "SASP": 0.11549074947834015,
+            "gene_means": {
+              "CCL2": 0.37564942240715027,
+              "CCL7": 0.0,
+              "CCL8": 0.04010501503944397,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.12402363121509552,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23664000630378723,
+              "PLAU": 0.49398013949394226
+            }
+          },
+          {
+            "label": "P13",
+            "n_rows": 72,
+            "JUNB": 0.06587110459804535,
+            "SASP": 0.0,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P26",
+            "n_rows": 155,
+            "JUNB": 0.0,
+            "SASP": 0.012021264061331749,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0,
+              "PLAU": 0.1322339028120041
+            }
+          },
+          {
+            "label": "P5",
+            "n_rows": 134,
+            "JUNB": 0.07726322114467621,
+            "SASP": 0.017014801502227783,
+            "gene_means": {
+              "CCL2": 0.020715909078717232,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.017653120681643486,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.053083404898643494,
+              "PLAU": 0.0957103818655014
+            }
+          }
+        ]
+      }
+    },
+    "reconstruction": {
+      "correlation": "correlations.original (all rows, all eligible labels)",
+      "means": "np.mean of the stored float32 (n, 1) column per label and gene",
+      "sasp": "Python-float running sum in panel order, divided by the count of present genes when >= 3; the result type follows NumPy promotion in this environment (value_dtypes); t1_results.json records no environment for the archived run",
+      "unused_from_producer": "CDKN1A means, young/all cohorts, p-values and F088 comparison (not registered)"
+    },
+    "archive_gate": {
+      "archived": {
+        "n_donors": 18,
+        "rho": 0.8945210445679528,
+        "donors": [
+          "OM3",
+          "OM8",
+          "OM1",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9",
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3",
+          "P13",
+          "P26",
+          "P5",
+          "OM4"
+        ]
+      },
+      "reconstructed": {
+        "n_labels": 18,
+        "rho": 0.8945210445679528,
+        "labels": [
+          "OM3",
+          "OM8",
+          "OM1",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9",
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3",
+          "P13",
+          "P26",
+          "P5",
+          "OM4"
+        ]
+      },
+      "rho_minus_archived": 0.0,
+      "tolerance": 1e-10,
+      "label_order_equal": true,
+      "labels_missing_from_reconstruction": [],
+      "labels_added_in_reconstruction": [],
+      "checks": {
+        "observation_metadata_and_gene_identity_valid": true,
+        "label_set_equal_to_archive": true,
+        "n_equal_to_archive": true,
+        "rho_within_tolerance": true
+      },
+      "passed": true,
+      "scope": "numerical agreement with the archived output; byte identity of the archived input is UNVERIFIED (brief.md WHY NOT); archive stores no per-label ranks"
+    },
+    "H083A": {
+      "classification": "H083A_REFUTED",
+      "statement": "10077 of 14216 contributing rows are scRNA, in 4 of 18 labels.",
+      "minimum_relevant_count": 1,
+      "scope": "present sha256-pinned file, reconstructed against the archived output"
+    },
+    "strict": {
+      "status": "reported",
+      "filter": "tech == snRNA before the >= 10 row threshold",
+      "retained_labels": [
+        "OM3",
+        "OM8",
+        "OM2",
+        "OM7",
+        "OM5",
+        "OM6",
+        "OM9",
+        "P17",
+        "P21",
+        "P23",
+        "P27",
+        "P29",
+        "P3",
+        "P13",
+        "P26",
+        "P5"
+      ],
+      "n_retained": 16,
+      "n_nuclear_rows_by_label": {
+        "OM3": 36,
+        "OM8": 110,
+        "OM1": 7,
+        "OM2": 98,
+        "OM7": 277,
+        "OM5": 249,
+        "OM6": 217,
+        "OM9": 897,
+        "P17": 37,
+        "P21": 452,
+        "P23": 289,
+        "P27": 55,
+        "P29": 301,
+        "P3": 753,
+        "P13": 72,
+        "P26": 155,
+        "P5": 134,
+        "OM4": 0
+      },
+      "excluded_eligible_labels": [
+        {
+          "label": "OM1",
+          "n_snRNA": 7,
+          "n_total": 3875
+        },
+        {
+          "label": "OM4",
+          "n_snRNA": 0,
+          "n_total": 935
+        }
+      ],
+      "n_excluded": 2,
+      "descriptive_differences": {
+        "strict_labels_all_rows_minus_original": -0.03316036478552142,
+        "nuclear_rows_minus_all_rows_on_strict_labels": -0.05899730683441318,
+        "note": "descriptive; membership and within-label expression changes do not identify causal contributions; no inferential test (brief.md MEASUREMENT)"
+      }
+    },
+    "violations": [],
+    "status": "completed",
+    "warnings": []
+  },
+  "exp_083_per_gene": {
+    "panel": [
+      "CCL2",
+      "CXCL1",
+      "CXCL2",
+      "CXCL3",
+      "CXCL6",
+      "IL6",
+      "CXCL8",
+      "SERPINE1",
+      "MMP1",
+      "MMP3",
+      "PLAU",
+      "PLAUR"
+    ],
+    "interval_method": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+    "estimands": {
+      "observation_level": "Spearman rho over every retained observation (stored X values); descriptive, no interval or p-value",
+      "sample_level": "Spearman rho over unweighted per-sample means (float64 sums of stored values), one mean per label with >= 1 retained observation"
+    },
+    "scope": "individual genes, not a composite; 36 prespecified slots that are not independent tests; cohorts are not pooled and their differences are not interpreted as biology",
+    "cohorts": {
+      "lai": {
+        "description": "Lai 2024 endothelium (CapEC, VenEC, ArtEC; all ages)",
+        "literature": "lit_doi_10.1038_s41586-024-07348-6",
+        "provenance": {
+          "sha256": "caf18e345913214378535911afdb9feb1c038e1064552a402b6bbdff2069671f",
+          "file": "data/Vascular_scsn_RNA.h5ad",
+          "n_obs": 28160,
+          "n_vars": 48355,
+          "X": {
+            "encoding": "csr_matrix",
+            "stored_dtype": "float32"
+          },
+          "read": "X only (no raw, layers or normalization); anndata.io.sparse_dataset CSR row slices of 4096",
+          "feature_rule": "var index as gene symbols (0 of 48355 entries Ensembl-form)",
+          "obs_columns_in_file": [
+            "orig.ident",
+            "nCount_RNA",
+            "nFeature_RNA",
+            "sample",
+            "percent.mt",
+            "age",
+            "tech",
+            "Sex",
+            "Country",
+            "age_pop",
+            "Annotation"
+          ]
+        },
+        "inclusion_mask": {
+          "field": "Annotation",
+          "rule": {
+            "include": [
+              "CapEC",
+              "VenEC",
+              "ArtEC"
+            ]
+          },
+          "n_file_observations": 28160,
+          "n_retained": 16157,
+          "field_counts_all_rows": {
+            "ArtEC": 1274,
+            "CD44+ MC": 551,
+            "CapEC": 11857,
+            "IL6+ VenEC": 1542,
+            "Pericyte": 5632,
+            "SMC": 4278,
+            "VenEC": 3026
+          },
+          "retained_level2_counts": {
+            "field": "Annotation",
+            "counts": {
+              "ArtEC": 1274,
+              "CapEC": 11857,
+              "VenEC": 3026
+            }
+          }
+        },
+        "group_field": "sample",
+        "n_samples": 23,
+        "n_retained_without_group_label": 0,
+        "eligible_observations_by_sample": {
+          "OM1": 3875,
+          "OM2": 2293,
+          "OM3": 3115,
+          "OM4": 935,
+          "OM5": 249,
+          "OM6": 217,
+          "OM7": 277,
+          "OM8": 110,
+          "OM9": 897,
+          "P13": 72,
+          "P17": 37,
+          "P21": 452,
+          "P23": 289,
+          "P26": 155,
+          "P27": 55,
+          "P29": 301,
+          "P3": 753,
+          "P5": 134,
+          "YM1": 438,
+          "YM2": 21,
+          "YM3": 278,
+          "YM4": 161,
+          "YM5": 1043
+        },
+        "empty_group_levels": [],
+        "modality": {
+          "field": "tech",
+          "note": "stored scRNA / snRNA labels; the brief treats snRNA rows as nuclear observations",
+          "counts_by_sample": {
+            "OM1": {
+              "scRNA": 3868,
+              "snRNA": 7
+            },
+            "OM2": {
+              "scRNA": 2195,
+              "snRNA": 98
+            },
+            "OM3": {
+              "scRNA": 3079,
+              "snRNA": 36
+            },
+            "OM4": {
+              "scRNA": 935
+            },
+            "OM5": {
+              "snRNA": 249
+            },
+            "OM6": {
+              "snRNA": 217
+            },
+            "OM7": {
+              "snRNA": 277
+            },
+            "OM8": {
+              "snRNA": 110
+            },
+            "OM9": {
+              "snRNA": 897
+            },
+            "P13": {
+              "snRNA": 72
+            },
+            "P17": {
+              "snRNA": 37
+            },
+            "P21": {
+              "snRNA": 452
+            },
+            "P23": {
+              "snRNA": 289
+            },
+            "P26": {
+              "snRNA": 155
+            },
+            "P27": {
+              "snRNA": 55
+            },
+            "P29": {
+              "snRNA": 301
+            },
+            "P3": {
+              "snRNA": 753
+            },
+            "P5": {
+              "snRNA": 134
+            },
+            "YM1": {
+              "scRNA": 11,
+              "snRNA": 427
+            },
+            "YM2": {
+              "snRNA": 21
+            },
+            "YM3": {
+              "snRNA": 278
+            },
+            "YM4": {
+              "scRNA": 35,
+              "snRNA": 126
+            },
+            "YM5": {
+              "scRNA": 1043
+            }
+          },
+          "totals": {
+            "scRNA": 11166,
+            "snRNA": 4991
+          }
+        },
+        "chemistry": {
+          "field": null,
+          "note": "no chemistry field among the stored obs columns"
+        },
+        "genes": {
+          "JUNB": {
+            "status": "mapped",
+            "var_positions": [
+              14293
+            ],
+            "var_index": [
+              "JUNB"
+            ]
+          },
+          "CCL2": {
+            "status": "mapped",
+            "var_positions": [
+              13195
+            ],
+            "var_index": [
+              "CCL2"
+            ]
+          },
+          "CXCL1": {
+            "status": "mapped",
+            "var_positions": [
+              32813
+            ],
+            "var_index": [
+              "CXCL1"
+            ]
+          },
+          "CXCL2": {
+            "status": "mapped",
+            "var_positions": [
+              4059
+            ],
+            "var_index": [
+              "CXCL2"
+            ]
+          },
+          "CXCL3": {
+            "status": "mapped",
+            "var_positions": [
+              4058
+            ],
+            "var_index": [
+              "CXCL3"
+            ]
+          },
+          "CXCL6": {
+            "status": "mapped",
+            "var_positions": [
+              30054
+            ],
+            "var_index": [
+              "CXCL6"
+            ]
+          },
+          "IL6": {
+            "status": "mapped",
+            "var_positions": [
+              17833
+            ],
+            "var_index": [
+              "IL6"
+            ]
+          },
+          "CXCL8": {
+            "status": "mapped",
+            "var_positions": [
+              4057
+            ],
+            "var_index": [
+              "CXCL8"
+            ]
+          },
+          "SERPINE1": {
+            "status": "mapped",
+            "var_positions": [
+              6716
+            ],
+            "var_index": [
+              "SERPINE1"
+            ]
+          },
+          "MMP1": {
+            "status": "mapped",
+            "var_positions": [
+              35122
+            ],
+            "var_index": [
+              "MMP1"
+            ]
+          },
+          "MMP3": {
+            "status": "mapped",
+            "var_positions": [
+              32829
+            ],
+            "var_index": [
+              "MMP3"
+            ]
+          },
+          "PLAU": {
+            "status": "mapped",
+            "var_positions": [
+              8636
+            ],
+            "var_index": [
+              "PLAU"
+            ]
+          },
+          "PLAUR": {
+            "status": "mapped",
+            "var_positions": [
+              14639
+            ],
+            "var_index": [
+              "PLAUR"
+            ]
+          }
+        },
+        "nonfinite_values": {
+          "JUNB": 0,
+          "CCL2": 0,
+          "CXCL1": 0,
+          "CXCL2": 0,
+          "CXCL3": 0,
+          "CXCL6": 0,
+          "IL6": 0,
+          "CXCL8": 0,
+          "SERPINE1": 0,
+          "MMP1": 0,
+          "MMP3": 0,
+          "PLAU": 0,
+          "PLAUR": 0
+        },
+        "sample_means": {
+          "JUNB": {
+            "OM1": 2.3113459808903354,
+            "OM2": 2.2640431656153295,
+            "OM3": 2.32134747030647,
+            "OM4": 2.5229275383413796,
+            "OM5": 0.653324475250091,
+            "OM6": 1.2136952574901316,
+            "OM7": 1.4045301903886485,
+            "OM8": 1.7938484072685241,
+            "OM9": 0.2790796425164477,
+            "P13": 0.06587110956509908,
+            "P17": 0.0,
+            "P21": 0.06667817271916213,
+            "P23": 0.041200256677647366,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.16489821771450613,
+            "P3": 0.3387872845053198,
+            "P5": 0.07726322003264925,
+            "YM1": 0.12322371708203668,
+            "YM2": 0.0,
+            "YM3": 0.016477444189057933,
+            "YM4": 0.6327941195564981,
+            "YM5": 2.1599945592285916
+          },
+          "CCL2": {
+            "OM1": 1.745918153101398,
+            "OM2": 1.5105906221162686,
+            "OM3": 0.7347624761334965,
+            "OM4": 1.7808777858866727,
+            "OM5": 0.13233412221732388,
+            "OM6": 0.14540165800103394,
+            "OM7": 0.37274775694423634,
+            "OM8": 0.1669579495083202,
+            "OM9": 0.15456317699075145,
+            "P13": 0.0,
+            "P17": 0.0,
+            "P21": 0.050414739984326655,
+            "P23": 0.18016929279974175,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.0,
+            "P3": 0.375649416589167,
+            "P5": 0.0207159092177206,
+            "YM1": 0.030386988430807036,
+            "YM2": 0.0,
+            "YM3": 0.014871564700449114,
+            "YM4": 0.1645375238442273,
+            "YM5": 1.0299863388988681
+          },
+          "CXCL1": {
+            "OM1": 0.1575129067359432,
+            "OM2": 0.04716674986750706,
+            "OM3": 0.03466167046208634,
+            "OM4": 0.16589290260631132,
+            "OM5": 0.02502850930853541,
+            "OM6": 0.043437303485958256,
+            "OM7": 0.06384613625839729,
+            "OM8": 0.040124399011785335,
+            "OM9": 0.0050879674345886165,
+            "P13": 0.0,
+            "P17": 0.0,
+            "P21": 0.005075973219576135,
+            "P23": 0.0,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.021190798559854198,
+            "P3": 0.05371466686684455,
+            "P5": 0.0,
+            "YM1": 0.0,
+            "YM2": 0.0,
+            "YM3": 0.0,
+            "YM4": 0.0,
+            "YM5": 0.2851799396174752
+          },
+          "CXCL2": {
+            "OM1": 1.9760176355146593,
+            "OM2": 1.0716745725532728,
+            "OM3": 1.0820517127816214,
+            "OM4": 2.2443510587202673,
+            "OM5": 0.4078961275667551,
+            "OM6": 1.119328130225432,
+            "OM7": 1.0780354622038693,
+            "OM8": 1.1307238242842934,
+            "OM9": 0.26623783023859743,
+            "P13": 0.0,
+            "P17": 0.07065195650667758,
+            "P21": 0.4076534208998216,
+            "P23": 0.06718388808227328,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.15612672927767732,
+            "P3": 0.8453775720292354,
+            "P5": 0.21788535189272754,
+            "YM1": 0.11234717118685648,
+            "YM2": 0.0,
+            "YM3": 0.047219316736399695,
+            "YM4": 0.24209042957850865,
+            "YM5": 1.9868078788426327
+          },
+          "CXCL3": {
+            "OM1": 0.4048122633349511,
+            "OM2": 0.13734384397726312,
+            "OM3": 0.10606782105340239,
+            "OM4": 0.47250836303527344,
+            "OM5": 0.030896249066394973,
+            "OM6": 0.06088798936061596,
+            "OM7": 0.07533466643805108,
+            "OM8": 0.02497655695134943,
+            "OM9": 0.019100779275032988,
+            "P13": 0.0,
+            "P17": 0.0,
+            "P21": 0.04330594086014064,
+            "P23": 0.009219657178568593,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.0,
+            "P3": 0.057125178941217554,
+            "P5": 0.01925156009731008,
+            "YM1": 0.013659547180889948,
+            "YM2": 0.0,
+            "YM3": 0.010938216456406408,
+            "YM4": 0.048629411259052915,
+            "YM5": 0.7203772199462496
+          },
+          "CXCL6": {
+            "OM1": 0.0010534586752614667,
+            "OM2": 0.0,
+            "OM3": 0.0,
+            "OM4": 0.0,
+            "OM5": 0.0,
+            "OM6": 0.0,
+            "OM7": 0.0,
+            "OM8": 0.0,
+            "OM9": 0.0,
+            "P13": 0.0,
+            "P17": 0.0,
+            "P21": 0.005183623955313083,
+            "P23": 0.0,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.0,
+            "P3": 0.0,
+            "P5": 0.0,
+            "YM1": 0.0,
+            "YM2": 0.0,
+            "YM3": 0.0,
+            "YM4": 0.0,
+            "YM5": 0.0
+          },
+          "IL6": {
+            "OM1": 0.5181882669848781,
+            "OM2": 0.5992054484371946,
+            "OM3": 0.2743757561351476,
+            "OM4": 0.22696267238912735,
+            "OM5": 0.09080943477201653,
+            "OM6": 0.027857839237160398,
+            "OM7": 0.033519986734493544,
+            "OM8": 0.1971583897417242,
+            "OM9": 0.021398894364219843,
+            "P13": 0.0,
+            "P17": 0.0,
+            "P21": 0.01860561413047588,
+            "P23": 0.0,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.0303794010929095,
+            "P3": 0.12402362462533897,
+            "P5": 0.017653120097829336,
+            "YM1": 0.0,
+            "YM2": 0.0,
+            "YM3": 0.0,
+            "YM4": 0.07797738854189097,
+            "YM5": 0.4001906100421258
+          },
+          "CXCL8": {
+            "OM1": 0.22117613732430244,
+            "OM2": 0.13879085127776022,
+            "OM3": 0.06160647230010546,
+            "OM4": 0.1831757885249541,
+            "OM5": 0.0,
+            "OM6": 0.008857748475492276,
+            "OM7": 0.0,
+            "OM8": 0.0,
+            "OM9": 0.001516498716645682,
+            "P13": 0.0,
+            "P17": 0.0,
+            "P21": 0.0,
+            "P23": 0.0,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.0,
+            "P3": 0.0,
+            "P5": 0.0,
+            "YM1": 0.00442687452655949,
+            "YM2": 0.0,
+            "YM3": 0.0,
+            "YM4": 0.024048182534875336,
+            "YM5": 0.15174013399094885
+          },
+          "SERPINE1": {
+            "OM1": 0.2718884123986767,
+            "OM2": 0.19735691820852527,
+            "OM3": 0.3018388240333545,
+            "OM4": 0.31393230267387023,
+            "OM5": 0.22780200515884952,
+            "OM6": 0.24372110773341446,
+            "OM7": 1.1682989438087932,
+            "OM8": 0.2780212012204257,
+            "OM9": 0.0585546234379644,
+            "P13": 0.0,
+            "P17": 0.07477072122934703,
+            "P21": 0.05239790467034399,
+            "P23": 0.09415132199191717,
+            "P26": 0.0,
+            "P27": 0.04193993048234419,
+            "P29": 0.0436176802232812,
+            "P3": 0.2366400016731475,
+            "P5": 0.05308340378661654,
+            "YM1": 0.06635022489991907,
+            "YM2": 0.25166570572626024,
+            "YM3": 0.04633442017671873,
+            "YM4": 0.24973093352702833,
+            "YM5": 0.13991468487627098
+          },
+          "MMP1": {
+            "OM1": 0.026199736825881465,
+            "OM2": 0.004613897294079015,
+            "OM3": 0.0004886617629906913,
+            "OM4": 0.0,
+            "OM5": 0.01649915070897604,
+            "OM6": 0.0,
+            "OM7": 0.0,
+            "OM8": 0.0,
+            "OM9": 0.0020242048346478005,
+            "P13": 0.0,
+            "P17": 0.0,
+            "P21": 0.0,
+            "P23": 0.0,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.0,
+            "P3": 0.0,
+            "P5": 0.0,
+            "YM1": 0.0,
+            "YM2": 0.0,
+            "YM3": 0.0,
+            "YM4": 0.0,
+            "YM5": 0.0018585951193409935
+          },
+          "MMP3": {
+            "OM1": 0.012725025423111455,
+            "OM2": 0.0,
+            "OM3": 0.009730260215257183,
+            "OM4": 0.0,
+            "OM5": 0.0,
+            "OM6": 0.0,
+            "OM7": 0.0,
+            "OM8": 0.0,
+            "OM9": 0.0,
+            "P13": 0.0,
+            "P17": 0.0,
+            "P21": 0.0,
+            "P23": 0.0,
+            "P26": 0.0,
+            "P27": 0.0,
+            "P29": 0.0,
+            "P3": 0.0,
+            "P5": 0.0,
+            "YM1": 0.003722360145011449,
+            "YM2": 0.0,
+            "YM3": 0.0,
+            "YM4": 0.011169272179929366,
+            "YM5": 0.005914893040606754
+          },
+          "PLAU": {
+            "OM1": 0.5673818647630753,
+            "OM2": 0.2438064312446185,
+            "OM3": 0.2533486867027528,
+            "OM4": 0.3342089807923465,
+            "OM5": 0.17733648551037035,
+            "OM6": 0.24800958501578477,
+            "OM7": 0.022933786956842197,
+            "OM8": 0.0,
+            "OM9": 0.1907269795204086,
+            "P13": 0.0,
+            "P17": 0.0693494886965365,
+            "P21": 0.10218224456879944,
+            "P23": 0.09618741170757782,
+            "P26": 0.13223390425405196,
+            "P27": 0.0,
+            "P29": 0.03571051141352353,
+            "P3": 0.49398014966551845,
+            "P5": 0.0957103843119607,
+            "YM1": 0.08852880431092493,
+            "YM2": 0.0,
+            "YM3": 0.11200181614580772,
+            "YM4": 0.33422046122343646,
+            "YM5": 0.3881076626901087
+          },
+          "PLAUR": {
+            "OM1": 0.3901294221262778,
+            "OM2": 0.17918427308677742,
+            "OM3": 0.1140773044734667,
+            "OM4": 0.12479077909082015,
+            "OM5": 0.09059934970365471,
+            "OM6": 0.08582471208088958,
+            "OM7": 0.04134557307412048,
+            "OM8": 0.08489158695394343,
+            "OM9": 0.06128664133673661,
+            "P13": 0.0,
+            "P17": 0.11588458757142762,
+            "P21": 0.020704579564322412,
+            "P23": 0.052166443795068865,
+            "P26": 0.03559466331235824,
+            "P27": 0.04233945933255282,
+            "P29": 0.05073344153027202,
+            "P3": 0.2600421677547622,
+            "P5": 0.03588148017427815,
+            "YM1": 0.056411315589190617,
+            "YM2": 0.0,
+            "YM3": 0.047535301112442564,
+            "YM4": 0.09591341240805869,
+            "YM5": 0.15906516817592134
+          }
+        },
+        "shared_donors_note": null,
+        "violations": [],
+        "status": "completed"
+      },
+      "kedlian_endothelial": {
+        "description": "Kedlian 2024 endothelium (cell_type contains \"endothelial\")",
+        "literature": "lit_doi_10.1038_s43587-024-00613-3",
+        "provenance": {
+          "sha256": "0342150f1a902591d7acbde13561939170150a95aa23ae4cb100740fbe102bb3",
+          "file": "data/NA_Endothelium_SMC.h5ad",
+          "n_obs": 19317,
+          "n_vars": 32375,
+          "X": {
+            "encoding": "csr_matrix",
+            "stored_dtype": "float32"
+          },
+          "read": "X only (no raw, layers or normalization); anndata.io.sparse_dataset CSR row slices of 4096",
+          "feature_rule": "var.SYMBOL (var index is Ensembl)",
+          "obs_columns_in_file": [
+            "SampleID",
+            "Age_group",
+            "Age_bin",
+            "batch",
+            "annotation_level1",
+            "annotation_level2",
+            "n_counts",
+            "n_genes",
+            "percent_mito",
+            "percent_ribo",
+            "scrublet_score",
+            "assay_ontology_term_id",
+            "cell_type_ontology_term_id",
+            "development_stage_ontology_term_id",
+            "disease_ontology_term_id",
+            "self_reported_ethnicity_ontology_term_id",
+            "is_primary_data",
+            "sex_ontology_term_id",
+            "tissue_ontology_term_id",
+            "donor_id",
+            "suspension_type",
+            "tissue_type",
+            "cell_type",
+            "assay",
+            "disease",
+            "sex",
+            "tissue",
+            "self_reported_ethnicity",
+            "development_stage",
+            "observation_joinid"
+          ]
+        },
+        "inclusion_mask": {
+          "field": "cell_type",
+          "rule": {
+            "contains_case_insensitive": "endothelial"
+          },
+          "n_file_observations": 19317,
+          "n_retained": 8839,
+          "field_counts_all_rows": {
+            "blood vessel endothelial cell": 466,
+            "capillary endothelial cell": 2982,
+            "endothelial cell of arteriole": 2091,
+            "endothelial cell of artery": 372,
+            "endothelial cell of lymphatic vessel": 221,
+            "mural cell": 140,
+            "pericyte": 2344,
+            "smooth muscle cell": 7994,
+            "vein endothelial cell": 2707
+          },
+          "retained_level2_counts": {
+            "field": "annotation_level2",
+            "counts": {
+              "Arteriole": 1708,
+              "Arteriole-CCL2+": 383,
+              "Artery": 372,
+              "Cap": 1162,
+              "Cap-CCL2+": 639,
+              "Cap-Ven": 1181,
+              "Lymphatic": 221,
+              "Vein": 391,
+              "Vein-CCL2+": 2316,
+              "Vein-Lymph-CD8A+": 466
+            }
+          }
+        },
+        "group_field": "donor_id",
+        "n_samples": 12,
+        "n_retained_without_group_label": 0,
+        "eligible_observations_by_sample": {
+          "339C": 607,
+          "343B": 139,
+          "362C": 1139,
+          "367C": 2446,
+          "411C": 837,
+          "464C": 285,
+          "470BR": 2874,
+          "582C": 114,
+          "583B": 130,
+          "591C": 165,
+          "621B": 48,
+          "640C": 55
+        },
+        "empty_group_levels": [],
+        "modality": {
+          "field": "suspension_type",
+          "note": "CELLxGENE schema field suspension_type (cell / nucleus)",
+          "counts_by_sample": {
+            "339C": {
+              "cell": 607
+            },
+            "343B": {
+              "cell": 139
+            },
+            "362C": {
+              "cell": 1139
+            },
+            "367C": {
+              "cell": 2446
+            },
+            "411C": {
+              "cell": 837
+            },
+            "464C": {
+              "cell": 285
+            },
+            "470BR": {
+              "cell": 2874
+            },
+            "582C": {
+              "cell": 114
+            },
+            "583B": {
+              "cell": 130
+            },
+            "591C": {
+              "cell": 165
+            },
+            "621B": {
+              "cell": 48
+            },
+            "640C": {
+              "cell": 55
+            }
+          },
+          "totals": {
+            "cell": 8839
+          }
+        },
+        "chemistry": {
+          "field": "assay",
+          "note": "library chemistry label; it does not identify cells versus nuclei (brief.md)",
+          "counts_by_sample": {
+            "339C": {
+              "10x 3' v2": 607
+            },
+            "343B": {
+              "10x 3' v2": 139
+            },
+            "362C": {
+              "10x 3' v2": 1139
+            },
+            "367C": {
+              "10x 3' v2": 2446
+            },
+            "411C": {
+              "10x 3' v2": 837
+            },
+            "464C": {
+              "10x 3' v2": 285
+            },
+            "470BR": {
+              "10x 3' v2": 2874
+            },
+            "582C": {
+              "10x 3' v3": 114
+            },
+            "583B": {
+              "10x 3' v3": 130
+            },
+            "591C": {
+              "10x 3' v3": 165
+            },
+            "621B": {
+              "10x 3' v3": 48
+            },
+            "640C": {
+              "10x 3' v3": 55
+            }
+          }
+        },
+        "genes": {
+          "JUNB": {
+            "status": "mapped",
+            "var_positions": [
+              29495
+            ],
+            "var_index": [
+              "ENSG00000171223"
+            ]
+          },
+          "CCL2": {
+            "status": "mapped",
+            "var_positions": [
+              26364
+            ],
+            "var_index": [
+              "ENSG00000108691"
+            ]
+          },
+          "CXCL1": {
+            "status": "mapped",
+            "var_positions": [
+              7445
+            ],
+            "var_index": [
+              "ENSG00000163739"
+            ]
+          },
+          "CXCL2": {
+            "status": "mapped",
+            "var_positions": [
+              7450
+            ],
+            "var_index": [
+              "ENSG00000081041"
+            ]
+          },
+          "CXCL3": {
+            "status": "mapped",
+            "var_positions": [
+              7449
+            ],
+            "var_index": [
+              "ENSG00000163734"
+            ]
+          },
+          "CXCL6": {
+            "status": "mapped",
+            "var_positions": [
+              7443
+            ],
+            "var_index": [
+              "ENSG00000124875"
+            ]
+          },
+          "IL6": {
+            "status": "mapped",
+            "var_positions": [
+              11574
+            ],
+            "var_index": [
+              "ENSG00000136244"
+            ]
+          },
+          "CXCL8": {
+            "status": "mapped",
+            "var_positions": [
+              7442
+            ],
+            "var_index": [
+              "ENSG00000169429"
+            ]
+          },
+          "SERPINE1": {
+            "status": "mapped",
+            "var_positions": [
+              12222
+            ],
+            "var_index": [
+              "ENSG00000106366"
+            ]
+          },
+          "MMP1": {
+            "status": "mapped",
+            "var_positions": [
+              17820
+            ],
+            "var_index": [
+              "ENSG00000196611"
+            ]
+          },
+          "MMP3": {
+            "status": "mapped",
+            "var_positions": [
+              17821
+            ],
+            "var_index": [
+              "ENSG00000149968"
+            ]
+          },
+          "PLAU": {
+            "status": "mapped",
+            "var_positions": [
+              18800
+            ],
+            "var_index": [
+              "ENSG00000122861"
+            ]
+          },
+          "PLAUR": {
+            "status": "mapped",
+            "var_positions": [
+              30267
+            ],
+            "var_index": [
+              "ENSG00000011422"
+            ]
+          }
+        },
+        "nonfinite_values": {
+          "JUNB": 0,
+          "CCL2": 0,
+          "CXCL1": 0,
+          "CXCL2": 0,
+          "CXCL3": 0,
+          "CXCL6": 0,
+          "IL6": 0,
+          "CXCL8": 0,
+          "SERPINE1": 0,
+          "MMP1": 0,
+          "MMP3": 0,
+          "PLAU": 0,
+          "PLAUR": 0
+        },
+        "sample_means": {
+          "JUNB": {
+            "339C": 2.281342189924721,
+            "343B": 3.1612261439398894,
+            "362C": 2.9663965189739527,
+            "367C": 2.269732333457772,
+            "411C": 2.1275435654778065,
+            "464C": 2.533271336973759,
+            "470BR": 2.2079374058821504,
+            "582C": 2.7079187678663352,
+            "583B": 2.3811938093258784,
+            "591C": 2.8428505702452225,
+            "621B": 1.813389132420222,
+            "640C": 1.9130940578200601
+          },
+          "CCL2": {
+            "339C": 1.6503033440627612,
+            "343B": 1.3956763487068011,
+            "362C": 2.382183777019578,
+            "367C": 0.4143361625545647,
+            "411C": 1.1833111321911876,
+            "464C": 1.448837197245213,
+            "470BR": 0.9424503100109167,
+            "582C": 1.2381322164284556,
+            "583B": 1.1588076220108912,
+            "591C": 1.069877490491578,
+            "621B": 1.2132778490583103,
+            "640C": 0.7545091249726036
+          },
+          "CXCL1": {
+            "339C": 0.12394073369868308,
+            "343B": 0.20438902755435423,
+            "362C": 0.3738585825129702,
+            "367C": 0.053186489365087214,
+            "411C": 0.09838081997782526,
+            "464C": 0.16170707878313567,
+            "470BR": 0.1620881149730669,
+            "582C": 0.2644579468066232,
+            "583B": 0.19959178314759182,
+            "591C": 0.10629602128809149,
+            "621B": 0.17534391954541206,
+            "640C": 0.18683797229420054
+          },
+          "CXCL2": {
+            "339C": 1.3986799667360754,
+            "343B": 1.6752747987671721,
+            "362C": 1.9948722693457532,
+            "367C": 0.9727186215455086,
+            "411C": 1.4193910680791384,
+            "464C": 1.6580463700127184,
+            "470BR": 1.3093242402510588,
+            "582C": 1.485993867903425,
+            "583B": 1.631800806063872,
+            "591C": 1.4588349280935344,
+            "621B": 1.5695961775879066,
+            "640C": 1.1050140424208208
+          },
+          "CXCL3": {
+            "339C": 0.47041407360080045,
+            "343B": 0.5675310994223725,
+            "362C": 0.7148684023947335,
+            "367C": 0.20620878598822595,
+            "411C": 0.3655499553523753,
+            "464C": 0.429569721640202,
+            "470BR": 0.35800761038342865,
+            "582C": 0.49332593799683083,
+            "583B": 0.36205544471740725,
+            "591C": 0.4174128736510421,
+            "621B": 0.2648627186814944,
+            "640C": 0.13401311527598989
+          },
+          "CXCL6": {
+            "339C": 0.0005853943023493106,
+            "343B": 0.0,
+            "362C": 0.0,
+            "367C": 0.004873178856643808,
+            "411C": 0.0,
+            "464C": 0.0,
+            "470BR": 0.001400464470384846,
+            "582C": 0.0,
+            "583B": 0.0,
+            "591C": 0.0,
+            "621B": 0.0,
+            "640C": 0.0
+          },
+          "IL6": {
+            "339C": 0.6430485948208333,
+            "343B": 0.5756464107431096,
+            "362C": 1.9970724020640613,
+            "367C": 0.11103415913203654,
+            "411C": 0.46136324394276207,
+            "464C": 0.21507734583135238,
+            "470BR": 0.4847286080600656,
+            "582C": 0.8862097462018331,
+            "583B": 0.42185702048815216,
+            "591C": 0.5547011404326467,
+            "621B": 0.3678703159093857,
+            "640C": 0.17810563174161045
+          },
+          "CXCL8": {
+            "339C": 0.15104709126214808,
+            "343B": 0.2518304041821322,
+            "362C": 0.4678419129800336,
+            "367C": 0.021902242244410886,
+            "411C": 0.22329932768142635,
+            "464C": 0.027335030154178017,
+            "470BR": 0.15247664400995317,
+            "582C": 0.22876853456622676,
+            "583B": 0.13712866810651925,
+            "591C": 0.14724690083301428,
+            "621B": 0.0,
+            "640C": 0.06585969383066351
+          },
+          "SERPINE1": {
+            "339C": 0.05500248280742023,
+            "343B": 0.05407640573789747,
+            "362C": 0.22041408200866827,
+            "367C": 0.22357459083650313,
+            "411C": 0.3068059746937085,
+            "464C": 0.23581349786959196,
+            "470BR": 0.11083574101546612,
+            "582C": 0.8572643762617781,
+            "583B": 0.39890788472615757,
+            "591C": 0.12184152657335455,
+            "621B": 0.2788168440262477,
+            "640C": 0.27765346006913616
+          },
+          "MMP1": {
+            "339C": 0.0,
+            "343B": 0.03708001306588701,
+            "362C": 0.0011827611839488686,
+            "367C": 0.00031616618568938183,
+            "411C": 0.004684024956633683,
+            "464C": 0.0,
+            "470BR": 0.0038707761940395325,
+            "582C": 0.0,
+            "583B": 0.0,
+            "591C": 0.014514621460076534,
+            "621B": 0.0,
+            "640C": 0.0
+          },
+          "MMP3": {
+            "339C": 0.0,
+            "343B": 0.0,
+            "362C": 0.0,
+            "367C": 0.0,
+            "411C": 0.0,
+            "464C": 0.0,
+            "470BR": 0.013758914932743409,
+            "582C": 0.0,
+            "583B": 0.019853654274573692,
+            "591C": 0.013031994212757457,
+            "621B": 0.0,
+            "640C": 0.0
+          },
+          "PLAU": {
+            "339C": 0.1469896784331496,
+            "343B": 0.1530832989181546,
+            "362C": 0.04247227023315597,
+            "367C": 0.28285212672253857,
+            "411C": 0.09246945836922886,
+            "464C": 0.05260881394670721,
+            "470BR": 0.20210584337585238,
+            "582C": 0.23681664545285075,
+            "583B": 0.1882183164358139,
+            "591C": 0.23443183664119605,
+            "621B": 0.18561472247044244,
+            "640C": 0.294507850300182
+          },
+          "PLAUR": {
+            "339C": 0.15578443190018468,
+            "343B": 0.06577449865478406,
+            "362C": 0.15508021831617114,
+            "367C": 0.10858807211417404,
+            "411C": 0.16040714097564224,
+            "464C": 0.11850791437584057,
+            "470BR": 0.1497558599639951,
+            "582C": 0.25638326767243835,
+            "583B": 0.13464710872906904,
+            "591C": 0.11190904740131262,
+            "621B": 0.0717626338203748,
+            "640C": 0.17333538423884998
+          }
+        },
+        "shared_donors_note": "the two Kedlian compartments share donors; they are not additional replication",
+        "violations": [],
+        "status": "completed"
+      },
+      "kedlian_fibroblast": {
+        "description": "Kedlian 2024 fibroblasts (annotation_level1 = FB)",
+        "literature": "lit_doi_10.1038_s43587-024-00613-3",
+        "provenance": {
+          "sha256": "7a5555044cde1b8a0411fe22fa76ec0686e3418ac1fed7c3598acc3b83b27207",
+          "file": "data/SKM_fibroblasts_Schwann_human_2023-06-22.h5ad",
+          "n_obs": 20611,
+          "n_vars": 20772,
+          "X": {
+            "encoding": "csr_matrix",
+            "stored_dtype": "float32"
+          },
+          "read": "X only (no raw, layers or normalization); anndata.io.sparse_dataset CSR row slices of 4096",
+          "feature_rule": "var index as gene symbols (0 of 20772 entries Ensembl-form)",
+          "obs_columns_in_file": [
+            "SampleID",
+            "DonorID",
+            "Age_group",
+            "Age_bin",
+            "Sex",
+            "batch",
+            "10X_version",
+            "annotation_level1",
+            "annotation_level2",
+            "n_counts",
+            "n_genes",
+            "percent_mito",
+            "percent_ribo",
+            "scrublet_score"
+          ]
+        },
+        "inclusion_mask": {
+          "field": "annotation_level1",
+          "rule": {
+            "equals": "FB"
+          },
+          "n_file_observations": 20611,
+          "n_retained": 18227,
+          "field_counts_all_rows": {
+            "EnFB": 714,
+            "FB": 18227,
+            "PnFB": 547,
+            "Tenocyte": 487,
+            "mSchwann": 486,
+            "nmSchwann": 150
+          },
+          "retained_level2_counts": {
+            "field": "annotation_level2",
+            "counts": {
+              "Adv_FB": 3827,
+              "Inter_FB": 8627,
+              "Par_FB": 5773
+            }
+          }
+        },
+        "group_field": "DonorID",
+        "n_samples": 12,
+        "n_retained_without_group_label": 0,
+        "eligible_observations_by_sample": {
+          "339C": 1320,
+          "343B": 1406,
+          "362C": 4075,
+          "367C": 865,
+          "411C": 899,
+          "464C": 709,
+          "470BR": 2221,
+          "582C": 1058,
+          "583B": 3611,
+          "591C": 1243,
+          "621B": 392,
+          "640C": 428
+        },
+        "empty_group_levels": [],
+        "modality": {
+          "field": "batch",
+          "note": "no suspension_type field; batch is the only stored field whose values name cells or nuclei and no repository source defines it, so its values are reported as stored, not as a verified physical modality",
+          "counts_by_sample": {
+            "339C": {
+              "cells": 1320
+            },
+            "343B": {
+              "cells": 1406
+            },
+            "362C": {
+              "cells": 4075
+            },
+            "367C": {
+              "cells": 865
+            },
+            "411C": {
+              "cells": 899
+            },
+            "464C": {
+              "cells": 709
+            },
+            "470BR": {
+              "cells": 2221
+            },
+            "582C": {
+              "cells": 1058
+            },
+            "583B": {
+              "cells": 3611
+            },
+            "591C": {
+              "cells": 1243
+            },
+            "621B": {
+              "cells": 392
+            },
+            "640C": {
+              "cells": 428
+            }
+          },
+          "totals": {
+            "cells": 18227
+          }
+        },
+        "chemistry": {
+          "field": "10X_version",
+          "note": "library chemistry label; it does not identify cells versus nuclei (brief.md)",
+          "counts_by_sample": {
+            "339C": {
+              "3'v2": 1320
+            },
+            "343B": {
+              "3'v2": 1406
+            },
+            "362C": {
+              "3'v2": 4075
+            },
+            "367C": {
+              "3'v2": 865
+            },
+            "411C": {
+              "3'v2": 899
+            },
+            "464C": {
+              "3'v2": 709
+            },
+            "470BR": {
+              "3'v2": 2221
+            },
+            "582C": {
+              "3'v3": 1058
+            },
+            "583B": {
+              "3'v3": 3611
+            },
+            "591C": {
+              "3'v3": 1243
+            },
+            "621B": {
+              "3'v3": 392
+            },
+            "640C": {
+              "3'v3": 428
+            }
+          }
+        },
+        "genes": {
+          "JUNB": {
+            "status": "mapped",
+            "var_positions": [
+              18961
+            ],
+            "var_index": [
+              "JUNB"
+            ]
+          },
+          "CCL2": {
+            "status": "mapped",
+            "var_positions": [
+              16911
+            ],
+            "var_index": [
+              "CCL2"
+            ]
+          },
+          "CXCL1": {
+            "status": "mapped",
+            "var_positions": [
+              4967
+            ],
+            "var_index": [
+              "CXCL1"
+            ]
+          },
+          "CXCL2": {
+            "status": "mapped",
+            "var_positions": [
+              4971
+            ],
+            "var_index": [
+              "CXCL2"
+            ]
+          },
+          "CXCL3": {
+            "status": "mapped",
+            "var_positions": [
+              4970
+            ],
+            "var_index": [
+              "CXCL3"
+            ]
+          },
+          "CXCL6": {
+            "status": "mapped",
+            "var_positions": [
+              4965
+            ],
+            "var_index": [
+              "CXCL6"
+            ]
+          },
+          "IL6": {
+            "status": "mapped",
+            "var_positions": [
+              7578
+            ],
+            "var_index": [
+              "IL6"
+            ]
+          },
+          "CXCL8": {
+            "status": "mapped",
+            "var_positions": [
+              4964
+            ],
+            "var_index": [
+              "CXCL8"
+            ]
+          },
+          "SERPINE1": {
+            "status": "mapped",
+            "var_positions": [
+              8034
+            ],
+            "var_index": [
+              "SERPINE1"
+            ]
+          },
+          "MMP1": {
+            "status": "mapped",
+            "var_positions": [
+              11489
+            ],
+            "var_index": [
+              "MMP1"
+            ]
+          },
+          "MMP3": {
+            "status": "mapped",
+            "var_positions": [
+              11490
+            ],
+            "var_index": [
+              "MMP3"
+            ]
+          },
+          "PLAU": {
+            "status": "mapped",
+            "var_positions": [
+              12124
+            ],
+            "var_index": [
+              "PLAU"
+            ]
+          },
+          "PLAUR": {
+            "status": "mapped",
+            "var_positions": [
+              19497
+            ],
+            "var_index": [
+              "PLAUR"
+            ]
+          }
+        },
+        "nonfinite_values": {
+          "JUNB": 0,
+          "CCL2": 0,
+          "CXCL1": 0,
+          "CXCL2": 0,
+          "CXCL3": 0,
+          "CXCL6": 0,
+          "IL6": 0,
+          "CXCL8": 0,
+          "SERPINE1": 0,
+          "MMP1": 0,
+          "MMP3": 0,
+          "PLAU": 0,
+          "PLAUR": 0
+        },
+        "sample_means": {
+          "JUNB": {
+            "339C": 1.903581568372972,
+            "343B": 3.199998323176358,
+            "362C": 2.6893105453508763,
+            "367C": 2.015546374651738,
+            "411C": 1.2368041337265718,
+            "464C": 1.098242022759151,
+            "470BR": 1.5097610040164005,
+            "582C": 2.703857307595206,
+            "583B": 1.4328477942887452,
+            "591C": 1.872563310189297,
+            "621B": 1.924171009081967,
+            "640C": 1.577672320061198
+          },
+          "CCL2": {
+            "339C": 0.917704080474196,
+            "343B": 1.1188326653087801,
+            "362C": 0.8880719766441298,
+            "367C": 0.1709296490760208,
+            "411C": 0.2730560912041033,
+            "464C": 0.6097060949745232,
+            "470BR": 0.20704158853432553,
+            "582C": 0.8097271710521557,
+            "583B": 0.32958198250644066,
+            "591C": 0.3979574865328144,
+            "621B": 0.24684630463622054,
+            "640C": 0.17085966634973188
+          },
+          "CXCL1": {
+            "339C": 0.2224434542836565,
+            "343B": 0.2094455526275282,
+            "362C": 0.11247696396763339,
+            "367C": 0.0990555308457744,
+            "411C": 0.02699140712071844,
+            "464C": 0.1579276984097759,
+            "470BR": 0.054772976160264136,
+            "582C": 0.5223687387481755,
+            "583B": 0.040947449682690505,
+            "591C": 0.14897819936323434,
+            "621B": 0.08165697213642452,
+            "640C": 0.04595906531142297
+          },
+          "CXCL2": {
+            "339C": 0.42263522297143935,
+            "343B": 0.4016593659924579,
+            "362C": 0.3523449123417673,
+            "367C": 0.22175027052791133,
+            "411C": 0.12727227591566567,
+            "464C": 0.22732472201160384,
+            "470BR": 0.14935063852860228,
+            "582C": 0.8814441202268258,
+            "583B": 0.11424790871206066,
+            "591C": 0.32794940557963215,
+            "621B": 0.06740375357318898,
+            "640C": 0.06386067008025179
+          },
+          "CXCL3": {
+            "339C": 0.16874894693945394,
+            "343B": 0.09799285934625954,
+            "362C": 0.08356498955217607,
+            "367C": 0.07649399965484707,
+            "411C": 0.03644810389888963,
+            "464C": 0.057071795248346366,
+            "470BR": 0.024255844667547193,
+            "582C": 0.2074786948571809,
+            "583B": 0.011642255394520174,
+            "591C": 0.09232292835595429,
+            "621B": 0.0015871620603970119,
+            "640C": 0.004622224892411276
+          },
+          "CXCL6": {
+            "339C": 0.019164361330595882,
+            "343B": 0.037307236730458895,
+            "362C": 0.012266278296160551,
+            "367C": 0.009869364713657798,
+            "411C": 0.00122845239183131,
+            "464C": 0.019364168512804383,
+            "470BR": 0.008023152207533876,
+            "582C": 0.04784352466154189,
+            "583B": 0.004318351132887547,
+            "591C": 0.012023431393568878,
+            "621B": 0.008879809203196545,
+            "640C": 0.015566300565951338
+          },
+          "IL6": {
+            "339C": 0.03448545652808565,
+            "343B": 0.06879673747724693,
+            "362C": 0.3160240121268056,
+            "367C": 0.025256546625512185,
+            "411C": 0.12404527932040817,
+            "464C": 0.08921442650605324,
+            "470BR": 0.07481285643867414,
+            "582C": 0.24531396493907237,
+            "583B": 0.07543567930585755,
+            "591C": 0.035916002306934335,
+            "621B": 0.015236326398289934,
+            "640C": 0.014535756033157633
+          },
+          "CXCL8": {
+            "339C": 0.06611187372243765,
+            "343B": 0.08640698230113956,
+            "362C": 0.044887830084818274,
+            "367C": 0.03326967368925238,
+            "411C": 0.008759256332151352,
+            "464C": 0.07201828119280644,
+            "470BR": 0.01364320342146776,
+            "582C": 0.10927559655082249,
+            "583B": 0.02615153618678925,
+            "591C": 0.033594949391227716,
+            "621B": 0.011313600199563163,
+            "640C": 0.0059953603510544675
+          },
+          "SERPINE1": {
+            "339C": 0.05185984955592589,
+            "343B": 0.40289733136022415,
+            "362C": 0.032814652451708275,
+            "367C": 0.1558616405277583,
+            "411C": 0.4224080229892879,
+            "464C": 0.10155000143562284,
+            "470BR": 0.2309855275168069,
+            "582C": 0.2130363535114858,
+            "583B": 0.2642291671795318,
+            "591C": 0.059063983534193766,
+            "621B": 0.36688405822734443,
+            "640C": 0.09217554135857342
+          },
+          "MMP1": {
+            "339C": 0.0,
+            "343B": 0.0035661002819772124,
+            "362C": 0.0005350668444955276,
+            "367C": 0.0,
+            "411C": 0.0,
+            "464C": 0.0,
+            "470BR": 0.013832451737930731,
+            "582C": 0.0,
+            "583B": 0.0029385983036086688,
+            "591C": 0.0,
+            "621B": 0.0028150844938901005,
+            "640C": 0.0
+          },
+          "MMP3": {
+            "339C": 0.0018092821944843639,
+            "343B": 0.0031740840095205295,
+            "362C": 0.02599150624011923,
+            "367C": 0.008058635141119102,
+            "411C": 0.051936156492477265,
+            "464C": 0.01055289374083827,
+            "470BR": 0.6948134463040585,
+            "582C": 0.007796110384631022,
+            "583B": 0.37672197112281774,
+            "591C": 0.002636547205626533,
+            "621B": 0.523883272114457,
+            "640C": 0.020768916495492524
+          },
+          "PLAU": {
+            "339C": 0.9663104416746082,
+            "343B": 0.669730456209454,
+            "362C": 0.5166642756111052,
+            "367C": 0.304326375440366,
+            "411C": 0.1863995212999414,
+            "464C": 0.21494474632951874,
+            "470BR": 0.0918888336149007,
+            "582C": 0.6197112787423377,
+            "583B": 0.1379264181124408,
+            "591C": 0.3044883673793351,
+            "621B": 0.06197045629425925,
+            "640C": 0.379634933633225
+          },
+          "PLAUR": {
+            "339C": 0.1478331644878243,
+            "343B": 0.3175608090537032,
+            "362C": 0.2335497821766906,
+            "367C": 0.2966506021904808,
+            "411C": 0.11148004729437483,
+            "464C": 0.1782591154612338,
+            "470BR": 0.20580108759640467,
+            "582C": 0.3101708220004585,
+            "583B": 0.14931213411720992,
+            "591C": 0.13555150703854457,
+            "621B": 0.24007392066473865,
+            "640C": 0.19238828240989525
+          }
+        },
+        "shared_donors_note": "the two Kedlian compartments share donors; they are not additional replication",
+        "violations": [],
+        "status": "completed"
+      }
+    },
+    "slots": [
+      {
+        "key": "lai|CCL2",
+        "cohort": "lai",
+        "gene": "CCL2",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "CCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 7180
+            }
+          },
+          "status": "estimated",
+          "rho": 0.4043341601774477,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "CCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 18
+            }
+          },
+          "status": "estimated",
+          "rho": 0.8693649435165706,
+          "ci95": [
+            0.7124805729247958,
+            0.9434714417512171
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|CXCL1",
+        "cohort": "lai",
+        "gene": "CXCL1",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "CXCL1": {
+              "n_nonfinite": 0,
+              "n_distinct": 715
+            }
+          },
+          "status": "estimated",
+          "rho": 0.10163397565706259,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "CXCL1": {
+              "n_nonfinite": 0,
+              "n_distinct": 14
+            }
+          },
+          "status": "estimated",
+          "rho": 0.8573871258144405,
+          "ci95": [
+            0.6885150091243931,
+            0.9380632586349795
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|CXCL2",
+        "cohort": "lai",
+        "gene": "CXCL2",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "CXCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 8321
+            }
+          },
+          "status": "estimated",
+          "rho": 0.45691576689665,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "CXCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            }
+          },
+          "status": "estimated",
+          "rho": 0.929245283018868,
+          "ci95": [
+            0.8380430711500807,
+            0.9699293576111119
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|CXCL3",
+        "cohort": "lai",
+        "gene": "CXCL3",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "CXCL3": {
+              "n_nonfinite": 0,
+              "n_distinct": 1849
+            }
+          },
+          "status": "estimated",
+          "rho": 0.18851638826667463,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "CXCL3": {
+              "n_nonfinite": 0,
+              "n_distinct": 18
+            }
+          },
+          "status": "estimated",
+          "rho": 0.8973445049171038,
+          "ci95": [
+            0.7699262477192276,
+            0.9559527826958263
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|CXCL6",
+        "cohort": "lai",
+        "gene": "CXCL6",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "CXCL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 4
+            }
+          },
+          "status": "estimated",
+          "rho": -0.005152257390688487,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "CXCL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 3
+            }
+          },
+          "status": "estimated",
+          "rho": 0.10331128367682231,
+          "ci95": [
+            -0.3226373560390422,
+            0.4944630281217545
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|IL6",
+        "cohort": "lai",
+        "gene": "IL6",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "IL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 2607
+            }
+          },
+          "status": "estimated",
+          "rho": 0.1546915716892187,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "IL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 16
+            }
+          },
+          "status": "estimated",
+          "rho": 0.9288425001769859,
+          "ci95": [
+            0.8371649256601926,
+            0.9697545446561544
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|CXCL8",
+        "cohort": "lai",
+        "gene": "CXCL8",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "CXCL8": {
+              "n_nonfinite": 0,
+              "n_distinct": 964
+            }
+          },
+          "status": "estimated",
+          "rho": 0.11104051952260043,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "CXCL8": {
+              "n_nonfinite": 0,
+              "n_distinct": 10
+            }
+          },
+          "status": "estimated",
+          "rho": 0.7318736168577438,
+          "ci95": [
+            0.4577657068545477,
+            0.8789243653487516
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|SERPINE1",
+        "cohort": "lai",
+        "gene": "SERPINE1",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "SERPINE1": {
+              "n_nonfinite": 0,
+              "n_distinct": 2019
+            }
+          },
+          "status": "estimated",
+          "rho": 0.06530757384832453,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "SERPINE1": {
+              "n_nonfinite": 0,
+              "n_distinct": 22
+            }
+          },
+          "status": "estimated",
+          "rho": 0.7101825921982082,
+          "ci95": [
+            0.4213093202279925,
+            0.8682243642439731
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|MMP1",
+        "cohort": "lai",
+        "gene": "MMP1",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "MMP1": {
+              "n_nonfinite": 0,
+              "n_distinct": 81
+            }
+          },
+          "status": "estimated",
+          "rho": -0.017022246092743262,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "MMP1": {
+              "n_nonfinite": 0,
+              "n_distinct": 7
+            }
+          },
+          "status": "estimated",
+          "rho": 0.5398199010406102,
+          "ci95": [
+            0.16413387004387792,
+            0.77874381934855
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|MMP3",
+        "cohort": "lai",
+        "gene": "MMP3",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "MMP3": {
+              "n_nonfinite": 0,
+              "n_distinct": 58
+            }
+          },
+          "status": "estimated",
+          "rho": 0.006900668154594793,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "MMP3": {
+              "n_nonfinite": 0,
+              "n_distinct": 6
+            }
+          },
+          "status": "estimated",
+          "rho": 0.43357188776559863,
+          "ci95": [
+            0.026011936367728975,
+            0.7175403734311161
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|PLAU",
+        "cohort": "lai",
+        "gene": "PLAU",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "PLAU": {
+              "n_nonfinite": 0,
+              "n_distinct": 2910
+            }
+          },
+          "status": "estimated",
+          "rho": 0.06354319104962153,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "PLAU": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            }
+          },
+          "status": "estimated",
+          "rho": 0.5918570009930485,
+          "ci95": [
+            0.23761997666735615,
+            0.807147207081585
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "lai|PLAUR",
+        "cohort": "lai",
+        "gene": "PLAUR",
+        "group_field": "sample",
+        "n_observations": 16157,
+        "n_samples": 23,
+        "observation_level": {
+          "N": 16157,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 11572
+            },
+            "PLAUR": {
+              "n_nonfinite": 0,
+              "n_distinct": 1772
+            }
+          },
+          "status": "estimated",
+          "rho": 0.04597866562500813,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 23,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 20
+            },
+            "PLAUR": {
+              "n_nonfinite": 0,
+              "n_distinct": 22
+            }
+          },
+          "status": "estimated",
+          "rho": 0.679466637739688,
+          "ci95": [
+            0.37123372280155403,
+            0.8528167374045756
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|CCL2",
+        "cohort": "kedlian_endothelial",
+        "gene": "CCL2",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "CCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 3648
+            }
+          },
+          "status": "estimated",
+          "rho": 0.4008984879907085,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.5034965034965035,
+          "ci95": [
+            -0.09902862596962546,
+            0.8358714842913006
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|CXCL1",
+        "cohort": "kedlian_endothelial",
+        "gene": "CXCL1",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "CXCL1": {
+              "n_nonfinite": 0,
+              "n_distinct": 827
+            }
+          },
+          "status": "estimated",
+          "rho": 0.1492935669740941,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL1": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.4125874125874127,
+          "ci95": [
+            -0.21137277111413225,
+            0.7976283376098025
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|CXCL2",
+        "cohort": "kedlian_endothelial",
+        "gene": "CXCL2",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "CXCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 4691
+            }
+          },
+          "status": "estimated",
+          "rho": 0.3040897181177152,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.6363636363636365,
+          "ci95": [
+            0.09838605550966745,
+            0.8865073184257166
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|CXCL3",
+        "cohort": "kedlian_endothelial",
+        "gene": "CXCL3",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "CXCL3": {
+              "n_nonfinite": 0,
+              "n_distinct": 1916
+            }
+          },
+          "status": "estimated",
+          "rho": 0.2797518903649692,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL3": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.8321678321678322,
+          "ci95": [
+            0.4943583602728489,
+            0.9516024712218991
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|CXCL6",
+        "cohort": "kedlian_endothelial",
+        "gene": "CXCL6",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "CXCL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 16
+            }
+          },
+          "status": "estimated",
+          "rho": 0.0004289044579417508,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 4
+            }
+          },
+          "status": "estimated",
+          "rho": -0.2570105591220147,
+          "ci95": [
+            -0.7241129547179469,
+            0.37172952835502754
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|IL6",
+        "cohort": "kedlian_endothelial",
+        "gene": "IL6",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "IL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 2306
+            }
+          },
+          "status": "estimated",
+          "rho": 0.3340972815538149,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "IL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.6293706293706295,
+          "ci95": [
+            0.0868207973056528,
+            0.8839837111321488
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|CXCL8",
+        "cohort": "kedlian_endothelial",
+        "gene": "CXCL8",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "CXCL8": {
+              "n_nonfinite": 0,
+              "n_distinct": 882
+            }
+          },
+          "status": "estimated",
+          "rho": 0.13908182025643648,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL8": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.6013986013986015,
+          "ci95": [
+            0.04197735235471433,
+            0.8737386944137968
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|SERPINE1",
+        "cohort": "kedlian_endothelial",
+        "gene": "SERPINE1",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "SERPINE1": {
+              "n_nonfinite": 0,
+              "n_distinct": 1253
+            }
+          },
+          "status": "estimated",
+          "rho": 0.07023652575105213,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "SERPINE1": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": -0.34965034965034975,
+          "ci95": [
+            -0.7692053390948541,
+            0.28055831463653497
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|MMP1",
+        "cohort": "kedlian_endothelial",
+        "gene": "MMP1",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "MMP1": {
+              "n_nonfinite": 0,
+              "n_distinct": 27
+            }
+          },
+          "status": "estimated",
+          "rho": 0.030948241192073674,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "MMP1": {
+              "n_nonfinite": 0,
+              "n_distinct": 7
+            }
+          },
+          "status": "estimated",
+          "rho": 0.38443006707558064,
+          "ci95": [
+            -0.2431183479984056,
+            0.7851201441790073
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|MMP3",
+        "cohort": "kedlian_endothelial",
+        "gene": "MMP3",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "MMP3": {
+              "n_nonfinite": 0,
+              "n_distinct": 41
+            }
+          },
+          "status": "estimated",
+          "rho": 0.018235646821107773,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "MMP3": {
+              "n_nonfinite": 0,
+              "n_distinct": 4
+            }
+          },
+          "status": "estimated",
+          "rho": 0.055073691240431724,
+          "ci95": [
+            -0.5357702403138614,
+            0.6097119948150076
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|PLAU",
+        "cohort": "kedlian_endothelial",
+        "gene": "PLAU",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "PLAU": {
+              "n_nonfinite": 0,
+              "n_distinct": 1265
+            }
+          },
+          "status": "estimated",
+          "rho": 0.008414678462524649,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "PLAU": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": -0.2867132867132868,
+          "ci95": [
+            -0.7390191766875948,
+            0.3437614833801124
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_endothelial|PLAUR",
+        "cohort": "kedlian_endothelial",
+        "gene": "PLAUR",
+        "group_field": "donor_id",
+        "n_observations": 8839,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 8839,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 6704
+            },
+            "PLAUR": {
+              "n_nonfinite": 0,
+              "n_distinct": 1083
+            }
+          },
+          "status": "estimated",
+          "rho": 0.054798418378478965,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "PLAUR": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": -0.18181818181818185,
+          "ci95": [
+            -0.6843208742736547,
+            0.4377717477728751
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|CCL2",
+        "cohort": "kedlian_fibroblast",
+        "gene": "CCL2",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "CCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 4757
+            }
+          },
+          "status": "estimated",
+          "rho": 0.34003954919536455,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.4055944055944056,
+          "ci95": [
+            -0.21938175096996615,
+            0.7945524776686881
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|CXCL1",
+        "cohort": "kedlian_fibroblast",
+        "gene": "CXCL1",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "CXCL1": {
+              "n_nonfinite": 0,
+              "n_distinct": 1275
+            }
+          },
+          "status": "estimated",
+          "rho": 0.20235516901079714,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL1": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.5734265734265735,
+          "ci95": [
+            -0.0007200641933293929,
+            0.8632461897103543
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|CXCL2",
+        "cohort": "kedlian_fibroblast",
+        "gene": "CXCL2",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "CXCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 2666
+            }
+          },
+          "status": "estimated",
+          "rho": 0.34164666237632246,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL2": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.5524475524475525,
+          "ci95": [
+            -0.031425832736980595,
+            0.8552089531725027
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|CXCL3",
+        "cohort": "kedlian_fibroblast",
+        "gene": "CXCL3",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "CXCL3": {
+              "n_nonfinite": 0,
+              "n_distinct": 845
+            }
+          },
+          "status": "estimated",
+          "rho": 0.1800716098593906,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL3": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.5454545454545455,
+          "ci95": [
+            -0.041421902895567984,
+            0.8524971195612452
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|CXCL6",
+        "cohort": "kedlian_fibroblast",
+        "gene": "CXCL6",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "CXCL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 241
+            }
+          },
+          "status": "estimated",
+          "rho": 0.06056876332834193,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.5104895104895105,
+          "ci95": [
+            -0.08970000424569323,
+            0.8386854280545465
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|IL6",
+        "cohort": "kedlian_fibroblast",
+        "gene": "IL6",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "IL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 1352
+            }
+          },
+          "status": "estimated",
+          "rho": 0.24784875787558835,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "IL6": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": -0.04895104895104895,
+          "ci95": [
+            -0.6058405475462397,
+            0.5401328301011957
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|CXCL8",
+        "cohort": "kedlian_fibroblast",
+        "gene": "CXCL8",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "CXCL8": {
+              "n_nonfinite": 0,
+              "n_distinct": 473
+            }
+          },
+          "status": "estimated",
+          "rho": 0.12470365678212383,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "CXCL8": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.4895104895104896,
+          "ci95": [
+            -0.11737347161728645,
+            0.8301906978037916
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|SERPINE1",
+        "cohort": "kedlian_fibroblast",
+        "gene": "SERPINE1",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "SERPINE1": {
+              "n_nonfinite": 0,
+              "n_distinct": 2263
+            }
+          },
+          "status": "estimated",
+          "rho": 0.03424448397273184,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "SERPINE1": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": -0.0979020979020979,
+          "ci95": [
+            -0.6360727703298213,
+            0.5043451936302723
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|MMP1",
+        "cohort": "kedlian_fibroblast",
+        "gene": "MMP1",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "MMP1": {
+              "n_nonfinite": 0,
+              "n_distinct": 54
+            }
+          },
+          "status": "estimated",
+          "rho": -0.021073128858605312,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "MMP1": {
+              "n_nonfinite": 0,
+              "n_distinct": 6
+            }
+          },
+          "status": "estimated",
+          "rho": 0.14816194208498978,
+          "ci95": [
+            -0.4653141162865302,
+            0.6654844240838735
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|MMP3",
+        "cohort": "kedlian_fibroblast",
+        "gene": "MMP3",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "MMP3": {
+              "n_nonfinite": 0,
+              "n_distinct": 1274
+            }
+          },
+          "status": "estimated",
+          "rho": -0.1024241966578007,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "MMP3": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": -0.4055944055944056,
+          "ci95": [
+            -0.7945524776686881,
+            0.21938175096996615
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|PLAU",
+        "cohort": "kedlian_fibroblast",
+        "gene": "PLAU",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "PLAU": {
+              "n_nonfinite": 0,
+              "n_distinct": 4251
+            }
+          },
+          "status": "estimated",
+          "rho": 0.17753724998177522,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "PLAU": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.5804195804195805,
+          "ci95": [
+            0.009761575119239868,
+            0.8658930068359673
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      },
+      {
+        "key": "kedlian_fibroblast|PLAUR",
+        "cohort": "kedlian_fibroblast",
+        "gene": "PLAUR",
+        "group_field": "DonorID",
+        "n_observations": 18227,
+        "n_samples": 12,
+        "observation_level": {
+          "N": 18227,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12633
+            },
+            "PLAUR": {
+              "n_nonfinite": 0,
+              "n_distinct": 3148
+            }
+          },
+          "status": "estimated",
+          "rho": 0.1640683185375487,
+          "interval": "none: descriptive observation-level estimate (no interval or p-value)"
+        },
+        "sample_level": {
+          "N": 12,
+          "field_degeneracy": {
+            "JUNB": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            },
+            "PLAUR": {
+              "n_nonfinite": 0,
+              "n_distinct": 12
+            }
+          },
+          "status": "estimated",
+          "rho": 0.7692307692307694,
+          "ci95": [
+            0.34970501652088365,
+            0.9317858796704066
+          ],
+          "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed"
+        }
+      }
+    ],
+    "n_slots": 36,
+    "n_estimated": {
+      "observation_level": 36,
+      "sample_level": 36
+    },
+    "technical_failures": [],
+    "violations": [],
+    "status": "completed",
+    "warnings": []
+  },
+  "supplementary_table_s1": {
+    "sha256": "1e55ffe0185ca41cde3953f5e34d608d82914dc7930a8427f8466f7a40e590ca",
+    "rows": 36,
+    "precision": "rho and interval endpoints rounded to 3 decimals; full precision in results.json"
+  },
+  "failed_arms": [],
+  "interpretation_limits": [
+    "One deterministic run; no seed, no p-values, no inferential direction test.",
+    "Approximate Fisher-z intervals apply the Pearson standard error to Spearman rho over sample means; observation-level rho is descriptive.",
+    "The archive gate establishes numerical agreement with the archived labels and rho, not byte identity of the archived input.",
+    "Sample labels are recorded identifiers, not verified independent people; masks, genes and the two Kedlian compartments overlap and are not independent replication.",
+    "Differences between the older correlations are descriptive; they do not identify causal contributions of membership, technology or expression."
+  ],
+  "provenance": {
+    "script_sha256": "cfb3ac8f5f61bd2dee495a08d36c29a282fa5d30c5ffbab1c4fa7a9aaaf812b4",
+    "brief_sha256": "b1e33d8f6aa33d5e948afeb98d749fd4bffbc014e51f3c1fe3670c70660124fb",
+    "design_sha256": "e68d514d040f324a6710558615eb39597815c027f53596a6384b08dbf16d2a8d",
+    "manifest_sha256": "6d667b0673fc9df87f63bdd4a974727f722ed6e3f53dec1ddfdfb82e23a1c096",
+    "archived_code_executed": false
+  },
+  "environment": {
+    "python": "3.13.12",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "packages": {
+      "anndata": "0.12.10",
+      "h5py": "3.16.0",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "PyYAML": "6.0.2"
+    },
+    "cpu_affinity": [
+      0,
+      1
+    ],
+    "thread_env": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2"
+    },
+    "peak_rss_gb": 0.4774589538574219,
+    "gpu": "not used",
+    "network": "not used",
+    "started_utc": "2026-11-18T04:21:45.963191+00:00",
+    "finished_utc": "2026-11-18T04:22:09.820705+00:00",
+    "elapsed_seconds": 23.857516801916063
+  }
+}

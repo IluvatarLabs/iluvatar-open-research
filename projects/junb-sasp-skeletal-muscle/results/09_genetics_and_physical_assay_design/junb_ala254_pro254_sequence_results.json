@@ -1,0 +1,241 @@
+{
+  "iteration": 86,
+  "experiment_ids": [
+    "exp_086_citation_trace",
+    "exp_086_canonical_coordinates"
+  ],
+  "status": "completed",
+  "seeds": [],
+  "runs": 1,
+  "provenance": {
+    "script_sha256": "e4257160d6e893ab71246a154e742244375fee909cb48c4c3fd9f0eafd3cbd41",
+    "script_git_status": "clean",
+    "registered_files_changed_since_registration": "none",
+    "sha256": {
+      "brief.md": "5a0021b543da837c5e7ef47dddb1a25e4a6a2d1fe6b4d190fd05d02e924815a6",
+      "design.yaml": "ce5c09b4a866a2a51a58fe26af51e789bffdff04c644aafdc59b12266c90cd35"
+    }
+  },
+  "exp_086_canonical_coordinates": {
+    "status": "completed",
+    "inputs": {
+      "human": {
+        "path": "data/runs/iteration_086/sources/uniprot_9606.json",
+        "bytes": 41121,
+        "sha256": "9efddb07fa586346462a2558ffda0e18d850e16499faa041366021aea3be1af1",
+        "expected_sha256": "9efddb07fa586346462a2558ffda0e18d850e16499faa041366021aea3be1af1",
+        "match": true
+      },
+      "mouse": {
+        "path": "data/runs/iteration_086/sources/uniprot_10090.json",
+        "bytes": 33388,
+        "sha256": "89c92b103289ac15b379031843cbf62288cdf46558ee273535fdcf2b429049fd",
+        "expected_sha256": "89c92b103289ac15b379031843cbf62288cdf46558ee273535fdcf2b429049fd",
+        "match": true
+      }
+    },
+    "species": {
+      "human": {
+        "status": "completed",
+        "accession": "P17275",
+        "entry_type": "UniProtKB reviewed (Swiss-Prot)",
+        "uniprotkb_id": "JUNB_HUMAN",
+        "taxon": 9606,
+        "organism": "Homo sapiens",
+        "genes": [
+          "JUNB"
+        ],
+        "sequence_version": 1,
+        "entry_version": 240,
+        "last_sequence_update": "1990-08-01",
+        "length": 347,
+        "uniprot_md5": "937B4733E8E92ECBED50CCB28D0A5443",
+        "residues": [
+          {
+            "position": 102,
+            "residue": "T",
+            "role": "coordinate context only"
+          },
+          {
+            "position": 104,
+            "residue": "T",
+            "role": "coordinate context only"
+          },
+          {
+            "position": 254,
+            "residue": "A",
+            "role": "registered target"
+          }
+        ],
+        "literal_thr254": "ruled_out_in_this_sequence"
+      },
+      "mouse": {
+        "status": "completed",
+        "accession": "P09450",
+        "entry_type": "UniProtKB reviewed (Swiss-Prot)",
+        "uniprotkb_id": "JUNB_MOUSE",
+        "taxon": 10090,
+        "organism": "Mus musculus",
+        "genes": [
+          "Junb"
+        ],
+        "sequence_version": 1,
+        "entry_version": 212,
+        "last_sequence_update": "1989-07-01",
+        "length": 344,
+        "uniprot_md5": "E3430BCE8138981A904C28E57E7551D5",
+        "residues": [
+          {
+            "position": 102,
+            "residue": "T",
+            "role": "coordinate context only"
+          },
+          {
+            "position": 104,
+            "residue": "T",
+            "role": "coordinate context only"
+          },
+          {
+            "position": 254,
+            "residue": "P",
+            "role": "registered target"
+          }
+        ],
+        "literal_thr254": "ruled_out_in_this_sequence"
+      }
+    }
+  },
+  "interpretation_limits": [
+    "One deterministic census of pinned objects; no seed, sampling, p-values, intervals or biological effect sizes.",
+    "Stored EXTRACTED edges count graph links, not how many claims rely on a paper; a link can describe a whole plan or an over-long excerpt.",
+    "An excerpt-boundary call concerns only the direct F07 link; it does not establish independence of the broader 069 ranking.",
+    "A canonical residue carries no tissue, time, proteoform, construct, kinase, occupancy or stability information; equal numbers in two species need not be homologous; 102 and 104 are context only."
+  ],
+  "environment": {
+    "python": "3.13.12",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "packages": {
+      "PyYAML": "6.0.2"
+    },
+    "sqlite": "3.46.1",
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ],
+    "gpu": "not used",
+    "network": "not used",
+    "started_utc": "2026-11-18T08:46:34.829190+00:00",
+    "finished_utc": "2026-11-18T08:46:35.039524+00:00",
+    "elapsed_seconds": 0.21033263904973865
+  }
+}

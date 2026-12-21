@@ -1,0 +1,5204 @@
+{
+  "exp_091_exercise": {
+    "status": "completed",
+    "hypothesis": "H091A",
+    "unit": "participant",
+    "crosswalk": {
+      "libraries": 185,
+      "title_suffix_visit": {
+        "1B": "rest",
+        "2B": "3hr_post",
+        "3B": "48hr_post"
+      },
+      "libraries_by_age_visit": {
+        "older": {
+          "rest": 50,
+          "3hr_post": 50,
+          "48hr_post": 13
+        },
+        "young": {
+          "rest": 30,
+          "3hr_post": 30,
+          "48hr_post": 12
+        }
+      },
+      "participants_by_age": {
+        "older": 50,
+        "young": 30
+      },
+      "three_visit_participants_by_age": {
+        "older": 13,
+        "young": 12
+      },
+      "participant_sex_by_age": {
+        "older": {
+          "female": 24,
+          "male": 26
+        },
+        "young": {
+          "female": 15,
+          "male": 15
+        }
+      },
+      "tissue": [
+        "Skeletal muscle"
+      ],
+      "processing_batch": "not recorded by GEO"
+    },
+    "matrix": {
+      "rows": 64253,
+      "libraries": 185,
+      "entries": 11886805,
+      "excluded_columns": [
+        "Gene_Index",
+        "Length"
+      ],
+      "nonintegral_entries": 0,
+      "zero_entries": 6700194,
+      "max_entry": 5389980.0,
+      "column_sum_range": [
+        37524855.0,
+        90687658.0
+      ],
+      "detected_rows_range": [
+        25079,
+        30118
+      ],
+      "panel_rows": {
+        "CCL2": "ENSG00000108691@CCL2@34255218@34257203",
+        "CXCL1": "ENSG00000163739@CXCL1@73869393@73871242",
+        "CXCL2": "ENSG00000081041@CXCL2@74097035@74099293",
+        "CXCL3": "ENSG00000163734@CXCL3@74036589@74038807",
+        "CXCL6": "ENSG00000124875@CXCL6@73836497@73849064",
+        "IL6": "ENSG00000136244@IL6@22725884@22732002",
+        "CXCL8": "ENSG00000169429@CXCL8@73740506@73743716",
+        "SERPINE1": "ENSG00000106366@SERPINE1@101127089@101139266",
+        "MMP1": "ENSG00000196611@MMP1@102789920@102798160",
+        "MMP3": "ENSG00000149968@MMP3@102835801@102843803",
+        "PLAU": "ENSG00000122861@PLAU@73909177@73917497",
+        "PLAUR": "ENSG00000011422@PLAUR@43646095@43670547"
+      }
+    },
+    "outputs": {
+      "score": "mean over the twelve genes of log2(1 + 1e6 * value / full column sum)",
+      "rest_to_3hr_post": {
+        "older": {
+          "mean_score": {
+            "rest": 0.7922391775164561,
+            "3hr_post": 0.9709456459794308
+          },
+          "change": {
+            "n": 50,
+            "mean": 0.17870646846297447,
+            "sd": 0.22327943345539014,
+            "ci95": [
+              0.11525115557808452,
+              0.24216178134786442
+            ],
+            "median": 0.17015976201680882,
+            "quartiles": [
+              0.03695720848588191,
+              0.28900066842138233
+            ],
+            "range": [
+              -0.32286495841786567,
+              0.7946041081303953
+            ],
+            "signs": {
+              "positive": 42,
+              "negative": 8,
+              "zero": 0
+            }
+          }
+        },
+        "young": {
+          "mean_score": {
+            "rest": 0.7423095950416074,
+            "3hr_post": 0.9407807141176647
+          },
+          "change": {
+            "n": 30,
+            "mean": 0.198471119076057,
+            "sd": 0.2902880381264086,
+            "ci95": [
+              0.09007578421218676,
+              0.30686645393992723
+            ],
+            "median": 0.12805989601022594,
+            "quartiles": [
+              0.013319393312240885,
+              0.30970715108300306
+            ],
+            "range": [
+              -0.22677147585423285,
+              1.0496203137697426
+            ],
+            "signs": {
+              "positive": 23,
+              "negative": 7,
+              "zero": 0
+            }
+          }
+        }
+      },
+      "older_minus_young_mean_change": -0.019764650613082524,
+      "primary_sensitivity": {
+        "leave_one_participant_out_range": [
+          0.16613712887792503,
+          0.18894262003197115
+        ],
+        "leave_one_gene_out": {
+          "by_omitted_gene": {
+            "CCL2": 0.1381862928659117,
+            "CXCL1": 0.18778924368901076,
+            "CXCL2": 0.18938786259914153,
+            "CXCL3": 0.19214688988560036,
+            "CXCL6": 0.1931083436362608,
+            "IL6": 0.19203275090283248,
+            "CXCL8": 0.17942023959021547,
+            "SERPINE1": 0.1702306213284527,
+            "MMP1": 0.19697373355417394,
+            "MMP3": 0.17924799274177627,
+            "PLAU": 0.15236349242672026,
+            "PLAUR": 0.17359015833559682
+          },
+          "range": [
+            0.1381862928659117,
+            0.19697373355417394
+          ]
+        },
+        "gene_mean_changes": {
+          "CCL2": 0.6244284000306647,
+          "CXCL1": 0.07879594097657444,
+          "CXCL2": 0.06121113296513622,
+          "CXCL3": 0.030861832814089104,
+          "CXCL6": 0.020285841556824176,
+          "IL6": 0.03211736162453582,
+          "CXCL8": 0.17085498606332294,
+          "SERPINE1": 0.27194078694271306,
+          "MMP1": -0.02223344754021996,
+          "MMP3": 0.17274970139615442,
+          "PLAU": 0.4684792048617702,
+          "PLAUR": 0.23498587986412808
+        },
+        "rank_fraction": {
+          "n": 50,
+          "rows_ranked": 64253,
+          "mean_change": 0.024891431787880204
+        }
+      },
+      "three_visit_subsets": {
+        "older": {
+          "participants": [
+            "BEL997",
+            "BOH319",
+            "BRA782",
+            "BUC505",
+            "BUR210",
+            "CHA447",
+            "DER052",
+            "DOD388",
+            "HEI348",
+            "HEI605",
+            "HOO917",
+            "LAM977",
+            "TOB905"
+          ],
+          "mean_score": {
+            "rest": 0.816439915313335,
+            "3hr_post": 0.9905298109618399,
+            "48hr_post": 1.307903280957677
+          },
+          "changes": {
+            "3hr_post-rest": {
+              "n": 13,
+              "mean": 0.17408989564850474,
+              "sd": 0.2152086252196763,
+              "ci95": [
+                0.044040624993626765,
+                0.3041391663033827
+              ],
+              "median": 0.12061591801249683,
+              "quartiles": [
+                0.07231688978244455,
+                0.20882133505519862
+              ],
+              "range": [
+                -0.09713639146262953,
+                0.7946041081303953
+              ],
+              "signs": {
+                "positive": 12,
+                "negative": 1,
+                "zero": 0
+              }
+            },
+            "48hr_post-rest": {
+              "n": 13,
+              "mean": 0.491463365644342,
+              "sd": 0.32685290465278516,
+              "ci95": [
+                0.2939481321441341,
+                0.6889785991445498
+              ],
+              "median": 0.49335198350847875,
+              "quartiles": [
+                0.26505337988070643,
+                0.7746376354412223
+              ],
+              "range": [
+                -0.1094137398261017,
+                0.9359510009271145
+              ],
+              "signs": {
+                "positive": 12,
+                "negative": 1,
+                "zero": 0
+              }
+            },
+            "48hr_post-3hr_post": {
+              "n": 13,
+              "mean": 0.3173734699958372,
+              "sd": 0.43233535516185073,
+              "ci95": [
+                0.05611582960282685,
+                0.5786311103888475
+              ],
+              "median": 0.19901909436114162,
+              "quartiles": [
+                0.03502100088642002,
+                0.7560502880786261
+              ],
+              "range": [
+                -0.3695978032961522,
+                0.8418612320989763
+              ],
+              "signs": {
+                "positive": 10,
+                "negative": 3,
+                "zero": 0
+              }
+            }
+          }
+        },
+        "young": {
+          "participants": [
+            "BER395",
+            "CUR267",
+            "DAV433",
+            "DOW515",
+            "DUD877",
+            "DZI988",
+            "MAR474",
+            "PAT977",
+            "RIC717",
+            "THO540",
+            "VAS331",
+            "VU819"
+          ],
+          "mean_score": {
+            "rest": 0.8014682129486489,
+            "3hr_post": 0.9312667437859655,
+            "48hr_post": 1.1102144880066014
+          },
+          "changes": {
+            "3hr_post-rest": {
+              "n": 12,
+              "mean": 0.1297985308373166,
+              "sd": 0.15853465504247197,
+              "ci95": [
+                0.02907041663230807,
+                0.23052664504232512
+              ],
+              "median": 0.1030171728246706,
+              "quartiles": [
+                -0.0009736266600620103,
+                0.22092190853129826
+              ],
+              "range": [
+                -0.0913143480466958,
+                0.4145201702249899
+              ],
+              "signs": {
+                "positive": 9,
+                "negative": 3,
+                "zero": 0
+              }
+            },
+            "48hr_post-rest": {
+              "n": 12,
+              "mean": 0.30874627505795244,
+              "sd": 0.39791849845699506,
+              "ci95": [
+                0.055920923111252074,
+                0.5615716270046528
+              ],
+              "median": 0.20203922573286986,
+              "quartiles": [
+                -0.015960366238656293,
+                0.5248584916998169
+              ],
+              "range": [
+                -0.11455438486134228,
+                1.0408893776233186
+              ],
+              "signs": {
+                "positive": 8,
+                "negative": 4,
+                "zero": 0
+              }
+            },
+            "48hr_post-3hr_post": {
+              "n": 12,
+              "mean": 0.17894774422063586,
+              "sd": 0.3674294370525138,
+              "ci95": [
+                -0.054505782314571066,
+                0.41240127075584276
+              ],
+              "median": 0.08766365361002976,
+              "quartiles": [
+                -0.12818783716101376,
+                0.39696978367983293
+              ],
+              "range": [
+                -0.17555738874112436,
+                0.9409150773153032
+              ],
+              "signs": {
+                "positive": 6,
+                "negative": 6,
+                "zero": 0
+              }
+            }
+          }
+        }
+      },
+      "decision": {
+        "primary": "older mean 3hr_post minus rest panel change",
+        "literal_sign": "positive",
+        "finite_file_prediction": "met",
+        "ci95": [
+          0.11525115557808452,
+          0.24216178134786442
+        ],
+        "rank_mean_change": 0.024891431787880204,
+        "cohort_direction": "rise_supported"
+      }
+    },
+    "participants": {
+      "ADL867": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "ADL867-1B",
+          "3hr_post": "ADL867-2B"
+        },
+        "score": {
+          "rest": 0.7579547706878262,
+          "3hr_post": 0.7287313662487196
+        },
+        "rank_score": {
+          "rest": 0.6205799729195525,
+          "3hr_post": 0.6707481881520448
+        }
+      },
+      "AFZ519": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "AFZ519-1B",
+          "3hr_post": "AFZ519-2B"
+        },
+        "score": {
+          "rest": 0.703828850897334,
+          "3hr_post": 0.882712499488246
+        }
+      },
+      "ARK583": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "ARK583-1B",
+          "3hr_post": "ARK583-2B"
+        },
+        "score": {
+          "rest": 0.6132695632341127,
+          "3hr_post": 0.8255963931967704
+        }
+      },
+      "ARM341": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "ARM341-1B",
+          "3hr_post": "ARM341-2B"
+        },
+        "score": {
+          "rest": 0.841163551896385,
+          "3hr_post": 0.7351467508224818
+        },
+        "rank_score": {
+          "rest": 0.7265860478628753,
+          "3hr_post": 0.6524675890619892
+        }
+      },
+      "ARM897": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "ARM897-1B",
+          "3hr_post": "ARM897-2B"
+        },
+        "score": {
+          "rest": 0.8330875016505094,
+          "3hr_post": 1.001864490006997
+        },
+        "rank_score": {
+          "rest": 0.6807561514637448,
+          "3hr_post": 0.7092814083907885
+        }
+      },
+      "ATK159": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "ATK159-1B",
+          "3hr_post": "ATK159-2B"
+        },
+        "score": {
+          "rest": 0.7659651703014113,
+          "3hr_post": 0.8981367383130259
+        },
+        "rank_score": {
+          "rest": 0.619300525526694,
+          "3hr_post": 0.7049236352128824
+        }
+      },
+      "BEC565": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "BEC565-1B",
+          "3hr_post": "BEC565-2B"
+        },
+        "score": {
+          "rest": 1.0746579302860226,
+          "3hr_post": 0.8287771289098825
+        },
+        "rank_score": {
+          "rest": 0.731208400126583,
+          "3hr_post": 0.70987152350863
+        }
+      },
+      "BEC999": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "BEC999-1B",
+          "3hr_post": "BEC999-2B"
+        },
+        "score": {
+          "rest": 0.7270019539677,
+          "3hr_post": 1.0252047359157672
+        },
+        "rank_score": {
+          "rest": 0.7119777805446179,
+          "3hr_post": 0.7000970123314604
+        }
+      },
+      "BEL997": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "BEL997-1B",
+          "3hr_post": "BEL997-2B",
+          "48hr_post": "BEL997-3B"
+        },
+        "score": {
+          "rest": 0.6980092830106545,
+          "3hr_post": 1.4926133911410497,
+          "48hr_post": 1.2804999341424248
+        },
+        "rank_score": {
+          "rest": 0.6915987061563923,
+          "3hr_post": 0.7519019864182735
+        }
+      },
+      "BER395": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "BER395-1B",
+          "3hr_post": "BER395-2B",
+          "48hr_post": "BER395-3B"
+        },
+        "score": {
+          "rest": 0.7528596830005028,
+          "3hr_post": 1.1673798532254926,
+          "48hr_post": 1.7937490606238213
+        }
+      },
+      "BIL937": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "BIL937-1B",
+          "3hr_post": "BIL937-2B"
+        },
+        "score": {
+          "rest": 0.7112094801879315,
+          "3hr_post": 0.8266808133458673
+        }
+      },
+      "BOH319": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "BOH319-1B",
+          "3hr_post": "BOH319-2B",
+          "48hr_post": "BOH319-3B"
+        },
+        "score": {
+          "rest": 1.1532968302055495,
+          "3hr_post": 1.4134808936756,
+          "48hr_post": 1.0438830903794478
+        },
+        "rank_score": {
+          "rest": 0.6618342074818815,
+          "3hr_post": 0.7613003802675881
+        }
+      },
+      "BRA730": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "BRA730-1B",
+          "3hr_post": "BRA730-2B"
+        },
+        "score": {
+          "rest": 0.8014334119538468,
+          "3hr_post": 1.0147515726989822
+        },
+        "rank_score": {
+          "rest": 0.6790830778329416,
+          "3hr_post": 0.7073651554531825
+        }
+      },
+      "BRA782": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "BRA782-1B",
+          "3hr_post": "BRA782-2B",
+          "48hr_post": "BRA782-3B"
+        },
+        "score": {
+          "rest": 0.7911070569980497,
+          "3hr_post": 0.9893986975077578,
+          "48hr_post": 1.0244196983941778
+        },
+        "rank_score": {
+          "rest": 0.7067497496874334,
+          "3hr_post": 0.71939118277227
+        }
+      },
+      "BUC505": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "BUC505-1B",
+          "3hr_post": "BUC505-2B",
+          "48hr_post": "BUC505-3B"
+        },
+        "score": {
+          "rest": 0.8446159215919252,
+          "3hr_post": 1.0352305761450198,
+          "48hr_post": 1.1670127803205943
+        },
+        "rank_score": {
+          "rest": 0.6716009369212332,
+          "3hr_post": 0.6975484931961672
+        }
+      },
+      "BUR210": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "BUR210-1B",
+          "3hr_post": "BUR210-2B",
+          "48hr_post": "BUR210-3B"
+        },
+        "score": {
+          "rest": 0.9467752575797146,
+          "3hr_post": 1.0673911755922114,
+          "48hr_post": 0.9827030888100761
+        },
+        "rank_score": {
+          "rest": 0.6447798805762636,
+          "3hr_post": 0.6624210802089657
+        }
+      },
+      "CAM113": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "CAM113-1B",
+          "3hr_post": "CAM113-2B"
+        },
+        "score": {
+          "rest": 0.700653616268711,
+          "3hr_post": 0.7521814515885644
+        }
+      },
+      "CHA447": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "CHA447-1B",
+          "3hr_post": "CHA447-2B",
+          "48hr_post": "CHA447-3B"
+        },
+        "score": {
+          "rest": 0.7768849584445374,
+          "3hr_post": 0.985706293499736,
+          "48hr_post": 1.0419383383252439
+        },
+        "rank_score": {
+          "rest": 0.6251076473731448,
+          "3hr_post": 0.7156734575298689
+        }
+      },
+      "CLO122": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "CLO122-1B",
+          "3hr_post": "CLO122-2B"
+        },
+        "score": {
+          "rest": 0.7577064194714979,
+          "3hr_post": 0.9570628149541077
+        },
+        "rank_score": {
+          "rest": 0.6895683210641267,
+          "3hr_post": 0.6999627773541054
+        }
+      },
+      "COR775": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "COR775-1B",
+          "3hr_post": "COR775-2B"
+        },
+        "score": {
+          "rest": 0.7543824639675957,
+          "3hr_post": 0.8017045477689345
+        },
+        "rank_score": {
+          "rest": 0.6206720568170618,
+          "3hr_post": 0.6941627887673208
+        }
+      },
+      "CUR267": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "CUR267-1B",
+          "3hr_post": "CUR267-2B",
+          "48hr_post": "CUR267-3B"
+        },
+        "score": {
+          "rest": 0.6720675726403483,
+          "3hr_post": 0.8417756955225556,
+          "48hr_post": 1.162831620602043
+        }
+      },
+      "DAV433": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "DAV433-1B",
+          "3hr_post": "DAV433-2B",
+          "48hr_post": "DAV433-3B"
+        },
+        "score": {
+          "rest": 1.0053697264150243,
+          "3hr_post": 1.0064452008037996,
+          "48hr_post": 1.9473602781191028
+        }
+      },
+      "DER052": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "DER052-1B",
+          "3hr_post": "DER052-2B",
+          "48hr_post": "DER052-3B"
+        },
+        "score": {
+          "rest": 0.9259468516149005,
+          "3hr_post": 0.9445341989774968,
+          "48hr_post": 1.7005844870561229
+        },
+        "rank_score": {
+          "rest": 0.7027992207886532,
+          "3hr_post": 0.6902634896425069
+        }
+      },
+      "DEU843": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "DEU843-1B",
+          "3hr_post": "DEU843-2B"
+        },
+        "score": {
+          "rest": 0.8501871547669962,
+          "3hr_post": 1.0217296904441262
+        },
+        "rank_score": {
+          "rest": 0.7170378555605704,
+          "3hr_post": 0.7424653323580223
+        }
+      },
+      "DIE776": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "DIE776-1B",
+          "3hr_post": "DIE776-2B"
+        },
+        "score": {
+          "rest": 0.7885159168700288,
+          "3hr_post": 1.5504569464594438
+        },
+        "rank_score": {
+          "rest": 0.6507225343563724,
+          "3hr_post": 0.770109955955364
+        }
+      },
+      "DOD388": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "DOD388-1B",
+          "3hr_post": "DOD388-2B",
+          "48hr_post": "DOD388-3B"
+        },
+        "score": {
+          "rest": 0.8036146412538344,
+          "3hr_post": 0.7064782497912049,
+          "48hr_post": 1.4972716455392205
+        },
+        "rank_score": {
+          "rest": 0.6755683262519518,
+          "3hr_post": 0.6545984882677333
+        }
+      },
+      "DOW515": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "DOW515-1B",
+          "3hr_post": "DOW515-2B",
+          "48hr_post": "DOW515-3B"
+        },
+        "score": {
+          "rest": 0.8947649765563527,
+          "3hr_post": 0.8034506285096569,
+          "48hr_post": 1.203521559541636
+        }
+      },
+      "DUD877": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "DUD877-1B",
+          "3hr_post": "DUD877-2B",
+          "48hr_post": "DUD877-3B"
+        },
+        "score": {
+          "rest": 0.797530467776551,
+          "3hr_post": 0.8745367414577699,
+          "48hr_post": 0.7052016767177655
+        }
+      },
+      "DZI988": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "DZI988-1B",
+          "3hr_post": "DZI988-2B",
+          "48hr_post": "DZI988-3B"
+        },
+        "score": {
+          "rest": 0.6407291764375681,
+          "3hr_post": 0.6924417350242328,
+          "48hr_post": 0.6204469000281332
+        }
+      },
+      "EGG745": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "EGG745-1B",
+          "3hr_post": "EGG745-2B"
+        },
+        "score": {
+          "rest": 0.8790619909359473,
+          "3hr_post": 1.0472497326474721
+        },
+        "rank_score": {
+          "rest": 0.6630851218360752,
+          "3hr_post": 0.6847190014474033
+        }
+      },
+      "GER864": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "GER864-1B",
+          "3hr_post": "GER864-2B"
+        },
+        "score": {
+          "rest": 1.3062591762871496,
+          "3hr_post": 0.9833942178692839
+        },
+        "rank_score": {
+          "rest": 0.7091445795008275,
+          "3hr_post": 0.7054391753433044
+        }
+      },
+      "HAB770": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "HAB770-1B",
+          "3hr_post": "HAB770-2B"
+        },
+        "score": {
+          "rest": 0.8107635052095209,
+          "3hr_post": 1.337538124097098
+        },
+        "rank_score": {
+          "rest": 0.7053704366592481,
+          "3hr_post": 0.7660148164288049
+        }
+      },
+      "HAL404": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "HAL404-1B",
+          "3hr_post": "HAL404-2B"
+        },
+        "score": {
+          "rest": 0.7087065294185207,
+          "3hr_post": 0.9560040996834562
+        },
+        "rank_score": {
+          "rest": 0.6426515752831256,
+          "3hr_post": 0.674072287156501
+        }
+      },
+      "HAL405": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "HAL405-1B",
+          "3hr_post": "HAL405-2B"
+        },
+        "score": {
+          "rest": 0.6673716288820749,
+          "3hr_post": 1.0082137722177014
+        }
+      },
+      "HAN171": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "HAN171-1B",
+          "3hr_post": "HAN171-2B"
+        },
+        "score": {
+          "rest": 0.5988548936915103,
+          "3hr_post": 1.5322715490036753
+        }
+      },
+      "HAN172": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "HAN172-1B",
+          "3hr_post": "HAN172-2B"
+        },
+        "score": {
+          "rest": 0.83278140821743,
+          "3hr_post": 0.7568647828509024
+        },
+        "rank_score": {
+          "rest": 0.6420880477694946,
+          "3hr_post": 0.6887687475033591
+        }
+      },
+      "HEI348": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "HEI348-1B",
+          "3hr_post": "HEI348-2B",
+          "48hr_post": "HEI348-3B"
+        },
+        "score": {
+          "rest": 0.7152279201167197,
+          "3hr_post": 0.8093176889448578,
+          "48hr_post": 1.6511789210438341
+        },
+        "rank_score": {
+          "rest": 0.6794222319061626,
+          "3hr_post": 0.6684402544109483
+        }
+      },
+      "HEI605": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "HEI605-1B",
+          "3hr_post": "HEI605-2B",
+          "48hr_post": "HEI605-3B"
+        },
+        "score": {
+          "rest": 0.6075154157922629,
+          "3hr_post": 0.8949666951302309,
+          "48hr_post": 1.0939857894913725
+        },
+        "rank_score": {
+          "rest": 0.6586411010640228,
+          "3hr_post": 0.6763413122085091
+        }
+      },
+      "HOO343": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "HOO343-1B",
+          "3hr_post": "HOO343-2B"
+        },
+        "score": {
+          "rest": 0.6565879427172802,
+          "3hr_post": 0.6248073981361308
+        },
+        "rank_score": {
+          "rest": 0.6848279457768509,
+          "3hr_post": 0.6900267951172189
+        }
+      },
+      "HOO917": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "HOO917-1B",
+          "3hr_post": "HOO917-2B",
+          "48hr_post": "HOO917-3B"
+        },
+        "score": {
+          "rest": 0.8242811797111286,
+          "3hr_post": 0.8380606136884007,
+          "48hr_post": 1.6481895905435475
+        },
+        "rank_score": {
+          "rest": 0.674412738186025,
+          "3hr_post": 0.6247243967856234
+        }
+      },
+      "HUI996": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "HUI996-1B",
+          "3hr_post": "HUI996-2B"
+        },
+        "score": {
+          "rest": 0.6730980634511002,
+          "3hr_post": 0.9840069985381391
+        }
+      },
+      "JAS115": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "JAS115-1B",
+          "3hr_post": "JAS115-2B"
+        },
+        "score": {
+          "rest": 0.7466112818156699,
+          "3hr_post": 1.3366720063629522
+        },
+        "rank_score": {
+          "rest": 0.6840776565555954,
+          "3hr_post": 0.7495590348569975
+        }
+      },
+      "KOS224": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "KOS224-1B",
+          "3hr_post": "KOS224-2B"
+        },
+        "score": {
+          "rest": 0.905745741445628,
+          "3hr_post": 1.9553660552153707
+        }
+      },
+      "LAM977": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "LAM977-1B",
+          "3hr_post": "LAM977-2B",
+          "48hr_post": "LAM977-3B"
+        },
+        "score": {
+          "rest": 0.7424225106565836,
+          "3hr_post": 0.8147394004390281,
+          "48hr_post": 1.2357744941650624
+        },
+        "rank_score": {
+          "rest": 0.6114299462022524,
+          "3hr_post": 0.6733194040226397
+        }
+      },
+      "LAW733": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "LAW733-1B",
+          "3hr_post": "LAW733-2B"
+        },
+        "score": {
+          "rest": 0.7971794005885938,
+          "3hr_post": 1.0044186816270897
+        },
+        "rank_score": {
+          "rest": 0.7117501647134504,
+          "3hr_post": 0.7233909960105623
+        }
+      },
+      "LIN580": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "LIN580-1B",
+          "3hr_post": "LIN580-2B"
+        },
+        "score": {
+          "rest": 0.6812479724110818,
+          "3hr_post": 0.7312991224937194
+        }
+      },
+      "LOP737": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "LOP737-1B",
+          "3hr_post": "LOP737-2B"
+        },
+        "score": {
+          "rest": 0.7921073036032324,
+          "3hr_post": 0.5653358277489996
+        }
+      },
+      "MAR474": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "MAR474-1B",
+          "3hr_post": "MAR474-2B",
+          "48hr_post": "MAR474-3B"
+        },
+        "score": {
+          "rest": 1.021471664821054,
+          "3hr_post": 1.0077107612350864,
+          "48hr_post": 0.9069172799597117
+        }
+      },
+      "MOZ641": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "MOZ641-1B",
+          "3hr_post": "MOZ641-2B"
+        },
+        "score": {
+          "rest": 0.8513960185596763,
+          "3hr_post": 0.7464322549228358
+        },
+        "rank_score": {
+          "rest": 0.6923814192852213,
+          "3hr_post": 0.6648859456627186
+        }
+      },
+      "NOB524": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "NOB524-1B",
+          "3hr_post": "NOB524-2B"
+        },
+        "score": {
+          "rest": 0.6423393675835981,
+          "3hr_post": 1.3951700738730386
+        }
+      },
+      "PAR397": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "PAR397-1B",
+          "3hr_post": "PAR397-2B"
+        },
+        "score": {
+          "rest": 0.787979848870921,
+          "3hr_post": 0.8214820989183172
+        },
+        "rank_score": {
+          "rest": 0.6879626891610768,
+          "3hr_post": 0.6919871445691252
+        }
+      },
+      "PAT977": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "PAT977-1B",
+          "3hr_post": "PAT977-2B",
+          "48hr_post": "PAT977-3B"
+        },
+        "score": {
+          "rest": 0.8733615650453697,
+          "3hr_post": 0.8662406352387957,
+          "48hr_post": 1.2621767031345799
+        }
+      },
+      "PEC280": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "PEC280-1B",
+          "3hr_post": "PEC280-2B"
+        },
+        "score": {
+          "rest": 0.698846516964765,
+          "3hr_post": 0.9883636484139521
+        },
+        "rank_score": {
+          "rest": 0.7024470971524027,
+          "3hr_post": 0.7201317448212535
+        }
+      },
+      "PET517": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "PET517-1B",
+          "3hr_post": "PET517-2B"
+        },
+        "score": {
+          "rest": 0.5819866571346055,
+          "3hr_post": 0.9215835724069952
+        }
+      },
+      "POI944": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "POI944-1B",
+          "3hr_post": "POI944-2B"
+        },
+        "score": {
+          "rest": 0.8070680108261247,
+          "3hr_post": 0.7403213790982931
+        }
+      },
+      "RAY806": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "RAY806-1B",
+          "3hr_post": "RAY806-2B"
+        },
+        "score": {
+          "rest": 0.6141272953873829,
+          "3hr_post": 1.1125539512364697
+        },
+        "rank_score": {
+          "rest": 0.6981606565711588,
+          "3hr_post": 0.7438225971290575
+        }
+      },
+      "RIC717": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "RIC717-1B",
+          "3hr_post": "RIC717-2B",
+          "48hr_post": "RIC717-3B"
+        },
+        "score": {
+          "rest": 0.6600944109164165,
+          "3hr_post": 0.8886128924393709,
+          "48hr_post": 0.7130555036982466
+        }
+      },
+      "RIE102": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "RIE102-1B",
+          "3hr_post": "RIE102-2B"
+        },
+        "score": {
+          "rest": 0.754323649185994,
+          "3hr_post": 1.0174882190400638
+        },
+        "rank_score": {
+          "rest": 0.6588959529775523,
+          "3hr_post": 0.7384901612894857
+        }
+      },
+      "ROT236": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "ROT236-1B",
+          "3hr_post": "ROT236-2B"
+        },
+        "score": {
+          "rest": 0.8166672396659505,
+          "3hr_post": 0.9080211003356743
+        },
+        "rank_score": {
+          "rest": 0.6904029124450739,
+          "3hr_post": 0.6832138836578318
+        }
+      },
+      "RYD039": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "RYD039-1B",
+          "3hr_post": "RYD039-2B"
+        },
+        "score": {
+          "rest": 0.7655147313466252,
+          "3hr_post": 1.0681300639696363
+        },
+        "rank_score": {
+          "rest": 0.6654455823074409,
+          "3hr_post": 0.7249486405304033
+        }
+      },
+      "RYD739": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "RYD739-1B",
+          "3hr_post": "RYD739-2B"
+        },
+        "score": {
+          "rest": 0.6590572341365356,
+          "3hr_post": 1.0406631899997332
+        },
+        "rank_score": {
+          "rest": 0.6794462255977671,
+          "3hr_post": 0.7335500547315559
+        }
+      },
+      "SCH279": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "SCH279-1B",
+          "3hr_post": "SCH279-2B"
+        },
+        "score": {
+          "rest": 0.7026757790990437,
+          "3hr_post": 1.0726578934492899
+        },
+        "rank_score": {
+          "rest": 0.6620183752769001,
+          "3hr_post": 0.7121963176816646
+        }
+      },
+      "SEN231": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "SEN231-1B",
+          "3hr_post": "SEN231-2B"
+        },
+        "score": {
+          "rest": 0.6011545295390325,
+          "3hr_post": 0.6766827333354316
+        }
+      },
+      "SIE949": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "SIE949-1B",
+          "3hr_post": "SIE949-2B"
+        },
+        "score": {
+          "rest": 0.7229336065820626,
+          "3hr_post": 0.8403505285981369
+        },
+        "rank_score": {
+          "rest": 0.6985529858528006,
+          "3hr_post": 0.6359236144615816
+        }
+      },
+      "SIM306": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "SIM306-1B",
+          "3hr_post": "SIM306-2B"
+        },
+        "score": {
+          "rest": 0.6420268938234883,
+          "3hr_post": 0.5596416064643736
+        }
+      },
+      "SMI659": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "SMI659-1B",
+          "3hr_post": "SMI659-2B"
+        },
+        "score": {
+          "rest": 0.7654932886873896,
+          "3hr_post": 0.7728529070934084
+        },
+        "rank_score": {
+          "rest": 0.7037583199746833,
+          "3hr_post": 0.6796102905700901
+        }
+      },
+      "SOG782": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "SOG782-1B",
+          "3hr_post": "SOG782-2B"
+        },
+        "score": {
+          "rest": 0.8213586518221886,
+          "3hr_post": 0.8800289243407028
+        },
+        "rank_score": {
+          "rest": 0.679462437551554,
+          "3hr_post": 0.7155508951592403
+        }
+      },
+      "SOR358": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "SOR358-1B",
+          "3hr_post": "SOR358-2B"
+        },
+        "score": {
+          "rest": 0.7194486007945025,
+          "3hr_post": 0.6477050088695683
+        }
+      },
+      "STA359": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "STA359-1B",
+          "3hr_post": "STA359-2B"
+        },
+        "score": {
+          "rest": 0.6623546044956261,
+          "3hr_post": 1.0092003235699507
+        },
+        "rank_score": {
+          "rest": 0.6735645287638969,
+          "3hr_post": 0.6795156127599747
+        }
+      },
+      "TAT896": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "TAT896-1B",
+          "3hr_post": "TAT896-2B"
+        },
+        "score": {
+          "rest": 0.8665610640631717,
+          "3hr_post": 1.1726628631340674
+        }
+      },
+      "THO540": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "THO540-1B",
+          "3hr_post": "THO540-2B",
+          "48hr_post": "THO540-3B"
+        },
+        "score": {
+          "rest": 0.8901236959952161,
+          "3hr_post": 1.0191517679633384,
+          "48hr_post": 0.8756039664801527
+        }
+      },
+      "TOB905": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "TOB905-1B",
+          "3hr_post": "TOB905-2B",
+          "48hr_post": "TOB905-3B"
+        },
+        "score": {
+          "rest": 0.7840210720974953,
+          "3hr_post": 0.8849696679713238,
+          "48hr_post": 1.6353007942386777
+        },
+        "rank_score": {
+          "rest": 0.6490890178928092,
+          "3hr_post": 0.6610767850009598
+        }
+      },
+      "TOQ897": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "TOQ897-1B",
+          "3hr_post": "TOQ897-2B"
+        },
+        "score": {
+          "rest": 0.7226785270691356,
+          "3hr_post": 0.7404046779760268
+        },
+        "rank_score": {
+          "rest": 0.6736410491857708,
+          "3hr_post": 0.699908953667533
+        }
+      },
+      "VAS331": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "VAS331-1B",
+          "3hr_post": "VAS331-2B",
+          "48hr_post": "VAS331-3B"
+        },
+        "score": {
+          "rest": 0.6776811881158317,
+          "3hr_post": 1.057500868813856,
+          "48hr_post": 1.3048230110300152
+        }
+      },
+      "VEL570": {
+        "age": "young",
+        "sex": "male",
+        "libraries": {
+          "rest": "VEL570-1B",
+          "3hr_post": "VEL570-2B"
+        },
+        "score": {
+          "rest": 0.7436970580271952,
+          "3hr_post": 0.8707887780795248
+        }
+      },
+      "VU819": {
+        "age": "young",
+        "sex": "female",
+        "libraries": {
+          "rest": "VU819-1B",
+          "3hr_post": "VU819-2B",
+          "48hr_post": "VU819-3B"
+        },
+        "score": {
+          "rest": 0.7315644276635521,
+          "3hr_post": 0.9499541451976317,
+          "48hr_post": 0.8268862961440085
+        }
+      },
+      "WAL360": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "WAL360-1B",
+          "3hr_post": "WAL360-2B"
+        },
+        "score": {
+          "rest": 0.6998984771614358,
+          "3hr_post": 1.1164024736844993
+        },
+        "rank_score": {
+          "rest": 0.6857085791065528,
+          "3hr_post": 0.6980718150644069
+        }
+      },
+      "WAL630": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "WAL630-1B",
+          "3hr_post": "WAL630-2B"
+        },
+        "score": {
+          "rest": 0.7122715990434666,
+          "3hr_post": 0.9254680729110226
+        },
+        "rank_score": {
+          "rest": 0.6825174181231485,
+          "3hr_post": 0.739674930872229
+        }
+      },
+      "WIL750": {
+        "age": "older",
+        "sex": "female",
+        "libraries": {
+          "rest": "WIL750-1B",
+          "3hr_post": "WIL750-2B"
+        },
+        "score": {
+          "rest": 0.7767563120506956,
+          "3hr_post": 1.1776278020111215
+        },
+        "rank_score": {
+          "rest": 0.7058204804963711,
+          "3hr_post": 0.7321402632302512
+        }
+      },
+      "WOO670": {
+        "age": "older",
+        "sex": "male",
+        "libraries": {
+          "rest": "WOO670-1B",
+          "3hr_post": "WOO670-2B"
+        },
+        "score": {
+          "rest": 0.7738991156106301,
+          "3hr_post": 0.8217508001799213
+        },
+        "rank_score": {
+          "rest": 0.6863032335714543,
+          "3hr_post": 0.7205136984524717
+        }
+      }
+    },
+    "libraries": {
+      "ADL867-1B": {
+        "gsm": "GSM7966954",
+        "column_sum": 49854714.0,
+        "detected_rows": 27698,
+        "panel": [
+          155.0,
+          1.0,
+          31.0,
+          2.0,
+          0.0,
+          5.0,
+          14.0,
+          33.0,
+          0.0,
+          0.0,
+          665.0,
+          65.0
+        ]
+      },
+      "ADL867-2B": {
+        "gsm": "GSM7966955",
+        "column_sum": 43613128.0,
+        "detected_rows": 27749,
+        "panel": [
+          93.0,
+          1.0,
+          22.0,
+          2.0,
+          0.0,
+          1.0,
+          6.0,
+          60.0,
+          4.0,
+          1.0,
+          488.0,
+          55.0
+        ]
+      },
+      "AFZ519-1B": {
+        "gsm": "GSM7966956",
+        "column_sum": 52952554.0,
+        "detected_rows": 26268,
+        "panel": [
+          120.0,
+          1.0,
+          67.0,
+          0.0,
+          0.0,
+          0.0,
+          5.0,
+          26.0,
+          0.0,
+          11.0,
+          599.0,
+          48.0
+        ]
+      },
+      "AFZ519-2B": {
+        "gsm": "GSM7966957",
+        "column_sum": 43214436.0,
+        "detected_rows": 26497,
+        "panel": [
+          115.0,
+          2.0,
+          18.0,
+          4.0,
+          0.0,
+          1.0,
+          11.0,
+          147.0,
+          4.0,
+          18.0,
+          529.0,
+          54.0
+        ]
+      },
+      "ARK583-1B": {
+        "gsm": "GSM7966958",
+        "column_sum": 45900412.0,
+        "detected_rows": 26210,
+        "panel": [
+          39.0,
+          1.0,
+          41.0,
+          7.0,
+          0.0,
+          4.0,
+          1.0,
+          39.0,
+          0.0,
+          0.0,
+          485.0,
+          31.0
+        ]
+      },
+      "ARK583-2B": {
+        "gsm": "GSM7966959",
+        "column_sum": 47139120.0,
+        "detected_rows": 27126,
+        "panel": [
+          221.0,
+          5.0,
+          26.0,
+          10.0,
+          1.0,
+          5.0,
+          4.0,
+          40.0,
+          2.0,
+          1.0,
+          608.0,
+          67.0
+        ]
+      },
+      "ARM341-1B": {
+        "gsm": "GSM7966960",
+        "column_sum": 56044851.0,
+        "detected_rows": 28224,
+        "panel": [
+          121.0,
+          4.0,
+          43.0,
+          8.0,
+          1.0,
+          7.0,
+          12.0,
+          139.0,
+          2.0,
+          14.0,
+          556.0,
+          75.0
+        ]
+      },
+      "ARM341-2B": {
+        "gsm": "GSM7966961",
+        "column_sum": 50478902.0,
+        "detected_rows": 28030,
+        "panel": [
+          186.0,
+          0.0,
+          12.0,
+          5.0,
+          0.0,
+          4.0,
+          2.0,
+          45.0,
+          1.0,
+          14.0,
+          570.0,
+          55.0
+        ]
+      },
+      "ARM897-1B": {
+        "gsm": "GSM7966962",
+        "column_sum": 51257643.0,
+        "detected_rows": 28403,
+        "panel": [
+          134.0,
+          5.0,
+          42.0,
+          4.0,
+          3.0,
+          2.0,
+          0.0,
+          112.0,
+          5.0,
+          1.0,
+          733.0,
+          61.0
+        ]
+      },
+      "ARM897-2B": {
+        "gsm": "GSM7966963",
+        "column_sum": 49972786.0,
+        "detected_rows": 27922,
+        "panel": [
+          197.0,
+          8.0,
+          49.0,
+          7.0,
+          0.0,
+          12.0,
+          16.0,
+          162.0,
+          2.0,
+          2.0,
+          772.0,
+          80.0
+        ]
+      },
+      "ATK159-1B": {
+        "gsm": "GSM7966964",
+        "column_sum": 42942903.0,
+        "detected_rows": 27456,
+        "panel": [
+          112.0,
+          1.0,
+          31.0,
+          6.0,
+          0.0,
+          3.0,
+          1.0,
+          78.0,
+          0.0,
+          0.0,
+          482.0,
+          49.0
+        ]
+      },
+      "ATK159-2B": {
+        "gsm": "GSM7966965",
+        "column_sum": 42614634.0,
+        "detected_rows": 26503,
+        "panel": [
+          155.0,
+          6.0,
+          46.0,
+          14.0,
+          0.0,
+          4.0,
+          15.0,
+          68.0,
+          1.0,
+          2.0,
+          530.0,
+          50.0
+        ]
+      },
+      "BEC565-1B": {
+        "gsm": "GSM7966966",
+        "column_sum": 51257576.0,
+        "detected_rows": 29067,
+        "panel": [
+          462.0,
+          9.0,
+          60.0,
+          10.0,
+          3.0,
+          2.0,
+          6.0,
+          133.0,
+          4.0,
+          9.0,
+          828.0,
+          82.0
+        ]
+      },
+      "BEC565-2B": {
+        "gsm": "GSM7966967",
+        "column_sum": 47106437.0,
+        "detected_rows": 28222,
+        "panel": [
+          174.0,
+          8.0,
+          28.0,
+          6.0,
+          1.0,
+          2.0,
+          5.0,
+          50.0,
+          1.0,
+          1.0,
+          707.0,
+          69.0
+        ]
+      },
+      "BEC999-1B": {
+        "gsm": "GSM7966968",
+        "column_sum": 53975550.0,
+        "detected_rows": 25941,
+        "panel": [
+          67.0,
+          4.0,
+          50.0,
+          1.0,
+          1.0,
+          2.0,
+          13.0,
+          94.0,
+          3.0,
+          7.0,
+          437.0,
+          70.0
+        ]
+      },
+      "BEC999-2B": {
+        "gsm": "GSM7966969",
+        "column_sum": 54146729.0,
+        "detected_rows": 28314,
+        "panel": [
+          310.0,
+          2.0,
+          35.0,
+          0.0,
+          2.0,
+          3.0,
+          11.0,
+          242.0,
+          3.0,
+          14.0,
+          990.0,
+          75.0
+        ]
+      },
+      "BEL997-1B": {
+        "gsm": "GSM7966970",
+        "column_sum": 51520381.0,
+        "detected_rows": 28062,
+        "panel": [
+          46.0,
+          2.0,
+          34.0,
+          8.0,
+          0.0,
+          5.0,
+          10.0,
+          86.0,
+          6.0,
+          2.0,
+          511.0,
+          51.0
+        ]
+      },
+      "BEL997-2B": {
+        "gsm": "GSM7966971",
+        "column_sum": 38233710.0,
+        "detected_rows": 26294,
+        "panel": [
+          294.0,
+          9.0,
+          49.0,
+          9.0,
+          0.0,
+          18.0,
+          9.0,
+          493.0,
+          3.0,
+          61.0,
+          1246.0,
+          93.0
+        ]
+      },
+      "BEL997-3B": {
+        "gsm": "GSM7966972",
+        "column_sum": 44530954.0,
+        "detected_rows": 28126,
+        "panel": [
+          261.0,
+          12.0,
+          38.0,
+          7.0,
+          1.0,
+          3.0,
+          6.0,
+          559.0,
+          8.0,
+          27.0,
+          973.0,
+          94.0
+        ]
+      },
+      "BER395-1B": {
+        "gsm": "GSM7966973",
+        "column_sum": 52749516.0,
+        "detected_rows": 27497,
+        "panel": [
+          63.0,
+          1.0,
+          44.0,
+          8.0,
+          0.0,
+          4.0,
+          4.0,
+          117.0,
+          3.0,
+          23.0,
+          524.0,
+          42.0
+        ]
+      },
+      "BER395-2B": {
+        "gsm": "GSM7966974",
+        "column_sum": 48588789.0,
+        "detected_rows": 27415,
+        "panel": [
+          390.0,
+          7.0,
+          61.0,
+          5.0,
+          0.0,
+          7.0,
+          5.0,
+          329.0,
+          0.0,
+          28.0,
+          738.0,
+          76.0
+        ]
+      },
+      "BER395-3B": {
+        "gsm": "GSM7966975",
+        "column_sum": 52114578.0,
+        "detected_rows": 29135,
+        "panel": [
+          1032.0,
+          22.0,
+          32.0,
+          11.0,
+          6.0,
+          15.0,
+          251.0,
+          891.0,
+          6.0,
+          25.0,
+          1431.0,
+          331.0
+        ]
+      },
+      "BIL937-1B": {
+        "gsm": "GSM7966976",
+        "column_sum": 52648392.0,
+        "detected_rows": 25987,
+        "panel": [
+          119.0,
+          4.0,
+          20.0,
+          4.0,
+          0.0,
+          1.0,
+          2.0,
+          64.0,
+          0.0,
+          0.0,
+          587.0,
+          79.0
+        ]
+      },
+      "BIL937-2B": {
+        "gsm": "GSM7966977",
+        "column_sum": 49034543.0,
+        "detected_rows": 26984,
+        "panel": [
+          237.0,
+          6.0,
+          23.0,
+          4.0,
+          0.0,
+          3.0,
+          4.0,
+          95.0,
+          3.0,
+          0.0,
+          583.0,
+          50.0
+        ]
+      },
+      "BOH319-1B": {
+        "gsm": "GSM7966978",
+        "column_sum": 37524855.0,
+        "detected_rows": 28312,
+        "panel": [
+          212.0,
+          0.0,
+          34.0,
+          3.0,
+          0.0,
+          1.0,
+          3.0,
+          316.0,
+          1.0,
+          35.0,
+          701.0,
+          61.0
+        ]
+      },
+      "BOH319-2B": {
+        "gsm": "GSM7966979",
+        "column_sum": 52275026.0,
+        "detected_rows": 28742,
+        "panel": [
+          424.0,
+          6.0,
+          100.0,
+          10.0,
+          2.0,
+          17.0,
+          3.0,
+          584.0,
+          5.0,
+          125.0,
+          1020.0,
+          88.0
+        ]
+      },
+      "BOH319-3B": {
+        "gsm": "GSM7966980",
+        "column_sum": 43201748.0,
+        "detected_rows": 28051,
+        "panel": [
+          142.0,
+          5.0,
+          45.0,
+          5.0,
+          0.0,
+          0.0,
+          4.0,
+          261.0,
+          11.0,
+          14.0,
+          668.0,
+          68.0
+        ]
+      },
+      "BRA730-1B": {
+        "gsm": "GSM7966981",
+        "column_sum": 54495583.0,
+        "detected_rows": 27810,
+        "panel": [
+          158.0,
+          1.0,
+          37.0,
+          5.0,
+          1.0,
+          0.0,
+          5.0,
+          83.0,
+          2.0,
+          4.0,
+          671.0,
+          87.0
+        ]
+      },
+      "BRA730-2B": {
+        "gsm": "GSM7966982",
+        "column_sum": 52848319.0,
+        "detected_rows": 27997,
+        "panel": [
+          246.0,
+          10.0,
+          37.0,
+          2.0,
+          0.0,
+          6.0,
+          6.0,
+          236.0,
+          3.0,
+          11.0,
+          861.0,
+          85.0
+        ]
+      },
+      "BRA782-1B": {
+        "gsm": "GSM7966983",
+        "column_sum": 43578692.0,
+        "detected_rows": 28291,
+        "panel": [
+          86.0,
+          3.0,
+          32.0,
+          4.0,
+          1.0,
+          8.0,
+          4.0,
+          66.0,
+          1.0,
+          2.0,
+          568.0,
+          61.0
+        ]
+      },
+      "BRA782-2B": {
+        "gsm": "GSM7966984",
+        "column_sum": 59068817.0,
+        "detected_rows": 29903,
+        "panel": [
+          271.0,
+          12.0,
+          93.0,
+          13.0,
+          2.0,
+          2.0,
+          20.0,
+          88.0,
+          2.0,
+          2.0,
+          1040.0,
+          89.0
+        ]
+      },
+      "BRA782-3B": {
+        "gsm": "GSM7966985",
+        "column_sum": 48317956.0,
+        "detected_rows": 28603,
+        "panel": [
+          159.0,
+          9.0,
+          33.0,
+          5.0,
+          7.0,
+          5.0,
+          9.0,
+          281.0,
+          1.0,
+          12.0,
+          901.0,
+          52.0
+        ]
+      },
+      "BUC505-1B": {
+        "gsm": "GSM7966986",
+        "column_sum": 42762187.0,
+        "detected_rows": 28028,
+        "panel": [
+          97.0,
+          6.0,
+          28.0,
+          4.0,
+          0.0,
+          7.0,
+          3.0,
+          78.0,
+          0.0,
+          30.0,
+          463.0,
+          58.0
+        ]
+      },
+      "BUC505-2B": {
+        "gsm": "GSM7966987",
+        "column_sum": 67913273.0,
+        "detected_rows": 29706,
+        "panel": [
+          242.0,
+          13.0,
+          31.0,
+          12.0,
+          1.0,
+          6.0,
+          4.0,
+          139.0,
+          0.0,
+          81.0,
+          1413.0,
+          167.0
+        ]
+      },
+      "BUC505-3B": {
+        "gsm": "GSM7966988",
+        "column_sum": 50428595.0,
+        "detected_rows": 28117,
+        "panel": [
+          214.0,
+          10.0,
+          50.0,
+          8.0,
+          0.0,
+          3.0,
+          7.0,
+          253.0,
+          1.0,
+          131.0,
+          848.0,
+          70.0
+        ]
+      },
+      "BUR210-1B": {
+        "gsm": "GSM7966989",
+        "column_sum": 53749523.0,
+        "detected_rows": 29702,
+        "panel": [
+          290.0,
+          1.0,
+          26.0,
+          10.0,
+          0.0,
+          8.0,
+          0.0,
+          107.0,
+          1.0,
+          6.0,
+          905.0,
+          124.0
+        ]
+      },
+      "BUR210-2B": {
+        "gsm": "GSM7966990",
+        "column_sum": 43057073.0,
+        "detected_rows": 28245,
+        "panel": [
+          397.0,
+          10.0,
+          15.0,
+          1.0,
+          0.0,
+          2.0,
+          9.0,
+          111.0,
+          0.0,
+          4.0,
+          995.0,
+          106.0
+        ]
+      },
+      "BUR210-3B": {
+        "gsm": "GSM7966991",
+        "column_sum": 61200880.0,
+        "detected_rows": 29371,
+        "panel": [
+          268.0,
+          14.0,
+          43.0,
+          3.0,
+          0.0,
+          6.0,
+          12.0,
+          218.0,
+          0.0,
+          3.0,
+          1036.0,
+          102.0
+        ]
+      },
+      "CAM113-1B": {
+        "gsm": "GSM7966992",
+        "column_sum": 45028158.0,
+        "detected_rows": 26335,
+        "panel": [
+          66.0,
+          2.0,
+          37.0,
+          2.0,
+          0.0,
+          2.0,
+          1.0,
+          100.0,
+          2.0,
+          8.0,
+          410.0,
+          28.0
+        ]
+      },
+      "CAM113-2B": {
+        "gsm": "GSM7966993",
+        "column_sum": 50347459.0,
+        "detected_rows": 25079,
+        "panel": [
+          149.0,
+          0.0,
+          34.0,
+          2.0,
+          0.0,
+          6.0,
+          8.0,
+          75.0,
+          2.0,
+          5.0,
+          558.0,
+          35.0
+        ]
+      },
+      "CHA447-1B": {
+        "gsm": "GSM7966994",
+        "column_sum": 60307882.0,
+        "detected_rows": 29425,
+        "panel": [
+          200.0,
+          9.0,
+          33.0,
+          4.0,
+          0.0,
+          0.0,
+          4.0,
+          98.0,
+          0.0,
+          8.0,
+          692.0,
+          59.0
+        ]
+      },
+      "CHA447-2B": {
+        "gsm": "GSM7966995",
+        "column_sum": 50983312.0,
+        "detected_rows": 28539,
+        "panel": [
+          273.0,
+          6.0,
+          14.0,
+          4.0,
+          1.0,
+          1.0,
+          7.0,
+          160.0,
+          1.0,
+          22.0,
+          1079.0,
+          69.0
+        ]
+      },
+      "CHA447-3B": {
+        "gsm": "GSM7966996",
+        "column_sum": 50415260.0,
+        "detected_rows": 28700,
+        "panel": [
+          201.0,
+          3.0,
+          53.0,
+          5.0,
+          0.0,
+          6.0,
+          5.0,
+          257.0,
+          1.0,
+          9.0,
+          1063.0,
+          73.0
+        ]
+      },
+      "CLO122-1B": {
+        "gsm": "GSM7966997",
+        "column_sum": 56122549.0,
+        "detected_rows": 28928,
+        "panel": [
+          133.0,
+          6.0,
+          17.0,
+          3.0,
+          0.0,
+          4.0,
+          9.0,
+          96.0,
+          7.0,
+          24.0,
+          518.0,
+          52.0
+        ]
+      },
+      "CLO122-2B": {
+        "gsm": "GSM7966998",
+        "column_sum": 40852303.0,
+        "detected_rows": 28002,
+        "panel": [
+          209.0,
+          2.0,
+          14.0,
+          10.0,
+          0.0,
+          2.0,
+          8.0,
+          126.0,
+          2.0,
+          18.0,
+          542.0,
+          58.0
+        ]
+      },
+      "COR775-1B": {
+        "gsm": "GSM7966999",
+        "column_sum": 49639116.0,
+        "detected_rows": 28378,
+        "panel": [
+          88.0,
+          3.0,
+          28.0,
+          0.0,
+          0.0,
+          2.0,
+          4.0,
+          125.0,
+          0.0,
+          3.0,
+          537.0,
+          66.0
+        ]
+      },
+      "COR775-2B": {
+        "gsm": "GSM7967000",
+        "column_sum": 60306932.0,
+        "detected_rows": 28368,
+        "panel": [
+          141.0,
+          8.0,
+          46.0,
+          5.0,
+          3.0,
+          5.0,
+          4.0,
+          109.0,
+          0.0,
+          4.0,
+          730.0,
+          78.0
+        ]
+      },
+      "CUR267-2B": {
+        "gsm": "GSM7967002",
+        "column_sum": 59408446.0,
+        "detected_rows": 28354,
+        "panel": [
+          293.0,
+          8.0,
+          18.0,
+          4.0,
+          1.0,
+          4.0,
+          10.0,
+          51.0,
+          2.0,
+          0.0,
+          1014.0,
+          99.0
+        ]
+      },
+      "CUR267-1B": {
+        "gsm": "GSM7967001",
+        "column_sum": 42900449.0,
+        "detected_rows": 27234,
+        "panel": [
+          61.0,
+          2.0,
+          19.0,
+          3.0,
+          2.0,
+          1.0,
+          11.0,
+          43.0,
+          0.0,
+          0.0,
+          477.0,
+          47.0
+        ]
+      },
+      "CUR267-3B": {
+        "gsm": "GSM7967003",
+        "column_sum": 40699059.0,
+        "detected_rows": 27463,
+        "panel": [
+          225.0,
+          8.0,
+          23.0,
+          6.0,
+          2.0,
+          3.0,
+          37.0,
+          204.0,
+          5.0,
+          1.0,
+          861.0,
+          99.0
+        ]
+      },
+      "DAV433-1B": {
+        "gsm": "GSM7967004",
+        "column_sum": 50424871.0,
+        "detected_rows": 28057,
+        "panel": [
+          153.0,
+          6.0,
+          105.0,
+          5.0,
+          6.0,
+          5.0,
+          19.0,
+          190.0,
+          0.0,
+          0.0,
+          631.0,
+          79.0
+        ]
+      },
+      "DAV433-2B": {
+        "gsm": "GSM7967005",
+        "column_sum": 49947841.0,
+        "detected_rows": 27820,
+        "panel": [
+          210.0,
+          12.0,
+          40.0,
+          5.0,
+          1.0,
+          6.0,
+          15.0,
+          205.0,
+          0.0,
+          6.0,
+          612.0,
+          100.0
+        ]
+      },
+      "DAV433-3B": {
+        "gsm": "GSM7967006",
+        "column_sum": 47190803.0,
+        "detected_rows": 27823,
+        "panel": [
+          955.0,
+          36.0,
+          97.0,
+          6.0,
+          6.0,
+          45.0,
+          118.0,
+          1355.0,
+          5.0,
+          5.0,
+          2230.0,
+          246.0
+        ]
+      },
+      "DER052-1B": {
+        "gsm": "GSM7967007",
+        "column_sum": 49214308.0,
+        "detected_rows": 29589,
+        "panel": [
+          146.0,
+          3.0,
+          24.0,
+          3.0,
+          2.0,
+          10.0,
+          2.0,
+          185.0,
+          1.0,
+          14.0,
+          725.0,
+          79.0
+        ]
+      },
+      "DER052-2B": {
+        "gsm": "GSM7967008",
+        "column_sum": 50894584.0,
+        "detected_rows": 29057,
+        "panel": [
+          134.0,
+          11.0,
+          18.0,
+          4.0,
+          4.0,
+          2.0,
+          30.0,
+          122.0,
+          0.0,
+          2.0,
+          727.0,
+          161.0
+        ]
+      },
+      "DER052-3B": {
+        "gsm": "GSM7967009",
+        "column_sum": 42901213.0,
+        "detected_rows": 29058,
+        "panel": [
+          571.0,
+          23.0,
+          81.0,
+          5.0,
+          6.0,
+          9.0,
+          46.0,
+          1243.0,
+          11.0,
+          7.0,
+          1130.0,
+          203.0
+        ]
+      },
+      "DEU843-1B": {
+        "gsm": "GSM7967010",
+        "column_sum": 44948564.0,
+        "detected_rows": 27813,
+        "panel": [
+          156.0,
+          4.0,
+          31.0,
+          2.0,
+          1.0,
+          2.0,
+          5.0,
+          82.0,
+          2.0,
+          18.0,
+          504.0,
+          58.0
+        ]
+      },
+      "DEU843-2B": {
+        "gsm": "GSM7967011",
+        "column_sum": 42924084.0,
+        "detected_rows": 27614,
+        "panel": [
+          217.0,
+          3.0,
+          72.0,
+          11.0,
+          1.0,
+          6.0,
+          19.0,
+          59.0,
+          2.0,
+          32.0,
+          526.0,
+          57.0
+        ]
+      },
+      "DIE776-1B": {
+        "gsm": "GSM7967012",
+        "column_sum": 57852650.0,
+        "detected_rows": 29250,
+        "panel": [
+          147.0,
+          0.0,
+          35.0,
+          5.0,
+          0.0,
+          8.0,
+          1.0,
+          104.0,
+          4.0,
+          8.0,
+          689.0,
+          72.0
+        ]
+      },
+      "DIE776-2B": {
+        "gsm": "GSM7967013",
+        "column_sum": 56433594.0,
+        "detected_rows": 28347,
+        "panel": [
+          283.0,
+          12.0,
+          107.0,
+          9.0,
+          2.0,
+          11.0,
+          9.0,
+          1531.0,
+          4.0,
+          303.0,
+          1069.0,
+          111.0
+        ]
+      },
+      "DOD388-1B": {
+        "gsm": "GSM7967014",
+        "column_sum": 50538182.0,
+        "detected_rows": 28352,
+        "panel": [
+          90.0,
+          9.0,
+          22.0,
+          4.0,
+          4.0,
+          2.0,
+          1.0,
+          158.0,
+          0.0,
+          1.0,
+          727.0,
+          57.0
+        ]
+      },
+      "DOD388-2B": {
+        "gsm": "GSM7967015",
+        "column_sum": 47676815.0,
+        "detected_rows": 27634,
+        "panel": [
+          146.0,
+          0.0,
+          14.0,
+          4.0,
+          2.0,
+          4.0,
+          6.0,
+          33.0,
+          2.0,
+          0.0,
+          693.0,
+          38.0
+        ]
+      },
+      "DOD388-3B": {
+        "gsm": "GSM7967016",
+        "column_sum": 70913670.0,
+        "detected_rows": 29637,
+        "panel": [
+          1160.0,
+          20.0,
+          37.0,
+          7.0,
+          5.0,
+          27.0,
+          32.0,
+          1210.0,
+          2.0,
+          5.0,
+          2078.0,
+          307.0
+        ]
+      },
+      "DOW515-1B": {
+        "gsm": "GSM7967017",
+        "column_sum": 40408547.0,
+        "detected_rows": 26841,
+        "panel": [
+          120.0,
+          2.0,
+          193.0,
+          3.0,
+          0.0,
+          3.0,
+          20.0,
+          33.0,
+          0.0,
+          0.0,
+          437.0,
+          37.0
+        ]
+      },
+      "DOW515-2B": {
+        "gsm": "GSM7967018",
+        "column_sum": 47368282.0,
+        "detected_rows": 27250,
+        "panel": [
+          167.0,
+          3.0,
+          15.0,
+          3.0,
+          0.0,
+          2.0,
+          11.0,
+          111.0,
+          0.0,
+          0.0,
+          535.0,
+          59.0
+        ]
+      },
+      "DOW515-3B": {
+        "gsm": "GSM7967019",
+        "column_sum": 54537263.0,
+        "detected_rows": 28374,
+        "panel": [
+          275.0,
+          2.0,
+          36.0,
+          5.0,
+          0.0,
+          1.0,
+          22.0,
+          522.0,
+          9.0,
+          33.0,
+          1149.0,
+          117.0
+        ]
+      },
+      "DUD877-1B": {
+        "gsm": "GSM7967020",
+        "column_sum": 46801326.0,
+        "detected_rows": 26950,
+        "panel": [
+          117.0,
+          3.0,
+          66.0,
+          4.0,
+          0.0,
+          4.0,
+          2.0,
+          80.0,
+          0.0,
+          1.0,
+          484.0,
+          56.0
+        ]
+      },
+      "DUD877-2B": {
+        "gsm": "GSM7967021",
+        "column_sum": 69850419.0,
+        "detected_rows": 28639,
+        "panel": [
+          251.0,
+          4.0,
+          34.0,
+          4.0,
+          0.0,
+          4.0,
+          4.0,
+          143.0,
+          1.0,
+          6.0,
+          1458.0,
+          91.0
+        ]
+      },
+      "DUD877-3B": {
+        "gsm": "GSM7967022",
+        "column_sum": 54203061.0,
+        "detected_rows": 27429,
+        "panel": [
+          64.0,
+          3.0,
+          21.0,
+          2.0,
+          0.0,
+          2.0,
+          4.0,
+          137.0,
+          0.0,
+          5.0,
+          538.0,
+          69.0
+        ]
+      },
+      "DZI988-1B": {
+        "gsm": "GSM7967023",
+        "column_sum": 52700151.0,
+        "detected_rows": 27163,
+        "panel": [
+          52.0,
+          1.0,
+          26.0,
+          3.0,
+          0.0,
+          3.0,
+          1.0,
+          95.0,
+          1.0,
+          0.0,
+          563.0,
+          42.0
+        ]
+      },
+      "DZI988-2B": {
+        "gsm": "GSM7967024",
+        "column_sum": 58550359.0,
+        "detected_rows": 27223,
+        "panel": [
+          127.0,
+          5.0,
+          17.0,
+          7.0,
+          0.0,
+          1.0,
+          11.0,
+          80.0,
+          0.0,
+          2.0,
+          605.0,
+          53.0
+        ]
+      },
+      "DZI988-3B": {
+        "gsm": "GSM7967025",
+        "column_sum": 62029539.0,
+        "detected_rows": 28053,
+        "panel": [
+          56.0,
+          3.0,
+          27.0,
+          5.0,
+          0.0,
+          0.0,
+          12.0,
+          108.0,
+          4.0,
+          2.0,
+          486.0,
+          48.0
+        ]
+      },
+      "EGG745-1B": {
+        "gsm": "GSM7967026",
+        "column_sum": 45879100.0,
+        "detected_rows": 28234,
+        "panel": [
+          150.0,
+          4.0,
+          24.0,
+          3.0,
+          0.0,
+          0.0,
+          3.0,
+          116.0,
+          3.0,
+          18.0,
+          729.0,
+          51.0
+        ]
+      },
+      "EGG745-2B": {
+        "gsm": "GSM7967027",
+        "column_sum": 52074240.0,
+        "detected_rows": 28933,
+        "panel": [
+          205.0,
+          1.0,
+          17.0,
+          5.0,
+          0.0,
+          2.0,
+          5.0,
+          291.0,
+          1.0,
+          41.0,
+          1099.0,
+          91.0
+        ]
+      },
+      "GER864-1B": {
+        "gsm": "GSM7967028",
+        "column_sum": 42317353.0,
+        "detected_rows": 28563,
+        "panel": [
+          261.0,
+          3.0,
+          72.0,
+          7.0,
+          1.0,
+          11.0,
+          7.0,
+          368.0,
+          0.0,
+          38.0,
+          884.0,
+          109.0
+        ]
+      },
+      "GER864-2B": {
+        "gsm": "GSM7967029",
+        "column_sum": 50870083.0,
+        "detected_rows": 28912,
+        "panel": [
+          171.0,
+          6.0,
+          152.0,
+          10.0,
+          4.0,
+          5.0,
+          56.0,
+          88.0,
+          0.0,
+          3.0,
+          417.0,
+          67.0
+        ]
+      },
+      "HAB770-1B": {
+        "gsm": "GSM7967030",
+        "column_sum": 51710697.0,
+        "detected_rows": 26689,
+        "panel": [
+          104.0,
+          9.0,
+          43.0,
+          1.0,
+          0.0,
+          6.0,
+          7.0,
+          243.0,
+          6.0,
+          19.0,
+          300.0,
+          37.0
+        ]
+      },
+      "HAB770-2B": {
+        "gsm": "GSM7967031",
+        "column_sum": 51415293.0,
+        "detected_rows": 27327,
+        "panel": [
+          563.0,
+          18.0,
+          62.0,
+          6.0,
+          1.0,
+          7.0,
+          15.0,
+          483.0,
+          3.0,
+          51.0,
+          807.0,
+          109.0
+        ]
+      },
+      "HAL404-1B": {
+        "gsm": "GSM7967032",
+        "column_sum": 43495128.0,
+        "detected_rows": 28341,
+        "panel": [
+          95.0,
+          0.0,
+          39.0,
+          5.0,
+          2.0,
+          3.0,
+          3.0,
+          58.0,
+          1.0,
+          0.0,
+          424.0,
+          33.0
+        ]
+      },
+      "HAL404-2B": {
+        "gsm": "GSM7967033",
+        "column_sum": 37989727.0,
+        "detected_rows": 27319,
+        "panel": [
+          230.0,
+          8.0,
+          15.0,
+          2.0,
+          2.0,
+          8.0,
+          6.0,
+          97.0,
+          0.0,
+          0.0,
+          772.0,
+          39.0
+        ]
+      },
+      "HAL405-1B": {
+        "gsm": "GSM7967034",
+        "column_sum": 51589400.0,
+        "detected_rows": 25485,
+        "panel": [
+          84.0,
+          0.0,
+          20.0,
+          12.0,
+          0.0,
+          2.0,
+          6.0,
+          61.0,
+          3.0,
+          16.0,
+          481.0,
+          30.0
+        ]
+      },
+      "HAL405-2B": {
+        "gsm": "GSM7967035",
+        "column_sum": 38039491.0,
+        "detected_rows": 26540,
+        "panel": [
+          289.0,
+          5.0,
+          20.0,
+          2.0,
+          1.0,
+          2.0,
+          4.0,
+          134.0,
+          0.0,
+          25.0,
+          559.0,
+          38.0
+        ]
+      },
+      "HAN171-1B": {
+        "gsm": "GSM7967036",
+        "column_sum": 46119893.0,
+        "detected_rows": 25464,
+        "panel": [
+          55.0,
+          3.0,
+          11.0,
+          8.0,
+          0.0,
+          0.0,
+          8.0,
+          34.0,
+          3.0,
+          2.0,
+          401.0,
+          44.0
+        ]
+      },
+      "HAN171-2B": {
+        "gsm": "GSM7967037",
+        "column_sum": 42894804.0,
+        "detected_rows": 26802,
+        "panel": [
+          1179.0,
+          14.0,
+          50.0,
+          9.0,
+          1.0,
+          13.0,
+          2.0,
+          454.0,
+          0.0,
+          5.0,
+          2165.0,
+          117.0
+        ]
+      },
+      "HAN172-1B": {
+        "gsm": "GSM7967038",
+        "column_sum": 45377498.0,
+        "detected_rows": 26884,
+        "panel": [
+          176.0,
+          9.0,
+          36.0,
+          4.0,
+          0.0,
+          3.0,
+          5.0,
+          79.0,
+          0.0,
+          0.0,
+          537.0,
+          52.0
+        ]
+      },
+      "HAN172-2B": {
+        "gsm": "GSM7967039",
+        "column_sum": 52442727.0,
+        "detected_rows": 27114,
+        "panel": [
+          274.0,
+          2.0,
+          19.0,
+          3.0,
+          2.0,
+          2.0,
+          9.0,
+          41.0,
+          3.0,
+          0.0,
+          521.0,
+          65.0
+        ]
+      },
+      "HEI348-1B": {
+        "gsm": "GSM7967040",
+        "column_sum": 51784941.0,
+        "detected_rows": 27710,
+        "panel": [
+          94.0,
+          2.0,
+          20.0,
+          3.0,
+          0.0,
+          1.0,
+          2.0,
+          101.0,
+          2.0,
+          14.0,
+          611.0,
+          36.0
+        ]
+      },
+      "HEI348-2B": {
+        "gsm": "GSM7967041",
+        "column_sum": 57931915.0,
+        "detected_rows": 27902,
+        "panel": [
+          113.0,
+          3.0,
+          24.0,
+          7.0,
+          0.0,
+          3.0,
+          6.0,
+          100.0,
+          0.0,
+          22.0,
+          840.0,
+          88.0
+        ]
+      },
+      "HEI348-3B": {
+        "gsm": "GSM7967042",
+        "column_sum": 52226758.0,
+        "detected_rows": 28135,
+        "panel": [
+          521.0,
+          16.0,
+          59.0,
+          10.0,
+          2.0,
+          18.0,
+          35.0,
+          965.0,
+          15.0,
+          63.0,
+          1794.0,
+          238.0
+        ]
+      },
+      "HEI605-1B": {
+        "gsm": "GSM7967043",
+        "column_sum": 51685870.0,
+        "detected_rows": 26371,
+        "panel": [
+          45.0,
+          2.0,
+          29.0,
+          11.0,
+          0.0,
+          2.0,
+          0.0,
+          85.0,
+          3.0,
+          6.0,
+          466.0,
+          16.0
+        ]
+      },
+      "HEI605-2B": {
+        "gsm": "GSM7967044",
+        "column_sum": 47401127.0,
+        "detected_rows": 26962,
+        "panel": [
+          144.0,
+          4.0,
+          20.0,
+          1.0,
+          0.0,
+          4.0,
+          8.0,
+          181.0,
+          0.0,
+          22.0,
+          661.0,
+          48.0
+        ]
+      },
+      "HEI605-3B": {
+        "gsm": "GSM7967045",
+        "column_sum": 90687658.0,
+        "detected_rows": 30009,
+        "panel": [
+          432.0,
+          3.0,
+          60.0,
+          7.0,
+          0.0,
+          3.0,
+          22.0,
+          850.0,
+          4.0,
+          55.0,
+          1143.0,
+          160.0
+        ]
+      },
+      "HOO343-1B": {
+        "gsm": "GSM7967046",
+        "column_sum": 44511987.0,
+        "detected_rows": 26604,
+        "panel": [
+          64.0,
+          4.0,
+          25.0,
+          3.0,
+          0.0,
+          1.0,
+          2.0,
+          39.0,
+          1.0,
+          7.0,
+          507.0,
+          36.0
+        ]
+      },
+      "HOO343-2B": {
+        "gsm": "GSM7967047",
+        "column_sum": 54226655.0,
+        "detected_rows": 27816,
+        "panel": [
+          71.0,
+          2.0,
+          32.0,
+          8.0,
+          0.0,
+          4.0,
+          5.0,
+          33.0,
+          2.0,
+          7.0,
+          570.0,
+          34.0
+        ]
+      },
+      "HOO917-1B": {
+        "gsm": "GSM7967048",
+        "column_sum": 44090424.0,
+        "detected_rows": 28939,
+        "panel": [
+          141.0,
+          2.0,
+          42.0,
+          5.0,
+          0.0,
+          3.0,
+          4.0,
+          113.0,
+          1.0,
+          2.0,
+          440.0,
+          46.0
+        ]
+      },
+      "HOO917-2B": {
+        "gsm": "GSM7967049",
+        "column_sum": 55161102.0,
+        "detected_rows": 28961,
+        "panel": [
+          152.0,
+          9.0,
+          21.0,
+          0.0,
+          3.0,
+          2.0,
+          9.0,
+          205.0,
+          0.0,
+          0.0,
+          589.0,
+          84.0
+        ]
+      },
+      "HOO917-3B": {
+        "gsm": "GSM7967050",
+        "column_sum": 58227228.0,
+        "detected_rows": 30118,
+        "panel": [
+          799.0,
+          15.0,
+          65.0,
+          20.0,
+          4.0,
+          18.0,
+          40.0,
+          1843.0,
+          10.0,
+          15.0,
+          1705.0,
+          231.0
+        ]
+      },
+      "HUI996-1B": {
+        "gsm": "GSM7967051",
+        "column_sum": 51242297.0,
+        "detected_rows": 27265,
+        "panel": [
+          117.0,
+          0.0,
+          40.0,
+          13.0,
+          0.0,
+          2.0,
+          2.0,
+          9.0,
+          1.0,
+          5.0,
+          584.0,
+          56.0
+        ]
+      },
+      "HUI996-2B": {
+        "gsm": "GSM7967052",
+        "column_sum": 47058676.0,
+        "detected_rows": 27635,
+        "panel": [
+          471.0,
+          7.0,
+          13.0,
+          4.0,
+          0.0,
+          2.0,
+          4.0,
+          221.0,
+          0.0,
+          3.0,
+          533.0,
+          67.0
+        ]
+      },
+      "JAS115-1B": {
+        "gsm": "GSM7967053",
+        "column_sum": 57330798.0,
+        "detected_rows": 29085,
+        "panel": [
+          110.0,
+          1.0,
+          33.0,
+          2.0,
+          0.0,
+          5.0,
+          5.0,
+          95.0,
+          5.0,
+          41.0,
+          501.0,
+          46.0
+        ]
+      },
+      "JAS115-2B": {
+        "gsm": "GSM7967054",
+        "column_sum": 50461676.0,
+        "detected_rows": 28874,
+        "panel": [
+          356.0,
+          9.0,
+          45.0,
+          5.0,
+          2.0,
+          5.0,
+          16.0,
+          435.0,
+          1.0,
+          143.0,
+          1043.0,
+          90.0
+        ]
+      },
+      "KOS224-1B": {
+        "gsm": "GSM7967055",
+        "column_sum": 66447416.0,
+        "detected_rows": 29508,
+        "panel": [
+          151.0,
+          3.0,
+          191.0,
+          13.0,
+          0.0,
+          13.0,
+          11.0,
+          99.0,
+          2.0,
+          15.0,
+          719.0,
+          85.0
+        ]
+      },
+      "KOS224-2B": {
+        "gsm": "GSM7967056",
+        "column_sum": 49059068.0,
+        "detected_rows": 28676,
+        "panel": [
+          1211.0,
+          21.0,
+          129.0,
+          11.0,
+          2.0,
+          45.0,
+          37.0,
+          1194.0,
+          1.0,
+          138.0,
+          2309.0,
+          161.0
+        ]
+      },
+      "LAM977-1B": {
+        "gsm": "GSM7967057",
+        "column_sum": 44271251.0,
+        "detected_rows": 29261,
+        "panel": [
+          106.0,
+          4.0,
+          23.0,
+          3.0,
+          0.0,
+          2.0,
+          0.0,
+          77.0,
+          0.0,
+          2.0,
+          524.0,
+          48.0
+        ]
+      },
+      "LAM977-2B": {
+        "gsm": "GSM7967058",
+        "column_sum": 47386926.0,
+        "detected_rows": 29576,
+        "panel": [
+          169.0,
+          9.0,
+          23.0,
+          4.0,
+          3.0,
+          1.0,
+          4.0,
+          60.0,
+          0.0,
+          1.0,
+          701.0,
+          63.0
+        ]
+      },
+      "LAM977-3B": {
+        "gsm": "GSM7967059",
+        "column_sum": 48181133.0,
+        "detected_rows": 29324,
+        "panel": [
+          276.0,
+          7.0,
+          53.0,
+          4.0,
+          1.0,
+          6.0,
+          19.0,
+          509.0,
+          5.0,
+          4.0,
+          1144.0,
+          98.0
+        ]
+      },
+      "LAW733-1B": {
+        "gsm": "GSM7967060",
+        "column_sum": 45464528.0,
+        "detected_rows": 28797,
+        "panel": [
+          118.0,
+          6.0,
+          47.0,
+          4.0,
+          1.0,
+          2.0,
+          7.0,
+          68.0,
+          2.0,
+          3.0,
+          482.0,
+          51.0
+        ]
+      },
+      "LAW733-2B": {
+        "gsm": "GSM7967061",
+        "column_sum": 45352564.0,
+        "detected_rows": 28328,
+        "panel": [
+          305.0,
+          2.0,
+          20.0,
+          10.0,
+          4.0,
+          3.0,
+          7.0,
+          77.0,
+          1.0,
+          3.0,
+          1024.0,
+          101.0
+        ]
+      },
+      "LIN580-1B": {
+        "gsm": "GSM7967062",
+        "column_sum": 55991794.0,
+        "detected_rows": 27747,
+        "panel": [
+          119.0,
+          4.0,
+          47.0,
+          2.0,
+          0.0,
+          1.0,
+          4.0,
+          40.0,
+          0.0,
+          2.0,
+          636.0,
+          50.0
+        ]
+      },
+      "LIN580-2B": {
+        "gsm": "GSM7967063",
+        "column_sum": 49091849.0,
+        "detected_rows": 27567,
+        "panel": [
+          90.0,
+          3.0,
+          53.0,
+          6.0,
+          0.0,
+          4.0,
+          5.0,
+          37.0,
+          1.0,
+          0.0,
+          559.0,
+          67.0
+        ]
+      },
+      "LOP737-1B": {
+        "gsm": "GSM7967064",
+        "column_sum": 38449037.0,
+        "detected_rows": 26554,
+        "panel": [
+          106.0,
+          2.0,
+          41.0,
+          4.0,
+          0.0,
+          1.0,
+          1.0,
+          77.0,
+          1.0,
+          0.0,
+          424.0,
+          41.0
+        ]
+      },
+      "LOP737-2B": {
+        "gsm": "GSM7967065",
+        "column_sum": 39802168.0,
+        "detected_rows": 26451,
+        "panel": [
+          88.0,
+          3.0,
+          8.0,
+          4.0,
+          0.0,
+          0.0,
+          1.0,
+          15.0,
+          0.0,
+          0.0,
+          385.0,
+          24.0
+        ]
+      },
+      "MAR474-1B": {
+        "gsm": "GSM7967066",
+        "column_sum": 43482920.0,
+        "detected_rows": 28466,
+        "panel": [
+          143.0,
+          2.0,
+          32.0,
+          11.0,
+          1.0,
+          4.0,
+          2.0,
+          205.0,
+          2.0,
+          33.0,
+          603.0,
+          76.0
+        ]
+      },
+      "MAR474-2B": {
+        "gsm": "GSM7967067",
+        "column_sum": 42597116.0,
+        "detected_rows": 27588,
+        "panel": [
+          233.0,
+          2.0,
+          43.0,
+          6.0,
+          1.0,
+          6.0,
+          7.0,
+          53.0,
+          1.0,
+          45.0,
+          696.0,
+          65.0
+        ]
+      },
+      "MAR474-3B": {
+        "gsm": "GSM7967068",
+        "column_sum": 50665487.0,
+        "detected_rows": 28172,
+        "panel": [
+          133.0,
+          2.0,
+          35.0,
+          8.0,
+          1.0,
+          3.0,
+          1.0,
+          159.0,
+          8.0,
+          34.0,
+          635.0,
+          58.0
+        ]
+      },
+      "MOZ641-1B": {
+        "gsm": "GSM7967069",
+        "column_sum": 53619698.0,
+        "detected_rows": 28682,
+        "panel": [
+          146.0,
+          1.0,
+          85.0,
+          12.0,
+          1.0,
+          10.0,
+          0.0,
+          58.0,
+          9.0,
+          11.0,
+          614.0,
+          67.0
+        ]
+      },
+      "MOZ641-2B": {
+        "gsm": "GSM7967070",
+        "column_sum": 47529875.0,
+        "detected_rows": 28164,
+        "panel": [
+          137.0,
+          4.0,
+          28.0,
+          5.0,
+          0.0,
+          3.0,
+          5.0,
+          42.0,
+          0.0,
+          10.0,
+          546.0,
+          48.0
+        ]
+      },
+      "NOB524-1B": {
+        "gsm": "GSM7967071",
+        "column_sum": 40958985.0,
+        "detected_rows": 27548,
+        "panel": [
+          71.0,
+          1.0,
+          16.0,
+          3.0,
+          1.0,
+          0.0,
+          0.0,
+          32.0,
+          3.0,
+          4.0,
+          487.0,
+          33.0
+        ]
+      },
+      "NOB524-2B": {
+        "gsm": "GSM7967072",
+        "column_sum": 58799321.0,
+        "detected_rows": 28590,
+        "panel": [
+          1522.0,
+          20.0,
+          64.0,
+          9.0,
+          2.0,
+          8.0,
+          20.0,
+          487.0,
+          0.0,
+          17.0,
+          1510.0,
+          89.0
+        ]
+      },
+      "PAR397-2B": {
+        "gsm": "GSM7967074",
+        "column_sum": 48986381.0,
+        "detected_rows": 28695,
+        "panel": [
+          139.0,
+          3.0,
+          44.0,
+          5.0,
+          1.0,
+          5.0,
+          0.0,
+          60.0,
+          3.0,
+          28.0,
+          531.0,
+          59.0
+        ]
+      },
+      "PAR397-1B": {
+        "gsm": "GSM7967073",
+        "column_sum": 59684046.0,
+        "detected_rows": 28766,
+        "panel": [
+          142.0,
+          0.0,
+          59.0,
+          5.0,
+          1.0,
+          4.0,
+          4.0,
+          122.0,
+          3.0,
+          26.0,
+          485.0,
+          59.0
+        ]
+      },
+      "PAT977-1B": {
+        "gsm": "GSM7967075",
+        "column_sum": 45373071.0,
+        "detected_rows": 27383,
+        "panel": [
+          48.0,
+          3.0,
+          24.0,
+          4.0,
+          1.0,
+          6.0,
+          5.0,
+          119.0,
+          2.0,
+          69.0,
+          573.0,
+          61.0
+        ]
+      },
+      "PAT977-2B": {
+        "gsm": "GSM7967076",
+        "column_sum": 47737448.0,
+        "detected_rows": 28381,
+        "panel": [
+          129.0,
+          8.0,
+          7.0,
+          2.0,
+          1.0,
+          3.0,
+          5.0,
+          77.0,
+          3.0,
+          44.0,
+          776.0,
+          65.0
+        ]
+      },
+      "PAT977-3B": {
+        "gsm": "GSM7967077",
+        "column_sum": 48753674.0,
+        "detected_rows": 28192,
+        "panel": [
+          189.0,
+          21.0,
+          57.0,
+          9.0,
+          0.0,
+          6.0,
+          50.0,
+          381.0,
+          3.0,
+          110.0,
+          589.0,
+          60.0
+        ]
+      },
+      "PEC280-1B": {
+        "gsm": "GSM7967078",
+        "column_sum": 51314328.0,
+        "detected_rows": 29538,
+        "panel": [
+          76.0,
+          6.0,
+          42.0,
+          6.0,
+          3.0,
+          2.0,
+          1.0,
+          57.0,
+          4.0,
+          4.0,
+          505.0,
+          51.0
+        ]
+      },
+      "PEC280-2B": {
+        "gsm": "GSM7967079",
+        "column_sum": 44873365.0,
+        "detected_rows": 28897,
+        "panel": [
+          296.0,
+          5.0,
+          30.0,
+          12.0,
+          2.0,
+          3.0,
+          2.0,
+          65.0,
+          1.0,
+          5.0,
+          1123.0,
+          66.0
+        ]
+      },
+      "PET517-1B": {
+        "gsm": "GSM7967080",
+        "column_sum": 62258297.0,
+        "detected_rows": 27209,
+        "panel": [
+          87.0,
+          4.0,
+          31.0,
+          1.0,
+          0.0,
+          3.0,
+          10.0,
+          11.0,
+          0.0,
+          0.0,
+          753.0,
+          46.0
+        ]
+      },
+      "PET517-2B": {
+        "gsm": "GSM7967081",
+        "column_sum": 54873662.0,
+        "detected_rows": 27027,
+        "panel": [
+          416.0,
+          3.0,
+          13.0,
+          4.0,
+          4.0,
+          3.0,
+          4.0,
+          144.0,
+          1.0,
+          1.0,
+          821.0,
+          79.0
+        ]
+      },
+      "POI944-1B": {
+        "gsm": "GSM7967082",
+        "column_sum": 53866685.0,
+        "detected_rows": 27207,
+        "panel": [
+          105.0,
+          7.0,
+          63.0,
+          12.0,
+          0.0,
+          9.0,
+          4.0,
+          22.0,
+          1.0,
+          25.0,
+          730.0,
+          77.0
+        ]
+      },
+      "POI944-2B": {
+        "gsm": "GSM7967083",
+        "column_sum": 39646205.0,
+        "detected_rows": 26695,
+        "panel": [
+          74.0,
+          2.0,
+          17.0,
+          1.0,
+          0.0,
+          4.0,
+          5.0,
+          48.0,
+          0.0,
+          7.0,
+          495.0,
+          58.0
+        ]
+      },
+      "RAY806-1B": {
+        "gsm": "GSM7967084",
+        "column_sum": 66079284.0,
+        "detected_rows": 29174,
+        "panel": [
+          78.0,
+          2.0,
+          39.0,
+          7.0,
+          1.0,
+          4.0,
+          2.0,
+          51.0,
+          1.0,
+          13.0,
+          605.0,
+          48.0
+        ]
+      },
+      "RAY806-2B": {
+        "gsm": "GSM7967085",
+        "column_sum": 45514538.0,
+        "detected_rows": 28145,
+        "panel": [
+          152.0,
+          10.0,
+          45.0,
+          2.0,
+          2.0,
+          6.0,
+          7.0,
+          329.0,
+          2.0,
+          33.0,
+          777.0,
+          73.0
+        ]
+      },
+      "RIC717-1B": {
+        "gsm": "GSM7967086",
+        "column_sum": 43200485.0,
+        "detected_rows": 27156,
+        "panel": [
+          67.0,
+          2.0,
+          17.0,
+          3.0,
+          3.0,
+          7.0,
+          9.0,
+          51.0,
+          0.0,
+          3.0,
+          383.0,
+          33.0
+        ]
+      },
+      "RIC717-2B": {
+        "gsm": "GSM7967087",
+        "column_sum": 64108406.0,
+        "detected_rows": 28926,
+        "panel": [
+          333.0,
+          7.0,
+          14.0,
+          1.0,
+          1.0,
+          1.0,
+          13.0,
+          225.0,
+          0.0,
+          5.0,
+          884.0,
+          73.0
+        ]
+      },
+      "RIC717-3B": {
+        "gsm": "GSM7967088",
+        "column_sum": 44058528.0,
+        "detected_rows": 26543,
+        "panel": [
+          79.0,
+          4.0,
+          25.0,
+          4.0,
+          0.0,
+          1.0,
+          8.0,
+          80.0,
+          3.0,
+          0.0,
+          457.0,
+          33.0
+        ]
+      },
+      "RIE102-1B": {
+        "gsm": "GSM7967089",
+        "column_sum": 49803684.0,
+        "detected_rows": 28321,
+        "panel": [
+          133.0,
+          2.0,
+          36.0,
+          5.0,
+          0.0,
+          4.0,
+          0.0,
+          62.0,
+          5.0,
+          7.0,
+          555.0,
+          49.0
+        ]
+      },
+      "RIE102-2B": {
+        "gsm": "GSM7967090",
+        "column_sum": 47638710.0,
+        "detected_rows": 27911,
+        "panel": [
+          310.0,
+          2.0,
+          49.0,
+          5.0,
+          1.0,
+          7.0,
+          12.0,
+          99.0,
+          3.0,
+          21.0,
+          713.0,
+          69.0
+        ]
+      },
+      "ROT236-1B": {
+        "gsm": "GSM7967091",
+        "column_sum": 44124448.0,
+        "detected_rows": 28539,
+        "panel": [
+          135.0,
+          2.0,
+          33.0,
+          8.0,
+          0.0,
+          4.0,
+          15.0,
+          53.0,
+          3.0,
+          2.0,
+          518.0,
+          54.0
+        ]
+      },
+      "ROT236-2B": {
+        "gsm": "GSM7967092",
+        "column_sum": 45788498.0,
+        "detected_rows": 28841,
+        "panel": [
+          140.0,
+          4.0,
+          23.0,
+          3.0,
+          3.0,
+          1.0,
+          9.0,
+          71.0,
+          0.0,
+          3.0,
+          1195.0,
+          83.0
+        ]
+      },
+      "RYD039-1B": {
+        "gsm": "GSM7967093",
+        "column_sum": 54554155.0,
+        "detected_rows": 29282,
+        "panel": [
+          114.0,
+          6.0,
+          19.0,
+          5.0,
+          2.0,
+          2.0,
+          1.0,
+          127.0,
+          0.0,
+          2.0,
+          670.0,
+          71.0
+        ]
+      },
+      "RYD039-2B": {
+        "gsm": "GSM7967094",
+        "column_sum": 52398394.0,
+        "detected_rows": 29737,
+        "panel": [
+          415.0,
+          15.0,
+          38.0,
+          5.0,
+          7.0,
+          5.0,
+          6.0,
+          93.0,
+          1.0,
+          3.0,
+          1499.0,
+          90.0
+        ]
+      },
+      "RYD739-1B": {
+        "gsm": "GSM7967095",
+        "column_sum": 42523852.0,
+        "detected_rows": 27585,
+        "panel": [
+          60.0,
+          3.0,
+          16.0,
+          4.0,
+          1.0,
+          2.0,
+          2.0,
+          76.0,
+          0.0,
+          10.0,
+          292.0,
+          44.0
+        ]
+      },
+      "RYD739-2B": {
+        "gsm": "GSM7967096",
+        "column_sum": 45528492.0,
+        "detected_rows": 27983,
+        "panel": [
+          195.0,
+          8.0,
+          51.0,
+          3.0,
+          2.0,
+          2.0,
+          8.0,
+          217.0,
+          2.0,
+          12.0,
+          728.0,
+          67.0
+        ]
+      },
+      "SCH279-1B": {
+        "gsm": "GSM7967097",
+        "column_sum": 45930555.0,
+        "detected_rows": 27201,
+        "panel": [
+          75.0,
+          4.0,
+          32.0,
+          3.0,
+          3.0,
+          0.0,
+          0.0,
+          115.0,
+          6.0,
+          6.0,
+          310.0,
+          37.0
+        ]
+      },
+      "SCH279-2B": {
+        "gsm": "GSM7967098",
+        "column_sum": 51933213.0,
+        "detected_rows": 28394,
+        "panel": [
+          265.0,
+          7.0,
+          46.0,
+          6.0,
+          0.0,
+          3.0,
+          31.0,
+          264.0,
+          2.0,
+          8.0,
+          765.0,
+          86.0
+        ]
+      },
+      "SEN231-1B": {
+        "gsm": "GSM7967099",
+        "column_sum": 44127409.0,
+        "detected_rows": 27320,
+        "panel": [
+          48.0,
+          4.0,
+          48.0,
+          5.0,
+          0.0,
+          1.0,
+          2.0,
+          19.0,
+          0.0,
+          0.0,
+          458.0,
+          27.0
+        ]
+      },
+      "SEN231-2B": {
+        "gsm": "GSM7967100",
+        "column_sum": 50870950.0,
+        "detected_rows": 27815,
+        "panel": [
+          90.0,
+          4.0,
+          13.0,
+          2.0,
+          0.0,
+          4.0,
+          1.0,
+          45.0,
+          1.0,
+          0.0,
+          752.0,
+          58.0
+        ]
+      },
+      "SIE949-1B": {
+        "gsm": "GSM7967101",
+        "column_sum": 49267575.0,
+        "detected_rows": 29046,
+        "panel": [
+          117.0,
+          2.0,
+          34.0,
+          7.0,
+          1.0,
+          6.0,
+          5.0,
+          42.0,
+          2.0,
+          1.0,
+          491.0,
+          60.0
+        ]
+      },
+      "SIE949-2B": {
+        "gsm": "GSM7967102",
+        "column_sum": 51648905.0,
+        "detected_rows": 28653,
+        "panel": [
+          157.0,
+          3.0,
+          26.0,
+          6.0,
+          0.0,
+          5.0,
+          13.0,
+          108.0,
+          0.0,
+          0.0,
+          771.0,
+          64.0
+        ]
+      },
+      "SIM306-1B": {
+        "gsm": "GSM7967103",
+        "column_sum": 48637826.0,
+        "detected_rows": 27053,
+        "panel": [
+          94.0,
+          3.0,
+          26.0,
+          3.0,
+          0.0,
+          3.0,
+          5.0,
+          14.0,
+          0.0,
+          0.0,
+          519.0,
+          65.0
+        ]
+      },
+      "SIM306-2B": {
+        "gsm": "GSM7967104",
+        "column_sum": 51741684.0,
+        "detected_rows": 26444,
+        "panel": [
+          86.0,
+          2.0,
+          7.0,
+          2.0,
+          2.0,
+          0.0,
+          3.0,
+          19.0,
+          0.0,
+          0.0,
+          428.0,
+          68.0
+        ]
+      },
+      "SMI659-1B": {
+        "gsm": "GSM7967105",
+        "column_sum": 61074206.0,
+        "detected_rows": 29764,
+        "panel": [
+          156.0,
+          1.0,
+          31.0,
+          12.0,
+          6.0,
+          9.0,
+          11.0,
+          53.0,
+          2.0,
+          1.0,
+          686.0,
+          92.0
+        ]
+      },
+      "SMI659-2B": {
+        "gsm": "GSM7967106",
+        "column_sum": 57845264.0,
+        "detected_rows": 29244,
+        "panel": [
+          187.0,
+          10.0,
+          26.0,
+          5.0,
+          1.0,
+          10.0,
+          13.0,
+          36.0,
+          0.0,
+          1.0,
+          844.0,
+          64.0
+        ]
+      },
+      "SOG782-1B": {
+        "gsm": "GSM7967107",
+        "column_sum": 52451506.0,
+        "detected_rows": 29103,
+        "panel": [
+          150.0,
+          5.0,
+          44.0,
+          7.0,
+          1.0,
+          4.0,
+          4.0,
+          106.0,
+          2.0,
+          0.0,
+          602.0,
+          67.0
+        ]
+      },
+      "SOG782-2B": {
+        "gsm": "GSM7967108",
+        "column_sum": 51701548.0,
+        "detected_rows": 29117,
+        "panel": [
+          209.0,
+          8.0,
+          31.0,
+          2.0,
+          3.0,
+          3.0,
+          9.0,
+          66.0,
+          3.0,
+          1.0,
+          812.0,
+          98.0
+        ]
+      },
+      "SOR358-1B": {
+        "gsm": "GSM7967109",
+        "column_sum": 62135897.0,
+        "detected_rows": 29439,
+        "panel": [
+          135.0,
+          2.0,
+          23.0,
+          7.0,
+          0.0,
+          0.0,
+          2.0,
+          58.0,
+          0.0,
+          1.0,
+          1084.0,
+          70.0
+        ]
+      },
+      "SOR358-2B": {
+        "gsm": "GSM7967110",
+        "column_sum": 47015157.0,
+        "detected_rows": 27087,
+        "panel": [
+          145.0,
+          1.0,
+          10.0,
+          1.0,
+          1.0,
+          0.0,
+          5.0,
+          49.0,
+          0.0,
+          1.0,
+          399.0,
+          42.0
+        ]
+      },
+      "STA359-1B": {
+        "gsm": "GSM7967111",
+        "column_sum": 46867977.0,
+        "detected_rows": 28742,
+        "panel": [
+          63.0,
+          3.0,
+          27.0,
+          7.0,
+          0.0,
+          4.0,
+          7.0,
+          114.0,
+          1.0,
+          1.0,
+          294.0,
+          32.0
+        ]
+      },
+      "STA359-2B": {
+        "gsm": "GSM7967112",
+        "column_sum": 56635093.0,
+        "detected_rows": 28792,
+        "panel": [
+          280.0,
+          10.0,
+          65.0,
+          8.0,
+          0.0,
+          10.0,
+          26.0,
+          148.0,
+          0.0,
+          3.0,
+          747.0,
+          101.0
+        ]
+      },
+      "TAT896-1B": {
+        "gsm": "GSM7967113",
+        "column_sum": 40392326.0,
+        "detected_rows": 27032,
+        "panel": [
+          137.0,
+          9.0,
+          58.0,
+          9.0,
+          0.0,
+          2.0,
+          4.0,
+          26.0,
+          1.0,
+          3.0,
+          666.0,
+          53.0
+        ]
+      },
+      "TAT896-2B": {
+        "gsm": "GSM7967114",
+        "column_sum": 43531714.0,
+        "detected_rows": 27418,
+        "panel": [
+          366.0,
+          8.0,
+          27.0,
+          3.0,
+          1.0,
+          8.0,
+          18.0,
+          216.0,
+          0.0,
+          15.0,
+          1125.0,
+          62.0
+        ]
+      },
+      "THO540-1B": {
+        "gsm": "GSM7967115",
+        "column_sum": 61505530.0,
+        "detected_rows": 28957,
+        "panel": [
+          179.0,
+          10.0,
+          109.0,
+          14.0,
+          0.0,
+          5.0,
+          3.0,
+          87.0,
+          1.0,
+          1.0,
+          928.0,
+          82.0
+        ]
+      },
+      "THO540-2B": {
+        "gsm": "GSM7967116",
+        "column_sum": 55134338.0,
+        "detected_rows": 28197,
+        "panel": [
+          467.0,
+          4.0,
+          61.0,
+          7.0,
+          0.0,
+          8.0,
+          6.0,
+          137.0,
+          0.0,
+          1.0,
+          947.0,
+          79.0
+        ]
+      },
+      "THO540-3B": {
+        "gsm": "GSM7967117",
+        "column_sum": 52829091.0,
+        "detected_rows": 28138,
+        "panel": [
+          157.0,
+          8.0,
+          80.0,
+          12.0,
+          1.0,
+          4.0,
+          20.0,
+          58.0,
+          2.0,
+          1.0,
+          722.0,
+          58.0
+        ]
+      },
+      "TOB905-1B": {
+        "gsm": "GSM7967118",
+        "column_sum": 55412138.0,
+        "detected_rows": 29630,
+        "panel": [
+          183.0,
+          4.0,
+          32.0,
+          2.0,
+          0.0,
+          4.0,
+          14.0,
+          80.0,
+          3.0,
+          0.0,
+          620.0,
+          63.0
+        ]
+      },
+      "TOB905-2B": {
+        "gsm": "GSM7967119",
+        "column_sum": 46442375.0,
+        "detected_rows": 28580,
+        "panel": [
+          248.0,
+          5.0,
+          29.0,
+          9.0,
+          0.0,
+          6.0,
+          6.0,
+          72.0,
+          1.0,
+          0.0,
+          639.0,
+          63.0
+        ]
+      },
+      "TOB905-3B": {
+        "gsm": "GSM7967120",
+        "column_sum": 54577834.0,
+        "detected_rows": 29755,
+        "panel": [
+          912.0,
+          17.0,
+          95.0,
+          10.0,
+          1.0,
+          25.0,
+          65.0,
+          696.0,
+          19.0,
+          6.0,
+          1791.0,
+          204.0
+        ]
+      },
+      "TOQ897-1B": {
+        "gsm": "GSM7967121",
+        "column_sum": 39451966.0,
+        "detected_rows": 27957,
+        "panel": [
+          106.0,
+          5.0,
+          6.0,
+          0.0,
+          2.0,
+          1.0,
+          4.0,
+          72.0,
+          4.0,
+          1.0,
+          348.0,
+          51.0
+        ]
+      },
+      "TOQ897-2B": {
+        "gsm": "GSM7967122",
+        "column_sum": 44946858.0,
+        "detected_rows": 27868,
+        "panel": [
+          136.0,
+          1.0,
+          9.0,
+          2.0,
+          1.0,
+          3.0,
+          3.0,
+          47.0,
+          1.0,
+          4.0,
+          691.0,
+          50.0
+        ]
+      },
+      "VAS331-1B": {
+        "gsm": "GSM7967123",
+        "column_sum": 37851139.0,
+        "detected_rows": 26163,
+        "panel": [
+          58.0,
+          1.0,
+          24.0,
+          7.0,
+          0.0,
+          2.0,
+          1.0,
+          53.0,
+          1.0,
+          2.0,
+          376.0,
+          31.0
+        ]
+      },
+      "VAS331-2B": {
+        "gsm": "GSM7967124",
+        "column_sum": 60397424.0,
+        "detected_rows": 28086,
+        "panel": [
+          229.0,
+          11.0,
+          35.0,
+          6.0,
+          0.0,
+          11.0,
+          6.0,
+          324.0,
+          1.0,
+          26.0,
+          1268.0,
+          93.0
+        ]
+      },
+      "VAS331-3B": {
+        "gsm": "GSM7967125",
+        "column_sum": 52070432.0,
+        "detected_rows": 29121,
+        "panel": [
+          372.0,
+          1.0,
+          76.0,
+          9.0,
+          1.0,
+          25.0,
+          48.0,
+          266.0,
+          16.0,
+          19.0,
+          1135.0,
+          104.0
+        ]
+      },
+      "VEL570-1B": {
+        "gsm": "GSM7967126",
+        "column_sum": 50857851.0,
+        "detected_rows": 27930,
+        "panel": [
+          101.0,
+          2.0,
+          16.0,
+          6.0,
+          0.0,
+          1.0,
+          7.0,
+          149.0,
+          2.0,
+          14.0,
+          435.0,
+          43.0
+        ]
+      },
+      "VEL570-2B": {
+        "gsm": "GSM7967127",
+        "column_sum": 56246759.0,
+        "detected_rows": 28045,
+        "panel": [
+          187.0,
+          3.0,
+          16.0,
+          3.0,
+          0.0,
+          1.0,
+          12.0,
+          225.0,
+          3.0,
+          21.0,
+          556.0,
+          75.0
+        ]
+      },
+      "VU819-1B": {
+        "gsm": "GSM7967128",
+        "column_sum": 44460812.0,
+        "detected_rows": 27263,
+        "panel": [
+          97.0,
+          4.0,
+          33.0,
+          8.0,
+          1.0,
+          3.0,
+          13.0,
+          13.0,
+          0.0,
+          0.0,
+          634.0,
+          54.0
+        ]
+      },
+      "VU819-2B": {
+        "gsm": "GSM7967129",
+        "column_sum": 48890466.0,
+        "detected_rows": 27493,
+        "panel": [
+          175.0,
+          4.0,
+          39.0,
+          4.0,
+          2.0,
+          2.0,
+          23.0,
+          174.0,
+          0.0,
+          0.0,
+          606.0,
+          92.0
+        ]
+      },
+      "VU819-3B": {
+        "gsm": "GSM7967130",
+        "column_sum": 46665826.0,
+        "detected_rows": 27332,
+        "panel": [
+          157.0,
+          10.0,
+          18.0,
+          6.0,
+          1.0,
+          0.0,
+          21.0,
+          36.0,
+          0.0,
+          0.0,
+          733.0,
+          78.0
+        ]
+      },
+      "WAL360-1B": {
+        "gsm": "GSM7967131",
+        "column_sum": 51370343.0,
+        "detected_rows": 27924,
+        "panel": [
+          113.0,
+          1.0,
+          21.0,
+          6.0,
+          1.0,
+          5.0,
+          8.0,
+          56.0,
+          0.0,
+          7.0,
+          485.0,
+          54.0
+        ]
+      },
+      "WAL360-2B": {
+        "gsm": "GSM7967132",
+        "column_sum": 43643005.0,
+        "detected_rows": 26669,
+        "panel": [
+          291.0,
+          3.0,
+          189.0,
+          7.0,
+          0.0,
+          11.0,
+          71.0,
+          99.0,
+          0.0,
+          5.0,
+          356.0,
+          41.0
+        ]
+      },
+      "WAL630-1B": {
+        "gsm": "GSM7967133",
+        "column_sum": 47606544.0,
+        "detected_rows": 27719,
+        "panel": [
+          93.0,
+          8.0,
+          51.0,
+          0.0,
+          1.0,
+          4.0,
+          2.0,
+          57.0,
+          1.0,
+          7.0,
+          461.0,
+          31.0
+        ]
+      },
+      "WAL630-2B": {
+        "gsm": "GSM7967134",
+        "column_sum": 65164495.0,
+        "detected_rows": 29404,
+        "panel": [
+          221.0,
+          11.0,
+          72.0,
+          8.0,
+          5.0,
+          5.0,
+          32.0,
+          115.0,
+          3.0,
+          21.0,
+          668.0,
+          94.0
+        ]
+      },
+      "WIL750-1B": {
+        "gsm": "GSM7967135",
+        "column_sum": 41310624.0,
+        "detected_rows": 28326,
+        "panel": [
+          90.0,
+          6.0,
+          20.0,
+          3.0,
+          1.0,
+          1.0,
+          20.0,
+          40.0,
+          2.0,
+          2.0,
+          500.0,
+          62.0
+        ]
+      },
+      "WIL750-2B": {
+        "gsm": "GSM7967136",
+        "column_sum": 43043624.0,
+        "detected_rows": 28519,
+        "panel": [
+          333.0,
+          25.0,
+          24.0,
+          8.0,
+          12.0,
+          2.0,
+          43.0,
+          61.0,
+          1.0,
+          1.0,
+          1057.0,
+          132.0
+        ]
+      },
+      "WOO670-1B": {
+        "gsm": "GSM7967137",
+        "column_sum": 48404118.0,
+        "detected_rows": 27920,
+        "panel": [
+          82.0,
+          5.0,
+          32.0,
+          1.0,
+          0.0,
+          1.0,
+          7.0,
+          110.0,
+          4.0,
+          32.0,
+          458.0,
+          35.0
+        ]
+      },
+      "WOO670-2B": {
+        "gsm": "GSM7967138",
+        "column_sum": 62721731.0,
+        "detected_rows": 29040,
+        "panel": [
+          143.0,
+          13.0,
+          28.0,
+          5.0,
+          1.0,
+          4.0,
+          9.0,
+          65.0,
+          2.0,
+          44.0,
+          814.0,
+          90.0
+        ]
+      }
+    },
+    "panel_order": [
+      "CCL2",
+      "CXCL1",
+      "CXCL2",
+      "CXCL3",
+      "CXCL6",
+      "IL6",
+      "CXCL8",
+      "SERPINE1",
+      "MMP1",
+      "MMP3",
+      "PLAU",
+      "PLAUR"
+    ],
+    "limits": [
+      "Intervals are two-sided 95% working Student t intervals for a paired mean (participant SD, n-1 df). They assume independent participants and approximately normal sampling distributions of the means; the 13- and 12-participant three-visit subsets give weaker support. No hypothesis-test p-values are computed.",
+      "Zero is the finite-file directional boundary; no clinical minimum or variance was registered.",
+      "The deposited scale is disputed (GEO calls the matrix raw counts and describes TMM normalization). Closing each column to one million cancels a column-wide multiplier, not a feature-specific transform. Integral entries alone do not establish raw scale.",
+      "Rank fractions preserve within-library order under monotone transforms but share the compositional denominator and cannot establish absolute expression.",
+      "GEO supplies age, sex, tissue and time but no processing batch. Recorded participant labels cannot establish molecular identity; no sex-marker exclusion or substitution was applied.",
+      "The rest biopsy is from the contralateral leg. Clock time, continued fasting, repeated sampling, systemic response, tissue composition and trial visit are not separated from exercise; there is no time-matched nonexercise arm. The 48-hour substudy is selected. Young/old differences include cohort differences.",
+      "No sign, interval or sensitivity establishes tissue senescence, its specificity, or an isolated effect of exercise.",
+      "Quartiles use numpy.percentile method 'linear' (Hyndman-Fan type 7)."
+    ],
+    "provenance": {
+      "frozen_sha256": {
+        "brief.md": "a3fd372e0f818e72c24194be90fd3cd6a9feacc68577e073cde475a290682d99",
+        "design.yaml": "163bec544848d6c6de4bd0d5e4ace903232f1c1e60ba4fc2eba51aaa185f2d4e",
+        "inputs.sha256": "8ca749205f30e490599d9149c8033ed2d8dc172197e4da5b31db1b8e76c4f3e6"
+      },
+      "implement_sha256": "fba7cb51ad0b06e0585ebefb50cb08abb24a5a7b3350d3aa076933368ec3230c",
+      "inputs": {
+        "counts": {
+          "path": "data/runs/iteration_091/sources/exercise_counts.tsv.gz",
+          "expected_sha256": "b283d159e69ab002e29cb51f9581153cd9add0e03b8af47bc930775a7143bf6b",
+          "bytes": 9319757,
+          "sha256": "b283d159e69ab002e29cb51f9581153cd9add0e03b8af47bc930775a7143bf6b",
+          "status": "verified"
+        },
+        "series": {
+          "path": "data/runs/iteration_089/sources/GSE249921.soft",
+          "expected_sha256": "a952c32ab503eb91569f6843d0f7d68ae88eec2643f4bcd1efb5caa2f0b0811d",
+          "bytes": 7409,
+          "sha256": "a952c32ab503eb91569f6843d0f7d68ae88eec2643f4bcd1efb5caa2f0b0811d",
+          "status": "verified"
+        },
+        "samples": {
+          "path": "data/runs/iteration_089/sources/GSE249921_gsm.soft",
+          "expected_sha256": "952082d7f31fbd1ae3ace02c19eb462238c1f4650fecb9ab6944e7b68e32f1c5",
+          "bytes": 443514,
+          "sha256": "952082d7f31fbd1ae3ace02c19eb462238c1f4650fecb9ab6944e7b68e32f1c5",
+          "status": "verified"
+        },
+        "hgnc": {
+          "path": "data/runs/iteration_090/sources/hgnc_ids.json",
+          "expected_sha256": "fb362bc4726274ba3670bde2785c5102952384a0806aad933274b1c9dc7b392e",
+          "bytes": 418,
+          "sha256": "fb362bc4726274ba3670bde2785c5102952384a0806aad933274b1c9dc7b392e",
+          "status": "verified"
+        },
+        "article": {
+          "path": "data/runs/iteration_091/sources/exercise_article.xml",
+          "expected_sha256": "c73bfd8f0c84d3a33026aba8c4d98959610e4ece2c8546259cc56e9aba9dec26",
+          "bytes": 111334,
+          "sha256": "c73bfd8f0c84d3a33026aba8c4d98959610e4ece2c8546259cc56e9aba9dec26",
+          "status": "verified"
+        }
+      },
+      "started_utc": "2026-11-19T01:18:34.639614+00:00",
+      "environment": {
+        "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+        "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+        "cpu_count": 112,
+        "packages": {
+          "numpy": "2.4.6",
+          "pandas": "2.3.2",
+          "scipy": "1.16.2",
+          "PyYAML": "6.0.2"
+        },
+        "gpu": "not used",
+        "cuda": "not used",
+        "seeds": "none; deterministic calculation"
+      },
+      "finished_utc": "2026-11-19T01:18:36.047008+00:00"
+    }
+  }
+}

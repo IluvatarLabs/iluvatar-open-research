@@ -1,0 +1,1069 @@
+{
+  "exp_201_metrnl": {
+    "hypothesis": "H201A",
+    "source_files": {
+      "brief.md": {
+        "sha256": "e63125ac597adf33594294c7f1c87e203b7573592528c404a99dcd942f801b54",
+        "expected_sha256": "e63125ac597adf33594294c7f1c87e203b7573592528c404a99dcd942f801b54"
+      },
+      "design.yaml": {
+        "sha256": "c940a97db29329bed18e93e24cdfe63b86dd57c793ed54021df478dd7a409768",
+        "expected_sha256": "c940a97db29329bed18e93e24cdfe63b86dd57c793ed54021df478dd7a409768"
+      },
+      "41467_2022_35390_MOESM6_ESM.xlsx": {
+        "sha256": "06c63a314ead57907373cd20be15203c6aa475517a7085e52197328a23aa85ce",
+        "expected_sha256": "06c63a314ead57907373cd20be15203c6aa475517a7085e52197328a23aa85ce"
+      }
+    },
+    "environment": {
+      "provider": "local",
+      "gpu": "unused",
+      "cuda": "unused",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "packages": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.2",
+        "more-itertools": "10.8.0",
+        "PyYAML": "6.0.2"
+      },
+      "stochastic_seeds": [],
+      "cpu_request": 1,
+      "script_sha256": "2f6022b694a3ef057f04289b7e0fcd0f71eb8917b6ce78f5c8e5f229f3aa9f95"
+    },
+    "registered_config": {
+      "id": "exp_201_metrnl",
+      "source": "experiments/batch_201/storage/sources/41467_2022_35390_MOESM6_ESM.xlsx",
+      "sha256": "06c63a314ead57907373cd20be15203c6aa475517a7085e52197328a23aa85ce",
+      "primary_paper": "lit_doi_10.1038_s41467-022-35390-3",
+      "force": {
+        "sheet": "3j",
+        "days": 14,
+        "units": "mN/mm²",
+        "arm_order": [
+          "young_vehicle",
+          "old_vehicle",
+          "old_metrnl"
+        ],
+        "independent_mice": [
+          7,
+          6,
+          6
+        ],
+        "recovery_fraction": 0.5,
+        "margin": "T - (Y + O)/2",
+        "gap_must_be_positive": true
+      },
+      "collagen": {
+        "sheet": "6k",
+        "days": 5,
+        "units": "percent section area positive for Sirius Red",
+        "arm_order": [
+          "old_vehicle",
+          "old_metrnl",
+          "old_metrnl_etanercept"
+        ],
+        "sections": [
+          6,
+          10,
+          7
+        ],
+        "represented_mice": [
+          5,
+          5,
+          5
+        ],
+        "primary_columns": [
+          "A",
+          "B"
+        ],
+        "weighting": "equally weight mice after averaging sections within mouse",
+        "allocations": "all unlabelled nonempty partitions within each arm",
+        "sensitivity_max_sections_per_mouse": 2,
+        "pass": "upper bound strictly below zero"
+      },
+      "uncertainty": {
+        "confidence": 0.95,
+        "force": "marginal Welch-Satterthwaite direct linear contrasts and descriptive leave-one-mouse-out midpoint range",
+        "collagen": "sharp identification bounds and outer envelope of conditional Welch intervals",
+        "population_scope": "descriptive, conditional on independent approximately normal animal observations"
+      },
+      "run": {
+        "provider": "local",
+        "cpus": 1,
+        "stochastic_seeds": [],
+        "deterministic_runs": 1
+      }
+    },
+    "assumptions": [
+      "The registered figure captions and Methods supply units, days and independent mouse counts. The workbook supplies the arm labels and measurements. The exact METRNL dose is unverified.",
+      "The project-defined half-gap is measured against injured vehicle controls. Force contrasts share old controls. Intervals are nominal, marginal and conditional on independent, approximately normal mice.",
+      "Each section belongs to one of five represented mice per arm. Each mouse receives equal weight. The actual mouse key is missing and the source supplies no probabilities over allocations.",
+      "The two-section cap is illustrative. Sharp bounds describe these animals. The Welch envelope spans sampling intervals conditional on each allocation. The bounds have no sampling p-value.",
+      "Separate terminal cohorts preclude individual co-response. Day-5 stained area includes wound matrix."
+    ],
+    "force": {
+      "status": "completed",
+      "sheet": "3j",
+      "day": 14,
+      "units": "mN/mm²",
+      "arms": {
+        "young_vehicle": {
+          "column": "A",
+          "worksheet_label": "Young",
+          "original_decimal_by_row": {
+            "2": "174.39243519999999",
+            "3": "192.00516759999999",
+            "4": "231.2836824",
+            "5": "173.2049758",
+            "6": "222.81572729999999",
+            "7": "204.93978279999999",
+            "8": "238.8708067"
+          },
+          "mean": 205.3589396857143,
+          "sample_sd": 26.680759810629414,
+          "range": [
+            173.2049758,
+            238.8708067
+          ],
+          "mice": 7
+        },
+        "old_vehicle": {
+          "column": "B",
+          "worksheet_label": "Old",
+          "original_decimal_by_row": {
+            "2": "144.32758190000001",
+            "3": "158.6735291",
+            "4": "119.4105833",
+            "5": "142.04079730000001",
+            "6": "109.6668427",
+            "7": "210.99254550000001"
+          },
+          "mean": 147.51864663333333,
+          "sample_sd": 35.822839789693354,
+          "range": [
+            109.6668427,
+            210.9925455
+          ],
+          "mice": 6
+        },
+        "old_metrnl": {
+          "column": "C",
+          "worksheet_label": "Old rMETRNL",
+          "original_decimal_by_row": {
+            "2": "213.30168879999999",
+            "3": "187.4229062",
+            "4": "191.06090359999999",
+            "5": "193.69861460000001",
+            "6": "212.29389839999999",
+            "7": "218.33395970000001"
+          },
+          "mean": 202.68532855,
+          "sample_sd": 13.407022006515437,
+          "range": [
+            187.4229062,
+            218.3339597
+          ],
+          "mice": 6
+        }
+      },
+      "midpoint": 176.4387931595238,
+      "contrasts": {
+        "young_minus_old": {
+          "estimate": 57.84029305238094,
+          "exact": "6940835166285713/120000000000000",
+          "coefficients": [
+            1,
+            -1,
+            0
+          ],
+          "welch_interval": [
+            17.76085425044686,
+            97.91973185431502
+          ],
+          "degrees_of_freedom": 9.159521015793304
+        },
+        "treated_minus_old": {
+          "estimate": 55.16668191666666,
+          "exact": "2758334095833333/50000000000000",
+          "coefficients": [
+            0,
+            -1,
+            1
+          ],
+          "welch_interval": [
+            17.494032644211046,
+            92.83933118912228
+          ],
+          "degrees_of_freedom": 6.373746076456229
+        },
+        "treated_minus_midpoint": {
+          "estimate": 26.24653539047619,
+          "exact": "31495842468571427/1200000000000000",
+          "coefficients": [
+            -0.5,
+            -0.5,
+            1
+          ],
+          "welch_interval": [
+            3.8380262366086946,
+            48.65504454434368
+          ],
+          "degrees_of_freedom": 13.79309074881353
+        }
+      },
+      "recovered_fraction": 0.9537759752826109,
+      "midpoint_met": true,
+      "positive_age_gap": true,
+      "leave_one_mouse_out": {
+        "margin_range": [
+          22.461354997142855,
+          32.59392527714286
+        ],
+        "omissions": [
+          {
+            "arm": "young_vehicle",
+            "worksheet_row": 2,
+            "margin": 23.665993349999997,
+            "age_gap": 63.00137713333332,
+            "midpoint_met": true
+          },
+          {
+            "arm": "young_vehicle",
+            "worksheet_row": 3,
+            "margin": 25.13372105,
+            "age_gap": 60.065921733333326,
+            "midpoint_met": true
+          },
+          {
+            "arm": "young_vehicle",
+            "worksheet_row": 4,
+            "margin": 28.406930616666667,
+            "age_gap": 53.51950259999999,
+            "midpoint_met": true
+          },
+          {
+            "arm": "young_vehicle",
+            "worksheet_row": 5,
+            "margin": 23.567038399999998,
+            "age_gap": 63.19928703333332,
+            "midpoint_met": true
+          },
+          {
+            "arm": "young_vehicle",
+            "worksheet_row": 6,
+            "margin": 27.701267691666665,
+            "age_gap": 54.93082844999999,
+            "midpoint_met": true
+          },
+          {
+            "arm": "young_vehicle",
+            "worksheet_row": 7,
+            "margin": 26.21160565,
+            "age_gap": 57.910152533333324,
+            "midpoint_met": true
+          },
+          {
+            "arm": "young_vehicle",
+            "worksheet_row": 8,
+            "margin": 29.039190975,
+            "age_gap": 52.25498188333332,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_vehicle",
+            "worksheet_row": 2,
+            "margin": 25.927428917142855,
+            "age_gap": 57.20208010571427,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_vehicle",
+            "worksheet_row": 3,
+            "margin": 27.362023637142855,
+            "age_gap": 60.07126954571427,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_vehicle",
+            "worksheet_row": 4,
+            "margin": 23.435729057142854,
+            "age_gap": 52.21868038571427,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_vehicle",
+            "worksheet_row": 5,
+            "margin": 25.698750457142857,
+            "age_gap": 56.74472318571428,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_vehicle",
+            "worksheet_row": 6,
+            "margin": 22.461354997142855,
+            "age_gap": 50.269932265714274,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_vehicle",
+            "worksheet_row": 7,
+            "margin": 32.59392527714286,
+            "age_gap": 70.53507282571428,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_metrnl",
+            "worksheet_row": 2,
+            "margin": 24.12326334047619,
+            "age_gap": 57.84029305238094,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_metrnl",
+            "worksheet_row": 3,
+            "margin": 29.29901986047619,
+            "age_gap": 57.84029305238094,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_metrnl",
+            "worksheet_row": 4,
+            "margin": 28.57142038047619,
+            "age_gap": 57.84029305238094,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_metrnl",
+            "worksheet_row": 5,
+            "margin": 28.043878180476188,
+            "age_gap": 57.84029305238094,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_metrnl",
+            "worksheet_row": 6,
+            "margin": 24.32482142047619,
+            "age_gap": 57.84029305238094,
+            "midpoint_met": true
+          },
+          {
+            "arm": "old_metrnl",
+            "worksheet_row": 7,
+            "margin": 23.116809160476187,
+            "age_gap": 57.84029305238094,
+            "midpoint_met": true
+          }
+        ]
+      },
+      "diagnostic_flags": {
+        "nonpositive_age_gap": false,
+        "exactly_at_midpoint": false,
+        "omission_changes_midpoint_decision": false,
+        "undefined_welch": []
+      }
+    },
+    "collagen": {
+      "status": "completed",
+      "sheet": "6k",
+      "day": 5,
+      "units": "percent section area positive for Sirius Red",
+      "contrast_units": "percentage points",
+      "arms": {
+        "old_vehicle": {
+          "column": "A",
+          "worksheet_label": "Old",
+          "original_decimal_by_row": {
+            "2": "29.396000000000001",
+            "3": "21.172000000000001",
+            "4": "27.29",
+            "5": "47.457999999999998",
+            "6": "34.340000000000003",
+            "7": "63.023000000000003"
+          },
+          "mean": 37.113166666666665,
+          "sample_sd": 15.467356288864192,
+          "range": [
+            21.172,
+            63.023
+          ],
+          "summary_unit": "section",
+          "sections": 6,
+          "represented_mice": 5,
+          "role": "primary"
+        },
+        "old_metrnl": {
+          "column": "B",
+          "worksheet_label": "Old + rMetrnl",
+          "original_decimal_by_row": {
+            "2": "33.5",
+            "3": "9.7430000000000003",
+            "4": "18.992000000000001",
+            "5": "16.954000000000001",
+            "6": "27.146000000000001",
+            "7": "11.946999999999999",
+            "8": "22.693999999999999",
+            "9": "10.007",
+            "10": "9.4809999999999999",
+            "11": "10.212"
+          },
+          "mean": 17.0676,
+          "sample_sd": 8.440962599135243,
+          "range": [
+            9.481,
+            33.5
+          ],
+          "summary_unit": "section",
+          "sections": 10,
+          "represented_mice": 5,
+          "role": "primary"
+        },
+        "old_metrnl_etanercept": {
+          "column": "C",
+          "worksheet_label": "Old + rMetrnl + Etanercept",
+          "original_decimal_by_row": {
+            "2": "24.567",
+            "3": "38.923000000000002",
+            "4": "29.992999999999999",
+            "5": "31.056999999999999",
+            "6": "33.514000000000003",
+            "7": "21.091000000000001",
+            "8": "21.759"
+          },
+          "mean": 28.70057142857143,
+          "sample_sd": 6.558298454557221,
+          "range": [
+            21.091,
+            38.923
+          ],
+          "summary_unit": "section",
+          "sections": 7,
+          "represented_mice": 5,
+          "role": "source context only"
+        }
+      },
+      "section_weighted_contrast_pp": -20.045566666666666,
+      "unrestricted": {
+        "partitions": {
+          "old_vehicle": 15,
+          "old_metrnl": 42525,
+          "pairs": 637875
+        },
+        "equal_mouse_mean_ranges": {
+          "old_vehicle": [
+            33.487700000000004,
+            39.6896
+          ],
+          "old_metrnl": [
+            12.263033333333333,
+            22.744533333333333
+          ]
+        },
+        "sharp_bounds_pp": [
+          -27.426566666666666,
+          -10.743166666666667
+        ],
+        "exact_bounds_pp": [
+          "-2056992500000000077/75000000000000000",
+          "-268579166666666689/25000000000000000"
+        ],
+        "sharp_witnesses": {
+          "lower": {
+            "old_vehicle": {
+              "worksheet_rows_by_mouse": [
+                [
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  5
+                ],
+                [
+                  6
+                ],
+                [
+                  7
+                ]
+              ],
+              "mouse_means": [
+                29.396,
+                24.231,
+                47.458,
+                34.34,
+                63.023
+              ],
+              "equal_mouse_mean": 39.6896,
+              "exact_mean": "396896000000000011/10000000000000000"
+            },
+            "old_metrnl": {
+              "worksheet_rows_by_mouse": [
+                [
+                  3
+                ],
+                [
+                  2,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ],
+                [
+                  9
+                ],
+                [
+                  10
+                ],
+                [
+                  11
+                ]
+              ],
+              "mouse_means": [
+                9.743,
+                21.87216666666667,
+                10.007,
+                9.481,
+                10.212
+              ],
+              "equal_mouse_mean": 12.263033333333333,
+              "exact_mean": "1839455000000000011/150000000000000000"
+            }
+          },
+          "upper": {
+            "old_vehicle": {
+              "worksheet_rows_by_mouse": [
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  6
+                ],
+                [
+                  5,
+                  7
+                ]
+              ],
+              "mouse_means": [
+                29.396,
+                21.172,
+                27.29,
+                34.34,
+                55.2405
+              ],
+              "equal_mouse_mean": 33.487700000000004,
+              "exact_mean": "334877000000000011/10000000000000000"
+            },
+            "old_metrnl": {
+              "worksheet_rows_by_mouse": [
+                [
+                  2
+                ],
+                [
+                  4
+                ],
+                [
+                  6
+                ],
+                [
+                  8
+                ],
+                [
+                  3,
+                  5,
+                  7,
+                  9,
+                  10,
+                  11
+                ]
+              ],
+              "mouse_means": [
+                33.5,
+                18.992,
+                27.146,
+                22.694,
+                11.390666666666666
+              ],
+              "equal_mouse_mean": 22.744533333333333,
+              "exact_mean": "1137226666666666677/50000000000000000"
+            }
+          }
+        },
+        "actual_collagen_sign": "strictly_lower_for_all",
+        "strictly_lower_for_every_grouping": true,
+        "conditional_welch_envelope": {
+          "undefined_zero_variance_pairs": 0,
+          "bounds_pp": [
+            -46.87231413740878,
+            6.72150278354156
+          ],
+          "witnesses": {
+            "lower": {
+              "old_vehicle": {
+                "worksheet_rows_by_mouse": [
+                  [
+                    3
+                  ],
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    5
+                  ],
+                  [
+                    6
+                  ],
+                  [
+                    7
+                  ]
+                ],
+                "mouse_means": [
+                  21.172,
+                  28.343,
+                  47.458,
+                  34.34,
+                  63.023
+                ],
+                "equal_mouse_mean": 38.867200000000004,
+                "exact_mean": "388672000000000011/10000000000000000"
+              },
+              "old_metrnl": {
+                "worksheet_rows_by_mouse": [
+                  [
+                    3
+                  ],
+                  [
+                    2,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8
+                  ],
+                  [
+                    9
+                  ],
+                  [
+                    10
+                  ],
+                  [
+                    11
+                  ]
+                ],
+                "mouse_means": [
+                  9.743,
+                  21.87216666666667,
+                  10.007,
+                  9.481,
+                  10.212
+                ],
+                "equal_mouse_mean": 12.263033333333333,
+                "exact_mean": "1839455000000000011/150000000000000000"
+              },
+              "degrees_of_freedom": 4.831162157745582,
+              "conditional_interval_pp": [
+                -46.87231413740878,
+                -6.336019195924564
+              ]
+            },
+            "upper": {
+              "old_vehicle": {
+                "worksheet_rows_by_mouse": [
+                  [
+                    2
+                  ],
+                  [
+                    3
+                  ],
+                  [
+                    4
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    7
+                  ]
+                ],
+                "mouse_means": [
+                  29.396,
+                  21.172,
+                  27.29,
+                  40.899,
+                  63.023
+                ],
+                "equal_mouse_mean": 36.356,
+                "exact_mean": "363560000000000011/10000000000000000"
+              },
+              "old_metrnl": {
+                "worksheet_rows_by_mouse": [
+                  [
+                    2
+                  ],
+                  [
+                    4
+                  ],
+                  [
+                    6
+                  ],
+                  [
+                    8
+                  ],
+                  [
+                    3,
+                    5,
+                    7,
+                    9,
+                    10,
+                    11
+                  ]
+                ],
+                "mouse_means": [
+                  33.5,
+                  18.992,
+                  27.146,
+                  22.694,
+                  11.390666666666666
+                ],
+                "equal_mouse_mean": 22.744533333333333,
+                "exact_mean": "1137226666666666677/50000000000000000"
+              },
+              "degrees_of_freedom": 5.911486163809806,
+              "conditional_interval_pp": [
+                -33.9444361168749,
+                6.72150278354156
+              ]
+            }
+          }
+        }
+      },
+      "sensitivity_max_sections_per_mouse": 2,
+      "diagnostic_flags": {
+        "section_to_mouse_key_missing": true,
+        "lower_bound_equals_zero": false,
+        "upper_bound_equals_zero": false,
+        "sign_unresolved": false,
+        "undefined_welch_pairs": 0,
+        "capped_treated_mean_equals_section_mean": true,
+        "cap_changes_sign_decision": false
+      },
+      "capped": {
+        "partitions": {
+          "old_vehicle": 15,
+          "old_metrnl": 945,
+          "pairs": 14175
+        },
+        "equal_mouse_mean_ranges": {
+          "old_vehicle": [
+            33.487700000000004,
+            39.6896
+          ],
+          "old_metrnl": [
+            17.0676,
+            17.0676
+          ]
+        },
+        "sharp_bounds_pp": [
+          -22.622,
+          -16.4201
+        ],
+        "exact_bounds_pp": [
+          "-1131100000000000049/50000000000000000",
+          "-821005000000000049/50000000000000000"
+        ],
+        "sharp_witnesses": {
+          "lower": {
+            "old_vehicle": {
+              "worksheet_rows_by_mouse": [
+                [
+                  2
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  5
+                ],
+                [
+                  6
+                ],
+                [
+                  7
+                ]
+              ],
+              "mouse_means": [
+                29.396,
+                24.231,
+                47.458,
+                34.34,
+                63.023
+              ],
+              "equal_mouse_mean": 39.6896,
+              "exact_mean": "396896000000000011/10000000000000000"
+            },
+            "old_metrnl": {
+              "worksheet_rows_by_mouse": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  8,
+                  9
+                ],
+                [
+                  10,
+                  11
+                ]
+              ],
+              "mouse_means": [
+                21.6215,
+                17.973000000000003,
+                19.5465,
+                16.3505,
+                9.8465
+              ],
+              "equal_mouse_mean": 17.0676,
+              "exact_mean": "426690000000000003/25000000000000000"
+            }
+          },
+          "upper": {
+            "old_vehicle": {
+              "worksheet_rows_by_mouse": [
+                [
+                  2
+                ],
+                [
+                  3
+                ],
+                [
+                  4
+                ],
+                [
+                  6
+                ],
+                [
+                  5,
+                  7
+                ]
+              ],
+              "mouse_means": [
+                29.396,
+                21.172,
+                27.29,
+                34.34,
+                55.2405
+              ],
+              "equal_mouse_mean": 33.487700000000004,
+              "exact_mean": "334877000000000011/10000000000000000"
+            },
+            "old_metrnl": {
+              "worksheet_rows_by_mouse": [
+                [
+                  2,
+                  3
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  8,
+                  9
+                ],
+                [
+                  10,
+                  11
+                ]
+              ],
+              "mouse_means": [
+                21.6215,
+                17.973000000000003,
+                19.5465,
+                16.3505,
+                9.8465
+              ],
+              "equal_mouse_mean": 17.0676,
+              "exact_mean": "426690000000000003/25000000000000000"
+            }
+          }
+        },
+        "actual_collagen_sign": "strictly_lower_for_all",
+        "strictly_lower_for_every_grouping": true,
+        "conditional_welch_envelope": {
+          "undefined_zero_variance_pairs": 0,
+          "bounds_pp": [
+            -42.26313198739967,
+            1.1000623879479718
+          ],
+          "witnesses": {
+            "lower": {
+              "old_vehicle": {
+                "worksheet_rows_by_mouse": [
+                  [
+                    3
+                  ],
+                  [
+                    2,
+                    4
+                  ],
+                  [
+                    5
+                  ],
+                  [
+                    6
+                  ],
+                  [
+                    7
+                  ]
+                ],
+                "mouse_means": [
+                  21.172,
+                  28.343,
+                  47.458,
+                  34.34,
+                  63.023
+                ],
+                "equal_mouse_mean": 38.867200000000004,
+                "exact_mean": "388672000000000011/10000000000000000"
+              },
+              "old_metrnl": {
+                "worksheet_rows_by_mouse": [
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    4,
+                    8
+                  ],
+                  [
+                    3,
+                    10
+                  ],
+                  [
+                    9,
+                    11
+                  ]
+                ],
+                "mouse_means": [
+                  30.323,
+                  14.4505,
+                  20.843,
+                  9.612,
+                  10.1095
+                ],
+                "equal_mouse_mean": 17.0676,
+                "exact_mean": "426690000000000003/25000000000000000"
+              },
+              "degrees_of_freedom": 6.0328167892677245,
+              "conditional_interval_pp": [
+                -42.26313198739967,
+                -1.336068012600343
+              ]
+            },
+            "upper": {
+              "old_vehicle": {
+                "worksheet_rows_by_mouse": [
+                  [
+                    2
+                  ],
+                  [
+                    3
+                  ],
+                  [
+                    4
+                  ],
+                  [
+                    5,
+                    6
+                  ],
+                  [
+                    7
+                  ]
+                ],
+                "mouse_means": [
+                  29.396,
+                  21.172,
+                  27.29,
+                  40.899,
+                  63.023
+                ],
+                "equal_mouse_mean": 36.356,
+                "exact_mean": "363560000000000011/10000000000000000"
+              },
+              "old_metrnl": {
+                "worksheet_rows_by_mouse": [
+                  [
+                    2,
+                    6
+                  ],
+                  [
+                    5,
+                    7
+                  ],
+                  [
+                    4,
+                    8
+                  ],
+                  [
+                    3,
+                    10
+                  ],
+                  [
+                    9,
+                    11
+                  ]
+                ],
+                "mouse_means": [
+                  30.323,
+                  14.4505,
+                  20.843,
+                  9.612,
+                  10.1095
+                ],
+                "equal_mouse_mean": 17.0676,
+                "exact_mean": "426690000000000003/25000000000000000"
+              },
+              "degrees_of_freedom": 6.0467657503433445,
+              "conditional_interval_pp": [
+                -39.67686238794798,
+                1.1000623879479718
+              ]
+            }
+          }
+        }
+      }
+    },
+    "measured_conjunction": "supported",
+    "for_every_grouping_prediction": "supported",
+    "status": "completed"
+  }
+}

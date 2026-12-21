@@ -1,0 +1,1810 @@
+{
+  "exp_173_mri_function": {
+    "status": "completed",
+    "provenance": {
+      "registration_sha256": {
+        "brief.md": "824a2eb5dc120f2de4dd6ec698e6a1cd6eb94f9678231d4aaeeba213887150ab",
+        "design.yaml": "4aa8cfeaec540cfa7636d17e8fcd5eeeb9c8e76f49ea5dceb5066267f12ba735",
+        "inputs.sha256": "290d34871d5a20d655d289ad04e029fc6910be737c13f71ff24429a87beb020f"
+      },
+      "sources": {
+        "IBM-supplement.docx": {
+          "expected_sha256": "8703bcfd86de2cfe1126a3a4d04388c6aef926db81c99b2876e60d34dbfb89dd",
+          "sha256": "8703bcfd86de2cfe1126a3a4d04388c6aef926db81c99b2876e60d34dbfb89dd",
+          "status": "verified"
+        },
+        "PMC11154752.xml": {
+          "expected_sha256": "a704e4170088a7afff442a912f01a625e34a7278b84327e52fb4334e99e29f52",
+          "sha256": "a704e4170088a7afff442a912f01a625e34a7278b84327e52fb4334e99e29f52",
+          "status": "verified"
+        },
+        "PMC4672173.xml": {
+          "expected_sha256": "a03fa2f9e4f18163f811c5f0774fdfdd6de2974b763ca593e94761bb83223037",
+          "sha256": "a03fa2f9e4f18163f811c5f0774fdfdd6de2974b763ca593e94761bb83223037",
+          "status": "verified"
+        },
+        "fiatarone.pdf": {
+          "expected_sha256": "7fc2c3eefd864324152e00814ec126eb7c24eb203e3c69d92533f52f8c960505",
+          "sha256": "7fc2c3eefd864324152e00814ec126eb7c24eb203e3c69d92533f52f8c960505",
+          "status": "verified"
+        }
+      },
+      "scorer_sha256": "974eeb2804319a8e1c61992583d51c384f6d58c6c49acf52ad3f6a0a20e34a4b",
+      "job_id": "07a1d6ebcf08",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "packages": {
+        "statsmodels": "0.14.6",
+        "numpy": "2.4.6",
+        "scipy": "1.16.2"
+      },
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "provider": "local",
+      "cpu": 1,
+      "gpu": "unused",
+      "cuda": "unused",
+      "seeds": [],
+      "stochastic": false
+    },
+    "cells": {
+      "S10C/QU/∆cCSArel/change/placebo": {
+        "panel": "S10C",
+        "region": "QU",
+        "metric": "∆cCSArel",
+        "visit": "change",
+        "outcome": "knee extension strength",
+        "unit": "Nm",
+        "arm": "placebo",
+        "primary": true,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 15,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "C. Functional/strength parameters: Knee extension",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 6,
+          "header_printed": "Correlation with\n∆knee extension strength (Nm)\nplacebo",
+          "subheader_row": 2,
+          "region_row": 21,
+          "region_printed": "QU",
+          "row": 26,
+          "row_printed": "∆cCSArel"
+        },
+        "rho": {
+          "printed": "0.50",
+          "subheader_printed": "ρ",
+          "physical_column": 10,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.5,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": 0.495,
+          "upper": 0.505,
+          "sign": "positive"
+        },
+        "p": {
+          "printed": "0.026",
+          "subheader_printed": "P",
+          "physical_column": 11,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.026,
+          "last_place": 0.001,
+          "kind": "rounded",
+          "lower": 0.0255,
+          "upper": 0.0265
+        }
+      },
+      "S10B/LE/∆FF/change/placebo": {
+        "panel": "S10B",
+        "region": "LE",
+        "metric": "∆FF",
+        "visit": "change",
+        "outcome": "6MWD",
+        "unit": "m",
+        "arm": "placebo",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 14,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "B. Functional/strength parameters: 6MWD",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%); 6MWD, six-minute walking distance (in m and %pred); ∆6MWD, one-year change in six-minute walking distance (in m and %pred).",
+          "header_row": 1,
+          "header_cell": 6,
+          "header_printed": "Correlation with\n∆6MWD\nplacebo\n (m)",
+          "subheader_row": 2,
+          "region_row": 15,
+          "region_printed": "LE",
+          "row": 19,
+          "row_printed": "∆FF"
+        },
+        "rho": {
+          "printed": "-0.60",
+          "subheader_printed": "ρ",
+          "physical_column": 10,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.6,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.605,
+          "upper": -0.595,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "0.008",
+          "subheader_printed": "P",
+          "physical_column": 11,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.008,
+          "last_place": 0.001,
+          "kind": "rounded",
+          "lower": 0.0075,
+          "upper": 0.0085
+        }
+      },
+      "S10B/LE/FF/baseline/placebo": {
+        "panel": "S10B",
+        "region": "LE",
+        "metric": "FF",
+        "visit": "baseline",
+        "outcome": "6MWD",
+        "unit": "m",
+        "arm": "placebo",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 14,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "B. Functional/strength parameters: 6MWD",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%); 6MWD, six-minute walking distance (in m and %pred); ∆6MWD, one-year change in six-minute walking distance (in m and %pred).",
+          "header_row": 1,
+          "header_cell": 2,
+          "header_printed": "Correlation with\n6MWD at BL\nplacebo\n(m)",
+          "subheader_row": 2,
+          "region_row": 15,
+          "region_printed": "LE",
+          "row": 16,
+          "row_printed": "FF"
+        },
+        "rho": {
+          "printed": "-0.68",
+          "subheader_printed": "ρ",
+          "physical_column": 2,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.68,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.685,
+          "upper": -0.675,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "<0.001",
+          "subheader_printed": "P",
+          "physical_column": 3,
+          "status": "verified",
+          "relation": "<",
+          "printed_number": 0.001,
+          "last_place": 0.001,
+          "kind": "censored",
+          "lower": 0.0,
+          "upper": 0.001
+        }
+      },
+      "S10C/QU/∆FF/change/placebo": {
+        "panel": "S10C",
+        "region": "QU",
+        "metric": "∆FF",
+        "visit": "change",
+        "outcome": "knee extension strength",
+        "unit": "Nm",
+        "arm": "placebo",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 15,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "C. Functional/strength parameters: Knee extension",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 6,
+          "header_printed": "Correlation with\n∆knee extension strength (Nm)\nplacebo",
+          "subheader_row": 2,
+          "region_row": 21,
+          "region_printed": "QU",
+          "row": 25,
+          "row_printed": "∆FF"
+        },
+        "rho": {
+          "printed": "-0.21",
+          "subheader_printed": "ρ",
+          "physical_column": 10,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.21,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.215,
+          "upper": -0.205,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "0.354",
+          "subheader_printed": "P",
+          "physical_column": 11,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.354,
+          "last_place": 0.001,
+          "kind": "rounded",
+          "lower": 0.3535,
+          "upper": 0.3545
+        }
+      },
+      "S10C/QU/FF/baseline/placebo": {
+        "panel": "S10C",
+        "region": "QU",
+        "metric": "FF",
+        "visit": "baseline",
+        "outcome": "knee extension strength",
+        "unit": "Nm",
+        "arm": "placebo",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 15,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "C. Functional/strength parameters: Knee extension",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 2,
+          "header_printed": "Correlation with\nknee extension strength at BL\n(Nm)\nplacebo",
+          "subheader_row": 2,
+          "region_row": 21,
+          "region_printed": "QU",
+          "row": 22,
+          "row_printed": "FF"
+        },
+        "rho": {
+          "printed": "-0.77",
+          "subheader_printed": "ρ",
+          "physical_column": 2,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.77,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.775,
+          "upper": -0.765,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "<0.001",
+          "subheader_printed": "P",
+          "physical_column": 3,
+          "status": "verified",
+          "relation": "<",
+          "printed_number": 0.001,
+          "last_place": 0.001,
+          "kind": "censored",
+          "lower": 0.0,
+          "upper": 0.001
+        }
+      },
+      "S10D/HS/∆FF/change/placebo": {
+        "panel": "S10D",
+        "region": "HS",
+        "metric": "∆FF",
+        "visit": "change",
+        "outcome": "knee flexion strength",
+        "unit": "Nm",
+        "arm": "placebo",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 16,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "D. Functional/strength parameters: Knee flexion",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 6,
+          "header_printed": "Correlation with\n∆knee flexion strength\n(Nm)\nplacebo",
+          "subheader_row": 2,
+          "region_row": 27,
+          "region_printed": "HS",
+          "row": 31,
+          "row_printed": "∆FF"
+        },
+        "rho": {
+          "printed": "0.12",
+          "subheader_printed": "ρ",
+          "physical_column": 10,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.12,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": 0.115,
+          "upper": 0.125,
+          "sign": "positive"
+        },
+        "p": {
+          "printed": "0.618",
+          "subheader_printed": "P",
+          "physical_column": 11,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.618,
+          "last_place": 0.001,
+          "kind": "rounded",
+          "lower": 0.6175,
+          "upper": 0.6185
+        }
+      },
+      "S10D/HS/FF/baseline/placebo": {
+        "panel": "S10D",
+        "region": "HS",
+        "metric": "FF",
+        "visit": "baseline",
+        "outcome": "knee flexion strength",
+        "unit": "Nm",
+        "arm": "placebo",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 16,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "D. Functional/strength parameters: Knee flexion",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 2,
+          "header_printed": "Correlation with\nknee flexion strength at BL \n(Nm)\nplacebo",
+          "subheader_row": 2,
+          "region_row": 27,
+          "region_printed": "HS",
+          "row": 28,
+          "row_printed": "FF"
+        },
+        "rho": {
+          "printed": "-0.80",
+          "subheader_printed": "ρ",
+          "physical_column": 2,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.8,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.805,
+          "upper": -0.795,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "<0.001",
+          "subheader_printed": "P",
+          "physical_column": 3,
+          "status": "verified",
+          "relation": "<",
+          "printed_number": 0.001,
+          "last_place": 0.001,
+          "kind": "censored",
+          "lower": 0.0,
+          "upper": 0.001
+        }
+      },
+      "S10C/QU/∆cCSArel/change/sirolimus": {
+        "panel": "S10C",
+        "region": "QU",
+        "metric": "∆cCSArel",
+        "visit": "change",
+        "outcome": "knee extension strength",
+        "unit": "Nm",
+        "arm": "sirolimus",
+        "primary": true,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 15,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "C. Functional/strength parameters: Knee extension",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 8,
+          "header_printed": "Correlation with\n∆knee extension strength (Nm)\nsirolimus",
+          "subheader_row": 2,
+          "region_row": 21,
+          "region_printed": "QU",
+          "row": 26,
+          "row_printed": "∆cCSArel"
+        },
+        "rho": {
+          "printed": "0.54",
+          "subheader_printed": "ρ",
+          "physical_column": 14,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.54,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": 0.535,
+          "upper": 0.545,
+          "sign": "positive"
+        },
+        "p": {
+          "printed": "0.011",
+          "subheader_printed": "P",
+          "physical_column": 15,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.011,
+          "last_place": 0.001,
+          "kind": "rounded",
+          "lower": 0.0105,
+          "upper": 0.0115
+        }
+      },
+      "S10B/LE/∆FF/change/sirolimus": {
+        "panel": "S10B",
+        "region": "LE",
+        "metric": "∆FF",
+        "visit": "change",
+        "outcome": "6MWD",
+        "unit": "m",
+        "arm": "sirolimus",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 14,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "B. Functional/strength parameters: 6MWD",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%); 6MWD, six-minute walking distance (in m and %pred); ∆6MWD, one-year change in six-minute walking distance (in m and %pred).",
+          "header_row": 1,
+          "header_cell": 8,
+          "header_printed": "Correlation with\n∆6MWD\nsirolimus\n (m)",
+          "subheader_row": 2,
+          "region_row": 15,
+          "region_printed": "LE",
+          "row": 19,
+          "row_printed": "∆FF"
+        },
+        "rho": {
+          "printed": "-0.11",
+          "subheader_printed": "ρ",
+          "physical_column": 14,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.11,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.115,
+          "upper": -0.105,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "0.644",
+          "subheader_printed": "P",
+          "physical_column": 15,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.644,
+          "last_place": 0.001,
+          "kind": "rounded",
+          "lower": 0.6435,
+          "upper": 0.6445
+        }
+      },
+      "S10B/LE/FF/baseline/sirolimus": {
+        "panel": "S10B",
+        "region": "LE",
+        "metric": "FF",
+        "visit": "baseline",
+        "outcome": "6MWD",
+        "unit": "m",
+        "arm": "sirolimus",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 14,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "B. Functional/strength parameters: 6MWD",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%); 6MWD, six-minute walking distance (in m and %pred); ∆6MWD, one-year change in six-minute walking distance (in m and %pred).",
+          "header_row": 1,
+          "header_cell": 4,
+          "header_printed": "Correlation with\n6MWD at BL\nsirolimus\n(m)",
+          "subheader_row": 2,
+          "region_row": 15,
+          "region_printed": "LE",
+          "row": 16,
+          "row_printed": "FF"
+        },
+        "rho": {
+          "printed": "-0.77",
+          "subheader_printed": "ρ",
+          "physical_column": 6,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.77,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.775,
+          "upper": -0.765,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "<0.001",
+          "subheader_printed": "P",
+          "physical_column": 7,
+          "status": "verified",
+          "relation": "<",
+          "printed_number": 0.001,
+          "last_place": 0.001,
+          "kind": "censored",
+          "lower": 0.0,
+          "upper": 0.001
+        }
+      },
+      "S10C/QU/∆FF/change/sirolimus": {
+        "panel": "S10C",
+        "region": "QU",
+        "metric": "∆FF",
+        "visit": "change",
+        "outcome": "knee extension strength",
+        "unit": "Nm",
+        "arm": "sirolimus",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 15,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "C. Functional/strength parameters: Knee extension",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 8,
+          "header_printed": "Correlation with\n∆knee extension strength (Nm)\nsirolimus",
+          "subheader_row": 2,
+          "region_row": 21,
+          "region_printed": "QU",
+          "row": 25,
+          "row_printed": "∆FF"
+        },
+        "rho": {
+          "printed": "-0.19",
+          "subheader_printed": "ρ",
+          "physical_column": 14,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.19,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.195,
+          "upper": -0.185,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "0.420",
+          "subheader_printed": "P",
+          "physical_column": 15,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.42,
+          "last_place": 0.001,
+          "kind": "rounded",
+          "lower": 0.4195,
+          "upper": 0.4205
+        }
+      },
+      "S10C/QU/FF/baseline/sirolimus": {
+        "panel": "S10C",
+        "region": "QU",
+        "metric": "FF",
+        "visit": "baseline",
+        "outcome": "knee extension strength",
+        "unit": "Nm",
+        "arm": "sirolimus",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 15,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "C. Functional/strength parameters: Knee extension",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 4,
+          "header_printed": "Correlation with\nknee extension strength at BL\n(Nm)\nsirolimus",
+          "subheader_row": 2,
+          "region_row": 21,
+          "region_printed": "QU",
+          "row": 22,
+          "row_printed": "FF"
+        },
+        "rho": {
+          "printed": "-0.64",
+          "subheader_printed": "ρ",
+          "physical_column": 6,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.64,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.645,
+          "upper": -0.635,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "0.001",
+          "subheader_printed": "P",
+          "physical_column": 7,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.001,
+          "last_place": 0.001,
+          "kind": "rounded",
+          "lower": 0.0005,
+          "upper": 0.0015
+        }
+      },
+      "S10D/HS/∆FF/change/sirolimus": {
+        "panel": "S10D",
+        "region": "HS",
+        "metric": "∆FF",
+        "visit": "change",
+        "outcome": "knee flexion strength",
+        "unit": "Nm",
+        "arm": "sirolimus",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 16,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "D. Functional/strength parameters: Knee flexion",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 8,
+          "header_printed": "Correlation with\n∆knee flexion strength\n(Nm)\nsirolimus",
+          "subheader_row": 2,
+          "region_row": 27,
+          "region_printed": "HS",
+          "row": 31,
+          "row_printed": "∆FF"
+        },
+        "rho": {
+          "printed": "-0.22",
+          "subheader_printed": "ρ",
+          "physical_column": 14,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.22,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.225,
+          "upper": -0.215,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "0.339",
+          "subheader_printed": "P",
+          "physical_column": 15,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": 0.339,
+          "last_place": 0.001,
+          "kind": "rounded",
+          "lower": 0.3385,
+          "upper": 0.3395
+        }
+      },
+      "S10D/HS/FF/baseline/sirolimus": {
+        "panel": "S10D",
+        "region": "HS",
+        "metric": "FF",
+        "visit": "baseline",
+        "outcome": "knee flexion strength",
+        "unit": "Nm",
+        "arm": "sirolimus",
+        "primary": false,
+        "pair_specific_n": "UNKNOWN",
+        "participant_sampling_95ci": "UNMEASURED",
+        "status": "verified",
+        "source": {
+          "source": "IBM-supplement.docx",
+          "member": "word/document.xml",
+          "table_number": 16,
+          "table_caption": "Supplementary Tables 10 Correlations quantitative MRI and clinical/functional/strength parameters",
+          "panel_caption": "D. Functional/strength parameters: Knee flexion",
+          "note": "Significant differences are indicated in bold (moderate correlations in light grey, strong correlations in dark grey, very strong correlations in black). BL, baseline; cCSA, contractile cross-sectional area (cm2); EX, extensor; FF, fat fraction (%); HS, hamstring; LE, global leg; QU, quadriceps; TH, global thigh; TR, triceps surae; ρ, Spearman-rank correlation coefficient; ∆cCSArel, one-year relative change in cCSA (%); ∆FF, one-year change in FF (%).",
+          "header_row": 1,
+          "header_cell": 4,
+          "header_printed": "Correlation with\nknee flexion strength at BL \n(Nm)\nsirolimus",
+          "subheader_row": 2,
+          "region_row": 27,
+          "region_printed": "HS",
+          "row": 28,
+          "row_printed": "FF"
+        },
+        "rho": {
+          "printed": "-0.80",
+          "subheader_printed": "ρ",
+          "physical_column": 6,
+          "status": "verified",
+          "relation": "=",
+          "printed_number": -0.8,
+          "last_place": 0.01,
+          "kind": "rounded",
+          "lower": -0.805,
+          "upper": -0.795,
+          "sign": "negative"
+        },
+        "p": {
+          "printed": "<0.001",
+          "subheader_printed": "P",
+          "physical_column": 7,
+          "status": "verified",
+          "relation": "<",
+          "printed_number": 0.001,
+          "last_place": 0.001,
+          "kind": "censored",
+          "lower": 0.0,
+          "upper": 0.001
+        }
+      }
+    },
+    "precision": "Nearest printed place, truncated at domain limits. Censor thresholds are as printed. Intervals bound publication precision only. Pair-specific ranks and n are unavailable. Baseline and follow-up may include different participants.",
+    "issues": [],
+    "trial_flow": {
+      "status": "verified",
+      "source": "PMC11154752.xml",
+      "table_1_n_row": {
+        "Controls": 21,
+        "Patients placebo (at baseline)": 22,
+        "Patients sirolimus (at baseline)": 22
+      },
+      "figure_1_caption": "Flow chart of the acquired quantitative MRI and 31P MRS data in the current study. All but one patient underwent both baseline and year‐1 visits, with one patient (from the placebo group) quitting the study prematurely following adverse events. From the 22 patients in the sirolimus group, 18 subjects stayed on sirolimus for the entire study and 4 subjects stopped sirolimus treatment but remained in the study. From the 44 baseline and 43 year‐1 quantitative MRI data sets, one Dixon series in leg was excluded from further analysis due to partial fat‐water swaps. All 37 baseline and 35 year‐1 31P MRS data sets were of sufficient quality for further analysis. *For details on adverse events, we refer to the work of Benveniste et al. 21 aNo baseline 31P MRS data due to a technical problem with RF antenna (patient 44). bNo baseline 31P MRS data due to a technical problem with RF antenna (patient 27) and too high FF in both quadriceps and triceps surae (patients 3, 5, 13, 16 and 20). cNo year‐1 31P MRS data due to a technical problem with RF antenna (patient 1). dNo year‐1 31P MRS data due to medical reasons (patient 22). eNo year‐1 31P MRS data due to too high FF in both quadriceps and triceps surae (patients 3, 13, 16 and 20).",
+      "randomized_per_arm": 22,
+      "change_pair_ceilings": {
+        "placebo": 21,
+        "sirolimus": 22,
+        "across_arms": 43
+      },
+      "healthy_control_change_pairs": 0,
+      "placebo_missed_year_one": 1,
+      "sirolimus_stopped_treatment_but_followed": 4,
+      "excluded_leg_Dixon_series": 1,
+      "pair_specific_n": "UNKNOWN",
+      "source_method": "The Spearman rank correlation test explored relationships between MRI/31P MRS variables and clinical, functional, and strength measures.",
+      "source_multiplicity": "A significance level of P < 0.05 was corrected for multiple (surrogate) outcome measures (MRI: P = 0.05/3 = 0.017; 31P MRS: P = 0.05/8 = 0.006)."
+    },
+    "baseline_roster": {
+      "status": "verified",
+      "source": "IBM-supplement.docx",
+      "member": "word/document.xml",
+      "table_number": 1,
+      "table_caption": "Supplementary Table 1 Demographic, clinical and functional data in individual patients at baseline",
+      "panel_caption": "Supplementary Table 1 Demographic, clinical and functional data in individual patients at baseline",
+      "note": "aPatient 5 did not have a year-1 visit and was excluded from the longitudinal analysis in this work. The column heading ‘31P MRS’ decribes whether 31P MRS data were acquired, at which visits, and in which muscle group. BL, baseline; BMI, body-mass index (in kg/m2); CK, creatine kinase concentration (in units per liter); F, female; M, male; n/a, not available; n/d, not determined; QU, quadriceps; TR, triceps surae; Y1, year-1; 6MWD, 6-minute walking distance (in m). ",
+      "headers": [
+        "Patient n°",
+        "Group",
+        "Sex",
+        "BMI\n\n\n(kg/m2)",
+        "Age\n\n\n(years)",
+        "Time since symptom onset\n(years)",
+        "Time since diagnosis\n\n(years)",
+        "6MWD\n\n\n(m)",
+        "CK\n\n\n(U/L)",
+        "31P MRS"
+      ],
+      "rows": [
+        {
+          "row": 2,
+          "printed": [
+            "1",
+            "sirolimus",
+            "M",
+            "26.7",
+            "68.9",
+            "6.1",
+            "1.8",
+            "357",
+            "304",
+            "BL, TR"
+          ]
+        },
+        {
+          "row": 3,
+          "printed": [
+            "2",
+            "placebo",
+            "M",
+            "22.7",
+            "69.6",
+            "3.6",
+            "2.1",
+            "380",
+            "451",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 4,
+          "printed": [
+            "3",
+            "placebo",
+            "F",
+            "24.7",
+            "66.9",
+            "7.0",
+            "4.0",
+            "224",
+            "720",
+            "n/d"
+          ]
+        },
+        {
+          "row": 5,
+          "printed": [
+            "5a",
+            "placebo",
+            "M",
+            "22.2",
+            "78.4",
+            "10.9",
+            "6.3",
+            "97",
+            "218",
+            "n/d"
+          ]
+        },
+        {
+          "row": 6,
+          "printed": [
+            "6",
+            "sirolimus",
+            "M",
+            "24.3",
+            "61.0",
+            "4.4",
+            "1.0",
+            "378",
+            "888",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 7,
+          "printed": [
+            "7",
+            "sirolimus",
+            "M",
+            "30.4",
+            "68.7",
+            "4.5",
+            "1.2",
+            "393",
+            "984",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 8,
+          "printed": [
+            "8",
+            "sirolimus",
+            "F",
+            "24.8",
+            "66.8",
+            "10.6",
+            "7.4",
+            "466",
+            "293",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 9,
+          "printed": [
+            "9",
+            "placebo",
+            "M",
+            "25.7",
+            "71.2",
+            "11.2",
+            "6.6",
+            "157",
+            "1097",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 10,
+          "printed": [
+            "10",
+            "placebo",
+            "M",
+            "19.5",
+            "58.8",
+            "10.3",
+            "8.1",
+            "322",
+            "62",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 11,
+          "printed": [
+            "11",
+            "sirolimus",
+            "F",
+            "23.4",
+            "74.6",
+            "8.1",
+            "2.0",
+            "312",
+            "167",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 12,
+          "printed": [
+            "12",
+            "sirolimus",
+            "M",
+            "25.8",
+            "66.7",
+            "6.2",
+            "1.0",
+            "531",
+            "304",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 13,
+          "printed": [
+            "13",
+            "placebo",
+            "F",
+            "23.2",
+            "69.8",
+            "4.2",
+            "2.8",
+            "266",
+            "269",
+            "n/d"
+          ]
+        },
+        {
+          "row": 14,
+          "printed": [
+            "14",
+            "placebo",
+            "F",
+            "25.6",
+            "60.8",
+            "18.4",
+            "2.8",
+            "450",
+            "254",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 15,
+          "printed": [
+            "15",
+            "sirolimus",
+            "M",
+            "22.9",
+            "74.6",
+            "17.4",
+            "9.7",
+            "392",
+            "446",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 16,
+          "printed": [
+            "16",
+            "placebo",
+            "F",
+            "26.9",
+            "75.9",
+            "5.5",
+            "0.3",
+            "357",
+            "441",
+            "n/d"
+          ]
+        },
+        {
+          "row": 17,
+          "printed": [
+            "17",
+            "placebo",
+            "F",
+            "22.4",
+            "62.2",
+            "5.1",
+            "4.1",
+            "264",
+            "300",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 18,
+          "printed": [
+            "18",
+            "sirolimus",
+            "M",
+            "26.6",
+            "70.5",
+            "15.4",
+            "0.2",
+            "423",
+            "583",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 19,
+          "printed": [
+            "19",
+            "sirolimus",
+            "F",
+            "20.5",
+            "50.2",
+            "10.5",
+            "9.1",
+            "561",
+            "326",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 20,
+          "printed": [
+            "20",
+            "placebo",
+            "F",
+            "29.1",
+            "65.4",
+            "15.9",
+            "9.5",
+            "72",
+            "233",
+            "n/d"
+          ]
+        },
+        {
+          "row": 21,
+          "printed": [
+            "21",
+            "sirolimus",
+            "M",
+            "26.8",
+            "63.4",
+            "0.5",
+            "5.6",
+            "372",
+            "854",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 22,
+          "printed": [
+            "22",
+            "sirolimus",
+            "M",
+            "18.1",
+            "69.0",
+            "5.1",
+            "4.0",
+            "445",
+            "195",
+            "BL, TR"
+          ]
+        },
+        {
+          "row": 23,
+          "printed": [
+            "23",
+            "placebo",
+            "M",
+            "22.6",
+            "68.7",
+            "3.9",
+            "1.3",
+            "649",
+            "423",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 24,
+          "printed": [
+            "24",
+            "sirolimus",
+            "F",
+            "34.6",
+            "60.1",
+            "8.5",
+            "1.5",
+            "181",
+            "132",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 25,
+          "printed": [
+            "25",
+            "placebo",
+            "M",
+            "29.2",
+            "66.7",
+            "7.4",
+            "1.8",
+            "311",
+            "724",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 26,
+          "printed": [
+            "26",
+            "placebo",
+            "F",
+            "22.0",
+            "61.0",
+            "12.5",
+            "9.0",
+            "372",
+            "947",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 27,
+          "printed": [
+            "27",
+            "placebo",
+            "M",
+            "30.0",
+            "54.8",
+            "5.3",
+            "2.1",
+            "287",
+            "795",
+            "Y1, QU"
+          ]
+        },
+        {
+          "row": 28,
+          "printed": [
+            "28",
+            "sirolimus",
+            "M",
+            "24.5",
+            "57.9",
+            "4.4",
+            "0.3",
+            "364",
+            "722",
+            "BL-Y1, TR "
+          ]
+        },
+        {
+          "row": 29,
+          "printed": [
+            "29",
+            "placebo",
+            "M",
+            "29.4",
+            "75.9",
+            "7.6",
+            "4.9",
+            "225",
+            "298",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 30,
+          "printed": [
+            "30",
+            "sirolimus",
+            "M",
+            "25.9",
+            "65.8",
+            "10.1",
+            "0.2",
+            "514",
+            "325",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 31,
+          "printed": [
+            "31",
+            "sirolimus",
+            "M",
+            "22.2",
+            "75.9",
+            "15.5",
+            "3.6",
+            "575",
+            "159",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 32,
+          "printed": [
+            "32",
+            "placebo",
+            "F",
+            "24.2",
+            "51.6",
+            "10.5",
+            "3.1",
+            "257",
+            "391",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 33,
+          "printed": [
+            "33",
+            "placebo",
+            "M",
+            "24.0",
+            "76.0",
+            "2.9",
+            "0.5",
+            "423",
+            "1394",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 34,
+          "printed": [
+            "34",
+            "placebo",
+            "F",
+            "26.7",
+            "71.7",
+            "3.7",
+            "2.7",
+            "326",
+            "566",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 35,
+          "printed": [
+            "35",
+            "placebo",
+            "M",
+            "24.5",
+            "47.5",
+            "0.7",
+            "0.4",
+            "586",
+            "512",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 36,
+          "printed": [
+            "36",
+            "sirolimus",
+            "F",
+            "23.5",
+            "67.4",
+            "2.4",
+            "0.5",
+            "342",
+            "218",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 37,
+          "printed": [
+            "37",
+            "sirolimus",
+            "F",
+            "18.7",
+            "78.4",
+            "3.8",
+            "0.5",
+            "351",
+            "171",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 38,
+          "printed": [
+            "38",
+            "sirolimus",
+            "F",
+            "17.7",
+            "67.6",
+            "7.8",
+            "3.1",
+            "543",
+            "362",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 39,
+          "printed": [
+            "39",
+            "sirolimus",
+            "F",
+            "25.8",
+            "50.0",
+            "7.9",
+            "2.3",
+            "212",
+            "1489",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 40,
+          "printed": [
+            "40",
+            "placebo",
+            "F",
+            "24.7",
+            "53.5",
+            "9.9",
+            "0.4",
+            "400",
+            "4459",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 41,
+          "printed": [
+            "41",
+            "placebo",
+            "F",
+            "22.8",
+            "57.9",
+            "2.6",
+            "0.8",
+            "500",
+            "460",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 42,
+          "printed": [
+            "42",
+            "sirolimus",
+            "M",
+            "32.4",
+            "69.8",
+            "3.0",
+            "1.9",
+            "125",
+            "654",
+            "BL-Y1, QU"
+          ]
+        },
+        {
+          "row": 43,
+          "printed": [
+            "43",
+            "sirolimus",
+            "M",
+            "23.7",
+            "73.7",
+            "20.9",
+            "7.9",
+            "126",
+            "723",
+            "BL-Y1, TR"
+          ]
+        },
+        {
+          "row": 44,
+          "printed": [
+            "44",
+            "sirolimus",
+            "M",
+            "23.9",
+            "74.5",
+            "3.4",
+            "0.1",
+            "540",
+            "217",
+            "Y1, TR"
+          ]
+        },
+        {
+          "row": 45,
+          "printed": [
+            "45",
+            "placebo",
+            "F",
+            "23.0",
+            "78.6",
+            "9.4",
+            "3.7",
+            "227",
+            "110",
+            "BL-Y1, TR"
+          ]
+        }
+      ],
+      "by_randomized_arm": {
+        "placebo": {
+          "n": 22,
+          "fields": {
+            "Sex": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "counts_as_printed": {
+                "M": 10,
+                "F": 12
+              }
+            },
+            "BMI(kg/m2)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 19.5,
+              "median": 24.35,
+              "max": 30.0
+            },
+            "Age(years)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 47.5,
+              "median": 66.8,
+              "max": 78.6
+            },
+            "Time since symptom onset(years)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 0.7,
+              "median": 7.2,
+              "max": 18.4
+            },
+            "Time since diagnosis(years)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 0.3,
+              "median": 2.8,
+              "max": 9.5
+            },
+            "6MWD(m)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 72.0,
+              "median": 316.5,
+              "max": 649.0
+            },
+            "CK(U/L)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 62.0,
+              "median": 446.0,
+              "max": 4459.0
+            },
+            "31P MRS": {
+              "n_observed": 17,
+              "n_missing": 5,
+              "missing": [
+                {
+                  "row": 4,
+                  "printed": "n/d"
+                },
+                {
+                  "row": 5,
+                  "printed": "n/d"
+                },
+                {
+                  "row": 13,
+                  "printed": "n/d"
+                },
+                {
+                  "row": 16,
+                  "printed": "n/d"
+                },
+                {
+                  "row": 20,
+                  "printed": "n/d"
+                }
+              ],
+              "n_unresolved": 0,
+              "counts_as_printed": {
+                "BL-Y1, QU": 7,
+                "BL-Y1, TR": 9,
+                "Y1, QU": 1
+              }
+            }
+          }
+        },
+        "sirolimus": {
+          "n": 22,
+          "fields": {
+            "Sex": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "counts_as_printed": {
+                "M": 14,
+                "F": 8
+              }
+            },
+            "BMI(kg/m2)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 17.7,
+              "median": 24.4,
+              "max": 34.6
+            },
+            "Age(years)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 50.0,
+              "median": 68.15,
+              "max": 78.4
+            },
+            "Time since symptom onset(years)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 0.5,
+              "median": 7.0,
+              "max": 20.9
+            },
+            "Time since diagnosis(years)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 0.1,
+              "median": 1.85,
+              "max": 9.7
+            },
+            "6MWD(m)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 125.0,
+              "median": 385.0,
+              "max": 575.0
+            },
+            "CK(U/L)": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "min": 132.0,
+              "median": 325.5,
+              "max": 1489.0
+            },
+            "31P MRS": {
+              "n_observed": 22,
+              "n_missing": 0,
+              "missing": [],
+              "n_unresolved": 0,
+              "counts_as_printed": {
+                "BL, TR": 2,
+                "BL-Y1, QU": 8,
+                "BL-Y1, TR": 11,
+                "Y1, TR": 1
+              }
+            }
+          }
+        }
+      },
+      "issues": [],
+      "use": "Baseline roster only. S1 MRS availability does not determine S10 MRI/function pairing."
+    },
+    "decision": {
+      "hypothesis": "H173A",
+      "outcome": "SUPPORTED",
+      "primary_signs": {
+        "placebo": "positive",
+        "sirolimus": "positive"
+      },
+      "scope": "Direction of two published coefficients from one trial at printed precision."
+    },
+    "scientific_status": "SUPPORTED",
+    "descriptive_contrasts": [
+      {
+        "change_id": "S10B/LE/∆FF/change/placebo",
+        "baseline_id": "S10B/LE/FF/baseline/placebo",
+        "status": "verified",
+        "change_minus_baseline": 0.08,
+        "rounding_interval": [
+          0.07,
+          0.09
+        ]
+      },
+      {
+        "change_id": "S10C/QU/∆FF/change/placebo",
+        "baseline_id": "S10C/QU/FF/baseline/placebo",
+        "status": "verified",
+        "change_minus_baseline": 0.56,
+        "rounding_interval": [
+          0.55,
+          0.57
+        ]
+      },
+      {
+        "change_id": "S10D/HS/∆FF/change/placebo",
+        "baseline_id": "S10D/HS/FF/baseline/placebo",
+        "status": "verified",
+        "change_minus_baseline": 0.92,
+        "rounding_interval": [
+          0.91,
+          0.93
+        ]
+      },
+      {
+        "change_id": "S10B/LE/∆FF/change/sirolimus",
+        "baseline_id": "S10B/LE/FF/baseline/sirolimus",
+        "status": "verified",
+        "change_minus_baseline": 0.66,
+        "rounding_interval": [
+          0.65,
+          0.67
+        ]
+      },
+      {
+        "change_id": "S10C/QU/∆FF/change/sirolimus",
+        "baseline_id": "S10C/QU/FF/baseline/sirolimus",
+        "status": "verified",
+        "change_minus_baseline": 0.45,
+        "rounding_interval": [
+          0.44,
+          0.46
+        ]
+      },
+      {
+        "change_id": "S10D/HS/∆FF/change/sirolimus",
+        "baseline_id": "S10D/HS/FF/baseline/sirolimus",
+        "status": "verified",
+        "change_minus_baseline": 0.58,
+        "rounding_interval": [
+          0.57,
+          0.59
+        ]
+      }
+    ],
+    "multiplicity": {
+      "method": "Holm",
+      "alpha": 0.05,
+      "family": [
+        "S10C/QU/∆cCSArel/change/placebo",
+        "S10B/LE/∆FF/change/placebo",
+        "S10C/QU/∆FF/change/placebo",
+        "S10D/HS/∆FF/change/placebo",
+        "S10C/QU/∆cCSArel/change/sirolimus",
+        "S10B/LE/∆FF/change/sirolimus",
+        "S10C/QU/∆FF/change/sirolimus",
+        "S10D/HS/∆FF/change/sirolimus"
+      ],
+      "interpretation": "Upper bounds on adjusted p, using each printed p's upper endpoint.",
+      "status": "completed",
+      "adjusted_p_upper": {
+        "S10C/QU/∆cCSArel/change/placebo": 0.159,
+        "S10B/LE/∆FF/change/placebo": 0.068,
+        "S10C/QU/∆FF/change/placebo": 1.0,
+        "S10D/HS/∆FF/change/placebo": 1.0,
+        "S10C/QU/∆cCSArel/change/sirolimus": 0.0805,
+        "S10B/LE/∆FF/change/sirolimus": 1.0,
+        "S10C/QU/∆FF/change/sirolimus": 1.0,
+        "S10D/HS/∆FF/change/sirolimus": 1.0
+      },
+      "upper_at_or_below_alpha": {
+        "S10C/QU/∆cCSArel/change/placebo": false,
+        "S10B/LE/∆FF/change/placebo": false,
+        "S10C/QU/∆FF/change/placebo": false,
+        "S10D/HS/∆FF/change/placebo": false,
+        "S10C/QU/∆cCSArel/change/sirolimus": false,
+        "S10B/LE/∆FF/change/sirolimus": false,
+        "S10C/QU/∆FF/change/sirolimus": false,
+        "S10D/HS/∆FF/change/sirolimus": false
+      }
+    },
+    "incomplete_cells": {}
+  }
+}

@@ -1,0 +1,1437 @@
+{
+  "exp_195_liu": {
+    "experiment": "exp_195_liu",
+    "hypothesis": "H195A",
+    "status": "completed",
+    "started_utc": "2026-12-04T07:58:48.130930+00:00",
+    "registration": "cac7c0989ac9893ab560a080878b6bc986130f26:experiments/batch_195/brief.md",
+    "script_sha256": "03c99641504c28accd463a077700a27b87a99d3ddfd34167a8c12e8027857bea",
+    "source": {
+      "expected_sha256": "ed7c21dccb42509d79ad7f0fc8c1ccf017679a0aa36c1977e969f145369a903c",
+      "status": "verified",
+      "observed_sha256": "ed7c21dccb42509d79ad7f0fc8c1ccf017679a0aa36c1977e969f145369a903c"
+    },
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "numpy": "2.4.6",
+      "scipy": "1.16.2",
+      "openpyxl": "3.1.5",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "provider": "local",
+      "device": "CPU",
+      "gpu_used": null,
+      "cuda_used": null,
+      "seeds": [],
+      "deterministic": true
+    },
+    "design_reference": {
+      "scope": "Two independent normal arms with common SD. Power is per endpoint for a departure from its practical boundary. Joint power is unmeasured.",
+      "early_fiber": {
+        "status": "completed",
+        "arm_ns": [
+          4,
+          4
+        ],
+        "df": 6,
+        "alpha_two_sided": 0.025,
+        "t_critical": 2.9686866841534627,
+        "ci_97_5_half_width_sd_units": 2.09917848558312,
+        "power_at_departure_sd": {
+          "0.5": 0.05012187533252617,
+          "1": 0.13549863519949049,
+          "2": 0.4996868073967504
+        },
+        "target_per_endpoint": 0.8,
+        "minimum_detectable_departure_sd": 2.786704926837823,
+        "power_at_solved_departure": 0.8
+      },
+      "late_collagen": {
+        "status": "completed",
+        "arm_ns": [
+          5,
+          6
+        ],
+        "df": 9,
+        "alpha_two_sided": 0.025,
+        "t_critical": 2.6850108468164553,
+        "ci_97_5_half_width_sd_units": 1.6258548082238895,
+        "power_at_departure_sd": {
+          "0.5": 0.06529925157611392,
+          "1": 0.20833808557947242,
+          "2": 0.7226103971669219
+        },
+        "target_per_endpoint": 0.8,
+        "minimum_detectable_departure_sd": 2.180739518324137,
+        "power_at_solved_departure": 0.7999999999999998
+      }
+    },
+    "panels": {
+      "early_fiber": {
+        "status": "completed",
+        "bin_labels": [
+          "0-200",
+          "200-400",
+          "400-600",
+          "600-800",
+          "800-1000",
+          "1000-1200",
+          "1200-1400",
+          "1400+"
+        ],
+        "mice": [
+          {
+            "mouse": "Vehicle_a",
+            "arm": "vehicle",
+            "range": "I4:I11",
+            "bin_fractions": [
+              0.27941176470588236,
+              0.375,
+              0.22058823529411764,
+              0.058823529411764705,
+              0.051470588235294115,
+              0.0,
+              0.007352941176470588,
+              0.007352941176470588
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 34.55882352941176
+          },
+          {
+            "mouse": "Vehicle_b",
+            "arm": "vehicle",
+            "range": "J4:J11",
+            "bin_fractions": [
+              0.2,
+              0.2692307692307693,
+              0.16923076923076924,
+              0.13846153846153847,
+              0.06923076923076923,
+              0.05384615384615385,
+              0.03076923076923077,
+              0.06923076923076923
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 53.07692307692308
+          },
+          {
+            "mouse": "Vehicle_c",
+            "arm": "vehicle",
+            "range": "K4:K11",
+            "bin_fractions": [
+              0.2578616352201258,
+              0.37106918238993714,
+              0.22012578616352202,
+              0.09433962264150944,
+              0.04402515723270441,
+              0.0,
+              0.012578616352201259,
+              0.0
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 37.106918238993714
+          },
+          {
+            "mouse": "Vehicle_d",
+            "arm": "vehicle",
+            "range": "L4:L11",
+            "bin_fractions": [
+              0.35714285714285715,
+              0.4285714285714286,
+              0.08095238095238096,
+              0.04285714285714286,
+              0.009523809523809525,
+              0.03809523809523809,
+              0.009523809523809525,
+              0.03333333333333333
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 21.42857142857143
+          },
+          {
+            "mouse": "TGFβ1_a",
+            "arm": "TGFβ1",
+            "range": "M4:M11",
+            "bin_fractions": [
+              0.2,
+              0.25,
+              0.18333333333333335,
+              0.16666666666666669,
+              0.11666666666666667,
+              0.03333333333333333,
+              0.016666666666666666,
+              0.03333333333333333
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 55.00000000000001
+          },
+          {
+            "mouse": "TGFβ1_b",
+            "arm": "TGFβ1",
+            "range": "N4:N11",
+            "bin_fractions": [
+              0.1076923076923077,
+              0.2230769230769231,
+              0.27692307692307694,
+              0.14615384615384616,
+              0.11538461538461539,
+              0.03076923076923077,
+              0.03076923076923077,
+              0.06923076923076923
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 66.92307692307693
+          },
+          {
+            "mouse": "TGFβ1_c",
+            "arm": "TGFβ1",
+            "range": "O4:O11",
+            "bin_fractions": [
+              0.18681318681318682,
+              0.25274725274725274,
+              0.12087912087912088,
+              0.043956043956044,
+              0.08791208791208792,
+              0.14285714285714285,
+              0.03296703296703297,
+              0.13186813186813187
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 56.043956043956044
+          },
+          {
+            "mouse": "TGFβ1_d",
+            "arm": "TGFβ1",
+            "range": "P4:P11",
+            "bin_fractions": [
+              0.21839080459770116,
+              0.367816091954023,
+              0.2413793103448276,
+              0.06896551724137931,
+              0.09195402298850575,
+              0.011494252873563218,
+              0.0,
+              0.0
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 41.37931034482759
+          }
+        ],
+        "cumulative_profile": [
+          {
+            "bins_starting_at_um2": 200,
+            "arm_means_percent": {
+              "vehicle": 72.63959357327838,
+              "TGFβ1": 82.1775925224201
+            },
+            "difference_pp": 9.537998949141723,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -0.5965136632847727,
+                19.67251156156822
+              ],
+              "df": 5.564688956541493,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 400,
+            "arm_means_percent": {
+              "vehicle": 36.542809068474995,
+              "TGFβ1": 54.836585827965145
+            },
+            "difference_pp": 18.29377675949015,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -2.3398709792217645,
+                38.927424498202065
+              ],
+              "df": 5.740701788142668,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 600,
+            "arm_means_percent": {
+              "vehicle": 19.27037977745525,
+              "TGFβ1": 34.27371479095618
+            },
+            "difference_pp": 15.003335013500926,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -4.954278385165704,
+                34.960948412167554
+              ],
+              "df": 5.991202115416342,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 800,
+            "arm_means_percent": {
+              "vehicle": 10.908333943156364,
+              "TGFβ1": 23.630162940507766
+            },
+            "difference_pp": 12.721828997351402,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -5.721736845930629,
+                31.165394840633432
+              ],
+              "df": 5.082306904120337,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 1000,
+            "arm_means_percent": {
+              "vehicle": 6.552075837591931,
+              "TGFβ1": 13.332228116710876
+            },
+            "difference_pp": 6.780152279118945,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -12.115220364704161,
+                25.67552492294205
+              ],
+              "df": 4.563221880847157,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 1200,
+            "arm_means_percent": {
+              "vehicle": 4.253541039057132,
+              "TGFβ1": 7.8708791208791204
+            },
+            "difference_pp": 3.6173380818219885,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -6.9716871144908135,
+                14.206363278134791
+              ],
+              "df": 4.803110600659465,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 1400,
+            "arm_means_percent": {
+              "vehicle": 2.747926093514329,
+              "TGFβ1": 5.860805860805861
+            },
+            "difference_pp": 3.1128797672915325,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -5.350954402883417,
+                11.576713937466483
+              ],
+              "df": 4.685570075657057,
+              "warnings": []
+            }
+          }
+        ],
+        "units": "Native upper-bin shares in percent; TGFβ1 minus vehicle in percentage points",
+        "upper_400_difference_pp": {
+          "status": "estimable",
+          "estimate": 18.29377675949015,
+          "arms_on_analysis_scale": {
+            "vehicle": {
+              "n": 4,
+              "mean": 36.542809068474995,
+              "sd": 12.988090997208586,
+              "min": 21.42857142857143,
+              "max": 53.07692307692308
+            },
+            "TGFβ1": {
+              "n": 4,
+              "mean": 54.836585827965145,
+              "sd": 10.466868004189147,
+              "min": 41.37931034482759,
+              "max": 66.92307692307693
+            }
+          },
+          "welch": {
+            "pointwise_95": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -2.3398709792217645,
+                38.927424498202065
+              ],
+              "df": 5.740701788142668,
+              "warnings": []
+            },
+            "simultaneous_component_97_5": {
+              "status": "estimable",
+              "confidence": 0.975,
+              "bounds": [
+                -6.818526865957498,
+                43.40608038493784
+              ],
+              "df": 5.740701788142668,
+              "warnings": []
+            }
+          },
+          "diagnostics": {
+            "leave_one_mouse_out": {
+              "deletions": [
+                {
+                  "arm": "vehicle",
+                  "omitted_mouse": "Vehicle_a",
+                  "estimate": 17.632448246469067
+                },
+                {
+                  "arm": "vehicle",
+                  "omitted_mouse": "Vehicle_b",
+                  "estimate": 23.805148095639513
+                },
+                {
+                  "arm": "vehicle",
+                  "omitted_mouse": "Vehicle_c",
+                  "estimate": 18.481813149663054
+                },
+                {
+                  "arm": "vehicle",
+                  "omitted_mouse": "Vehicle_d",
+                  "estimate": 13.255697546188962
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "TGFβ1_a",
+                  "estimate": 18.239305368811856
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "TGFβ1_b",
+                  "estimate": 14.264946394452885
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "TGFβ1_c",
+                  "estimate": 17.891320020826512
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "TGFβ1_d",
+                  "estimate": 22.779535253869334
+                }
+              ],
+              "envelope": [
+                13.255697546188962,
+                23.805148095639513
+              ]
+            },
+            "normal_qq_on_analysis_scale": {
+              "vehicle": {
+                "normal_quantiles": [
+                  -0.9981488825015566,
+                  -0.29119141829755274,
+                  0.2911914182975529,
+                  0.9981488825015566
+                ],
+                "ordered_scores": [
+                  21.42857142857143,
+                  34.55882352941176,
+                  37.106918238993714,
+                  53.07692307692308
+                ]
+              },
+              "TGFβ1": {
+                "normal_quantiles": [
+                  -0.9981488825015566,
+                  -0.29119141829755274,
+                  0.2911914182975529,
+                  0.9981488825015566
+                ],
+                "ordered_scores": [
+                  41.37931034482759,
+                  55.00000000000001,
+                  56.043956043956044,
+                  66.92307692307693
+                ]
+              }
+            }
+          }
+        },
+        "sheet": "Fig. 7",
+        "marker": "Fig. 7l",
+        "marker_cell": "H2",
+        "range": "H3:P11",
+        "registered_counts": {
+          "vehicle": 4,
+          "TGFβ1": 4
+        }
+      },
+      "late_collagen": {
+        "status": "completed",
+        "mice": [
+          {
+            "mouse": "B20",
+            "arm": "vehicle",
+            "raw": 124.8475,
+            "natural_log": 4.827092992496464
+          },
+          {
+            "mouse": "B21",
+            "arm": "vehicle",
+            "raw": 62.639500000000005,
+            "natural_log": 4.13739606953064
+          },
+          {
+            "mouse": "B22",
+            "arm": "vehicle",
+            "raw": 95.7219,
+            "natural_log": 4.561447112404393
+          },
+          {
+            "mouse": "B23",
+            "arm": "vehicle",
+            "raw": 108.2171,
+            "natural_log": 4.684139394590705
+          },
+          {
+            "mouse": "B24",
+            "arm": "vehicle",
+            "raw": 108.5741,
+            "natural_log": 4.687432889185517
+          },
+          {
+            "mouse": "C20",
+            "arm": "TGFβ1",
+            "raw": 63.77,
+            "natural_log": 4.155282860327181
+          },
+          {
+            "mouse": "C21",
+            "arm": "TGFβ1",
+            "raw": 84.7886,
+            "natural_log": 4.440161099798538
+          },
+          {
+            "mouse": "C22",
+            "arm": "TGFβ1",
+            "raw": 93.5055,
+            "natural_log": 4.538020258094017
+          },
+          {
+            "mouse": "C23",
+            "arm": "TGFβ1",
+            "raw": 79.58229999999999,
+            "natural_log": 4.376791706315239
+          },
+          {
+            "mouse": "C24",
+            "arm": "TGFβ1",
+            "raw": 111.7127,
+            "natural_log": 4.715930397015855
+          },
+          {
+            "mouse": "C25",
+            "arm": "TGFβ1",
+            "raw": 91.97330000000001,
+            "natural_log": 4.521498317536519
+          }
+        ],
+        "raw_difference": {
+          "status": "estimable",
+          "estimate": -12.444619999999986,
+          "arms_on_analysis_scale": {
+            "vehicle": {
+              "n": 5,
+              "mean": 100.00001999999999,
+              "sd": 23.305274506686246,
+              "min": 62.639500000000005,
+              "max": 124.8475
+            },
+            "TGFβ1": {
+              "n": 6,
+              "mean": 87.5554,
+              "sd": 15.971646331671634,
+              "min": 63.77,
+              "max": 111.7127
+            }
+          },
+          "welch": {
+            "pointwise_95": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -41.60230405645355,
+                16.713064056453575
+              ],
+              "df": 6.898464913110643,
+              "warnings": []
+            }
+          }
+        },
+        "units": "Relative collagen I fluorescence density, unmodified workbook scale",
+        "geometric_ratio": {
+          "status": "estimable",
+          "estimate": 0.8855430097490182,
+          "arms_on_analysis_scale": {
+            "vehicle": {
+              "n": 5,
+              "mean": 4.579501691641544,
+              "sd": 0.2644253171853466,
+              "min": 4.13739606953064,
+              "max": 4.827092992496464
+            },
+            "TGFβ1": {
+              "n": 6,
+              "mean": 4.457947439847891,
+              "sd": 0.18735742907075875,
+              "min": 4.155282860327181,
+              "max": 4.715930397015855
+            }
+          },
+          "welch": {
+            "pointwise_95": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                0.6350719649282712,
+                1.2347993068847252
+              ],
+              "df": 7.058654864483619,
+              "warnings": []
+            },
+            "simultaneous_component_97_5": {
+              "status": "estimable",
+              "confidence": 0.975,
+              "bounds": [
+                0.59402092029579,
+                1.3201326675916871
+              ],
+              "df": 7.058654864483619,
+              "warnings": []
+            }
+          },
+          "mean_log_difference": -0.12155425179365231,
+          "geometric_means": {
+            "vehicle": 97.46581407429917,
+            "TGFβ1": 86.31017034299312
+          },
+          "one_sided_97_5_upper_ratio": {
+            "status": "estimable",
+            "upper": 1.2347993068847252,
+            "excludes": "ratios strictly above upper"
+          },
+          "diagnostics": {
+            "leave_one_mouse_out": {
+              "deletions": [
+                {
+                  "arm": "vehicle",
+                  "omitted_mouse": "B20",
+                  "estimate": 0.9420881544365385
+                },
+                {
+                  "arm": "vehicle",
+                  "omitted_mouse": "B21",
+                  "estimate": 0.7928821689756075
+                },
+                {
+                  "arm": "vehicle",
+                  "omitted_mouse": "B22",
+                  "estimate": 0.8815549901622713
+                },
+                {
+                  "arm": "vehicle",
+                  "omitted_mouse": "B23",
+                  "estimate": 0.9090139612094146
+                },
+                {
+                  "arm": "vehicle",
+                  "omitted_mouse": "B24",
+                  "estimate": 0.909762727566319
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "C20",
+                  "estimate": 0.9408031666894574
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "C21",
+                  "estimate": 0.8886987331181064
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "C22",
+                  "estimate": 0.8714743770384363
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "C23",
+                  "estimate": 0.9000336701434393
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "C24",
+                  "estimate": 0.8410107445012495
+                },
+                {
+                  "arm": "TGFβ1",
+                  "omitted_mouse": "C25",
+                  "estimate": 0.8743588296602679
+                }
+              ],
+              "envelope": [
+                0.7928821689756075,
+                0.9420881544365385
+              ]
+            },
+            "normal_qq_on_analysis_scale": {
+              "vehicle": {
+                "normal_quantiles": [
+                  -1.1289975352961017,
+                  -0.4856527065756922,
+                  0.0,
+                  0.48565270657569204,
+                  1.1289975352961017
+                ],
+                "ordered_scores": [
+                  4.13739606953064,
+                  4.561447112404393,
+                  4.684139394590705,
+                  4.687432889185517,
+                  4.827092992496464
+                ]
+              },
+              "TGFβ1": {
+                "normal_quantiles": [
+                  -1.231321714074395,
+                  -0.6300338656330609,
+                  -0.19819716037416268,
+                  0.19819716037416268,
+                  0.630033865633061,
+                  1.231321714074395
+                ],
+                "ordered_scores": [
+                  4.155282860327181,
+                  4.376791706315239,
+                  4.440161099798538,
+                  4.521498317536519,
+                  4.538020258094017,
+                  4.715930397015855
+                ]
+              }
+            }
+          }
+        },
+        "sheet": "Supp. Fig. 8",
+        "marker": "Supp. Fig. 8e",
+        "marker_cell": "B18",
+        "range": "B19:C25",
+        "registered_counts": {
+          "vehicle": 5,
+          "TGFβ1": 6
+        }
+      },
+      "late_fiber": {
+        "status": "completed",
+        "bin_labels": [
+          "0-200",
+          "200-400",
+          "400-800",
+          "800-1200",
+          "1200-1600",
+          "1600-2000",
+          "2000-2400",
+          "2400-2800",
+          "2800-3200",
+          "3200-3600",
+          "3600+"
+        ],
+        "mice": [
+          {
+            "mouse": "Saline_a",
+            "arm": "vehicle",
+            "range": "C4:C14",
+            "bin_fractions": [
+              0.08708708708708708,
+              0.12312312312312312,
+              0.12612612612612611,
+              0.1111111111111111,
+              0.07207207207207207,
+              0.06906906906906907,
+              0.06306306306306306,
+              0.07507507507507508,
+              0.06606606606606606,
+              0.06006006006006006,
+              0.1471471471471472
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 78.97897897897897
+          },
+          {
+            "mouse": "Saline_b",
+            "arm": "vehicle",
+            "range": "D4:D14",
+            "bin_fractions": [
+              0.11182108626198083,
+              0.12779552715654952,
+              0.16613418530351437,
+              0.1597444089456869,
+              0.12140575079872204,
+              0.07987220447284345,
+              0.06389776357827476,
+              0.06070287539936102,
+              0.054313099041533544,
+              0.019169329073482427,
+              0.03514376996805112
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 76.03833865814697
+          },
+          {
+            "mouse": "Saline_c",
+            "arm": "vehicle",
+            "range": "E4:E14",
+            "bin_fractions": [
+              0.099236641221374,
+              0.1450381679389313,
+              0.21755725190839695,
+              0.183206106870229,
+              0.15648854961832062,
+              0.08778625954198473,
+              0.04961832061068702,
+              0.022900763358778626,
+              0.015267175572519083,
+              0.011450381679389313,
+              0.011450381679389313
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 75.57251908396947
+          },
+          {
+            "mouse": "Saline_d",
+            "arm": "vehicle",
+            "range": "F4:F14",
+            "bin_fractions": [
+              0.10875331564986737,
+              0.14058355437665782,
+              0.2546419098143236,
+              0.16710875331564987,
+              0.10610079575596817,
+              0.06896551724137931,
+              0.06631299734748011,
+              0.029177718832891247,
+              0.023872679045092837,
+              0.015915119363395226,
+              0.01856763925729443
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 75.06631299734748
+          },
+          {
+            "mouse": "TGFβ1_a",
+            "arm": "TGFβ1",
+            "range": "G4:G14",
+            "bin_fractions": [
+              0.05421686746987952,
+              0.0602409638554217,
+              0.1746987951807229,
+              0.22289156626506024,
+              0.19578313253012047,
+              0.153614457831325,
+              0.06626506024096386,
+              0.018072289156626505,
+              0.024096385542168676,
+              0.02108433734939759,
+              0.009036144578313254
+            ],
+            "fraction_sum": 0.9999999999999997,
+            "upper_400_percent": 88.55421686746985
+          },
+          {
+            "mouse": "TGFβ1_b",
+            "arm": "TGFβ1",
+            "range": "H4:H14",
+            "bin_fractions": [
+              0.11663066954643629,
+              0.2224622030237581,
+              0.2678185745140389,
+              0.16198704103671707,
+              0.0755939524838013,
+              0.06047516198704104,
+              0.04319654427645788,
+              0.023758099352051837,
+              0.01511879049676026,
+              0.01079913606911447,
+              0.0021598272138228943
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 66.09071274298056
+          },
+          {
+            "mouse": "TGFβ1_c",
+            "arm": "TGFβ1",
+            "range": "I4:I14",
+            "bin_fractions": [
+              0.07894736842105263,
+              0.10526315789473684,
+              0.20526315789473684,
+              0.14210526315789473,
+              0.14736842105263157,
+              0.12631578947368421,
+              0.07894736842105263,
+              0.031578947368421054,
+              0.042105263157894736,
+              0.021052631578947368,
+              0.021052631578947368
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 81.57894736842105
+          },
+          {
+            "mouse": "TGFβ1_d",
+            "arm": "TGFβ1",
+            "range": "J4:J14",
+            "bin_fractions": [
+              0.23460898502495842,
+              0.24292845257903495,
+              0.26622296173044924,
+              0.09650582362728785,
+              0.06156405990016639,
+              0.03993344425956739,
+              0.02329450915141431,
+              0.02329450915141431,
+              0.004991680532445923,
+              0.0033277870216306157,
+              0.0033277870216306157
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 52.24625623960066
+          },
+          {
+            "mouse": "TGFβ1_e",
+            "arm": "TGFβ1",
+            "range": "K4:K14",
+            "bin_fractions": [
+              0.11764705882352941,
+              0.19117647058823528,
+              0.22426470588235295,
+              0.1323529411764706,
+              0.125,
+              0.07352941176470588,
+              0.0625,
+              0.03308823529411765,
+              0.0,
+              0.007352941176470588,
+              0.03308823529411765
+            ],
+            "fraction_sum": 1.0,
+            "upper_400_percent": 69.11764705882352
+          }
+        ],
+        "cumulative_profile": [
+          {
+            "bins_starting_at_um2": 200,
+            "arm_means_percent": {
+              "vehicle": 89.82754674449228,
+              "TGFβ1": 87.95898101428288
+            },
+            "difference_pp": -1.8685657302093972,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -10.396868305327544,
+                6.65973684490875
+              ],
+              "df": 4.256919340067977,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 400,
+            "arm_means_percent": {
+              "vehicle": 76.41403742961072,
+              "TGFβ1": 71.51755605545912
+            },
+            "difference_pp": -4.896481374151591,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -22.347874812251415,
+                12.554912063948233
+              ],
+              "df": 4.153875152724621,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 800,
+            "arm_means_percent": {
+              "vehicle": 57.30255060080169,
+              "TGFβ1": 48.75219215141311
+            },
+            "difference_pp": -8.550358449388575,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -30.509923486084173,
+                13.409206587307022
+              ],
+              "df": 5.50700008941066,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 1200,
+            "arm_means_percent": {
+              "vehicle": 41.77329109473477,
+              "TGFβ1": 33.635339446144506
+            },
+            "difference_pp": -8.137951648590267,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -27.47303716518446,
+                11.197133868003927
+              ],
+              "df": 6.930538427578059,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 1600,
+            "arm_means_percent": {
+              "vehicle": 30.371611888607703,
+              "TGFβ1": 21.52914812681011
+            },
+            "difference_pp": -8.842463761797593,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -28.04059099680578,
+                10.355663473210594
+              ],
+              "df": 5.350831284072232,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 2000,
+            "arm_means_percent": {
+              "vehicle": 22.72928563047579,
+              "TGFβ1": 12.45178282048364
+            },
+            "difference_pp": -10.27750280999215,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -30.38102575928644,
+                9.826020139302141
+              ],
+              "df": 3.7187602521290555,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 2400,
+            "arm_means_percent": {
+              "vehicle": 16.65698201548816,
+              "TGFβ1": 6.967713178685867
+            },
+            "difference_pp": -9.689268836802295,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -29.835640230335315,
+                10.457102556730725
+              ],
+              "df": 3.2632555525219917,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 2800,
+            "arm_means_percent": {
+              "vehicle": 11.960571198835515,
+              "TGFβ1": 4.371871572233239
+            },
+            "difference_pp": -7.588699626602276,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -24.08867289948153,
+                8.911273646276976
+              ],
+              "df": 3.3215590820784584,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 3200,
+            "arm_means_percent": {
+              "vehicle": 7.972595705705227,
+              "TGFβ1": 2.645629177647848
+            },
+            "difference_pp": -5.326966528057379,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -18.79034530678368,
+                8.136412250668926
+              ],
+              "df": 3.1674092322361305,
+              "warnings": []
+            }
+          },
+          {
+            "bins_starting_at_um2": 3600,
+            "arm_means_percent": {
+              "vehicle": 5.307723451297051,
+              "TGFβ1": 1.3732925137366356
+            },
+            "difference_pp": -3.934430937560415,
+            "pointwise_95_pp": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -13.844900679851413,
+                5.976038804730584
+              ],
+              "df": 3.2068202809661166,
+              "warnings": []
+            }
+          }
+        ],
+        "units": "Native upper-bin shares in percent; TGFβ1 minus vehicle in percentage points",
+        "upper_400_difference_pp": {
+          "status": "estimable",
+          "estimate": -4.896481374151591,
+          "arms_on_analysis_scale": {
+            "vehicle": {
+              "n": 4,
+              "mean": 76.41403742961072,
+              "sd": 1.7554286266631143,
+              "min": 75.06631299734748,
+              "max": 78.97897897897897
+            },
+            "TGFβ1": {
+              "n": 5,
+              "mean": 71.51755605545912,
+              "sd": 14.125089335107583,
+              "min": 52.24625623960066,
+              "max": 88.55421686746985
+            }
+          },
+          "welch": {
+            "pointwise_95": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -22.347874812251415,
+                12.554912063948233
+              ],
+              "df": 4.153875152724621,
+              "warnings": []
+            }
+          }
+        },
+        "sheet": "Supp. Fig. 8",
+        "marker": "Supp. Fig. 8c",
+        "marker_cell": "B2",
+        "range": "B3:K14",
+        "registered_counts": {
+          "vehicle": 4,
+          "TGFβ1": 5
+        }
+      },
+      "early_collagen": {
+        "status": "completed",
+        "mice": [
+          {
+            "mouse": "K15",
+            "arm": "vehicle",
+            "raw": 141.8023,
+            "natural_log": 4.954433833994693
+          },
+          {
+            "mouse": "K16",
+            "arm": "vehicle",
+            "raw": 119.7876,
+            "natural_log": 4.7857201744811775
+          },
+          {
+            "mouse": "K17",
+            "arm": "vehicle",
+            "raw": 73.7154,
+            "natural_log": 4.30021173259107
+          },
+          {
+            "mouse": "K18",
+            "arm": "vehicle",
+            "raw": 95.4503,
+            "natural_log": 4.558605693173627
+          },
+          {
+            "mouse": "K19",
+            "arm": "vehicle",
+            "raw": 69.2444,
+            "natural_log": 4.23764227537159
+          },
+          {
+            "mouse": "L15",
+            "arm": "TGFβ1",
+            "raw": 82.37,
+            "natural_log": 4.411221292953157
+          },
+          {
+            "mouse": "L16",
+            "arm": "TGFβ1",
+            "raw": 70.4624,
+            "natural_log": 4.255079234212079
+          },
+          {
+            "mouse": "L17",
+            "arm": "TGFβ1",
+            "raw": 87.3858,
+            "natural_log": 4.4703327980657015
+          },
+          {
+            "mouse": "L18",
+            "arm": "TGFβ1",
+            "raw": 56.0204,
+            "natural_log": 4.025715910113504
+          },
+          {
+            "mouse": "L19",
+            "arm": "TGFβ1",
+            "raw": 38.0681,
+            "natural_log": 3.6393766610848646
+          }
+        ],
+        "raw_difference": {
+          "status": "estimable",
+          "estimate": -33.13865999999997,
+          "arms_on_analysis_scale": {
+            "vehicle": {
+              "n": 5,
+              "mean": 99.99999999999999,
+              "sd": 30.807743741062897,
+              "min": 69.2444,
+              "max": 141.8023
+            },
+            "TGFβ1": {
+              "n": 5,
+              "mean": 66.86134000000001,
+              "sd": 20.13278592366193,
+              "min": 38.0681,
+              "max": 87.3858
+            }
+          },
+          "welch": {
+            "pointwise_95": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -72.18424158661688,
+                5.906921586616932
+              ],
+              "df": 6.889489193412272,
+              "warnings": []
+            }
+          }
+        },
+        "units": "Relative collagen I fluorescence density, unmodified workbook scale",
+        "geometric_ratio": {
+          "status": "estimable",
+          "estimate": 0.6656591257696893,
+          "arms_on_analysis_scale": {
+            "vehicle": {
+              "n": 5,
+              "mean": 4.567322741922432,
+              "sd": 0.3072726494596124,
+              "min": 4.23764227537159,
+              "max": 4.954433833994693
+            },
+            "TGFβ1": {
+              "n": 5,
+              "mean": 4.160345179285861,
+              "sd": 0.33820811878294355,
+              "min": 3.6393766610848646,
+              "max": 4.4703327980657015
+            }
+          },
+          "welch": {
+            "pointwise_95": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                0.4152111111077456,
+                1.0671729630218971
+              ],
+              "df": 7.927497974621878,
+              "warnings": []
+            }
+          },
+          "mean_log_difference": -0.4069775626365706,
+          "geometric_means": {
+            "vehicle": 96.28598196667284,
+            "TGFβ1": 64.09364257981152
+          },
+          "one_sided_97_5_upper_ratio": {
+            "status": "estimable",
+            "upper": 1.0671729630218971,
+            "excludes": "ratios strictly above upper"
+          }
+        },
+        "sheet": "Fig. 7",
+        "marker": "Fig. 7p",
+        "marker_cell": "K13",
+        "range": "K14:L19",
+        "registered_counts": {
+          "vehicle": 5,
+          "TGFβ1": 5
+        }
+      }
+    },
+    "errors": {},
+    "interpretation_limits": [
+      "Outcome-informed analysis of published mice. The practical margins have no validated biological calibration.",
+      "Separate terminal cohorts. Each panel weights mice equally. The 19 primary mice are distinct. Cross-assay IDs and the total number of distinct mice including companions are unknown.",
+      "Day 5 measures size among eMyHC-positive fibers. Selection into that pool can change its upper-bin share. Day 30 measures TA myofiber size. No per-fiber inference or individual trajectory.",
+      "Body-weight randomization, open treatment administration, blinded image analysis. Panel-level sex, technical batch and arm-specific gain information are unavailable.",
+      "Population intervals assume independent, approximately normal mouse scores on the analysis scale. Small arms cannot verify normality. Inspect order statistics, ranges and deletion envelopes.",
+      "The log ratio assumes a common within-panel fluorescence scale. Normalization and additive background are unknown. Arm-specific gains or an additive offset prevent a proportional abundance interpretation.",
+      "The four panels do not measure function, total fibrosis or human safety. No cross-harvest fluorescence comparison or project-wide significance claim."
+    ],
+    "decision": {
+      "components": {
+        "early_fiber": {
+          "status": "estimable",
+          "estimate": 18.29377675949015,
+          "primary_margin": 10,
+          "no_effect": 0,
+          "intervals": {
+            "pointwise_95": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                -2.3398709792217645,
+                38.927424498202065
+              ],
+              "df": 5.740701788142668,
+              "warnings": [],
+              "includes_no_effect": true
+            },
+            "simultaneous_component_97_5": {
+              "status": "estimable",
+              "confidence": 0.975,
+              "bounds": [
+                -6.818526865957498,
+                43.40608038493784
+              ],
+              "df": 5.740701788142668,
+              "warnings": [],
+              "includes_no_effect": true
+            }
+          },
+          "sensitivity": [
+            {
+              "margin": 5,
+              "finite_pass": true,
+              "pointwise_95": "INCONCLUSIVE",
+              "simultaneous_component_97_5": "INCONCLUSIVE"
+            },
+            {
+              "margin": 10,
+              "finite_pass": true,
+              "pointwise_95": "INCONCLUSIVE",
+              "simultaneous_component_97_5": "INCONCLUSIVE"
+            },
+            {
+              "margin": 15,
+              "finite_pass": true,
+              "pointwise_95": "INCONCLUSIVE",
+              "simultaneous_component_97_5": "INCONCLUSIVE"
+            }
+          ],
+          "finite": "POSITIVE",
+          "population": "INCONCLUSIVE"
+        },
+        "late_collagen": {
+          "status": "estimable",
+          "estimate": 0.8855430097490182,
+          "primary_margin": 1.25,
+          "no_effect": 1,
+          "intervals": {
+            "pointwise_95": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "bounds": [
+                0.6350719649282712,
+                1.2347993068847252
+              ],
+              "df": 7.058654864483619,
+              "warnings": [],
+              "includes_no_effect": true
+            },
+            "simultaneous_component_97_5": {
+              "status": "estimable",
+              "confidence": 0.975,
+              "bounds": [
+                0.59402092029579,
+                1.3201326675916871
+              ],
+              "df": 7.058654864483619,
+              "warnings": [],
+              "includes_no_effect": true
+            }
+          },
+          "sensitivity": [
+            {
+              "margin": 1.1,
+              "finite_pass": true,
+              "pointwise_95": "INCONCLUSIVE",
+              "simultaneous_component_97_5": "INCONCLUSIVE"
+            },
+            {
+              "margin": 1.25,
+              "finite_pass": true,
+              "pointwise_95": "SUPPORTED",
+              "simultaneous_component_97_5": "INCONCLUSIVE"
+            },
+            {
+              "margin": 1.5,
+              "finite_pass": true,
+              "pointwise_95": "SUPPORTED",
+              "simultaneous_component_97_5": "SUPPORTED"
+            }
+          ],
+          "finite": "POSITIVE",
+          "population": "INCONCLUSIVE"
+        }
+      },
+      "finite_archive": "POSITIVE",
+      "population": "INCONCLUSIVE",
+      "joint_coverage": "Nominal 95% Bonferroni using two approximate 97.5% Welch intervals."
+    },
+    "finished_utc": "2026-12-04T07:58:50.699644+00:00"
+  }
+}

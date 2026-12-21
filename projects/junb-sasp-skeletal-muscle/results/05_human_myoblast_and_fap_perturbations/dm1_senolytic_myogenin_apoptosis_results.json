@@ -1,0 +1,817 @@
+{
+  "exp_187_dm1": {
+    "experiment_id": "exp_187_dm1",
+    "hypothesis": "H187A",
+    "status": "completed",
+    "errors": [],
+    "source": {
+      "doi": "10.1038/s41467-023-39663-3",
+      "version": "PMC10356779.1",
+      "workbook": "41467_2023_39663_MOESM5_ESM.xlsx",
+      "expected_sha256": "7f00554ebed49e8562a890ce49c22cc215878f0fb43008de9f15a209a7ddffd4",
+      "panels": [
+        "Figure 5A",
+        "Figure 5C",
+        "Figure 5E",
+        "Figure 6E"
+      ],
+      "roster_reference": "Supplementary Table 1, page 14",
+      "sha256": "7f00554ebed49e8562a890ce49c22cc215878f0fb43008de9f15a209a7ddffd4",
+      "size_bytes": 35415
+    },
+    "roster_model": {
+      "size": 10,
+      "myog_n": 5,
+      "senescence_n": 7,
+      "premise": "Each line within a primary panel comes from a distinct affected biopsy donor on the roster.",
+      "limitation": "Individual panel membership is unknown. Without the premise only marginal responses are interpretable. A documented crosswalk requires amended registration."
+    },
+    "cutoffs": {
+      "primary": {
+        "myog_min": 1.25,
+        "senescence_max": 0.8,
+        "inclusive": true
+      },
+      "strict_direction": {
+        "myog_min": 1,
+        "senescence_max": 1,
+        "inclusive": false
+      },
+      "reciprocal_1_5": {
+        "myog_min": 1.5,
+        "senescence_max": 0.6666666666666666,
+        "inclusive": true
+      }
+    },
+    "interpretation": {
+      "unit": "Donor-derived line within each staining panel. Joint statements concern separate cultures and assay schedules.",
+      "uncertainty": "Exact compatible counts for the fixed release. Marginal intervals assume independent exchangeable donors in each panel.",
+      "multiplicity": "One finite decision. Controls and sensitivities are descriptive. No population hypothesis tests.",
+      "yield": "Conditional on m being a positive-fraction ratio and equal starting inputs, absolute MYOG-positive yield increases only when same-endpoint total-cell retention exceeds 1/m. Equality preserves yield. The caption refers to a number and raw denominators and endpoint retention are unavailable. The earlier metabolic signal cannot supply retention.",
+      "scope": "The markers have operational cutoffs. Donor identity, mechanism, absolute myogenic yield and benefit in healthy older people are unresolved."
+    },
+    "environment": {
+      "python": "3.13.12",
+      "openpyxl": "3.1.5",
+      "scipy": "1.16.2",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "cpu_affinity": [
+        0
+      ],
+      "provider": "local",
+      "gpu": "unused",
+      "seeds": [],
+      "runs": 1,
+      "script_sha256": "0643c4fdf4e0dd74d4c4ede1cb2dbef2e0c2f336584b6091a9a67fd59e7b59d1"
+    },
+    "staining": {
+      "myog": {
+        "DM1": {
+          "schedule": "One day of treatment followed by five days of differentiation.",
+          "rows": [
+            {
+              "vehicle": {
+                "cell": "Figure 6!D22",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 6!E22",
+                "value": 2.86
+              },
+              "break_even_total_cell_retention": 0.3496503496503497,
+              "finite_break_even_exists": true
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 6!D23",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 6!E23",
+                "value": 1.76
+              },
+              "break_even_total_cell_retention": 0.5681818181818182,
+              "finite_break_even_exists": true
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 6!D24",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 6!E24",
+                "value": 1.39
+              },
+              "break_even_total_cell_retention": 0.7194244604316548,
+              "finite_break_even_exists": true
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 6!D25",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 6!E25",
+                "value": 1.28
+              },
+              "break_even_total_cell_retention": 0.78125,
+              "finite_break_even_exists": true
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 6!D26",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 6!E26",
+                "value": 3.7
+              },
+              "break_even_total_cell_retention": 0.27027027027027023,
+              "finite_break_even_exists": true
+            }
+          ],
+          "n": 5,
+          "median": 1.76,
+          "min": 1.28,
+          "max": 3.7,
+          "counts": {
+            "primary": {
+              "count": 5,
+              "denominator": 5,
+              "fraction": 1.0,
+              "passing_treated_cells": [
+                "Figure 6!E22",
+                "Figure 6!E23",
+                "Figure 6!E24",
+                "Figure 6!E25",
+                "Figure 6!E26"
+              ]
+            },
+            "strict_direction": {
+              "count": 5,
+              "denominator": 5,
+              "fraction": 1.0,
+              "passing_treated_cells": [
+                "Figure 6!E22",
+                "Figure 6!E23",
+                "Figure 6!E24",
+                "Figure 6!E25",
+                "Figure 6!E26"
+              ]
+            },
+            "reciprocal_1_5": {
+              "count": 3,
+              "denominator": 5,
+              "fraction": 0.6,
+              "passing_treated_cells": [
+                "Figure 6!E22",
+                "Figure 6!E23",
+                "Figure 6!E26"
+              ]
+            }
+          }
+        },
+        "control": {
+          "schedule": "One day of treatment followed by five days of differentiation.",
+          "rows": [
+            {
+              "vehicle": {
+                "cell": "Figure 6!B22",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 6!C22",
+                "value": 0.992
+              },
+              "break_even_total_cell_retention": 1.0080645161290323,
+              "finite_break_even_exists": true
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 6!B23",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 6!C23",
+                "value": 1.9
+              },
+              "break_even_total_cell_retention": 0.5263157894736842,
+              "finite_break_even_exists": true
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 6!B24",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 6!C24",
+                "value": 2.04
+              },
+              "break_even_total_cell_retention": 0.49019607843137253,
+              "finite_break_even_exists": true
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 6!B25",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 6!C25",
+                "value": 1.68
+              },
+              "break_even_total_cell_retention": 0.5952380952380952,
+              "finite_break_even_exists": true
+            }
+          ],
+          "n": 4,
+          "median": 1.79,
+          "min": 0.992,
+          "max": 2.04,
+          "counts": {
+            "primary": {
+              "count": 3,
+              "denominator": 4,
+              "fraction": 0.75,
+              "passing_treated_cells": [
+                "Figure 6!C23",
+                "Figure 6!C24",
+                "Figure 6!C25"
+              ]
+            },
+            "strict_direction": {
+              "count": 3,
+              "denominator": 4,
+              "fraction": 0.75,
+              "passing_treated_cells": [
+                "Figure 6!C23",
+                "Figure 6!C24",
+                "Figure 6!C25"
+              ]
+            },
+            "reciprocal_1_5": {
+              "count": 3,
+              "denominator": 4,
+              "fraction": 0.75,
+              "passing_treated_cells": [
+                "Figure 6!C23",
+                "Figure 6!C24",
+                "Figure 6!C25"
+              ]
+            }
+          }
+        }
+      },
+      "senescence": {
+        "DM1": {
+          "schedule": "Staining after 72 hours of treatment.",
+          "rows": [
+            {
+              "vehicle": {
+                "cell": "Figure 5!D26",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!E26",
+                "value": 0.6889
+              }
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 5!D27",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!E27",
+                "value": 0.867
+              }
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 5!D28",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!E28",
+                "value": 0.8166
+              }
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 5!D29",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!E29",
+                "value": 0.5539
+              }
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 5!D30",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!E30",
+                "value": 1.1234
+              }
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 5!D31",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!E31",
+                "value": 0.7851
+              }
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 5!D32",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!E32",
+                "value": 0.2022
+              }
+            }
+          ],
+          "n": 7,
+          "median": 0.7851,
+          "min": 0.2022,
+          "max": 1.1234,
+          "counts": {
+            "primary": {
+              "count": 4,
+              "denominator": 7,
+              "fraction": 0.5714285714285714,
+              "passing_treated_cells": [
+                "Figure 5!E26",
+                "Figure 5!E29",
+                "Figure 5!E31",
+                "Figure 5!E32"
+              ]
+            },
+            "strict_direction": {
+              "count": 6,
+              "denominator": 7,
+              "fraction": 0.8571428571428571,
+              "passing_treated_cells": [
+                "Figure 5!E26",
+                "Figure 5!E27",
+                "Figure 5!E28",
+                "Figure 5!E29",
+                "Figure 5!E31",
+                "Figure 5!E32"
+              ]
+            },
+            "reciprocal_1_5": {
+              "count": 2,
+              "denominator": 7,
+              "fraction": 0.2857142857142857,
+              "passing_treated_cells": [
+                "Figure 5!E29",
+                "Figure 5!E32"
+              ]
+            }
+          }
+        },
+        "control": {
+          "schedule": "Staining after 72 hours of treatment.",
+          "rows": [
+            {
+              "vehicle": {
+                "cell": "Figure 5!B26",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!C26",
+                "value": 0.7443
+              }
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 5!B27",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!C27",
+                "value": 0.7486
+              }
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 5!B28",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!C28",
+                "value": 0.8208
+              }
+            },
+            {
+              "vehicle": {
+                "cell": "Figure 5!B29",
+                "value": 1
+              },
+              "treated_over_vehicle": {
+                "cell": "Figure 5!C29",
+                "value": 1.0268
+              }
+            }
+          ],
+          "n": 4,
+          "median": 0.7847,
+          "min": 0.7443,
+          "max": 1.0268,
+          "counts": {
+            "primary": {
+              "count": 2,
+              "denominator": 4,
+              "fraction": 0.5,
+              "passing_treated_cells": [
+                "Figure 5!C26",
+                "Figure 5!C27"
+              ]
+            },
+            "strict_direction": {
+              "count": 3,
+              "denominator": 4,
+              "fraction": 0.75,
+              "passing_treated_cells": [
+                "Figure 5!C26",
+                "Figure 5!C27",
+                "Figure 5!C28"
+              ]
+            },
+            "reciprocal_1_5": {
+              "count": 0,
+              "denominator": 4,
+              "fraction": 0.0,
+              "passing_treated_cells": []
+            }
+          }
+        }
+      }
+    },
+    "conditional_roster_analysis": {
+      "comparisons": {
+        "primary": {
+          "myog_passes": 5,
+          "senescence_passes": 4,
+          "measured": {
+            "lower": 0,
+            "upper": 4,
+            "enumerated_compatible_counts": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          "hypothetical_with_unassayed_outcomes_free": {
+            "lower": 0,
+            "upper": 7,
+            "enumerated_compatible_counts": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          "H187A_conditional_on_roster": "refuted",
+          "decision": "Overlap was not required.",
+          "positive_measured_overlap_possible": true,
+          "hypothetical_iid_95pct_clopper_pearson": {
+            "myog": [
+              0.4781762498950185,
+              1.0
+            ],
+            "senescence": [
+              0.184051567640083,
+              0.9010117215574921
+            ]
+          },
+          "loss_of_one_passing_entry": {
+            "myog": {
+              "eligible_cells": [
+                "Figure 6!E22",
+                "Figure 6!E23",
+                "Figure 6!E24",
+                "Figure 6!E25",
+                "Figure 6!E26"
+              ],
+              "lower_if_any_one_pass_lost": 0,
+              "roster_denominator": 10
+            },
+            "senescence": {
+              "eligible_cells": [
+                "Figure 5!E26",
+                "Figure 5!E29",
+                "Figure 5!E31",
+                "Figure 5!E32"
+              ],
+              "lower_if_any_one_pass_lost": 0,
+              "roster_denominator": 10
+            }
+          }
+        },
+        "strict_direction": {
+          "myog_passes": 5,
+          "senescence_passes": 6,
+          "measured": {
+            "lower": 1,
+            "upper": 5,
+            "enumerated_compatible_counts": [
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        },
+        "reciprocal_1_5": {
+          "myog_passes": 3,
+          "senescence_passes": 2,
+          "measured": {
+            "lower": 0,
+            "upper": 2,
+            "enumerated_compatible_counts": [
+              0,
+              1,
+              2
+            ]
+          }
+        }
+      },
+      "possible_number_measured_in_both_panels": {
+        "lower": 2,
+        "upper": 5,
+        "enumerated_compatible_counts": [
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    "metabolic_signal": {
+      "DM1": {
+        "n_per_arm": 5,
+        "rows": [
+          {
+            "vehicle": {
+              "cell": "Figure 5!H4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!H7",
+              "value": 66.8674699
+            },
+            "departure_normalized_pp": -33.1325301
+          },
+          {
+            "vehicle": {
+              "cell": "Figure 5!I4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!I7",
+              "value": 73.2954545
+            },
+            "departure_normalized_pp": -26.704545499999995
+          },
+          {
+            "vehicle": {
+              "cell": "Figure 5!J4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!J7",
+              "value": 88.3219955
+            },
+            "departure_normalized_pp": -11.6780045
+          },
+          {
+            "vehicle": {
+              "cell": "Figure 5!K4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!K7",
+              "value": 74.1306192
+            },
+            "departure_normalized_pp": -25.869380800000002
+          },
+          {
+            "vehicle": {
+              "cell": "Figure 5!L4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!L7",
+              "value": 76
+            },
+            "departure_normalized_pp": -24
+          }
+        ],
+        "exposure_hours": 48,
+        "unit": "Normalized metabolic signal (% of vehicle). The sampling unit is uncertain."
+      },
+      "control": {
+        "n_per_arm": 5,
+        "rows": [
+          {
+            "vehicle": {
+              "cell": "Figure 5!C4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!C7",
+              "value": 93.9036382
+            },
+            "departure_normalized_pp": -6.096361799999997
+          },
+          {
+            "vehicle": {
+              "cell": "Figure 5!D4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!D7",
+              "value": 101.489362
+            },
+            "departure_normalized_pp": 1.4893619999999999
+          },
+          {
+            "vehicle": {
+              "cell": "Figure 5!E4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!E7",
+              "value": 111.786787
+            },
+            "departure_normalized_pp": 11.786787000000004
+          },
+          {
+            "vehicle": {
+              "cell": "Figure 5!F4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!F7",
+              "value": 106.703911
+            },
+            "departure_normalized_pp": 6.703911000000005
+          },
+          {
+            "vehicle": {
+              "cell": "Figure 5!G4",
+              "value": 100
+            },
+            "treated_100_nM": {
+              "cell": "Figure 5!G7",
+              "value": 86.6666667
+            },
+            "departure_normalized_pp": -13.333333300000007
+          }
+        ],
+        "exposure_hours": 48,
+        "unit": "Normalized metabolic signal (% of vehicle). The sampling unit is uncertain."
+      }
+    },
+    "apoptosis": {
+      "DM1": {
+        "unit": "Annexin V and PI positive cells (%)",
+        "arms": {
+          "vehicle": {
+            "cells": [
+              {
+                "cell": "Figure 5!D15",
+                "value": 12
+              },
+              {
+                "cell": "Figure 5!D16",
+                "value": 42.4
+              },
+              {
+                "cell": "Figure 5!D17",
+                "value": 3.2
+              },
+              {
+                "cell": "Figure 5!D18",
+                "value": 16.7
+              },
+              {
+                "cell": "Figure 5!D19",
+                "value": 9.5
+              },
+              {
+                "cell": "Figure 5!D20",
+                "value": 18.7
+              },
+              {
+                "cell": "Figure 5!D21",
+                "value": 4.8
+              }
+            ],
+            "n": 7,
+            "mean_percent": 15.328571428571427
+          },
+          "treated": {
+            "cells": [
+              {
+                "cell": "Figure 5!E15",
+                "value": 32.9
+              },
+              {
+                "cell": "Figure 5!E16",
+                "value": 73.2
+              },
+              {
+                "cell": "Figure 5!E17",
+                "value": 10.9
+              },
+              {
+                "cell": "Figure 5!E18",
+                "value": 45.3
+              },
+              {
+                "cell": "Figure 5!E19",
+                "value": 21.7
+              },
+              {
+                "cell": "Figure 5!E20",
+                "value": 49.3
+              },
+              {
+                "cell": "Figure 5!E21",
+                "value": 19.9
+              }
+            ],
+            "n": 7,
+            "mean_percent": 36.17142857142857
+          }
+        },
+        "treated_minus_vehicle_mean_pp": 20.84285714285714
+      },
+      "control": {
+        "unit": "Annexin V and PI positive cells (%)",
+        "arms": {
+          "vehicle": {
+            "cells": [
+              {
+                "cell": "Figure 5!B15",
+                "value": 2.2
+              },
+              {
+                "cell": "Figure 5!B16",
+                "value": 2.6
+              },
+              {
+                "cell": "Figure 5!B17",
+                "value": 3.5
+              },
+              {
+                "cell": "Figure 5!B18",
+                "value": 7.6
+              }
+            ],
+            "n": 4,
+            "mean_percent": 3.975
+          },
+          "treated": {
+            "cells": [
+              {
+                "cell": "Figure 5!C15",
+                "value": 4.2
+              },
+              {
+                "cell": "Figure 5!C16",
+                "value": 5.3
+              },
+              {
+                "cell": "Figure 5!C17",
+                "value": 7.4
+              },
+              {
+                "cell": "Figure 5!C18",
+                "value": 20.9
+              }
+            ],
+            "n": 4,
+            "mean_percent": 9.45
+          }
+        },
+        "treated_minus_vehicle_mean_pp": 5.475
+      }
+    }
+  }
+}

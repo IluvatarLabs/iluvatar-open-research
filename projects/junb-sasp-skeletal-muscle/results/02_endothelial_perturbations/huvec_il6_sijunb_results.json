@@ -1,0 +1,1510 @@
+{
+  "exp_089_huvec_panel": {
+    "status": "completed",
+    "exit_code": 0,
+    "failed_arms": [],
+    "experiment": "exp_089_huvec_panel",
+    "hypothesis": "H089A",
+    "iteration": 89,
+    "started_utc": "2026-11-18T22:56:05+00:00",
+    "primary": {
+      "status": "ok",
+      "classification": "POSITIVE",
+      "comparison": "sijunb_IL6 minus nts_IL6",
+      "decision_rule": "contrasts are sijunb_IL6 mean minus nts_IL6 mean; POSITIVE if target < 0 and panel < 0; NEGATIVE if target < 0 and panel >= 0; UNINTERPRETABLE_FOR_PERTURBATION_ATTRIBUTION if target >= 0",
+      "normalization": "log2(1 + 1e6 * count / library_size); library_size sums every released ARCHS4 feature row; panel score = unweighted mean over the 12 canonical genes",
+      "scope": "descriptive contrast of six frozen GEO libraries; no CI, p-value or population inference",
+      "panel_contrast": -1.1497545129814513,
+      "target_contrast": -0.8618104111594302,
+      "treatment_group": {
+        "libraries": [
+          "GSM9036163",
+          "GSM9036164",
+          "GSM9036165"
+        ],
+        "panel_score": {
+          "mean": 3.7846962240154753,
+          "min": 3.751493966816509,
+          "max": 3.8152491500090933,
+          "values": {
+            "GSM9036163": 3.751493966816509,
+            "GSM9036164": 3.8152491500090933,
+            "GSM9036165": 3.7873455552208237
+          }
+        },
+        "target_log2_cpm1": {
+          "mean": 5.7631145988727495,
+          "min": 5.655119180312733,
+          "max": 5.9319178501417,
+          "values": {
+            "GSM9036163": 5.9319178501417,
+            "GSM9036164": 5.702306766163817,
+            "GSM9036165": 5.655119180312733
+          }
+        }
+      },
+      "control_group": {
+        "libraries": [
+          "GSM9036157",
+          "GSM9036158",
+          "GSM9036159"
+        ],
+        "panel_score": {
+          "mean": 4.934450736996927,
+          "min": 4.321807224938812,
+          "max": 5.441337849600284,
+          "values": {
+            "GSM9036157": 5.040207136451685,
+            "GSM9036158": 4.321807224938812,
+            "GSM9036159": 5.441337849600284
+          }
+        },
+        "target_log2_cpm1": {
+          "mean": 6.62492501003218,
+          "min": 6.277490285849042,
+          "max": 7.028111914302638,
+          "values": {
+            "GSM9036157": 6.569172829944861,
+            "GSM9036158": 7.028111914302638,
+            "GSM9036159": 6.277490285849042
+          }
+        }
+      },
+      "gene_contrasts": {
+        "CCL2": -2.0593742612104275,
+        "CXCL1": -3.990759293806354,
+        "CXCL2": -2.0620658454234926,
+        "CXCL3": -2.76085162430598,
+        "CXCL6": -2.0612494052357704,
+        "IL6": -0.9776536147148471,
+        "CXCL8": -3.309341483641096,
+        "SERPINE1": 0.6459283670160882,
+        "MMP1": 1.2553826759705213,
+        "MMP3": -0.03477409422660156,
+        "PLAU": 0.9476538731479387,
+        "PLAUR": 0.6100505506525913
+      },
+      "gene_contrast_signs": {
+        "negative": {
+          "n": 8,
+          "names": [
+            "CCL2",
+            "CXCL1",
+            "CXCL2",
+            "CXCL3",
+            "CXCL6",
+            "IL6",
+            "CXCL8",
+            "MMP3"
+          ]
+        },
+        "zero": {
+          "n": 0,
+          "names": []
+        },
+        "positive": {
+          "n": 4,
+          "names": [
+            "SERPINE1",
+            "MMP1",
+            "PLAU",
+            "PLAUR"
+          ]
+        }
+      }
+    },
+    "ancillary": {
+      "pbs": {
+        "status": "ok",
+        "comparison": "sijunb_PBS minus nts_PBS by treatment label; no reassignment or pairing",
+        "ambiguous_library": {
+          "gsm": "GSM9036162",
+          "titles": [
+            "PBS-si1-exp1"
+          ],
+          "treatments": [
+            "nts_PBS"
+          ]
+        },
+        "all_treatment_labels": {
+          "panel_contrast": -1.0337101582408081,
+          "target_contrast": -1.2000013995475869,
+          "treatment_group": {
+            "libraries": [
+              "GSM9036166",
+              "GSM9036167",
+              "GSM9036168"
+            ],
+            "panel_score": {
+              "mean": 4.235178199359151,
+              "min": 4.2169190441919815,
+              "max": 4.259746103001636,
+              "values": {
+                "GSM9036166": 4.259746103001636,
+                "GSM9036167": 4.228869450883836,
+                "GSM9036168": 4.2169190441919815
+              }
+            },
+            "target_log2_cpm1": {
+              "mean": 3.9652053941104994,
+              "min": 3.92646609970447,
+              "max": 4.018616609511668,
+              "values": {
+                "GSM9036166": 3.92646609970447,
+                "GSM9036167": 4.018616609511668,
+                "GSM9036168": 3.9505334731153603
+              }
+            }
+          },
+          "control_group": {
+            "libraries": [
+              "GSM9036160",
+              "GSM9036161",
+              "GSM9036162"
+            ],
+            "panel_score": {
+              "mean": 5.268888357599959,
+              "min": 4.662449495293946,
+              "max": 5.8775140619295625,
+              "values": {
+                "GSM9036160": 4.662449495293946,
+                "GSM9036161": 5.266701515576368,
+                "GSM9036162": 5.8775140619295625
+              }
+            },
+            "target_log2_cpm1": {
+              "mean": 5.165206793658086,
+              "min": 4.256756856063458,
+              "max": 5.642750103746503,
+              "values": {
+                "GSM9036160": 5.642750103746503,
+                "GSM9036161": 5.596113421164299,
+                "GSM9036162": 4.256756856063458
+              }
+            }
+          },
+          "gene_contrasts": {
+            "CCL2": -3.329262825064494,
+            "CXCL1": -3.0309479322132185,
+            "CXCL2": -2.9853270567456165,
+            "CXCL3": -2.1904512936005847,
+            "CXCL6": -1.75150226758666,
+            "IL6": -0.24139686623604506,
+            "CXCL8": -1.8400995039038213,
+            "SERPINE1": 0.6455420200684365,
+            "MMP1": 1.1122994977595013,
+            "MMP3": -0.0741139537884757,
+            "PLAU": 0.5419723442694862,
+            "PLAUR": 0.7387659381518086
+          },
+          "gene_contrast_signs": {
+            "negative": {
+              "n": 8,
+              "names": [
+                "CCL2",
+                "CXCL1",
+                "CXCL2",
+                "CXCL3",
+                "CXCL6",
+                "IL6",
+                "CXCL8",
+                "MMP3"
+              ]
+            },
+            "zero": {
+              "n": 0,
+              "names": []
+            },
+            "positive": {
+              "n": 4,
+              "names": [
+                "SERPINE1",
+                "MMP1",
+                "PLAU",
+                "PLAUR"
+              ]
+            }
+          }
+        },
+        "omitting_ambiguous": {
+          "panel_contrast": -0.729397306076006,
+          "target_contrast": -1.6542263683449012,
+          "treatment_group": {
+            "libraries": [
+              "GSM9036166",
+              "GSM9036167",
+              "GSM9036168"
+            ],
+            "panel_score": {
+              "mean": 4.235178199359151,
+              "min": 4.2169190441919815,
+              "max": 4.259746103001636,
+              "values": {
+                "GSM9036166": 4.259746103001636,
+                "GSM9036167": 4.228869450883836,
+                "GSM9036168": 4.2169190441919815
+              }
+            },
+            "target_log2_cpm1": {
+              "mean": 3.9652053941104994,
+              "min": 3.92646609970447,
+              "max": 4.018616609511668,
+              "values": {
+                "GSM9036166": 3.92646609970447,
+                "GSM9036167": 4.018616609511668,
+                "GSM9036168": 3.9505334731153603
+              }
+            }
+          },
+          "control_group": {
+            "libraries": [
+              "GSM9036160",
+              "GSM9036161"
+            ],
+            "panel_score": {
+              "mean": 4.964575505435157,
+              "min": 4.662449495293946,
+              "max": 5.266701515576368,
+              "values": {
+                "GSM9036160": 4.662449495293946,
+                "GSM9036161": 5.266701515576368
+              }
+            },
+            "target_log2_cpm1": {
+              "mean": 5.619431762455401,
+              "min": 5.596113421164299,
+              "max": 5.642750103746503,
+              "values": {
+                "GSM9036160": 5.642750103746503,
+                "GSM9036161": 5.596113421164299
+              }
+            }
+          },
+          "gene_contrasts": {
+            "CCL2": -3.1746628448324303,
+            "CXCL1": -2.3629593307007366,
+            "CXCL2": -2.481659133998574,
+            "CXCL3": -1.891276679328986,
+            "CXCL6": -0.9560724913360084,
+            "IL6": 0.11254895469105008,
+            "CXCL8": -1.2805179579374144,
+            "SERPINE1": 0.7946443336658948,
+            "MMP1": 1.0425702696571957,
+            "MMP3": -0.17236945638504236,
+            "PLAU": 0.7998996287429438,
+            "PLAUR": 0.8170870348500472
+          },
+          "gene_contrast_signs": {
+            "negative": {
+              "n": 7,
+              "names": [
+                "CCL2",
+                "CXCL1",
+                "CXCL2",
+                "CXCL3",
+                "CXCL6",
+                "CXCL8",
+                "MMP3"
+              ]
+            },
+            "zero": {
+              "n": 0,
+              "names": []
+            },
+            "positive": {
+              "n": 5,
+              "names": [
+                "IL6",
+                "SERPINE1",
+                "MMP1",
+                "PLAU",
+                "PLAUR"
+              ]
+            }
+          }
+        }
+      },
+      "gene_leave_one_out": {
+        "status": "ok",
+        "full_panel_contrast": -1.1497545129814513,
+        "panel_contrast_omitting": {
+          "CCL2": -1.0670618085970003,
+          "CXCL1": -0.8914813510882795,
+          "CXCL2": -1.0668171191230842,
+          "CXCL3": -1.0032911392246762,
+          "CXCL6": -1.0668913409583318,
+          "IL6": -1.1654000491875074,
+          "CXCL8": -0.9534284247396663,
+          "SERPINE1": -1.3129984111630466,
+          "MMP1": -1.3684033483407223,
+          "MMP3": -1.2511163692318927,
+          "PLAU": -1.340428002629579,
+          "PLAUR": -1.3097367914936382
+        },
+        "range": {
+          "min": -1.3684033483407223,
+          "max": -0.8914813510882795
+        },
+        "signs": {
+          "negative": {
+            "n": 12,
+            "names": [
+              "CCL2",
+              "CXCL1",
+              "CXCL2",
+              "CXCL3",
+              "CXCL6",
+              "IL6",
+              "CXCL8",
+              "SERPINE1",
+              "MMP1",
+              "MMP3",
+              "PLAU",
+              "PLAUR"
+            ]
+          },
+          "zero": {
+            "n": 0,
+            "names": []
+          },
+          "positive": {
+            "n": 0,
+            "names": []
+          }
+        },
+        "sign_reversals": [],
+        "note": "sensitivity only; does not alter the primary decision"
+      },
+      "library_leave_one_out": {
+        "status": "ok",
+        "full_panel_contrast": -1.1497545129814513,
+        "full_target_contrast": -0.8618104111594302,
+        "panel_contrast_range": {
+          "min": -1.456076269010509,
+          "max": -0.8963109566797729
+        },
+        "panel_contrast_sign_reversals": [],
+        "target_contrast_range": {
+          "min": -1.0355277732510002,
+          "max": -0.6602169590242015
+        },
+        "target_contrast_sign_reversals": [],
+        "deletions": {
+          "GSM9036163": {
+            "deleted_from": "sijunb_IL6",
+            "panel_contrast": -1.133153384381968,
+            "target_contrast": -0.9462120367939049
+          },
+          "GSM9036164": {
+            "deleted_from": "sijunb_IL6",
+            "panel_contrast": -1.1650309759782602,
+            "target_contrast": -0.8314064948049635
+          },
+          "GSM9036165": {
+            "deleted_from": "sijunb_IL6",
+            "panel_contrast": -1.1510791785841255,
+            "target_contrast": -0.8078127018794214
+          },
+          "GSM9036157": {
+            "deleted_from": "nts_IL6",
+            "panel_contrast": -1.0968763132540729,
+            "target_contrast": -0.8896865012030899
+          },
+          "GSM9036158": {
+            "deleted_from": "nts_IL6",
+            "panel_contrast": -1.456076269010509,
+            "target_contrast": -0.6602169590242015
+          },
+          "GSM9036159": {
+            "deleted_from": "nts_IL6",
+            "panel_contrast": -0.8963109566797729,
+            "target_contrast": -1.0355277732510002
+          }
+        },
+        "note": "arithmetic sensitivity ranges, not confidence intervals; a deletion may unbalance an unknown block"
+      },
+      "rank_representation": {
+        "status": "ok",
+        "features": [
+          "CCL2",
+          "CXCL1",
+          "CXCL2",
+          "CXCL3",
+          "CXCL6",
+          "IL6",
+          "CXCL8",
+          "SERPINE1",
+          "MMP1",
+          "PLAU",
+          "PLAUR"
+        ],
+        "comparison": "sijunb_IL6 minus nts_IL6",
+        "rank_convention": "ascending average ranks over all released rows, (rank - 1) / (rows - 1), per library and source; library value = mean over the eleven features",
+        "scope": "composition/order sensitivity on the same libraries; not on the primary score scale and not independent replication",
+        "archs4": {
+          "status": "ok",
+          "universe_rows": 67186,
+          "missing_features": [],
+          "ambiguous_features": [],
+          "treatment_mean_rank_fraction": 0.854170415925272,
+          "control_mean_rank_fraction": 0.9125785652912244,
+          "contrast": -0.0584081493659524,
+          "direction": "negative",
+          "gene_contrasts": {
+            "CCL2": -0.064009823621344,
+            "CXCL1": -0.13869911438565152,
+            "CXCL2": -0.07375406216665437,
+            "CXCL3": -0.10300662350226963,
+            "CXCL6": -0.15034605938825618,
+            "IL6": -0.044898414824737665,
+            "CXCL8": -0.13406266279675538,
+            "SERPINE1": 0.0010022078340899965,
+            "MMP1": 0.022743171838952136,
+            "PLAU": 0.024742626082210784,
+            "PLAUR": 0.017799111904939102
+          },
+          "libraries": {
+            "GSM9036163": {
+              "mean_rank_fraction": 0.8551327068406774,
+              "gene_rank_fraction": {
+                "CCL2": 0.914579147131056,
+                "CXCL1": 0.7976036317630424,
+                "CXCL2": 0.9051574012056263,
+                "CXCL3": 0.7481506288606088,
+                "CXCL6": 0.6691969933764977,
+                "IL6": 0.8538810746446379,
+                "CXCL8": 0.750413038624693,
+                "SERPINE1": 0.9997320830542532,
+                "MMP1": 0.9908164024707896,
+                "PLAU": 0.8590161494381187,
+                "PLAUR": 0.9179132246781275
+              }
+            },
+            "GSM9036164": {
+              "mean_rank_fraction": 0.856439816788109,
+              "gene_rank_fraction": {
+                "CCL2": 0.9190221031480241,
+                "CXCL1": 0.8014809853389894,
+                "CXCL2": 0.9067425764679616,
+                "CXCL3": 0.7359455235543648,
+                "CXCL6": 0.6907345389595891,
+                "IL6": 0.8601101436332514,
+                "CXCL8": 0.7323212026494009,
+                "SERPINE1": 0.9997469673290169,
+                "MMP1": 0.9928406638386544,
+                "PLAU": 0.8631167671355213,
+                "PLAUR": 0.9187765126144228
+              }
+            },
+            "GSM9036165": {
+              "mean_rank_fraction": 0.8509387241470296,
+              "gene_rank_fraction": {
+                "CCL2": 0.9165289871251023,
+                "CXCL1": 0.7982138870283545,
+                "CXCL2": 0.9043834189179132,
+                "CXCL3": 0.7576840068467664,
+                "CXCL6": 0.6312197663168863,
+                "IL6": 0.8640470343082534,
+                "CXCL8": 0.7193644414675895,
+                "SERPINE1": 0.9997469673290169,
+                "MMP1": 0.9915531740715934,
+                "PLAU": 0.8600729329463422,
+                "PLAUR": 0.9175113492595073
+              }
+            },
+            "GSM9036157": {
+              "mean_rank_fraction": 0.9149722272964067,
+              "gene_rank_fraction": {
+                "CCL2": 0.9705961152042867,
+                "CXCL1": 0.9563369799806505,
+                "CXCL2": 0.9835454342487162,
+                "CXCL3": 0.8597231524893949,
+                "CXCL6": 0.8380665327081938,
+                "IL6": 0.914735432016075,
+                "CXCL8": 0.8584058941728064,
+                "SERPINE1": 0.9993748604599241,
+                "MMP1": 0.9785443179281089,
+                "PLAU": 0.827558234725013,
+                "PLAUR": 0.8778075463273052
+              }
+            },
+            "GSM9036158": {
+              "mean_rank_fraction": 0.9006522018578281,
+              "gene_rank_fraction": {
+                "CCL2": 0.9782764009823621,
+                "CXCL1": 0.9129344347696658,
+                "CXCL2": 0.9820346803601995,
+                "CXCL3": 0.834538959589194,
+                "CXCL6": 0.787899084617102,
+                "IL6": 0.9026047480836497,
+                "CXCL8": 0.8191262930713701,
+                "SERPINE1": 0.996948723673439,
+                "MMP1": 0.9351640991292699,
+                "PLAU": 0.8313983776140508,
+                "PLAUR": 0.9262484185458063
+              }
+            },
+            "GSM9036159": {
+              "mean_rank_fraction": 0.9221112667194382,
+              "gene_rank_fraction": {
+                "CCL2": 0.9932871920815658,
+                "CXCL1": 0.9441244325370246,
+                "CXCL2": 0.9719654684825482,
+                "CXCL3": 0.8565379176899606,
+                "CXCL6": 0.8162238594924462,
+                "IL6": 0.8953933169606311,
+                "CXCL8": 0.9267544838877726,
+                "SERPINE1": 0.9998958100766541,
+                "MMP1": 0.9932723078068021,
+                "PLAU": 0.8490213589342859,
+                "PLAUR": 0.8967477859641289
+              }
+            }
+          }
+        },
+        "submitter_csv": {
+          "status": "ok",
+          "universe_rows": 14159,
+          "columns": [
+            "ENTREZID",
+            "SYMBOL",
+            "GENENAME",
+            "IL6.NTS.exp1.BAM",
+            "IL6.NTS.exp2.BAM",
+            "IL6.NTS.exp3.BAM",
+            "PBS.NTS.exp2.BAM",
+            "PBS.NTS.exp3.BAM",
+            "PBS.si1.exp1.BAM",
+            "sijunb.IL6.1.BAM",
+            "sijunb.IL6.2.BAM",
+            "sijunb.IL6.3.BAM",
+            "sijunb.pbs.1.BAM",
+            "sijunb.pbs.2.BAM",
+            "sijunb.pbs.3.BAM"
+          ],
+          "blank_or_NA_symbol_rows": 96,
+          "duplicated_named_symbol_rows": 0,
+          "canonical_and_target_rows": {
+            "CCL2": 1,
+            "CXCL1": 1,
+            "CXCL2": 1,
+            "CXCL3": 1,
+            "CXCL6": 1,
+            "IL6": 1,
+            "CXCL8": 1,
+            "SERPINE1": 1,
+            "MMP1": 1,
+            "MMP3": 0,
+            "PLAU": 1,
+            "PLAUR": 1,
+            "JUNB": 1
+          },
+          "value_diagnostics": {
+            "GSM9036163": {
+              "column": "sijunb.IL6.1.BAM",
+              "nonfinite_or_nonnumeric_cells": 0,
+              "min": 0.0,
+              "max": 428453.0,
+              "integer_valued": true,
+              "nonzero_values": 14139
+            },
+            "GSM9036164": {
+              "column": "sijunb.IL6.2.BAM",
+              "nonfinite_or_nonnumeric_cells": 0,
+              "min": 0.0,
+              "max": 427226.0,
+              "integer_valued": true,
+              "nonzero_values": 14144
+            },
+            "GSM9036165": {
+              "column": "sijunb.IL6.3.BAM",
+              "nonfinite_or_nonnumeric_cells": 0,
+              "min": 0.0,
+              "max": 296604.0,
+              "integer_valued": true,
+              "nonzero_values": 14138
+            },
+            "GSM9036157": {
+              "column": "IL6.NTS.exp1.BAM",
+              "nonfinite_or_nonnumeric_cells": 0,
+              "min": 0.0,
+              "max": 281350.0,
+              "integer_valued": true,
+              "nonzero_values": 14154
+            },
+            "GSM9036158": {
+              "column": "IL6.NTS.exp2.BAM",
+              "nonfinite_or_nonnumeric_cells": 0,
+              "min": 0.0,
+              "max": 239918.0,
+              "integer_valued": true,
+              "nonzero_values": 14063
+            },
+            "GSM9036159": {
+              "column": "IL6.NTS.exp3.BAM",
+              "nonfinite_or_nonnumeric_cells": 0,
+              "min": 0.0,
+              "max": 268506.0,
+              "integer_valued": true,
+              "nonzero_values": 14149
+            }
+          },
+          "missing_features": [],
+          "ambiguous_features": [],
+          "treatment_mean_rank_fraction": 0.42847281973570994,
+          "control_mean_rank_fraction": 0.6212527878017352,
+          "contrast": -0.19277996806602526,
+          "direction": "negative",
+          "gene_contrasts": {
+            "CCL2": -0.2926613928520979,
+            "CXCL1": -0.5878890615435326,
+            "CXCL2": -0.3229387389932664,
+            "CXCL3": -0.31941893864481796,
+            "CXCL6": -0.2126006498092951,
+            "IL6": -0.2173094128172529,
+            "CXCL8": -0.41811461129161376,
+            "SERPINE1": 0.003978904741724243,
+            "MMP1": 0.10002589819654384,
+            "PLAU": 0.07178509205631678,
+            "PLAUR": 0.07456326223101173
+          },
+          "libraries": {
+            "GSM9036163": {
+              "mean_rank_fraction": 0.42408403857761107,
+              "gene_rank_fraction": {
+                "CCL2": 0.6137166266421811,
+                "CXCL1": 0.14009747139426473,
+                "CXCL2": 0.5879714648961718,
+                "CXCL3": 0.02620426613928521,
+                "CXCL6": 0.00247210057917785,
+                "IL6": 0.36085605311484675,
+                "CXCL8": 0.01850543862127419,
+                "SERPINE1": 0.9987992654329707,
+                "MMP1": 0.9541601921175307,
+                "PLAU": 0.3284715355276169,
+                "PLAUR": 0.6336700098884023
+              }
+            },
+            "GSM9036164": {
+              "mean_rank_fraction": 0.4319369710667917,
+              "gene_rank_fraction": {
+                "CCL2": 0.6326105382116118,
+                "CXCL1": 0.1465955643452465,
+                "CXCL2": 0.5935513490606018,
+                "CXCL3": 0.018929227291990394,
+                "CXCL6": 0.0030018364175731036,
+                "IL6": 0.3903446814521825,
+                "CXCL8": 0.010806611103263173,
+                "SERPINE1": 0.9989405283232095,
+                "MMP1": 0.9643311202147196,
+                "PLAU": 0.35587653623393134,
+                "PLAUR": 0.6363186890803786
+              }
+            },
+            "GSM9036165": {
+              "mean_rank_fraction": 0.42939744956272713,
+              "gene_rank_fraction": {
+                "CCL2": 0.618872722135895,
+                "CXCL1": 0.13402316711399914,
+                "CXCL2": 0.5803079531007205,
+                "CXCL3": 0.040683712388755476,
+                "CXCL6": 0.002048311908461647,
+                "IL6": 0.40524791637236895,
+                "CXCL8": 0.008228563356406272,
+                "SERPINE1": 0.9988698968780901,
+                "MMP1": 0.9598107077270801,
+                "PLAU": 0.34256250882893063,
+                "PLAUR": 0.6327164853792908
+              }
+            },
+            "GSM9036157": {
+              "mean_rank_fraction": 0.6229404512707238,
+              "gene_rank_fraction": {
+                "CCL2": 0.8678485661816641,
+                "CXCL1": 0.8083062579460376,
+                "CXCL2": 0.9288388190422376,
+                "CXCL3": 0.38271648537929087,
+                "CXCL6": 0.28559824834016106,
+                "IL6": 0.6348707444554316,
+                "CXCL8": 0.373216556010736,
+                "SERPINE1": 0.997316005085464,
+                "MMP1": 0.8946885153270235,
+                "PLAU": 0.22001695154682865,
+                "PLAUR": 0.458927814663088
+              }
+            },
+            "GSM9036158": {
+              "mean_rank_fraction": 0.5858043637391002,
+              "gene_rank_fraction": {
+                "CCL2": 0.9043650233083769,
+                "CXCL1": 0.62611244526063,
+                "CXCL2": 0.9218109902528606,
+                "CXCL3": 0.2965814380562226,
+                "CXCL6": 0.15524791637236898,
+                "IL6": 0.6297146489617178,
+                "CXCL8": 0.24427885294533125,
+                "SERPINE1": 0.9877807599943494,
+                "MMP1": 0.7141898573244808,
+                "PLAU": 0.28107783585252155,
+                "PLAUR": 0.6826882328012431
+              }
+            },
+            "GSM9036159": {
+              "mean_rank_fraction": 0.655013548395382,
+              "gene_rank_fraction": {
+                "CCL2": 0.9709704760559401,
+                "CXCL1": 0.7499646842774403,
+                "CXCL2": 0.8799971747421952,
+                "CXCL3": 0.3647760983189716,
+                "CXCL6": 0.20447803362056788,
+                "IL6": 0.5437914959740077,
+                "CXCL8": 0.6743890379997175,
+                "SERPINE1": 0.9995762113292838,
+                "MMP1": 0.9693459528181947,
+                "PLAU": 0.31046051702217825,
+                "PLAUR": 0.537399350190705
+              }
+            }
+          }
+        },
+        "directions": {
+          "archs4": "negative",
+          "submitter_csv": "negative",
+          "agree": true
+        }
+      }
+    },
+    "inputs": {
+      "archs4": {
+        "file": "archs4.zip",
+        "manifest_path": "data/runs/iteration_089/sources/archs4.zip",
+        "expected_sha256": "2ca3dea4229b378c47a688075d7a75d7b48c7aab227fd6fa331d682f34b50cfe",
+        "bytes": 852450,
+        "observed_sha256": "2ca3dea4229b378c47a688075d7a75d7b48c7aab227fd6fa331d682f34b50cfe",
+        "status": "ok",
+        "parse_status": "ok"
+      },
+      "soft": {
+        "file": "GSE299261_family.soft.gz",
+        "manifest_path": "data/runs/iteration_089/sources/GSE299261_family.soft.gz",
+        "expected_sha256": "f53d8bcc7dc5f8ba450fc71c2014142e61e944d38c1d7e6523378711b696e973",
+        "bytes": 2947,
+        "observed_sha256": "f53d8bcc7dc5f8ba450fc71c2014142e61e944d38c1d7e6523378711b696e973",
+        "status": "ok",
+        "parse_status": "ok"
+      },
+      "csv": {
+        "file": "GSE299261_counts_per_sample_allsamples-siJUnB72hrs.csv.gz",
+        "manifest_path": "data/runs/iteration_089/sources/GSE299261_counts_per_sample_allsamples-siJUnB72hrs.csv.gz",
+        "expected_sha256": "32714ec5eac7c4161ebcb3b746b99a8447613e50c4b84c1ac05f1a6be271326c",
+        "bytes": 650991,
+        "observed_sha256": "32714ec5eac7c4161ebcb3b746b99a8447613e50c4b84c1ac05f1a6be271326c",
+        "status": "ok",
+        "parse_status": "ok"
+      }
+    },
+    "input_manifest": {
+      "path": "experiments/batch_089/inputs.sha256",
+      "status": "ok",
+      "sha256": "55bfcfda9db29c1de5fa0938f8ecee0e914c97d9fd5998137a2005d9450ca9c1"
+    },
+    "sample_metadata": {
+      "GSM9036157": {
+        "titles": [
+          "IL6-NTS-exp1"
+        ],
+        "treatments": [
+          "nts_IL6"
+        ]
+      },
+      "GSM9036158": {
+        "titles": [
+          "IL6-NTS-exp2"
+        ],
+        "treatments": [
+          "nts_IL6"
+        ]
+      },
+      "GSM9036159": {
+        "titles": [
+          "IL6-NTS-exp3"
+        ],
+        "treatments": [
+          "nts_IL6"
+        ]
+      },
+      "GSM9036160": {
+        "titles": [
+          "PBS-NTS-exp2"
+        ],
+        "treatments": [
+          "nts_PBS"
+        ]
+      },
+      "GSM9036161": {
+        "titles": [
+          "PBS-NTS-exp3"
+        ],
+        "treatments": [
+          "nts_PBS"
+        ]
+      },
+      "GSM9036162": {
+        "titles": [
+          "PBS-si1-exp1"
+        ],
+        "treatments": [
+          "nts_PBS"
+        ]
+      },
+      "GSM9036163": {
+        "titles": [
+          "sijunb-IL6-1"
+        ],
+        "treatments": [
+          "sijunb_IL6"
+        ]
+      },
+      "GSM9036164": {
+        "titles": [
+          "sijunb-IL6-2"
+        ],
+        "treatments": [
+          "sijunb_IL6"
+        ]
+      },
+      "GSM9036165": {
+        "titles": [
+          "sijunb-IL6-3"
+        ],
+        "treatments": [
+          "sijunb_IL6"
+        ]
+      },
+      "GSM9036166": {
+        "titles": [
+          "sijunb-pbs-1"
+        ],
+        "treatments": [
+          "sijunb_PBS"
+        ]
+      },
+      "GSM9036167": {
+        "titles": [
+          "sijunb-pbs-2"
+        ],
+        "treatments": [
+          "sijunb_PBS"
+        ]
+      },
+      "GSM9036168": {
+        "titles": [
+          "sijunb-pbs-3"
+        ],
+        "treatments": [
+          "sijunb_PBS"
+        ]
+      }
+    },
+    "archs4": {
+      "status": "ok",
+      "zip_members": [
+        "matrix.tsv"
+      ],
+      "tsv_member": "matrix.tsv",
+      "feature_rows": 67186,
+      "columns": [
+        "GSM9036157",
+        "GSM9036158",
+        "GSM9036159",
+        "GSM9036160",
+        "GSM9036161",
+        "GSM9036162",
+        "GSM9036163",
+        "GSM9036164",
+        "GSM9036165",
+        "GSM9036166",
+        "GSM9036167",
+        "GSM9036168"
+      ],
+      "unique_symbols": 62548,
+      "duplicated_symbol_rows": 6997,
+      "blank_symbol_rows": 0,
+      "canonical_and_target_rows": {
+        "CCL2": 1,
+        "CXCL1": 1,
+        "CXCL2": 1,
+        "CXCL3": 1,
+        "CXCL6": 1,
+        "IL6": 1,
+        "CXCL8": 1,
+        "SERPINE1": 1,
+        "MMP1": 1,
+        "MMP3": 1,
+        "PLAU": 1,
+        "PLAUR": 1,
+        "JUNB": 1
+      },
+      "libraries": {
+        "GSM9036157": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 30989,
+          "library_size": 24341427,
+          "counts": {
+            "CCL2": 2465,
+            "CXCL1": 1766,
+            "CXCL2": 3902,
+            "CXCL3": 306,
+            "CXCL6": 178,
+            "IL6": 836,
+            "CXCL8": 298,
+            "SERPINE1": 39630,
+            "MMP1": 3136,
+            "MMP3": 0,
+            "PLAU": 128,
+            "PLAUR": 438,
+            "JUNB": 2287
+          },
+          "log2_cpm1": {
+            "CCL2": 6.676206559730793,
+            "CXCL1": 6.200677185039796,
+            "CXCL2": 7.333628074413416,
+            "CXCL3": 3.7624722517871483,
+            "CXCL6": 3.055306072101358,
+            "IL6": 5.143423655140773,
+            "CXCL8": 3.7271039613640053,
+            "SERPINE1": 10.66984936045715,
+            "MMP1": 7.0205228703638065,
+            "MMP3": 0.0,
+            "PLAU": 2.6458226620934058,
+            "PLAUR": 4.247472984928569,
+            "JUNB": 6.569172829944861
+          },
+          "panel_score": 5.040207136451685
+        },
+        "GSM9036158": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 29800,
+          "library_size": 15009424,
+          "counts": {
+            "CCL2": 1672,
+            "CXCL1": 384,
+            "CXCL2": 1933,
+            "CXCL3": 85,
+            "CXCL6": 28,
+            "IL6": 324,
+            "CXCL8": 58,
+            "SERPINE1": 9253,
+            "MMP1": 571,
+            "MMP3": 0,
+            "PLAU": 79,
+            "PLAUR": 485,
+            "JUNB": 1944
+          },
+          "log2_cpm1": {
+            "CCL2": 6.81245560931452,
+            "CXCL1": 4.732482302700312,
+            "CXCL2": 7.019988233307552,
+            "CXCL3": 2.7361954347468647,
+            "CXCL6": 1.5187841969279448,
+            "IL6": 4.49738486044738,
+            "CXCL8": 2.28221408465765,
+            "SERPINE1": 9.270247087640218,
+            "MMP1": 5.2869833473268155,
+            "MMP3": 0.0,
+            "PLAU": 2.6469367740770235,
+            "PLAUR": 5.058014768119464,
+            "JUNB": 7.028111914302638
+          },
+          "panel_score": 4.321807224938812
+        },
+        "GSM9036159": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 29790,
+          "library_size": 17695438,
+          "counts": {
+            "CCL2": 5643,
+            "CXCL1": 935,
+            "CXCL2": 1812,
+            "CXCL3": 182,
+            "CXCL6": 59,
+            "IL6": 400,
+            "CXCL8": 684,
+            "SERPINE1": 118712,
+            "MMP1": 5642,
+            "MMP3": 2,
+            "PLAU": 153,
+            "PLAUR": 409,
+            "JUNB": 1355
+          },
+          "log2_cpm1": {
+            "CCL2": 8.321458022304004,
+            "CXCL1": 5.750565703433021,
+            "CXCL2": 6.692082242431111,
+            "CXCL3": 3.4963519979848607,
+            "CXCL6": 2.1157632938589916,
+            "IL6": 4.561002009601091,
+            "CXCL8": 5.309395605799312,
+            "SERPINE1": 12.71201571955866,
+            "MMP1": 8.32120313798765,
+            "MMP3": 0.15448402890418492,
+            "PLAU": 3.269975124355536,
+            "PLAUR": 4.591757308984987,
+            "JUNB": 6.277490285849042
+          },
+          "panel_score": 5.441337849600284
+        },
+        "GSM9036163": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 31273,
+          "library_size": 39084139,
+          "counts": {
+            "CCL2": 1351,
+            "CXCL1": 74,
+            "CXCL2": 1159,
+            "CXCL3": 19,
+            "CXCL6": 5,
+            "IL6": 427,
+            "CXCL8": 20,
+            "SERPINE1": 113128,
+            "MMP1": 10008,
+            "MMP3": 0,
+            "PLAU": 483,
+            "PLAUR": 1430,
+            "JUNB": 2347
+          },
+          "log2_cpm1": {
+            "CCL2": 5.152445142378063,
+            "CXCL1": 1.5327414318909247,
+            "CXCL2": 4.9380021625623725,
+            "CXCL3": 0.5715610051434584,
+            "CXCL6": 0.1736764265277365,
+            "IL6": 3.575935256781636,
+            "CXCL8": 0.5961876378206001,
+            "SERPINE1": 11.49958351897637,
+            "MMP1": 8.005977891976269,
+            "MMP3": 0.0,
+            "PLAU": 3.739627168511399,
+            "PLAUR": 5.232189959229279,
+            "JUNB": 5.9319178501417
+          },
+          "panel_score": 3.751493966816509
+        },
+        "GSM9036164": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 31274,
+          "library_size": 39790599,
+          "counts": {
+            "CCL2": 1492,
+            "CXCL1": 84,
+            "CXCL2": 1228,
+            "CXCL3": 15,
+            "CXCL6": 7,
+            "IL6": 510,
+            "CXCL8": 14,
+            "SERPINE1": 119610,
+            "MMP1": 12252,
+            "MMP3": 0,
+            "PLAU": 547,
+            "PLAUR": 1484,
+            "JUNB": 2032
+          },
+          "log2_cpm1": {
+            "CCL2": 5.266647661935582,
+            "CXCL1": 1.637402234105495,
+            "CXCL2": 4.9937450477107905,
+            "CXCL3": 0.46150075879251035,
+            "CXCL6": 0.233791080541959,
+            "IL6": 3.7883827157161565,
+            "CXCL8": 0.434926437296153,
+            "SERPINE1": 11.554102634296644,
+            "MMP1": 8.271051762142566,
+            "MMP3": 0.0,
+            "PLAU": 3.882346235350273,
+            "PLAUR": 5.259093232220986,
+            "JUNB": 5.702306766163817
+          },
+          "panel_score": 3.8152491500090933
+        },
+        "GSM9036165": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 29632,
+          "library_size": 28263759,
+          "counts": {
+            "CCL2": 1020,
+            "CXCL1": 54,
+            "CXCL2": 832,
+            "CXCL3": 17,
+            "CXCL6": 2,
+            "IL6": 395,
+            "CXCL8": 8,
+            "SERPINE1": 83913,
+            "MMP1": 7823,
+            "MMP3": 1,
+            "PLAU": 361,
+            "PLAUR": 1037,
+            "JUNB": 1396
+          },
+          "log2_cpm1": {
+            "CCL2": 5.21290460340439,
+            "CXCL1": 1.5413036437576453,
+            "CXCL2": 4.9277538036084385,
+            "CXCL3": 0.6794030476649652,
+            "CXCL6": 0.0986378401112879,
+            "IL6": 3.9045317085469113,
+            "CXCL8": 0.3595751257809269,
+            "SERPINE1": 11.536211115431282,
+            "MMP1": 8.117827729471005,
+            "MMP3": 0.05016174622438024,
+            "PLAU": 3.7837227761081107,
+            "PLAUR": 5.236113522540532,
+            "JUNB": 5.655119180312733
+          },
+          "panel_score": 3.7873455552208237
+        },
+        "GSM9036160": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 31652,
+          "library_size": 13867988,
+          "counts": {
+            "CCL2": 3027,
+            "CXCL1": 579,
+            "CXCL2": 524,
+            "CXCL3": 54,
+            "CXCL6": 35,
+            "IL6": 28,
+            "CXCL8": 114,
+            "SERPINE1": 13727,
+            "MMP1": 4845,
+            "MMP3": 7,
+            "PLAU": 202,
+            "PLAUR": 666,
+            "JUNB": 679
+          },
+          "log2_cpm1": {
+            "CCL2": 7.776580883066544,
+            "CXCL1": 5.417880501886277,
+            "CXCL2": 5.2774217289776155,
+            "CXCL3": 2.2909727506401363,
+            "CXCL6": 1.8171312136678297,
+            "IL6": 1.5940890965810872,
+            "CXCL8": 3.2048247295086494,
+            "SERPINE1": 9.952498931079443,
+            "MMP1": 8.452717932473709,
+            "MMP3": 0.5895330155793999,
+            "PLAU": 3.960318917319219,
+            "PLAUR": 5.615424242747435,
+            "JUNB": 5.642750103746503
+          },
+          "panel_score": 4.662449495293946
+        },
+        "GSM9036161": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 28644,
+          "library_size": 15177601,
+          "counts": {
+            "CCL2": 6881,
+            "CXCL1": 662,
+            "CXCL2": 300,
+            "CXCL3": 80,
+            "CXCL6": 15,
+            "IL6": 55,
+            "CXCL8": 1164,
+            "SERPINE1": 98789,
+            "MMP1": 22872,
+            "MMP3": 0,
+            "PLAU": 346,
+            "PLAUR": 350,
+            "JUNB": 719
+          },
+          "log2_cpm1": {
+            "CCL2": 8.827709345490671,
+            "CXCL1": 5.479518575196784,
+            "CXCL2": 4.376149330367738,
+            "CXCL3": 2.648678317395065,
+            "CXCL6": 0.991534348172681,
+            "IL6": 2.209066856793789,
+            "CXCL8": 6.279693441253378,
+            "SERPINE1": 12.668412553552711,
+            "MMP1": 10.558380074684562,
+            "MMP3": 0.0,
+            "PLAU": 4.572692745769352,
+            "PLAUR": 4.588582598239679,
+            "JUNB": 5.596113421164299
+          },
+          "panel_score": 5.266701515576368
+        },
+        "GSM9036162": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 29973,
+          "library_size": 21030393,
+          "counts": {
+            "CCL2": 9134,
+            "CXCL1": 3663,
+            "CXCL2": 1680,
+            "CXCL3": 196,
+            "CXCL6": 270,
+            "IL6": 143,
+            "CXCL8": 1781,
+            "SERPINE1": 72805,
+            "MMP1": 13202,
+            "MMP3": 0,
+            "PLAU": 671,
+            "PLAUR": 829,
+            "JUNB": 381
+          },
+          "log2_cpm1": {
+            "CCL2": 8.765945054974798,
+            "CXCL1": 7.452665343078977,
+            "CXCL2": 6.337789297913803,
+            "CXCL3": 3.3673493768323968,
+            "CXCL6": 3.79062210967221,
+            "IL6": 2.963415439468723,
+            "CXCL8": 6.421003723280233,
+            "SERPINE1": 11.757762683108453,
+            "MMP1": 9.296361319272219,
+            "MMP3": 0.0,
+            "PLAU": 5.0402876849646585,
+            "PLAUR": 5.336966710588273,
+            "JUNB": 4.256756856063458
+          },
+          "panel_score": 5.8775140619295625
+        },
+        "GSM9036166": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 29770,
+          "library_size": 34002309,
+          "counts": {
+            "CCL2": 1147,
+            "CXCL1": 232,
+            "CXCL2": 139,
+            "CXCL3": 20,
+            "CXCL6": 18,
+            "IL6": 97,
+            "CXCL8": 380,
+            "SERPINE1": 147804,
+            "MMP1": 52428,
+            "MMP3": 3,
+            "PLAU": 1179,
+            "PLAUR": 1990,
+            "JUNB": 483
+          },
+          "log2_cpm1": {
+            "CCL2": 5.118235256150546,
+            "CXCL1": 2.967734144800842,
+            "CXCL2": 2.347086669010631,
+            "CXCL3": 0.6673883755261238,
+            "CXCL6": 0.612942964037706,
+            "IL6": 1.945887616300273,
+            "CXCL8": 3.605934189922483,
+            "SERPINE1": 12.086096827835904,
+            "MMP1": 10.591424437428346,
+            "MMP3": 0.12198258089894015,
+            "PLAU": 5.156805767462938,
+            "PLAUR": 5.895434406644911,
+            "JUNB": 3.92646609970447
+          },
+          "panel_score": 4.259746103001636
+        },
+        "GSM9036167": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 30326,
+          "library_size": 39321920,
+          "counts": {
+            "CCL2": 1393,
+            "CXCL1": 297,
+            "CXCL2": 169,
+            "CXCL3": 17,
+            "CXCL6": 16,
+            "IL6": 120,
+            "CXCL8": 357,
+            "SERPINE1": 174749,
+            "MMP1": 57666,
+            "MMP3": 5,
+            "PLAU": 1206,
+            "PLAUR": 2309,
+            "JUNB": 598
+          },
+          "log2_cpm1": {
+            "CCL2": 5.186878203301702,
+            "CXCL1": 3.0964371384854426,
+            "CXCL2": 2.4054089782518906,
+            "CXCL3": 0.5183627490035005,
+            "CXCL6": 0.4925174605458678,
+            "IL6": 2.018539098910443,
+            "CXCL8": 3.333267090885654,
+            "SERPINE1": 12.117987410335694,
+            "MMP1": 10.519154896467189,
+            "MMP3": 0.1726866125386456,
+            "PLAU": 4.985041154991544,
+            "PLAUR": 5.900152616888454,
+            "JUNB": 4.018616609511668
+          },
+          "panel_score": 4.228869450883836
+        },
+        "GSM9036168": {
+          "usable": true,
+          "empty_cells": 0,
+          "nonfinite_or_nonnumeric_cells": 0,
+          "negative_cells": 0,
+          "noninteger_cells": 0,
+          "nonzero_features": 30194,
+          "library_size": 38794810,
+          "counts": {
+            "CCL2": 1271,
+            "CXCL1": 316,
+            "CXCL2": 150,
+            "CXCL3": 18,
+            "CXCL6": 7,
+            "IL6": 125,
+            "CXCL8": 384,
+            "SERPINE1": 171599,
+            "MMP1": 57473,
+            "MMP3": 2,
+            "PLAU": 1253,
+            "PLAUR": 2379,
+            "JUNB": 561
+          },
+          "log2_cpm1": {
+            "CCL2": 5.077333348886284,
+            "CXCL1": 3.1930493402360964,
+            "CXCL2": 2.2828835397597853,
+            "CXCL3": 0.5498954395362208,
+            "CXCL6": 0.2393204441691671,
+            "IL6": 2.0779540789247486,
+            "CXCL8": 3.44602210152266,
+            "SERPINE1": 12.111215989774312,
+            "MMP1": 10.533778485813455,
+            "MMP3": 0.07252196077638702,
+            "PLAU": 5.057369458407208,
+            "PLAUR": 5.9616843424974455,
+            "JUNB": 3.9505334731153603
+          },
+          "panel_score": 4.2169190441919815
+        }
+      }
+    },
+    "finished_utc": "2026-11-18T22:56:06+00:00",
+    "design": {
+      "path": "experiments/batch_089/design.yaml",
+      "sha256": "80d881d0fa5708e165c2a118060fda424411fb16fa1a68669516b4a97eeb7f67",
+      "content": {
+        "iteration": 89,
+        "experiment": "exp_089_huvec_panel",
+        "hypothesis": "H089A",
+        "input_manifest": "experiments/batch_089/inputs.sha256",
+        "primary_source": "archs4.zip",
+        "other_source": "GSE299261_counts_per_sample_allsamples-siJUnB72hrs.csv.gz",
+        "metadata": "GSE299261_family.soft.gz",
+        "canonical": [
+          "CCL2",
+          "CXCL1",
+          "CXCL2",
+          "CXCL3",
+          "CXCL6",
+          "IL6",
+          "CXCL8",
+          "SERPINE1",
+          "MMP1",
+          "MMP3",
+          "PLAU",
+          "PLAUR"
+        ],
+        "target": "JUNB",
+        "groups": {
+          "nts_IL6": [
+            "GSM9036157",
+            "GSM9036158",
+            "GSM9036159"
+          ],
+          "sijunb_IL6": [
+            "GSM9036163",
+            "GSM9036164",
+            "GSM9036165"
+          ],
+          "nts_PBS": [
+            "GSM9036160",
+            "GSM9036161",
+            "GSM9036162"
+          ],
+          "sijunb_PBS": [
+            "GSM9036166",
+            "GSM9036167",
+            "GSM9036168"
+          ]
+        },
+        "ambiguous_pbs": "GSM9036162",
+        "normalization": "log2(1 + CPM), all released ARCHS4 feature rows in denominator",
+        "decision": "lower JUNB and lower full panel in the six IL6 libraries",
+        "other_rank": "fractional average rank on all rows separately per source and library, compare fixed 11 excluding MMP3",
+        "output": "experiments/batch_089/run/results.json",
+        "compute": {
+          "provider_order": [
+            "local"
+          ],
+          "cpu": 1,
+          "storage": "local",
+          "timeout_seconds": 300,
+          "runs": 1
+        }
+      }
+    },
+    "script": {
+      "sha256": "b87bfc57ff4ecabbf7c6e12dd520761ba9dfdd4ffbae3487a8a78506db2ac543"
+    },
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "pyyaml": "6.0.2",
+      "seeds": "none: deterministic arithmetic, no sampling or fitting",
+      "gpu": "not used",
+      "cuda": "not used"
+    }
+  }
+}

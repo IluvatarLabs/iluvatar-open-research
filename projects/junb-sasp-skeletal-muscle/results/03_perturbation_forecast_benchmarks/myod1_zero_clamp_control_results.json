@@ -1,0 +1,497 @@
+{
+  "exp_077_myod1_linear": {
+    "status": "completed",
+    "classification": "NEGATIVE",
+    "errors": [],
+    "method": "leave-one-sample-label-out weighted ordinary least squares (sklearn LinearRegression, sample_weight = 1/training cells in sample); M0 = state indicators, M1 = M0 + observed MYOD1; zero-clamp change = M1 fitted association evaluated at MYOD1 = 0",
+    "parameters": {
+      "regulator": "MYOD1",
+      "intervention": {
+        "MYOD1": 0
+      },
+      "primary_target": "MYOG",
+      "secondary_descriptive": [
+        "MYMK",
+        "MYMX"
+      ],
+      "states": [
+        "Quiescent MuSC",
+        "Early Primed MuSC",
+        "Late Primed MuSC",
+        "Diff.MuSC"
+      ],
+      "reference_state": "Quiescent MuSC",
+      "metadata_columns": {
+        "sample": "sample",
+        "tech": "tech",
+        "state": "Annotation"
+      },
+      "min_held_out_cells": 20,
+      "min_positive_training_labels": 2,
+      "min_primary_folds": 5,
+      "min_median_R": 0.01,
+      "min_joint_fraction": 0.75,
+      "reference_seeds": [
+        123,
+        141
+      ],
+      "reference_rng": "numpy.random.default_rng",
+      "runs": 1,
+      "clamp_only_downstream_change": 0.0
+    },
+    "interpretation_limits": [
+      "Predicted change is a fitted within-state association at MYOD1 = 0, not an observed knockout outcome.",
+      "Held-out evaluation of unperturbed cells tests expression prediction only.",
+      "Sample label is a donor proxy; overlapping training folds give no population p-value or CI.",
+      "Beating within sample x state block shuffles does not establish MYOD1 specificity.",
+      "Deposited state labels can reflect marker expression; no direct regulatory effect is identified."
+    ],
+    "provenance": {
+      "script_sha256": "831902580a3cb442fcf1784bc31476657665579f2da79bb49ea52922b4fb9302",
+      "pivot_brief_sha256": "18e17a2d21d1f8cfd915976d864630d1e75273c7cb608b398acb9e47dd4b972d",
+      "pivot_design_sha256": "7d165ab3db28b3e7c0c7f7b03a02a5ad5e9073a97d590fd06c7edf6d2fa347ee",
+      "input_sha256": "12fdb1625bc9c630a8d130a2a258c245f78dd551eab83b2b7a89277972cc15a2",
+      "details_sha256": "79b88eef8e01c8563b3bb4b7ba354dd03b0a594cb4e9faa3324be8d150035fd7"
+    },
+    "environment": {
+      "python": "3.13.12",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "scikit-learn": "1.7.2",
+      "anndata": "0.12.10",
+      "h5py": "3.16.0",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "gpu": "none (not used)",
+      "cuda": "not used",
+      "cpu_affinity": [
+        0
+      ],
+      "blas_threads": "1",
+      "address_space_limit_bytes": 75161927680,
+      "started_utc": "2026-11-17T20:24:05.633375+00:00",
+      "elapsed_seconds": 6.351171805988997,
+      "finished_utc": "2026-11-17T20:24:11.984549+00:00",
+      "peak_rss_kib": 571716
+    },
+    "matrix": {
+      "selected": "X",
+      "qualification": [
+        {
+          "matrix": "X",
+          "status": "selected"
+        }
+      ],
+      "optional_targets": {
+        "MYMK": "available",
+        "MYMX": "available"
+      }
+    },
+    "attrition": [
+      {
+        "step": "all cells",
+        "cells": 9559
+      },
+      {
+        "step": "nonmissing nonblank sample",
+        "cells": 9559
+      },
+      {
+        "step": "nonmissing nonblank tech",
+        "cells": 9559
+      },
+      {
+        "step": "nonmissing nonblank Annotation",
+        "cells": 9559
+      },
+      {
+        "step": "Annotation in the four design states",
+        "cells": 9559
+      }
+    ],
+    "stratum": {
+      "tech": "snRNA",
+      "technologies_considered": 2,
+      "cells": 2892,
+      "samples": 22,
+      "samples_with_at_least_20_cells": 15,
+      "diff_samples": 14,
+      "diff_cells": 221,
+      "age_pop": {
+        "cells": {
+          "old_pop": 1991,
+          "young_pop": 901
+        },
+        "samples": {
+          "old_pop": 15,
+          "young_pop": 7
+        }
+      }
+    },
+    "primary": {
+      "cells": 2892,
+      "samples": 22,
+      "state_cells": {
+        "Quiescent MuSC": 2279,
+        "Early Primed MuSC": 220,
+        "Late Primed MuSC": 172,
+        "Diff.MuSC": 221
+      },
+      "detection_MYOD1": 0.024204702627939143,
+      "targets": {
+        "MYOG": {
+          "detection": 0.03492392807745505,
+          "eligible_folds": 15,
+          "excluded_folds": 7,
+          "eligible_samples": [
+            "OM3",
+            "OM5",
+            "OM6",
+            "OM8",
+            "OM9",
+            "P21",
+            "P23",
+            "P26",
+            "P27",
+            "P29",
+            "P3",
+            "P5",
+            "YM1",
+            "YM3",
+            "YM4"
+          ],
+          "A": {
+            "median": -0.00018323774036800577,
+            "min": -0.001543681519348708,
+            "max": 0.0005197880498300968
+          },
+          "R": {
+            "median": -0.01683779495206878,
+            "min": -0.1032698805253177,
+            "max": 0.09090643433611541
+          },
+          "D": {
+            "median": 0.0007901830043804156,
+            "min": 0.0,
+            "max": 0.007354123559170132
+          },
+          "beta_MYOD1": {
+            "median": -0.05152742219090132,
+            "min": -0.06592337966416663,
+            "max": -0.008512749015849943
+          },
+          "mse_M0": {
+            "median": 0.014307385183450705,
+            "min": 9.220964559519237e-05,
+            "max": 0.09167955327541527
+          },
+          "mse_M1": {
+            "median": 0.014943080465127474,
+            "min": 0.00010060899831767778,
+            "max": 0.09322323479476398
+          },
+          "fraction_R_pos_and_D_neg": 0.0,
+          "fraction_D_neg": 0.0,
+          "fraction_beta_pos": 0.0,
+          "negative_predicted_zero_clamp_folds": 0
+        },
+        "MYMK": {
+          "detection": 0.00034578146611341634,
+          "eligible_folds": 0,
+          "excluded_folds": 22,
+          "eligible_samples": []
+        },
+        "MYMX": {
+          "detection": 0.005532503457814661,
+          "eligible_folds": 15,
+          "excluded_folds": 7,
+          "eligible_samples": [
+            "OM3",
+            "OM5",
+            "OM6",
+            "OM8",
+            "OM9",
+            "P21",
+            "P23",
+            "P26",
+            "P27",
+            "P29",
+            "P3",
+            "P5",
+            "YM1",
+            "YM3",
+            "YM4"
+          ],
+          "A": {
+            "median": -2.2035616372707238e-08,
+            "min": -1.6481210000236757e-05,
+            "max": 5.2622778935025715e-06
+          },
+          "R": {
+            "median": -0.039358388871406934,
+            "min": -0.34946556531770356,
+            "max": 0.41971298636552357
+          },
+          "D": {
+            "median": 5.729089018650413e-05,
+            "min": 0.0,
+            "max": 0.0005496389469646151
+          },
+          "beta_MYOD1": {
+            "median": -0.003593069364227559,
+            "min": -0.004977141535055626,
+            "max": -0.0017625913491543166
+          },
+          "mse_M0": {
+            "median": 2.6209787503584207e-05,
+            "min": 3.492857914379735e-08,
+            "max": 0.033088161561317726
+          },
+          "mse_M1": {
+            "median": 2.5939180218130983e-05,
+            "min": 4.7134914800028644e-08,
+            "max": 0.03308472176799171
+          },
+          "fraction_R_pos_and_D_neg": 0.0,
+          "fraction_D_neg": 0.0,
+          "fraction_beta_pos": 0.0,
+          "negative_predicted_zero_clamp_folds": 0
+        }
+      },
+      "reference": {
+        "seeds": [
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141
+        ],
+        "status": "complete",
+        "medians": [
+          -0.013115648305681002,
+          -0.01694948561408486,
+          0.0024462186730366143,
+          -0.016773469452722126,
+          -0.02154732778567189,
+          -0.016179513104577884,
+          -0.017412375406381846,
+          -0.011577786112433723,
+          -0.01565024536309247,
+          -0.016396768984904657,
+          -0.016105343667294988,
+          -0.01567624978406149,
+          -0.017016077392942936,
+          -0.014037472601629745,
+          -0.01514070722993267,
+          -0.017412375406381846,
+          -0.015965291494627463,
+          0.0024236074777374598,
+          -0.016135222914427358
+        ],
+        "max_median_R": 0.0024462186730366143,
+        "real_median_R_exceeds_all": false
+      },
+      "classification": "NEGATIVE",
+      "classification_reason": "median R < 0.01 or fraction of strictly negative D <= 0.5"
+    },
+    "classification_reason": "median R < 0.01 or fraction of strictly negative D <= 0.5",
+    "sensitivity": {
+      "status": "run",
+      "excluded_sample": "YM1",
+      "excluded_diff_cells": 93,
+      "excluded_cells": 609,
+      "cells": 2283,
+      "samples": 21,
+      "state_cells": {
+        "Quiescent MuSC": 1815,
+        "Early Primed MuSC": 217,
+        "Late Primed MuSC": 123,
+        "Diff.MuSC": 128
+      },
+      "detection_MYOD1": 0.023653088042049936,
+      "targets": {
+        "MYOG": {
+          "detection": 0.0328515111695138,
+          "eligible_folds": 14,
+          "excluded_folds": 7,
+          "eligible_samples": [
+            "OM3",
+            "OM5",
+            "OM6",
+            "OM8",
+            "OM9",
+            "P21",
+            "P23",
+            "P26",
+            "P27",
+            "P29",
+            "P3",
+            "P5",
+            "YM3",
+            "YM4"
+          ],
+          "A": {
+            "median": -0.0003777208904990094,
+            "min": -0.0012777007712461569,
+            "max": 0.0015108039273696054
+          },
+          "R": {
+            "median": -0.036296687547456456,
+            "min": -0.13486816659863793,
+            "max": 0.22419519887047382
+          },
+          "D": {
+            "median": 0.0011085467879013624,
+            "min": 0.0,
+            "max": 0.011047161694052527
+          },
+          "beta_MYOD1": {
+            "median": -0.07041499998649195,
+            "min": -0.08454042070998861,
+            "max": -0.02355353460597154
+          },
+          "mse_M0": {
+            "median": 0.012894816963264945,
+            "min": 7.721828882696505e-05,
+            "max": 0.09150373556522692
+          },
+          "mse_M1": {
+            "median": 0.013680296343022692,
+            "min": 8.696776674117256e-05,
+            "max": 0.09188920223633204
+          },
+          "fraction_R_pos_and_D_neg": 0.0,
+          "fraction_D_neg": 0.0,
+          "fraction_beta_pos": 0.0,
+          "negative_predicted_zero_clamp_folds": 0
+        },
+        "MYMK": {
+          "detection": 0.0,
+          "eligible_folds": 0,
+          "excluded_folds": 21,
+          "eligible_samples": []
+        },
+        "MYMX": {
+          "detection": 0.0056942619360490585,
+          "eligible_folds": 14,
+          "excluded_folds": 7,
+          "eligible_samples": [
+            "OM3",
+            "OM5",
+            "OM6",
+            "OM8",
+            "OM9",
+            "P21",
+            "P23",
+            "P26",
+            "P27",
+            "P29",
+            "P3",
+            "P5",
+            "YM3",
+            "YM4"
+          ],
+          "A": {
+            "median": -1.9609740024071536e-08,
+            "min": -1.4824690586185167e-05,
+            "max": 3.351215682870594e-06
+          },
+          "R": {
+            "median": -0.03455839527174874,
+            "min": -0.24882400709837743,
+            "max": 0.4362855273044068
+          },
+          "D": {
+            "median": 4.0917645358870254e-05,
+            "min": 0.0,
+            "max": 0.0004544043029242505
+          },
+          "beta_MYOD1": {
+            "median": -0.0029325216766274914,
+            "min": -0.004460720837076257,
+            "max": -0.000819717220068964
+          },
+          "mse_M0": {
+            "median": 1.3673142661246588e-05,
+            "min": 3.825842839500143e-08,
+            "max": 0.03307770504500991
+          },
+          "mse_M1": {
+            "median": 1.3764634480722604e-05,
+            "min": 4.777804385353203e-08,
+            "max": 0.033075985761324346
+          },
+          "fraction_R_pos_and_D_neg": 0.0,
+          "fraction_D_neg": 0.0,
+          "fraction_beta_pos": 0.0,
+          "negative_predicted_zero_clamp_folds": 0
+        }
+      },
+      "reference": {
+        "seeds": [
+          123,
+          124,
+          125,
+          126,
+          127,
+          128,
+          129,
+          130,
+          131,
+          132,
+          133,
+          134,
+          135,
+          136,
+          137,
+          138,
+          139,
+          140,
+          141
+        ],
+        "status": "complete",
+        "medians": [
+          -0.02857845946384424,
+          -0.0365280905772342,
+          -0.034786187361113274,
+          -0.03616341166017456,
+          -0.02367099823883857,
+          -0.0336254558993831,
+          -0.03748699916302285,
+          -0.02538551138502912,
+          -0.03383560817679094,
+          -0.03538285296351079,
+          -0.034778905181047634,
+          -0.033889513506386415,
+          -0.036666051596679405,
+          -0.030491195072825578,
+          -0.032779244614394715,
+          -0.037486999163023726,
+          0.0028424315589560983,
+          -0.03482495411543559,
+          -0.03484083025288453
+        ],
+        "max_median_R": 0.0028424315589560983,
+        "real_median_R_exceeds_all": false
+      },
+      "classification": "NEGATIVE",
+      "classification_reason": "median R < 0.01 or fraction of strictly negative D <= 0.5"
+    },
+    "recommendation_permitted": false,
+    "recommendation_note": "only concordant primary and sensitivity POSITIVE permits recommending the comparator; a changed or unevaluable sensitivity limits robustness"
+  }
+}

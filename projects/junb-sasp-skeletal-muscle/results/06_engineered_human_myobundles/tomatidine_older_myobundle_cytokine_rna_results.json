@@ -1,0 +1,2053 @@
+{
+  "exp_102_myobundle": {
+    "status": "completed",
+    "experiment": "exp_102_myobundle",
+    "hypothesis": "H102A",
+    "pursuit": "G3P",
+    "registration": {
+      "files": {
+        "inputs.sha256": {
+          "expected_sha256": "eff11f76886ee07a8500f27ff7fc6ec38ce1fe3926d227dbc9190e667938db53",
+          "sha256": "eff11f76886ee07a8500f27ff7fc6ec38ce1fe3926d227dbc9190e667938db53"
+        },
+        "brief.md": {
+          "expected_sha256": "63b604b1be0b4c1ff2d4f99d9c688832b593a7c4c5488c82b2ae02c080f97526",
+          "sha256": "63b604b1be0b4c1ff2d4f99d9c688832b593a7c4c5488c82b2ae02c080f97526"
+        },
+        "design.yaml": {
+          "expected_sha256": "407e407c69d58d8f6e5b57343a8bf91b472c9f2f02eb35a66b67ced94517cf24",
+          "sha256": "407e407c69d58d8f6e5b57343a8bf91b472c9f2f02eb35a66b67ced94517cf24"
+        }
+      }
+    },
+    "script_sha256": "9d351159285324d6190f53c78c454af2680c30c04c17b3d35b932af65fa4e7fe",
+    "software": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "modules": "standard library only"
+    },
+    "gpu": "unused (CPU)",
+    "started_utc": "2026-11-19T12:26:27.313925+00:00",
+    "replicates": "one deterministic pass over finite released files; no seed or resampling",
+    "input_dir": null,
+    "inputs": {
+      "family.soft.gz": {
+        "manifest_path": "data/runs/iteration_102/sources/family.soft.gz",
+        "role": "primary: GEO family SOFT",
+        "expected_sha256": "5d28b203af2d84fe4d620c97ba5b53dc3167ef5f93cfc3d90d7b4b5244dffb34",
+        "sha256": "5d28b203af2d84fe4d620c97ba5b53dc3167ef5f93cfc3d90d7b4b5244dffb34",
+        "status": "verified"
+      },
+      "expression.tsv.gz": {
+        "manifest_path": "data/runs/iteration_102/sources/expression.tsv.gz",
+        "role": "primary: submitted FPKM table",
+        "expected_sha256": "d6187a78846dd8cabfdfd429c38dfafeda211ffb6bb6f822fd301eb2082b9e1e",
+        "sha256": "d6187a78846dd8cabfdfd429c38dfafeda211ffb6bb6f822fd301eb2082b9e1e",
+        "status": "verified"
+      },
+      "runinfo.csv": {
+        "manifest_path": "data/runs/iteration_102/sources/runinfo.csv",
+        "role": "source: SRA run table",
+        "expected_sha256": "09da2ddd23ad9e4781c9ae6267f04298401e06bf80b5dab9c43b1d3bdecb9335",
+        "sha256": "09da2ddd23ad9e4781c9ae6267f04298401e06bf80b5dab9c43b1d3bdecb9335",
+        "status": "verified"
+      },
+      "primary.html": {
+        "manifest_path": "data/runs/iteration_102/sources/primary.html",
+        "role": "source: published article",
+        "expected_sha256": "3a49d5b849cf312fd87a51fa8f6c54b02b7897f1d390229d8db290eac4dda44a",
+        "sha256": "3a49d5b849cf312fd87a51fa8f6c54b02b7897f1d390229d8db290eac4dda44a",
+        "status": "verified"
+      },
+      "fig1.jpg": {
+        "manifest_path": "data/runs/iteration_102/sources/fig1.jpg",
+        "role": "source: published motion figure",
+        "expected_sha256": "e3618344771d987b76e027ea7c0409ab670cdb3e69c209ffc656d016d28a2ac9",
+        "sha256": "e3618344771d987b76e027ea7c0409ab670cdb3e69c209ffc656d016d28a2ac9",
+        "status": "verified"
+      },
+      "fig3.jpg": {
+        "manifest_path": "data/runs/iteration_102/sources/fig3.jpg",
+        "role": "source: published protein figure",
+        "expected_sha256": "5e264ae36dc5b6ca60923b727920b1793fc59d12586e878c883a2f16c4f1cbca",
+        "sha256": "5e264ae36dc5b6ca60923b727920b1793fc59d12586e878c883a2f16c4f1cbca",
+        "status": "verified"
+      },
+      "biosamples.xml": {
+        "manifest_path": "data/runs/iteration_102/sources/biosamples.xml",
+        "role": "source: BioSample records",
+        "expected_sha256": "b4c3f9beff22ead7906c45435193fb01299b83deed67c2ef96fd7962bbf4af7a",
+        "sha256": "b4c3f9beff22ead7906c45435193fb01299b83deed67c2ef96fd7962bbf4af7a",
+        "status": "verified"
+      },
+      "fig2.jpg": {
+        "manifest_path": "data/runs/iteration_102/sources/fig2.jpg",
+        "role": "source: published DEG figure",
+        "expected_sha256": "c7292b92879d86c02f7307f64ccc1cbd27829e74e5dfb243548aec2551f64330",
+        "sha256": "c7292b92879d86c02f7307f64ccc1cbd27829e74e5dfb243548aec2551f64330",
+        "status": "verified"
+      }
+    },
+    "geo_samples": {
+      "role": "primary",
+      "status": "completed",
+      "series": "GSE296683",
+      "supplementary_files": [
+        "ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE296nnn/GSE296683/suppl/GSE296683_GE6461.genes.fpkm.tsv.gz"
+      ],
+      "samples": {
+        "GSM8974601": {
+          "arm": "YA_control",
+          "title": "YA myobudles, control, Day 21 replicate 1",
+          "treatment": "YA control ( EStim)",
+          "library": "1-YA-Estim-MP17-Chip-4",
+          "library_prefix": "1",
+          "mp": "MP17",
+          "chip": "Chip-4",
+          "replicate": "1",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: YA control ( EStim)"
+          ],
+          "biosample": "SAMN48397320",
+          "srx": "SRX28710641"
+        },
+        "GSM8974602": {
+          "arm": "YA_control",
+          "title": "YA myobudles, control, Day 21 replicate 2",
+          "treatment": "YA control ( EStim)",
+          "library": "2-YA-Estim-MP20-Chip-1",
+          "library_prefix": "2",
+          "mp": "MP20",
+          "chip": "Chip-1",
+          "replicate": "2",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: YA control ( EStim)"
+          ],
+          "biosample": "SAMN48397319",
+          "srx": "SRX28710642"
+        },
+        "GSM8974603": {
+          "arm": "YA_control",
+          "title": "YA myobudles, control, Day 21 replicate 3",
+          "treatment": "YA control ( EStim)",
+          "library": "3-YA-Estim-MP20-Chip-2",
+          "library_prefix": "3",
+          "mp": "MP20",
+          "chip": "Chip-2",
+          "replicate": "3",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: YA control ( EStim)"
+          ],
+          "biosample": "SAMN48397318",
+          "srx": "SRX28710643"
+        },
+        "GSM8974604": {
+          "arm": "YA_tomatidine",
+          "title": "YA myobudles, tomatidine-treated, Day 21 replicate 1",
+          "treatment": "YA treated ( EStim)",
+          "library": "4-YA-Estim-Tom-MP20-Chip-4",
+          "library_prefix": "4",
+          "mp": "MP20",
+          "chip": "Chip-4",
+          "replicate": "1",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: YA treated ( EStim)"
+          ],
+          "biosample": "SAMN48397317",
+          "srx": "SRX28710644"
+        },
+        "GSM8974605": {
+          "arm": "YA_tomatidine",
+          "title": "YA myobudles, tomatidine-treated, Day 21 replicate 2",
+          "treatment": "YA treated ( EStim)",
+          "library": "5-YA-Estim-Tom-MP20-Chip-5",
+          "library_prefix": "5",
+          "mp": "MP20",
+          "chip": "Chip-5",
+          "replicate": "2",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: YA treated ( EStim)"
+          ],
+          "biosample": "SAMN48397316",
+          "srx": "SRX28710645"
+        },
+        "GSM8974606": {
+          "arm": "YA_tomatidine",
+          "title": "YA myobudles, tomatidine-treated, Day 21 replicate 3",
+          "treatment": "YA treated ( EStim)",
+          "library": "6-YA-Estim-Tom-MP20-Chip-6",
+          "library_prefix": "6",
+          "mp": "MP20",
+          "chip": "Chip-6",
+          "replicate": "3",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: YA treated ( EStim)"
+          ],
+          "biosample": "SAMN48397315",
+          "srx": "SRX28710646"
+        },
+        "GSM8974607": {
+          "arm": "OS_control",
+          "title": "OS myobudles, control, Day 21 replicate 1",
+          "treatment": "OS control ( EStim)",
+          "library": "7-OS-Estim-MP17-Chip-4",
+          "library_prefix": "7",
+          "mp": "MP17",
+          "chip": "Chip-4",
+          "replicate": "1",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: OS control ( EStim)"
+          ],
+          "biosample": "SAMN48397314",
+          "srx": "SRX28710647"
+        },
+        "GSM8974608": {
+          "arm": "OS_control",
+          "title": "OS myobudles, control, Day 21 replicate 2",
+          "treatment": "OS control ( EStim)",
+          "library": "8-OS-Estim-MP17-Chip-6",
+          "library_prefix": "8",
+          "mp": "MP17",
+          "chip": "Chip-6",
+          "replicate": "2",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: OS control ( EStim)"
+          ],
+          "biosample": "SAMN48397313",
+          "srx": "SRX28710648"
+        },
+        "GSM8974609": {
+          "arm": "OS_control",
+          "title": "OS myobudles, control, Day 21 replicate 3",
+          "treatment": "OS control ( EStim)",
+          "library": "9-OS-Estim-MP20-Chip-9",
+          "library_prefix": "9",
+          "mp": "MP20",
+          "chip": "Chip-9",
+          "replicate": "3",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: OS control ( EStim)"
+          ],
+          "biosample": "SAMN48397312",
+          "srx": "SRX28710649"
+        },
+        "GSM8974610": {
+          "arm": "OS_tomatidine",
+          "title": "OS myobudles,tomatidine-treated, Day 21 replicate 1",
+          "treatment": "OS treated ( EStim)",
+          "library": "10-OS-Estim-Tom-MP17-Chip-2",
+          "library_prefix": "10",
+          "mp": "MP17",
+          "chip": "Chip-2",
+          "replicate": "1",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: OS treated ( EStim)"
+          ],
+          "biosample": "SAMN48397311",
+          "srx": "SRX28710650"
+        },
+        "GSM8974611": {
+          "arm": "OS_tomatidine",
+          "title": "OS myobudles,tomatidine-treated, Day 21 replicate 2",
+          "treatment": "OS treated ( EStim)",
+          "library": "11-OS-Estim-Tom-MP17-Chip-14",
+          "library_prefix": "11",
+          "mp": "MP17",
+          "chip": "Chip-14",
+          "replicate": "2",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: OS treated ( EStim)"
+          ],
+          "biosample": "SAMN48397310",
+          "srx": "SRX28710651"
+        },
+        "GSM8974612": {
+          "arm": "OS_tomatidine",
+          "title": "OS myobudles,tomatidine-treated, Day 21 replicate 3",
+          "treatment": "OS treated ( EStim)",
+          "library": "12-OS-Estim-Tom-MP20-Chip-10",
+          "library_prefix": "12",
+          "mp": "MP20",
+          "chip": "Chip-10",
+          "replicate": "3",
+          "characteristics": [
+            "tissue: muscle",
+            "cell line: Enriched CD56+ myoblasts",
+            "genotype: Wild type ( cell line)",
+            "treatment: OS treated ( EStim)"
+          ],
+          "biosample": "SAMN48397309",
+          "srx": "SRX28710652"
+        }
+      },
+      "arms": {
+        "YA_control": [
+          "GSM8974601",
+          "GSM8974602",
+          "GSM8974603"
+        ],
+        "YA_tomatidine": [
+          "GSM8974604",
+          "GSM8974605",
+          "GSM8974606"
+        ],
+        "OS_control": [
+          "GSM8974607",
+          "GSM8974608",
+          "GSM8974609"
+        ],
+        "OS_tomatidine": [
+          "GSM8974610",
+          "GSM8974611",
+          "GSM8974612"
+        ]
+      },
+      "varying_characteristics": {
+        "treatment": [
+          "OS control ( EStim)",
+          "OS treated ( EStim)",
+          "YA control ( EStim)",
+          "YA treated ( EStim)"
+        ]
+      },
+      "stimulation": "EStim in all 12 treatment characteristics and Estim in all 12 library names",
+      "unit_note": "one GSM = one submitted chip-labelled library; MP and Chip labels kept verbatim; neither a label, a library prefix nor row order is a donor or cross-modality key (brief.md)"
+    },
+    "table_qc": {
+      "role": "primary",
+      "status": "completed",
+      "line_endings": {
+        "crlf": 60504,
+        "lf_only": 0,
+        "cr_only": 0
+      },
+      "data_rows": 60504,
+      "columns": 15,
+      "id_column": "first, unnamed column (Ensembl gene ID); then Gene, Biotype, 12 libraries",
+      "id_formats": {
+        "ensembl_unversioned": 60504
+      },
+      "duplicate_ids": {
+        "verbatim": {
+          "ids": 0,
+          "extra_rows": 0,
+          "examples": []
+        },
+        "version_stripped": {
+          "ids": 0,
+          "extra_rows": 0,
+          "examples": []
+        }
+      },
+      "libraries": {
+        "GSM8974601": {
+          "library": "1-YA-Estim-MP17-Chip-4",
+          "header": "1-YA-Estim-MP17-Chip-4.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 42149,
+          "min": 0.0,
+          "max": 35124.72,
+          "median": 0.0
+        },
+        "GSM8974602": {
+          "library": "2-YA-Estim-MP20-Chip-1",
+          "header": "2-YA-Estim-MP20-Chip-1.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 42212,
+          "min": 0.0,
+          "max": 37143.34,
+          "median": 0.0
+        },
+        "GSM8974603": {
+          "library": "3-YA-Estim-MP20-Chip-2",
+          "header": "3-YA-Estim-MP20-Chip-2.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 42364,
+          "min": 0.0,
+          "max": 37573.19,
+          "median": 0.0
+        },
+        "GSM8974604": {
+          "library": "4-YA-Estim-Tom-MP20-Chip-4",
+          "header": "4-YA-Estim-Tom-MP20-Chip-4.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 40942,
+          "min": 0.0,
+          "max": 47114.64,
+          "median": 0.0
+        },
+        "GSM8974605": {
+          "library": "5-YA-Estim-Tom-MP20-Chip-5",
+          "header": "5-YA-Estim-Tom-MP20-Chip-5.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 40834,
+          "min": 0.0,
+          "max": 28561.03,
+          "median": 0.0
+        },
+        "GSM8974606": {
+          "library": "6-YA-Estim-Tom-MP20-Chip-6",
+          "header": "6-YA-Estim-Tom-MP20-Chip-6.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 40696,
+          "min": 0.0,
+          "max": 26709.31,
+          "median": 0.0
+        },
+        "GSM8974607": {
+          "library": "7-OS-Estim-MP17-Chip-4",
+          "header": "7-OS-Estim-MP17-Chip-4.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 43062,
+          "min": 0.0,
+          "max": 30073.42,
+          "median": 0.0
+        },
+        "GSM8974608": {
+          "library": "8-OS-Estim-MP17-Chip-6",
+          "header": "8-OS-Estim-MP17-Chip-6.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 41619,
+          "min": 0.0,
+          "max": 20320.68,
+          "median": 0.0
+        },
+        "GSM8974609": {
+          "library": "9-OS-Estim-MP20-Chip-9",
+          "header": "9-OS-Estim-MP20-Chip-9.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 40300,
+          "min": 0.0,
+          "max": 37833.99,
+          "median": 0.0
+        },
+        "GSM8974610": {
+          "library": "10-OS-Estim-Tom-MP17-Chip-2",
+          "header": "10-OS-Estim-Tom-MP17-Chip-2.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 40964,
+          "min": 0.0,
+          "max": 29981.8,
+          "median": 0.0
+        },
+        "GSM8974611": {
+          "library": "11-OS-Estim-Tom-MP17-Chip-14",
+          "header": "11-OS-Estim-Tom-MP17-Chip-14.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 40131,
+          "min": 0.0,
+          "max": 26300.89,
+          "median": 0.0
+        },
+        "GSM8974612": {
+          "library": "12-OS-Estim-Tom-MP20-Chip-10",
+          "header": "12-OS-Estim-Tom-MP20-Chip-10.genes.results",
+          "finite": 60504,
+          "missing_or_nonfinite": 0,
+          "nonnumeric_tokens": {},
+          "negative": 0,
+          "zero": 41128,
+          "min": 0.0,
+          "max": 48780.03,
+          "median": 0.0
+        }
+      },
+      "note": "unrelated missing or nonnumeric entries are counted, never filled"
+    },
+    "targets": {
+      "role": "primary",
+      "status": "completed",
+      "rows": {
+        "IL6": {
+          "matched_symbol": "IL6",
+          "alias_used": false,
+          "hgnc_ensembl": "ENSG00000136244",
+          "id_field": "ENSG00000136244",
+          "biotype": "protein_coding",
+          "line": 7252
+        },
+        "CXCL8": {
+          "matched_symbol": "CXCL8",
+          "alias_used": false,
+          "hgnc_ensembl": "ENSG00000169429",
+          "id_field": "ENSG00000169429",
+          "biotype": "protein_coding",
+          "line": 12604
+        },
+        "CCL2": {
+          "matched_symbol": "CCL2",
+          "alias_used": false,
+          "hgnc_ensembl": "ENSG00000108691",
+          "id_field": "ENSG00000108691",
+          "biotype": "protein_coding",
+          "line": 3576
+        }
+      }
+    },
+    "primary": {
+      "role": "primary",
+      "status": "completed",
+      "unit": "submitted FPKM as released (GSE296683_GE6461.genes.fpkm.tsv.gz); unweighted arm means; sample SD across chip-labelled libraries (chip dispersion, not donor variance); no renormalization, pseudo-count or count model",
+      "contrast": "OS tomatidine (GSM8974610-12) minus OS control (GSM8974607-09)",
+      "targets": {
+        "IL6": {
+          "row": {
+            "matched_symbol": "IL6",
+            "alias_used": false,
+            "hgnc_ensembl": "ENSG00000136244",
+            "id_field": "ENSG00000136244",
+            "biotype": "protein_coding",
+            "line": 7252
+          },
+          "control": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974607",
+                "library": "7-OS-Estim-MP17-Chip-4",
+                "fpkm_field": "0",
+                "fpkm": 0.0
+              },
+              {
+                "gsm": "GSM8974608",
+                "library": "8-OS-Estim-MP17-Chip-6",
+                "fpkm_field": "0",
+                "fpkm": 0.0
+              },
+              {
+                "gsm": "GSM8974609",
+                "library": "9-OS-Estim-MP20-Chip-9",
+                "fpkm_field": "0.12",
+                "fpkm": 0.12
+              }
+            ],
+            "sum_exact": "0.12",
+            "mean": 0.04,
+            "sample_sd": 0.06928203230275509
+          },
+          "tomatidine": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974610",
+                "library": "10-OS-Estim-Tom-MP17-Chip-2",
+                "fpkm_field": "0.08",
+                "fpkm": 0.08
+              },
+              {
+                "gsm": "GSM8974611",
+                "library": "11-OS-Estim-Tom-MP17-Chip-14",
+                "fpkm_field": "0.03",
+                "fpkm": 0.03
+              },
+              {
+                "gsm": "GSM8974612",
+                "library": "12-OS-Estim-Tom-MP20-Chip-10",
+                "fpkm_field": "0",
+                "fpkm": 0.0
+              }
+            ],
+            "sum_exact": "0.11",
+            "mean": 0.03666666666666667,
+            "sample_sd": 0.0404145188432738
+          },
+          "tomatidine_minus_control_fpkm": -0.0033333333333333335,
+          "sum_difference_exact": "-0.01",
+          "sign": "negative",
+          "fold_ratio_tomatidine_over_control": 0.9166666666666666
+        },
+        "CXCL8": {
+          "row": {
+            "matched_symbol": "CXCL8",
+            "alias_used": false,
+            "hgnc_ensembl": "ENSG00000169429",
+            "id_field": "ENSG00000169429",
+            "biotype": "protein_coding",
+            "line": 12604
+          },
+          "control": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974607",
+                "library": "7-OS-Estim-MP17-Chip-4",
+                "fpkm_field": "0.03",
+                "fpkm": 0.03
+              },
+              {
+                "gsm": "GSM8974608",
+                "library": "8-OS-Estim-MP17-Chip-6",
+                "fpkm_field": "0.32",
+                "fpkm": 0.32
+              },
+              {
+                "gsm": "GSM8974609",
+                "library": "9-OS-Estim-MP20-Chip-9",
+                "fpkm_field": "0.36",
+                "fpkm": 0.36
+              }
+            ],
+            "sum_exact": "0.71",
+            "mean": 0.23666666666666666,
+            "sample_sd": 0.18009256878986799
+          },
+          "tomatidine": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974610",
+                "library": "10-OS-Estim-Tom-MP17-Chip-2",
+                "fpkm_field": "0.36",
+                "fpkm": 0.36
+              },
+              {
+                "gsm": "GSM8974611",
+                "library": "11-OS-Estim-Tom-MP17-Chip-14",
+                "fpkm_field": "0.53",
+                "fpkm": 0.53
+              },
+              {
+                "gsm": "GSM8974612",
+                "library": "12-OS-Estim-Tom-MP20-Chip-10",
+                "fpkm_field": "0.3",
+                "fpkm": 0.3
+              }
+            ],
+            "sum_exact": "1.19",
+            "mean": 0.39666666666666667,
+            "sample_sd": 0.11930353445448853
+          },
+          "tomatidine_minus_control_fpkm": 0.16,
+          "sum_difference_exact": "0.48",
+          "sign": "positive",
+          "fold_ratio_tomatidine_over_control": 1.676056338028169
+        },
+        "CCL2": {
+          "row": {
+            "matched_symbol": "CCL2",
+            "alias_used": false,
+            "hgnc_ensembl": "ENSG00000108691",
+            "id_field": "ENSG00000108691",
+            "biotype": "protein_coding",
+            "line": 3576
+          },
+          "control": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974607",
+                "library": "7-OS-Estim-MP17-Chip-4",
+                "fpkm_field": "0.54",
+                "fpkm": 0.54
+              },
+              {
+                "gsm": "GSM8974608",
+                "library": "8-OS-Estim-MP17-Chip-6",
+                "fpkm_field": "1.56",
+                "fpkm": 1.56
+              },
+              {
+                "gsm": "GSM8974609",
+                "library": "9-OS-Estim-MP20-Chip-9",
+                "fpkm_field": "1.43",
+                "fpkm": 1.43
+              }
+            ],
+            "sum_exact": "3.53",
+            "mean": 1.1766666666666665,
+            "sample_sd": 0.5551876559626784
+          },
+          "tomatidine": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974610",
+                "library": "10-OS-Estim-Tom-MP17-Chip-2",
+                "fpkm_field": "1.75",
+                "fpkm": 1.75
+              },
+              {
+                "gsm": "GSM8974611",
+                "library": "11-OS-Estim-Tom-MP17-Chip-14",
+                "fpkm_field": "0.85",
+                "fpkm": 0.85
+              },
+              {
+                "gsm": "GSM8974612",
+                "library": "12-OS-Estim-Tom-MP20-Chip-10",
+                "fpkm_field": "2.15",
+                "fpkm": 2.15
+              }
+            ],
+            "sum_exact": "4.75",
+            "mean": 1.5833333333333333,
+            "sample_sd": 0.6658328118479393
+          },
+          "tomatidine_minus_control_fpkm": 0.4066666666666667,
+          "sum_difference_exact": "1.22",
+          "sign": "positive",
+          "fold_ratio_tomatidine_over_control": 1.3456090651558075
+        }
+      },
+      "scope_of_inference": "Finite census of one public release (GSE296683, submitted GE6461 FPKM). Units are chip-labelled RNA libraries, three per age/drug arm, not independently identified people; the cited isolation method supports one pooled stock per age cohort (sources.md). The three markers test one conjunction and are not replicates. Signs are descriptive: no population p value, confidence interval, donor variance or individual response is identifiable. Published protein, motion and DEG statements are source references, never measured here, and cannot be paired with libraries. A stock-lot-to-GSM key, a chip crosswalk to the motion and media experiments, or per-donor libraries would change these limits."
+    },
+    "decision": {
+      "role": "primary",
+      "status": "completed",
+      "verdict": "REFUTED",
+      "signs": {
+        "IL6": "negative",
+        "CXCL8": "positive",
+        "CCL2": "positive"
+      },
+      "negative": [
+        "IL6"
+      ],
+      "zero_ties": [],
+      "positive": [
+        "CXCL8",
+        "CCL2"
+      ],
+      "rule": "SUPPORTED in this release when all three OS tomatidine-minus-control differences of exact decimal arm sums (equal N = 3) are strictly negative on complete valid primary data; REFUTED when any is zero (tie) or positive; otherwise UNINTERPRETABLE with the specific failure and no directional verdict (brief.md DECISION RULE)"
+    },
+    "mp_blocks": {
+      "role": "secondary",
+      "status": "completed",
+      "note": "descriptive within-label contrasts (MP17 two chips per arm, MP20 one); the meaning of MP is unknown and neither block estimates variance or changes the primary rule",
+      "composition_control_tomatidine": {
+        "MP17": [
+          2,
+          2
+        ],
+        "MP20": [
+          1,
+          1
+        ]
+      },
+      "blocks": {
+        "MP17": {
+          "IL6": {
+            "control": {
+              "n": 2,
+              "libraries": [
+                {
+                  "gsm": "GSM8974607",
+                  "library": "7-OS-Estim-MP17-Chip-4",
+                  "fpkm_field": "0",
+                  "fpkm": 0.0
+                },
+                {
+                  "gsm": "GSM8974608",
+                  "library": "8-OS-Estim-MP17-Chip-6",
+                  "fpkm_field": "0",
+                  "fpkm": 0.0
+                }
+              ],
+              "sum_exact": "0",
+              "mean": 0.0,
+              "sample_sd": 0.0
+            },
+            "tomatidine": {
+              "n": 2,
+              "libraries": [
+                {
+                  "gsm": "GSM8974610",
+                  "library": "10-OS-Estim-Tom-MP17-Chip-2",
+                  "fpkm_field": "0.08",
+                  "fpkm": 0.08
+                },
+                {
+                  "gsm": "GSM8974611",
+                  "library": "11-OS-Estim-Tom-MP17-Chip-14",
+                  "fpkm_field": "0.03",
+                  "fpkm": 0.03
+                }
+              ],
+              "sum_exact": "0.11",
+              "mean": 0.055,
+              "sample_sd": 0.035355339059327376
+            },
+            "tomatidine_minus_control_fpkm": 0.055,
+            "sum_difference_exact": "0.11",
+            "sign": "positive",
+            "fold_ratio_tomatidine_over_control": null,
+            "fold_ratio_note": "control mean is 0: ratio undefined (literal zeros kept, no pseudo-count)"
+          },
+          "CXCL8": {
+            "control": {
+              "n": 2,
+              "libraries": [
+                {
+                  "gsm": "GSM8974607",
+                  "library": "7-OS-Estim-MP17-Chip-4",
+                  "fpkm_field": "0.03",
+                  "fpkm": 0.03
+                },
+                {
+                  "gsm": "GSM8974608",
+                  "library": "8-OS-Estim-MP17-Chip-6",
+                  "fpkm_field": "0.32",
+                  "fpkm": 0.32
+                }
+              ],
+              "sum_exact": "0.35",
+              "mean": 0.175,
+              "sample_sd": 0.20506096654409878
+            },
+            "tomatidine": {
+              "n": 2,
+              "libraries": [
+                {
+                  "gsm": "GSM8974610",
+                  "library": "10-OS-Estim-Tom-MP17-Chip-2",
+                  "fpkm_field": "0.36",
+                  "fpkm": 0.36
+                },
+                {
+                  "gsm": "GSM8974611",
+                  "library": "11-OS-Estim-Tom-MP17-Chip-14",
+                  "fpkm_field": "0.53",
+                  "fpkm": 0.53
+                }
+              ],
+              "sum_exact": "0.89",
+              "mean": 0.445,
+              "sample_sd": 0.12020815280171308
+            },
+            "tomatidine_minus_control_fpkm": 0.27,
+            "sum_difference_exact": "0.54",
+            "sign": "positive",
+            "fold_ratio_tomatidine_over_control": 2.5428571428571427
+          },
+          "CCL2": {
+            "control": {
+              "n": 2,
+              "libraries": [
+                {
+                  "gsm": "GSM8974607",
+                  "library": "7-OS-Estim-MP17-Chip-4",
+                  "fpkm_field": "0.54",
+                  "fpkm": 0.54
+                },
+                {
+                  "gsm": "GSM8974608",
+                  "library": "8-OS-Estim-MP17-Chip-6",
+                  "fpkm_field": "1.56",
+                  "fpkm": 1.56
+                }
+              ],
+              "sum_exact": "2.10",
+              "mean": 1.05,
+              "sample_sd": 0.7212489168102785
+            },
+            "tomatidine": {
+              "n": 2,
+              "libraries": [
+                {
+                  "gsm": "GSM8974610",
+                  "library": "10-OS-Estim-Tom-MP17-Chip-2",
+                  "fpkm_field": "1.75",
+                  "fpkm": 1.75
+                },
+                {
+                  "gsm": "GSM8974611",
+                  "library": "11-OS-Estim-Tom-MP17-Chip-14",
+                  "fpkm_field": "0.85",
+                  "fpkm": 0.85
+                }
+              ],
+              "sum_exact": "2.60",
+              "mean": 1.3,
+              "sample_sd": 0.6363961030678927
+            },
+            "tomatidine_minus_control_fpkm": 0.25,
+            "sum_difference_exact": "0.50",
+            "sign": "positive",
+            "fold_ratio_tomatidine_over_control": 1.2380952380952381
+          }
+        },
+        "MP20": {
+          "IL6": {
+            "control": {
+              "n": 1,
+              "libraries": [
+                {
+                  "gsm": "GSM8974609",
+                  "library": "9-OS-Estim-MP20-Chip-9",
+                  "fpkm_field": "0.12",
+                  "fpkm": 0.12
+                }
+              ],
+              "sum_exact": "0.12",
+              "mean": 0.12,
+              "sample_sd": null
+            },
+            "tomatidine": {
+              "n": 1,
+              "libraries": [
+                {
+                  "gsm": "GSM8974612",
+                  "library": "12-OS-Estim-Tom-MP20-Chip-10",
+                  "fpkm_field": "0",
+                  "fpkm": 0.0
+                }
+              ],
+              "sum_exact": "0",
+              "mean": 0.0,
+              "sample_sd": null
+            },
+            "tomatidine_minus_control_fpkm": -0.12,
+            "sum_difference_exact": "-0.12",
+            "sign": "negative",
+            "fold_ratio_tomatidine_over_control": 0.0
+          },
+          "CXCL8": {
+            "control": {
+              "n": 1,
+              "libraries": [
+                {
+                  "gsm": "GSM8974609",
+                  "library": "9-OS-Estim-MP20-Chip-9",
+                  "fpkm_field": "0.36",
+                  "fpkm": 0.36
+                }
+              ],
+              "sum_exact": "0.36",
+              "mean": 0.36,
+              "sample_sd": null
+            },
+            "tomatidine": {
+              "n": 1,
+              "libraries": [
+                {
+                  "gsm": "GSM8974612",
+                  "library": "12-OS-Estim-Tom-MP20-Chip-10",
+                  "fpkm_field": "0.3",
+                  "fpkm": 0.3
+                }
+              ],
+              "sum_exact": "0.3",
+              "mean": 0.3,
+              "sample_sd": null
+            },
+            "tomatidine_minus_control_fpkm": -0.06,
+            "sum_difference_exact": "-0.06",
+            "sign": "negative",
+            "fold_ratio_tomatidine_over_control": 0.8333333333333334
+          },
+          "CCL2": {
+            "control": {
+              "n": 1,
+              "libraries": [
+                {
+                  "gsm": "GSM8974609",
+                  "library": "9-OS-Estim-MP20-Chip-9",
+                  "fpkm_field": "1.43",
+                  "fpkm": 1.43
+                }
+              ],
+              "sum_exact": "1.43",
+              "mean": 1.43,
+              "sample_sd": null
+            },
+            "tomatidine": {
+              "n": 1,
+              "libraries": [
+                {
+                  "gsm": "GSM8974612",
+                  "library": "12-OS-Estim-Tom-MP20-Chip-10",
+                  "fpkm_field": "2.15",
+                  "fpkm": 2.15
+                }
+              ],
+              "sum_exact": "2.15",
+              "mean": 2.15,
+              "sample_sd": null
+            },
+            "tomatidine_minus_control_fpkm": 0.72,
+            "sum_difference_exact": "0.72",
+            "sign": "positive",
+            "fold_ratio_tomatidine_over_control": 1.5034965034965035
+          }
+        }
+      }
+    },
+    "omissions": {
+      "role": "secondary",
+      "status": "completed",
+      "definition": "one OS control and one OS tomatidine library omitted simultaneously (3 x 3 = 9); 2 vs 2",
+      "note": "sensitivity range, not a confidence interval; never replaces the primary all-library calculation",
+      "targets": {
+        "IL6": {
+          "primary_sign": "negative",
+          "min_difference_fpkm": -0.045,
+          "max_difference_fpkm": 0.055,
+          "sign_stability": "unstable",
+          "sign_changes": [
+            "GSM8974609+GSM8974610: positive",
+            "GSM8974609+GSM8974611: positive",
+            "GSM8974609+GSM8974612: positive"
+          ],
+          "combinations": [
+            {
+              "omitted_control": "GSM8974607",
+              "omitted_tomatidine": "GSM8974610",
+              "tomatidine_minus_control_fpkm": -0.045,
+              "sum_difference_exact": "-0.09",
+              "sign": "negative"
+            },
+            {
+              "omitted_control": "GSM8974607",
+              "omitted_tomatidine": "GSM8974611",
+              "tomatidine_minus_control_fpkm": -0.02,
+              "sum_difference_exact": "-0.04",
+              "sign": "negative"
+            },
+            {
+              "omitted_control": "GSM8974607",
+              "omitted_tomatidine": "GSM8974612",
+              "tomatidine_minus_control_fpkm": -0.005,
+              "sum_difference_exact": "-0.01",
+              "sign": "negative"
+            },
+            {
+              "omitted_control": "GSM8974608",
+              "omitted_tomatidine": "GSM8974610",
+              "tomatidine_minus_control_fpkm": -0.045,
+              "sum_difference_exact": "-0.09",
+              "sign": "negative"
+            },
+            {
+              "omitted_control": "GSM8974608",
+              "omitted_tomatidine": "GSM8974611",
+              "tomatidine_minus_control_fpkm": -0.02,
+              "sum_difference_exact": "-0.04",
+              "sign": "negative"
+            },
+            {
+              "omitted_control": "GSM8974608",
+              "omitted_tomatidine": "GSM8974612",
+              "tomatidine_minus_control_fpkm": -0.005,
+              "sum_difference_exact": "-0.01",
+              "sign": "negative"
+            },
+            {
+              "omitted_control": "GSM8974609",
+              "omitted_tomatidine": "GSM8974610",
+              "tomatidine_minus_control_fpkm": 0.015,
+              "sum_difference_exact": "0.03",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974609",
+              "omitted_tomatidine": "GSM8974611",
+              "tomatidine_minus_control_fpkm": 0.04,
+              "sum_difference_exact": "0.08",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974609",
+              "omitted_tomatidine": "GSM8974612",
+              "tomatidine_minus_control_fpkm": 0.055,
+              "sum_difference_exact": "0.11",
+              "sign": "positive"
+            }
+          ]
+        },
+        "CXCL8": {
+          "primary_sign": "positive",
+          "min_difference_fpkm": -0.01,
+          "max_difference_fpkm": 0.27,
+          "sign_stability": "unstable",
+          "sign_changes": [
+            "GSM8974607+GSM8974611: negative"
+          ],
+          "combinations": [
+            {
+              "omitted_control": "GSM8974607",
+              "omitted_tomatidine": "GSM8974610",
+              "tomatidine_minus_control_fpkm": 0.075,
+              "sum_difference_exact": "0.15",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974607",
+              "omitted_tomatidine": "GSM8974611",
+              "tomatidine_minus_control_fpkm": -0.01,
+              "sum_difference_exact": "-0.02",
+              "sign": "negative"
+            },
+            {
+              "omitted_control": "GSM8974607",
+              "omitted_tomatidine": "GSM8974612",
+              "tomatidine_minus_control_fpkm": 0.105,
+              "sum_difference_exact": "0.21",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974608",
+              "omitted_tomatidine": "GSM8974610",
+              "tomatidine_minus_control_fpkm": 0.22,
+              "sum_difference_exact": "0.44",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974608",
+              "omitted_tomatidine": "GSM8974611",
+              "tomatidine_minus_control_fpkm": 0.135,
+              "sum_difference_exact": "0.27",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974608",
+              "omitted_tomatidine": "GSM8974612",
+              "tomatidine_minus_control_fpkm": 0.25,
+              "sum_difference_exact": "0.50",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974609",
+              "omitted_tomatidine": "GSM8974610",
+              "tomatidine_minus_control_fpkm": 0.24,
+              "sum_difference_exact": "0.48",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974609",
+              "omitted_tomatidine": "GSM8974611",
+              "tomatidine_minus_control_fpkm": 0.155,
+              "sum_difference_exact": "0.31",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974609",
+              "omitted_tomatidine": "GSM8974612",
+              "tomatidine_minus_control_fpkm": 0.27,
+              "sum_difference_exact": "0.54",
+              "sign": "positive"
+            }
+          ]
+        },
+        "CCL2": {
+          "primary_sign": "positive",
+          "min_difference_fpkm": -0.195,
+          "max_difference_fpkm": 0.965,
+          "sign_stability": "unstable",
+          "sign_changes": [
+            "GSM8974607+GSM8974612: negative"
+          ],
+          "combinations": [
+            {
+              "omitted_control": "GSM8974607",
+              "omitted_tomatidine": "GSM8974610",
+              "tomatidine_minus_control_fpkm": 0.005,
+              "sum_difference_exact": "0.01",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974607",
+              "omitted_tomatidine": "GSM8974611",
+              "tomatidine_minus_control_fpkm": 0.455,
+              "sum_difference_exact": "0.91",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974607",
+              "omitted_tomatidine": "GSM8974612",
+              "tomatidine_minus_control_fpkm": -0.195,
+              "sum_difference_exact": "-0.39",
+              "sign": "negative"
+            },
+            {
+              "omitted_control": "GSM8974608",
+              "omitted_tomatidine": "GSM8974610",
+              "tomatidine_minus_control_fpkm": 0.515,
+              "sum_difference_exact": "1.03",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974608",
+              "omitted_tomatidine": "GSM8974611",
+              "tomatidine_minus_control_fpkm": 0.965,
+              "sum_difference_exact": "1.93",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974608",
+              "omitted_tomatidine": "GSM8974612",
+              "tomatidine_minus_control_fpkm": 0.315,
+              "sum_difference_exact": "0.63",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974609",
+              "omitted_tomatidine": "GSM8974610",
+              "tomatidine_minus_control_fpkm": 0.45,
+              "sum_difference_exact": "0.90",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974609",
+              "omitted_tomatidine": "GSM8974611",
+              "tomatidine_minus_control_fpkm": 0.9,
+              "sum_difference_exact": "1.80",
+              "sign": "positive"
+            },
+            {
+              "omitted_control": "GSM8974609",
+              "omitted_tomatidine": "GSM8974612",
+              "tomatidine_minus_control_fpkm": 0.25,
+              "sum_difference_exact": "0.50",
+              "sign": "positive"
+            }
+          ]
+        }
+      }
+    },
+    "younger_arm": {
+      "role": "secondary",
+      "status": "completed",
+      "note": "unstratified assay context only; the YA arms differ in MP composition; does not enter the decision",
+      "mp_composition": {
+        "YA_control": {
+          "MP17": 1,
+          "MP20": 2
+        },
+        "YA_tomatidine": {
+          "MP20": 3
+        }
+      },
+      "targets": {
+        "IL6": {
+          "control": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974601",
+                "library": "1-YA-Estim-MP17-Chip-4",
+                "fpkm_field": "0",
+                "fpkm": 0.0
+              },
+              {
+                "gsm": "GSM8974602",
+                "library": "2-YA-Estim-MP20-Chip-1",
+                "fpkm_field": "0",
+                "fpkm": 0.0
+              },
+              {
+                "gsm": "GSM8974603",
+                "library": "3-YA-Estim-MP20-Chip-2",
+                "fpkm_field": "0",
+                "fpkm": 0.0
+              }
+            ],
+            "sum_exact": "0",
+            "mean": 0.0,
+            "sample_sd": 0.0
+          },
+          "tomatidine": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974604",
+                "library": "4-YA-Estim-Tom-MP20-Chip-4",
+                "fpkm_field": "0.21",
+                "fpkm": 0.21
+              },
+              {
+                "gsm": "GSM8974605",
+                "library": "5-YA-Estim-Tom-MP20-Chip-5",
+                "fpkm_field": "0.24",
+                "fpkm": 0.24
+              },
+              {
+                "gsm": "GSM8974606",
+                "library": "6-YA-Estim-Tom-MP20-Chip-6",
+                "fpkm_field": "0.19",
+                "fpkm": 0.19
+              }
+            ],
+            "sum_exact": "0.64",
+            "mean": 0.21333333333333335,
+            "sample_sd": 0.025166114784235832
+          },
+          "tomatidine_minus_control_fpkm": 0.21333333333333335,
+          "sum_difference_exact": "0.64",
+          "sign": "positive",
+          "fold_ratio_tomatidine_over_control": null,
+          "fold_ratio_note": "control mean is 0: ratio undefined (literal zeros kept, no pseudo-count)"
+        },
+        "CXCL8": {
+          "control": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974601",
+                "library": "1-YA-Estim-MP17-Chip-4",
+                "fpkm_field": "0.68",
+                "fpkm": 0.68
+              },
+              {
+                "gsm": "GSM8974602",
+                "library": "2-YA-Estim-MP20-Chip-1",
+                "fpkm_field": "0.9",
+                "fpkm": 0.9
+              },
+              {
+                "gsm": "GSM8974603",
+                "library": "3-YA-Estim-MP20-Chip-2",
+                "fpkm_field": "0.25",
+                "fpkm": 0.25
+              }
+            ],
+            "sum_exact": "1.83",
+            "mean": 0.61,
+            "sample_sd": 0.3306055050963308
+          },
+          "tomatidine": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974604",
+                "library": "4-YA-Estim-Tom-MP20-Chip-4",
+                "fpkm_field": "2.33",
+                "fpkm": 2.33
+              },
+              {
+                "gsm": "GSM8974605",
+                "library": "5-YA-Estim-Tom-MP20-Chip-5",
+                "fpkm_field": "1.47",
+                "fpkm": 1.47
+              },
+              {
+                "gsm": "GSM8974606",
+                "library": "6-YA-Estim-Tom-MP20-Chip-6",
+                "fpkm_field": "2.03",
+                "fpkm": 2.03
+              }
+            ],
+            "sum_exact": "5.83",
+            "mean": 1.9433333333333334,
+            "sample_sd": 0.4365012409298894
+          },
+          "tomatidine_minus_control_fpkm": 1.3333333333333333,
+          "sum_difference_exact": "4.00",
+          "sign": "positive",
+          "fold_ratio_tomatidine_over_control": 3.185792349726776
+        },
+        "CCL2": {
+          "control": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974601",
+                "library": "1-YA-Estim-MP17-Chip-4",
+                "fpkm_field": "3.99",
+                "fpkm": 3.99
+              },
+              {
+                "gsm": "GSM8974602",
+                "library": "2-YA-Estim-MP20-Chip-1",
+                "fpkm_field": "8.93",
+                "fpkm": 8.93
+              },
+              {
+                "gsm": "GSM8974603",
+                "library": "3-YA-Estim-MP20-Chip-2",
+                "fpkm_field": "8.3",
+                "fpkm": 8.3
+              }
+            ],
+            "sum_exact": "21.22",
+            "mean": 7.073333333333333,
+            "sample_sd": 2.6887605570844966
+          },
+          "tomatidine": {
+            "n": 3,
+            "libraries": [
+              {
+                "gsm": "GSM8974604",
+                "library": "4-YA-Estim-Tom-MP20-Chip-4",
+                "fpkm_field": "15.24",
+                "fpkm": 15.24
+              },
+              {
+                "gsm": "GSM8974605",
+                "library": "5-YA-Estim-Tom-MP20-Chip-5",
+                "fpkm_field": "7.73",
+                "fpkm": 7.73
+              },
+              {
+                "gsm": "GSM8974606",
+                "library": "6-YA-Estim-Tom-MP20-Chip-6",
+                "fpkm_field": "9.66",
+                "fpkm": 9.66
+              }
+            ],
+            "sum_exact": "32.63",
+            "mean": 10.876666666666667,
+            "sample_sd": 3.9000299144151875
+          },
+          "tomatidine_minus_control_fpkm": 3.8033333333333332,
+          "sum_difference_exact": "11.41",
+          "sign": "positive",
+          "fold_ratio_tomatidine_over_control": 1.5377002827521207
+        }
+      }
+    },
+    "published_sources": {
+      "role": "source check",
+      "status": "completed",
+      "kind": "published source references: transcribed and verified, never measured or recomputed here",
+      "protein": {
+        "IL6": {
+          "status": "verified",
+          "sources": [
+            "primary.html"
+          ],
+          "direction": "lower with tomatidine in OS",
+          "reported_fold_decrease_OS": "1.6",
+          "quotes": [
+            "tomatidine treatment led to decreased IL-6 secretion of 2.7-fold in YA- and 1.6-fold in OS-derived myobundles"
+          ]
+        },
+        "CXCL8": {
+          "status": "verified",
+          "sources": [
+            "primary.html"
+          ],
+          "direction": "lower with tomatidine in OS",
+          "reported_fold_decrease_OS": "2.9",
+          "quotes": [
+            "tomatidine inhibited the secretion of IL-8/CXCL8, with a greater reduction of 2.5-fold in the YA group compared to a 2.9-fold reduction in the OS group (Figure 3G)"
+          ]
+        },
+        "CCL2": {
+          "status": "verified",
+          "sources": [
+            "primary.html"
+          ],
+          "direction": "lower with tomatidine in OS",
+          "reported_fold_decrease_OS": "1.6",
+          "quotes": [
+            "MCP-1/CCL2 secretion was reduced by 1.2- and 1.6-fold in YA- and OS-derived myobundles, respectively, following tomatidine treatment"
+          ]
+        },
+        "figure_3G": {
+          "status": "verified",
+          "sources": [
+            "primary.html",
+            "fig3.jpg"
+          ],
+          "registered_reading": "Figure 3G reports lower OS tomatidine-versus-control secretion for IL-6, IL-8/CXCL8 and CCL2 (brief.md WHY); the signed fold-change display does not specify a log base, so only the direction is used (sources.md)",
+          "quotes": [
+            "The individual spots were normalized to positive controls. Fold changes given as mean ± SD from 3 pooled independent experiments is shown."
+          ]
+        }
+      },
+      "protein_directions_verified": true,
+      "motion": {
+        "unit": "µm, day-21 peak displacement by DIC as published; not force, repair or an RNA-linked measure",
+        "text": {
+          "YA_control": {
+            "status": "verified",
+            "sources": [
+              "primary.html"
+            ],
+            "mean_um": "15",
+            "sd_um": "2.8",
+            "quotes": [
+              "young active (YA)-derived myobundles showed average contraction displacement of 15 ± 2.8 μm"
+            ]
+          },
+          "OS_control": {
+            "status": "verified",
+            "sources": [
+              "primary.html"
+            ],
+            "mean_um": "8.7",
+            "sd_um": "0.9",
+            "quotes": [
+              "old sedentary (OS)-derived myobundles exhibited an average displacement of 8.7 ± 0.9 μm (Figure 1B)"
+            ]
+          },
+          "YA_tomatidine": {
+            "status": "verified",
+            "sources": [
+              "primary.html"
+            ],
+            "mean_um": "10.5",
+            "sd_um": "1.3",
+            "quotes": [
+              "a significant reduction in contraction displacement (10.5 ± 1.3 μm) was observed in the younger cohort"
+            ]
+          },
+          "OS_tomatidine": {
+            "status": "verified",
+            "sources": [
+              "primary.html"
+            ],
+            "mean_um": "7.8",
+            "sd_um": "0.6",
+            "quotes": [
+              "the older cohort did not show a significant difference in contraction compared to vehicle treated (7.8 ± 0.6 μm) (Figure 1B)"
+            ]
+          }
+        },
+        "figure_1B": {
+          "status": "verified",
+          "sources": [
+            "primary.html",
+            "fig1.jpg"
+          ],
+          "registered_reading": "In Fig. 1B the two middle bars labelled YA Tom and OS Ctrl sit just below 9 and just above 10 µm respectively. Both representations put the older treated mean below the older control mean; the bar bracket for OS Ctrl vs Tom is labelled ns. The printed magnitude is not a verified correction to the image. (sources.md)",
+          "quotes": [
+            "Bar graph indicates displacement values (μm) in myobundles during E-Stim in the absence and presence of tomatidine (n=5). Data are presented as mean ± SD."
+          ]
+        },
+        "OS_tomatidine_vs_control": {
+          "text": "lower (7.8 vs 8.7 µm)",
+          "figure_1B": "lower (registered reading)",
+          "authors_label": "ns (Fig. 1B bracket, registered reading)"
+        },
+        "middle_arms": "text gives OS control 8.7 and YA tomatidine 10.5 µm; the registered Fig. 1B reading places the bars labelled YA Tom and OS Ctrl just below 9 and just above 10 µm",
+        "linkage": "n = 5 plotted chips per arm; no public crosswalk to the three sequenced libraries (sources.md)"
+      },
+      "differential_expression": {
+        "text": {
+          "status": "verified",
+          "sources": [
+            "primary.html"
+          ],
+          "up": 12,
+          "down": 2,
+          "quotes": [
+            "treatment in OS-derived myobundles induced a significantly smaller number of DEGs, with only 12 increased and 2 decreased DEGs compared to ground controls (Figure 2B)"
+          ]
+        },
+        "figure_2": {
+          "status": "verified",
+          "sources": [
+            "fig2.jpg"
+          ],
+          "registered_reading": "Figure 2B labels the OS comparison as 21 up and 10 down; the Results text reports 12 up and two down. None of the three registered ligands is labelled in panel 2D. (brief.md)"
+        },
+        "note": "context only; independent of the FPKM sign computation (brief.md)"
+      },
+      "young_arm_rna": {
+        "status": "verified",
+        "sources": [
+          "primary.html"
+        ],
+        "note": "published YA RNA statement; context for the younger-arm section",
+        "quotes": [
+          "A marked 5-fold increase in IL-6 and 1.6-fold increase in IL-8/CXCL8 mRNA expression was observed in YA -derived samples following exercise-like electrical stimulation in the presence of tomatidine"
+        ]
+      },
+      "participants": {
+        "status": "verified",
+        "sources": [
+          "primary.html"
+        ],
+        "note": "no named donor allocation to arms",
+        "quotes": [
+          "who gave written informed consent to participate in this study (n = 5)"
+        ]
+      },
+      "claims_verified": "13 of 13"
+    },
+    "cross_assay": {
+      "role": "cross-assay",
+      "status": "completed",
+      "per_analyte": {
+        "IL6": {
+          "rna_sign": "negative",
+          "rna_difference_fpkm": -0.0033333333333333335,
+          "published_protein": "lower with tomatidine in OS",
+          "reading": "same direction: RNA and secreted protein both lower",
+          "sign_stability_nine_omissions": "unstable"
+        },
+        "CXCL8": {
+          "rna_sign": "positive",
+          "rna_difference_fpkm": 0.16,
+          "published_protein": "lower with tomatidine in OS",
+          "reading": "opposite direction: RNA higher, secreted protein lower",
+          "sign_stability_nine_omissions": "unstable"
+        },
+        "CCL2": {
+          "rna_sign": "positive",
+          "rna_difference_fpkm": 0.4066666666666667,
+          "published_protein": "lower with tomatidine in OS",
+          "reading": "opposite direction: RNA higher, secreted protein lower",
+          "sign_stability_nine_omissions": "unstable"
+        }
+      },
+      "all_three_same_direction": false,
+      "note": "arm-summary direction only: secretion is pooled conditioned media from three experiments normalized to array positive controls; no library, chip or donor pairing exists; published folds are direction references, not measured concentrations; agreement does not show that transcripts determine secretion or any individual response (brief.md WHY NOT, GOAL LINK)"
+    },
+    "runinfo": {
+      "role": "source check",
+      "status": "completed",
+      "runs": {
+        "GSM8974601": [
+          {
+            "Run": "SRR33475267",
+            "Experiment": "SRX28710641",
+            "Sample": "SRS24976632",
+            "BioSample": "SAMN48397320",
+            "LibraryName": "GSM8974601",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "54951973",
+            "bases": "16595495846",
+            "size_MB": "5410"
+          }
+        ],
+        "GSM8974602": [
+          {
+            "Run": "SRR33475266",
+            "Experiment": "SRX28710642",
+            "Sample": "SRS24976633",
+            "BioSample": "SAMN48397319",
+            "LibraryName": "GSM8974602",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "62095012",
+            "bases": "18752693624",
+            "size_MB": "6174"
+          }
+        ],
+        "GSM8974603": [
+          {
+            "Run": "SRR33475265",
+            "Experiment": "SRX28710643",
+            "Sample": "SRS24976634",
+            "BioSample": "SAMN48397318",
+            "LibraryName": "GSM8974603",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "58851763",
+            "bases": "17773232426",
+            "size_MB": "5870"
+          }
+        ],
+        "GSM8974604": [
+          {
+            "Run": "SRR33475264",
+            "Experiment": "SRX28710644",
+            "Sample": "SRS24976635",
+            "BioSample": "SAMN48397317",
+            "LibraryName": "GSM8974604",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "54768201",
+            "bases": "16539996702",
+            "size_MB": "5452"
+          }
+        ],
+        "GSM8974605": [
+          {
+            "Run": "SRR33475263",
+            "Experiment": "SRX28710645",
+            "Sample": "SRS24976636",
+            "BioSample": "SAMN48397316",
+            "LibraryName": "GSM8974605",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "56203485",
+            "bases": "16973452470",
+            "size_MB": "5541"
+          }
+        ],
+        "GSM8974606": [
+          {
+            "Run": "SRR33475262",
+            "Experiment": "SRX28710646",
+            "Sample": "SRS24976637",
+            "BioSample": "SAMN48397315",
+            "LibraryName": "GSM8974606",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "53969738",
+            "bases": "16298860876",
+            "size_MB": "5301"
+          }
+        ],
+        "GSM8974607": [
+          {
+            "Run": "SRR33475261",
+            "Experiment": "SRX28710647",
+            "Sample": "SRS24976638",
+            "BioSample": "SAMN48397314",
+            "LibraryName": "GSM8974607",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "59485417",
+            "bases": "17964595934",
+            "size_MB": "5922"
+          }
+        ],
+        "GSM8974608": [
+          {
+            "Run": "SRR33475260",
+            "Experiment": "SRX28710648",
+            "Sample": "SRS24976639",
+            "BioSample": "SAMN48397313",
+            "LibraryName": "GSM8974608",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "62243068",
+            "bases": "18797406536",
+            "size_MB": "6073"
+          }
+        ],
+        "GSM8974609": [
+          {
+            "Run": "SRR33475259",
+            "Experiment": "SRX28710649",
+            "Sample": "SRS24976640",
+            "BioSample": "SAMN48397312",
+            "LibraryName": "GSM8974609",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "57611692",
+            "bases": "17398730984",
+            "size_MB": "5648"
+          }
+        ],
+        "GSM8974610": [
+          {
+            "Run": "SRR33475258",
+            "Experiment": "SRX28710650",
+            "Sample": "SRS24976641",
+            "BioSample": "SAMN48397311",
+            "LibraryName": "GSM8974610",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "58720423",
+            "bases": "17733567746",
+            "size_MB": "5771"
+          }
+        ],
+        "GSM8974611": [
+          {
+            "Run": "SRR33475257",
+            "Experiment": "SRX28710651",
+            "Sample": "SRS24976642",
+            "BioSample": "SAMN48397310",
+            "LibraryName": "GSM8974611",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "65655151",
+            "bases": "19827855602",
+            "size_MB": "6451"
+          }
+        ],
+        "GSM8974612": [
+          {
+            "Run": "SRR33475256",
+            "Experiment": "SRX28710652",
+            "Sample": "SRS24976643",
+            "BioSample": "SAMN48397309",
+            "LibraryName": "GSM8974612",
+            "LibraryLayout": "PAIRED",
+            "Model": "Illumina NovaSeq X",
+            "spots": "55420777",
+            "bases": "16737074654",
+            "size_MB": "5540"
+          }
+        ]
+      },
+      "subject_fields": {
+        "Subject_ID": [
+          ""
+        ],
+        "Sex": [
+          ""
+        ],
+        "Disease": [
+          ""
+        ],
+        "Affection_Status": [
+          ""
+        ],
+        "Body_Site": [
+          ""
+        ]
+      },
+      "varying_columns": [
+        "BioSample",
+        "Experiment",
+        "LibraryName",
+        "LoadDate",
+        "ReadHash",
+        "ReleaseDate",
+        "Run",
+        "RunHash",
+        "Sample",
+        "SampleName",
+        "bases",
+        "download_path",
+        "size_MB",
+        "spots",
+        "spots_with_mates"
+      ],
+      "note": "a run or BioSample accession labels a submission, not a contributing person (sources.md)"
+    },
+    "biosample": {
+      "role": "source check",
+      "status": "completed",
+      "records": {
+        "GSM8974601": {
+          "accession": "SAMN48397320",
+          "sra": "SRS24976632",
+          "title": "YA myobudles, control, Day 21 replicate 1",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "YA control ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974602": {
+          "accession": "SAMN48397319",
+          "sra": "SRS24976633",
+          "title": "YA myobudles, control, Day 21 replicate 2",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "YA control ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974603": {
+          "accession": "SAMN48397318",
+          "sra": "SRS24976634",
+          "title": "YA myobudles, control, Day 21 replicate 3",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "YA control ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974604": {
+          "accession": "SAMN48397317",
+          "sra": "SRS24976635",
+          "title": "YA myobudles, tomatidine-treated, Day 21 replicate 1",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "YA treated ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974605": {
+          "accession": "SAMN48397316",
+          "sra": "SRS24976636",
+          "title": "YA myobudles, tomatidine-treated, Day 21 replicate 2",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "YA treated ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974606": {
+          "accession": "SAMN48397315",
+          "sra": "SRS24976637",
+          "title": "YA myobudles, tomatidine-treated, Day 21 replicate 3",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "YA treated ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974607": {
+          "accession": "SAMN48397314",
+          "sra": "SRS24976638",
+          "title": "OS myobudles, control, Day 21 replicate 1",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "OS control ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974608": {
+          "accession": "SAMN48397313",
+          "sra": "SRS24976639",
+          "title": "OS myobudles, control, Day 21 replicate 2",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "OS control ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974609": {
+          "accession": "SAMN48397312",
+          "sra": "SRS24976640",
+          "title": "OS myobudles, control, Day 21 replicate 3",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "OS control ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974610": {
+          "accession": "SAMN48397311",
+          "sra": "SRS24976641",
+          "title": "OS myobudles,tomatidine-treated, Day 21 replicate 1",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "OS treated ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974611": {
+          "accession": "SAMN48397310",
+          "sra": "SRS24976642",
+          "title": "OS myobudles,tomatidine-treated, Day 21 replicate 2",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "OS treated ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        },
+        "GSM8974612": {
+          "accession": "SAMN48397309",
+          "sra": "SRS24976643",
+          "title": "OS myobudles,tomatidine-treated, Day 21 replicate 3",
+          "attributes": {
+            "source_name": "muscle",
+            "tissue": "muscle",
+            "cell line": "Enriched CD56+ myoblasts",
+            "genotype": "Wild type ( cell line)",
+            "treatment": "OS treated ( EStim)",
+            "geo_loc_name": "missing",
+            "collection_date": "missing"
+          }
+        }
+      },
+      "varying_attributes": {
+        "treatment": [
+          "OS control ( EStim)",
+          "OS treated ( EStim)",
+          "YA control ( EStim)",
+          "YA treated ( EStim)"
+        ]
+      },
+      "note": "attributes reported verbatim; none is read as a donor key"
+    },
+    "failure_summary": {
+      "primary_integrity": [],
+      "secondary": [],
+      "cross_assay": [],
+      "optional_sources": []
+    }
+  }
+}

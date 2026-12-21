@@ -1,0 +1,1271 @@
+{
+  "exp_165_vienna_joint": {
+    "status": "completed",
+    "hypothesis": "H165A",
+    "outcome": "count of training recipients achieving all three measured criteria over twelve weeks",
+    "run_count": 1,
+    "seeds": [],
+    "source_checks_passed": false,
+    "qc": {
+      "fields": {
+        "mass_display_format": "F8.2",
+        "il6_display_format": "F8.1",
+        "treatment_labels": {
+          "0.0": "control",
+          "1.0": "intervention"
+        },
+        "visit_labels": {
+          "1": "Visit 1",
+          "2": "Visit 2"
+        }
+      },
+      "roster": {
+        "rows": 116,
+        "ids": 58,
+        "missing_ids": 0,
+        "rows_outside_registered_visits": 0,
+        "duplicate_id_visit_rows": 0,
+        "ids_with_changing_treatment": 0,
+        "treatment_values_outside_0_1": 0,
+        "per_visit": {
+          "visit1": {
+            "training": 35,
+            "social_support": 23
+          },
+          "visit2": {
+            "training": 35,
+            "social_support": 23
+          }
+        }
+      },
+      "companion_digest_matches": true,
+      "sppb_source_checks": {
+        "SPPB_Ges": {
+          "training": {
+            "printed_mean": 5.2,
+            "file_mean": 5.3428571428571425,
+            "values_available": 35,
+            "within_tolerance": false
+          },
+          "social_support": {
+            "printed_mean": 4.3,
+            "file_mean": 4.304347826086956,
+            "values_available": 23,
+            "within_tolerance": true
+          },
+          "source_compatible": false
+        },
+        "SPPB_Score": {
+          "training": {
+            "printed_mean": 5.2,
+            "file_mean": 5.371428571428571,
+            "values_available": 35,
+            "within_tolerance": false
+          },
+          "social_support": {
+            "printed_mean": 4.3,
+            "file_mean": 4.409090909090909,
+            "values_available": 22,
+            "within_tolerance": false
+          },
+          "source_compatible": false
+        }
+      },
+      "selected_sppb_total": null,
+      "il6_visit1_median_check": {
+        "training": {
+          "printed_median": 2.6,
+          "file_median": 2.8,
+          "values_available": 35,
+          "within_tolerance": false
+        },
+        "social_support": {
+          "printed_median": 2.6,
+          "file_median": 2.6,
+          "values_available": 23,
+          "within_tolerance": true
+        },
+        "passed": false
+      },
+      "sppb_total_agreement": {
+        "visit1": {
+          "both_present": 57,
+          "disagreements": 2,
+          "only_SPPB_Ges_present": 1,
+          "only_SPPB_Score_present": 0,
+          "both_missing": 0
+        },
+        "visit2": {
+          "both_present": 57,
+          "disagreements": 8,
+          "only_SPPB_Ges_present": 1,
+          "only_SPPB_Score_present": 0,
+          "both_missing": 0
+        }
+      },
+      "missing_and_malformed": {
+        "training_visit1": {
+          "SPPB_Ges": {
+            "rows": 35,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          },
+          "SPPB_Score": {
+            "rows": 35,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          },
+          "ASMM_WS": {
+            "rows": 35,
+            "missing": 3,
+            "malformed_treated_as_unknown": 0
+          },
+          "Interleukin6": {
+            "rows": 35,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          }
+        },
+        "training_visit2": {
+          "SPPB_Ges": {
+            "rows": 35,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          },
+          "SPPB_Score": {
+            "rows": 35,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          },
+          "ASMM_WS": {
+            "rows": 35,
+            "missing": 2,
+            "malformed_treated_as_unknown": 0
+          },
+          "Interleukin6": {
+            "rows": 35,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          }
+        },
+        "social_support_visit1": {
+          "SPPB_Ges": {
+            "rows": 23,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          },
+          "SPPB_Score": {
+            "rows": 23,
+            "missing": 1,
+            "malformed_treated_as_unknown": 0
+          },
+          "ASMM_WS": {
+            "rows": 23,
+            "missing": 2,
+            "malformed_treated_as_unknown": 0
+          },
+          "Interleukin6": {
+            "rows": 23,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          }
+        },
+        "social_support_visit2": {
+          "SPPB_Ges": {
+            "rows": 23,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          },
+          "SPPB_Score": {
+            "rows": 23,
+            "missing": 1,
+            "malformed_treated_as_unknown": 0
+          },
+          "ASMM_WS": {
+            "rows": 23,
+            "missing": 1,
+            "malformed_treated_as_unknown": 0
+          },
+          "Interleukin6": {
+            "rows": 23,
+            "missing": 0,
+            "malformed_treated_as_unknown": 0
+          }
+        }
+      },
+      "measurement_resolution": {
+        "SPPB_Ges": {
+          "finite_values": 116,
+          "decimal_places_needed": 0
+        },
+        "SPPB_Score": {
+          "finite_values": 114,
+          "decimal_places_needed": 0
+        },
+        "ASMM_WS": {
+          "finite_values": 108,
+          "decimal_places_needed": "more than 6"
+        },
+        "Interleukin6": {
+          "finite_values": 116,
+          "decimal_places_needed": 1
+        }
+      }
+    },
+    "primary": {
+      "classification": "uninterpretable",
+      "reason": "neither SPPB total reproduces both printed baseline means"
+    },
+    "sensitivities": {
+      "status": "not computed",
+      "reason": "neither SPPB total reproduces both printed baseline means"
+    },
+    "assigned_arm": {
+      "status": "not computed",
+      "reason": "neither SPPB total reproduces both printed baseline means"
+    },
+    "advisory_publication_checks": {
+      "note": "advisory comparisons with published aggregates; not gates",
+      "il6_rises_all_released": {
+        "published": 36,
+        "pairs_compared": 58,
+        "full_precision": 35,
+        "display_precision": 35,
+        "full_precision_rises_tied_at_display": 0,
+        "mismatches": [
+          "full_precision",
+          "display_precision"
+        ]
+      },
+      "social_support_visit2_il6_median": {
+        "published": 3.0,
+        "file": 3.0,
+        "values_available": 23,
+        "within_tolerance": true
+      }
+    },
+    "environment": {
+      "python": "3.13.12",
+      "machine": "x86_64",
+      "device": "CPU only",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "PyYAML": "6.0.2",
+      "pyreadstat": "1.3.8"
+    },
+    "provenance": {
+      "inputs_sha256": {
+        "inflammation": "f3c29e78bc9e6a17f624adccd4c94532c2c3fedc69fd92dad1d5566728704440",
+        "assignment": "9f3d7d2731646c1a90b742f0698ff7bb714b02a9e7d8c7f50ac64657663fd4a1"
+      },
+      "code_sha256": {
+        "measure.py": "a6fd71cbf4f3b8c2a09e42cac6951ea02d014ed129be61dcf8144f6b90787327",
+        "design.yaml": "03adedd1fffb272c1f7c125d60b505262530c30418bc870ba4aa9c28765183d6",
+        "brief.md": "85acf0087cde287153ebf35aa3fc436a9dc0bec8959b49befd029d5d312bdf12"
+      }
+    }
+  },
+  "exp_165_release_envelope": {
+    "status": "completed",
+    "hypothesis": "H165B",
+    "outcome": "outer count interval for recorded joint response across released definitions and visit ambiguity",
+    "run_count": 1,
+    "seeds": [],
+    "input_checks": {
+      "input_sha256": "f3c29e78bc9e6a17f624adccd4c94532c2c3fedc69fd92dad1d5566728704440",
+      "fields": {
+        "mass_display_format": "F8.2",
+        "il6_display_format": "F8.1",
+        "treatment_labels": {
+          "0.0": "control",
+          "1.0": "intervention"
+        },
+        "visit_labels": {
+          "1": "Visit 1",
+          "2": "Visit 2"
+        }
+      },
+      "roster": {
+        "rows": 116,
+        "ids": 58,
+        "missing_ids": 0,
+        "rows_outside_registered_visits": 0,
+        "duplicate_id_visit_rows": 0,
+        "ids_with_changing_treatment": 0,
+        "treatment_values_outside_0_1": 0,
+        "per_visit": {
+          "visit1": {
+            "training": 35,
+            "social_support": 23
+          },
+          "visit2": {
+            "training": 35,
+            "social_support": 23
+          }
+        }
+      }
+    },
+    "h165a_receipt": {
+      "sha256": "7dc9803ce8e1f980ddfc2a0afe3b964a684ffbe215808676ce88ba35b44ece4e",
+      "checks": {
+        "digest_matches_preflight_record": true,
+        "same_input_file": true,
+        "h165a_uninterpretable_without_joint_counts": true,
+        "sppb_total_disagreements_reproduced": true
+      },
+      "all_hold": true,
+      "sppb_total_agreement": {
+        "visit1": {
+          "both_present": 57,
+          "disagreements": 2,
+          "only_SPPB_Ges_present": 1,
+          "only_SPPB_Score_present": 0,
+          "both_missing": 0
+        },
+        "visit2": {
+          "both_present": 57,
+          "disagreements": 8,
+          "only_SPPB_Ges_present": 1,
+          "only_SPPB_Score_present": 0,
+          "both_missing": 0
+        }
+      }
+    },
+    "visit_order": {
+      "rule": "An anchor informs when the visit-2 repeated baseline and both measured visits are valid and positive, the measured visits differ, and the repeated value agrees with exactly one (weight within the registered tolerance; IL-6 and mass at display precision). Forward: a visit-1-only match and no visit-2-only match; reverse is the converse; mixed has both. Interpretable only if every arm has forward-supported people and fewer reverse- than forward-supported people.",
+      "by_arm": {
+        "training": {
+          "forward_supported": 34,
+          "reverse_supported": 0,
+          "mixed_evidence": 0,
+          "no_discriminating_anchor": 1
+        },
+        "social_support": {
+          "forward_supported": 23,
+          "reverse_supported": 0,
+          "mixed_evidence": 0,
+          "no_discriminating_anchor": 0
+        }
+      },
+      "endpoint_interpretable": true
+    },
+    "conservative_envelope": {
+      "classification": "strict majority excluded",
+      "majority_threshold": 18,
+      "note": "Per person, a component is met only if favorable under every admitted interpretation (either SPPB total used at both visits; display or full precision; IL-6 at 2.0 on both visits unknown) and failed only if unfavorable under all; missing or invalid values are unknown. People without forward-supported visit order are unknown on every component. Joint met needs all three met; joint possible needs none failed. Counts sum person-level bounds; possible = met + unknown.",
+      "training": {
+        "recipients": 35,
+        "definite_joint_successes": 2,
+        "definite_joint_failures": 32,
+        "unknown_joint_status": 1,
+        "possible_joint_successes": 3,
+        "proportion_range": [
+          0.05714285714285714,
+          0.08571428571428572
+        ],
+        "clopper_pearson_envelope": {
+          "confidence": 0.95,
+          "lower_limit_at_definite_count": 0.006996763628308792,
+          "upper_limit_at_possible_count": 0.23057501865896343,
+          "note": "conditional descriptive interval for comparable independent recipients only"
+        },
+        "components": {
+          "sppb_gain": {
+            "met": 19,
+            "failed": 14,
+            "unknown": 2,
+            "possible": 21
+          },
+          "mass": {
+            "met": 18,
+            "failed": 14,
+            "unknown": 3,
+            "possible": 21
+          },
+          "il6": {
+            "met": 12,
+            "failed": 21,
+            "unknown": 2,
+            "possible": 14
+          }
+        },
+        "complete_binary_patterns": {
+          "sppb_gain=1,mass=1,il6=1": 2,
+          "sppb_gain=1,mass=1,il6=0": 7,
+          "sppb_gain=1,mass=0,il6=1": 3,
+          "sppb_gain=1,mass=0,il6=0": 5,
+          "sppb_gain=0,mass=1,il6=1": 5,
+          "sppb_gain=0,mass=1,il6=0": 4,
+          "sppb_gain=0,mass=0,il6=1": 1,
+          "sppb_gain=0,mass=0,il6=0": 3
+        },
+        "incomplete_patterns": 5,
+        "sppb_gainers": {
+          "n": 19,
+          "joint_met": 2,
+          "joint_failed": 17,
+          "joint_unknown": 0
+        },
+        "percent_range": [
+          5.714285714285714,
+          8.571428571428571
+        ]
+      },
+      "social_support": {
+        "recipients": 23,
+        "definite_joint_successes": 2,
+        "definite_joint_failures": 20,
+        "unknown_joint_status": 1,
+        "possible_joint_successes": 3,
+        "proportion_range": [
+          0.08695652173913043,
+          0.13043478260869565
+        ],
+        "clopper_pearson_envelope": {
+          "confidence": 0.95,
+          "lower_limit_at_definite_count": 0.010709966037920975,
+          "upper_limit_at_possible_count": 0.3358891375371209,
+          "note": "conditional descriptive interval for comparable independent recipients only"
+        },
+        "components": {
+          "sppb_gain": {
+            "met": 10,
+            "failed": 9,
+            "unknown": 4,
+            "possible": 14
+          },
+          "mass": {
+            "met": 12,
+            "failed": 9,
+            "unknown": 2,
+            "possible": 14
+          },
+          "il6": {
+            "met": 7,
+            "failed": 14,
+            "unknown": 2,
+            "possible": 9
+          }
+        },
+        "complete_binary_patterns": {
+          "sppb_gain=1,mass=1,il6=1": 2,
+          "sppb_gain=1,mass=1,il6=0": 6,
+          "sppb_gain=1,mass=0,il6=1": 0,
+          "sppb_gain=1,mass=0,il6=0": 2,
+          "sppb_gain=0,mass=1,il6=1": 1,
+          "sppb_gain=0,mass=1,il6=0": 0,
+          "sppb_gain=0,mass=0,il6=1": 2,
+          "sppb_gain=0,mass=0,il6=0": 3
+        },
+        "incomplete_patterns": 7,
+        "sppb_gainers": {
+          "n": 10,
+          "joint_met": 2,
+          "joint_failed": 8,
+          "joint_unknown": 0
+        },
+        "percent_range": [
+          8.695652173913043,
+          13.043478260869565
+        ]
+      },
+      "whole_cohort": {
+        "recipients": 58,
+        "definite_joint_successes": 4,
+        "definite_joint_failures": 52,
+        "unknown_joint_status": 2,
+        "possible_joint_successes": 6,
+        "proportion_range": [
+          0.06896551724137931,
+          0.10344827586206896
+        ],
+        "clopper_pearson_envelope": {
+          "confidence": 0.95,
+          "lower_limit_at_definite_count": 0.019109311861204115,
+          "upper_limit_at_possible_count": 0.21168645779879758,
+          "note": "conditional descriptive interval for comparable independent recipients only"
+        },
+        "components": {
+          "sppb_gain": {
+            "met": 29,
+            "failed": 23,
+            "unknown": 6,
+            "possible": 35
+          },
+          "mass": {
+            "met": 30,
+            "failed": 23,
+            "unknown": 5,
+            "possible": 35
+          },
+          "il6": {
+            "met": 19,
+            "failed": 35,
+            "unknown": 4,
+            "possible": 23
+          }
+        },
+        "complete_binary_patterns": {
+          "sppb_gain=1,mass=1,il6=1": 4,
+          "sppb_gain=1,mass=1,il6=0": 13,
+          "sppb_gain=1,mass=0,il6=1": 3,
+          "sppb_gain=1,mass=0,il6=0": 7,
+          "sppb_gain=0,mass=1,il6=1": 6,
+          "sppb_gain=0,mass=1,il6=0": 4,
+          "sppb_gain=0,mass=0,il6=1": 3,
+          "sppb_gain=0,mass=0,il6=0": 6
+        },
+        "incomplete_patterns": 12,
+        "sppb_gainers": {
+          "n": 29,
+          "joint_met": 4,
+          "joint_failed": 25,
+          "joint_unknown": 0
+        },
+        "percent_range": [
+          6.896551724137931,
+          10.344827586206897
+        ]
+      }
+    },
+    "nominal_release_labels": {
+      "note": "One common policy for everyone, release visit labels as recorded, no visit-order qualification; IL-6 at 2.0 on both visits counts as stable. Descriptive only.",
+      "SPPB_Ges, display precision": {
+        "training": {
+          "recipients": 35,
+          "definite_joint_successes": 2,
+          "definite_joint_failures": 33,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 2,
+          "proportion_range": [
+            0.05714285714285714,
+            0.05714285714285714
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.006996763628308792,
+            "upper_limit_at_possible_count": 0.19157140634523892,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 19,
+              "failed": 16,
+              "unknown": 0,
+              "possible": 19
+            },
+            "mass": {
+              "met": 18,
+              "failed": 14,
+              "unknown": 3,
+              "possible": 21
+            },
+            "il6": {
+              "met": 14,
+              "failed": 21,
+              "unknown": 0,
+              "possible": 14
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 2,
+            "sppb_gain=1,mass=1,il6=0": 7,
+            "sppb_gain=1,mass=0,il6=1": 3,
+            "sppb_gain=1,mass=0,il6=0": 5,
+            "sppb_gain=0,mass=1,il6=1": 5,
+            "sppb_gain=0,mass=1,il6=0": 4,
+            "sppb_gain=0,mass=0,il6=1": 3,
+            "sppb_gain=0,mass=0,il6=0": 3
+          },
+          "incomplete_patterns": 3,
+          "sppb_gainers": {
+            "n": 19,
+            "joint_met": 2,
+            "joint_failed": 17,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            5.714285714285714,
+            5.714285714285714
+          ]
+        },
+        "social_support": {
+          "recipients": 23,
+          "definite_joint_successes": 2,
+          "definite_joint_failures": 21,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 2,
+          "proportion_range": [
+            0.08695652173913043,
+            0.08695652173913043
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.010709966037920975,
+            "upper_limit_at_possible_count": 0.2803793359094109,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 10,
+              "failed": 13,
+              "unknown": 0,
+              "possible": 10
+            },
+            "mass": {
+              "met": 12,
+              "failed": 9,
+              "unknown": 2,
+              "possible": 14
+            },
+            "il6": {
+              "met": 9,
+              "failed": 14,
+              "unknown": 0,
+              "possible": 9
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 2,
+            "sppb_gain=1,mass=1,il6=0": 6,
+            "sppb_gain=1,mass=0,il6=1": 0,
+            "sppb_gain=1,mass=0,il6=0": 2,
+            "sppb_gain=0,mass=1,il6=1": 3,
+            "sppb_gain=0,mass=1,il6=0": 1,
+            "sppb_gain=0,mass=0,il6=1": 3,
+            "sppb_gain=0,mass=0,il6=0": 4
+          },
+          "incomplete_patterns": 2,
+          "sppb_gainers": {
+            "n": 10,
+            "joint_met": 2,
+            "joint_failed": 8,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            8.695652173913043,
+            8.695652173913043
+          ]
+        }
+      },
+      "SPPB_Ges, full precision": {
+        "training": {
+          "recipients": 35,
+          "definite_joint_successes": 2,
+          "definite_joint_failures": 33,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 2,
+          "proportion_range": [
+            0.05714285714285714,
+            0.05714285714285714
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.006996763628308792,
+            "upper_limit_at_possible_count": 0.19157140634523892,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 19,
+              "failed": 16,
+              "unknown": 0,
+              "possible": 19
+            },
+            "mass": {
+              "met": 18,
+              "failed": 14,
+              "unknown": 3,
+              "possible": 21
+            },
+            "il6": {
+              "met": 14,
+              "failed": 21,
+              "unknown": 0,
+              "possible": 14
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 2,
+            "sppb_gain=1,mass=1,il6=0": 7,
+            "sppb_gain=1,mass=0,il6=1": 3,
+            "sppb_gain=1,mass=0,il6=0": 5,
+            "sppb_gain=0,mass=1,il6=1": 5,
+            "sppb_gain=0,mass=1,il6=0": 4,
+            "sppb_gain=0,mass=0,il6=1": 3,
+            "sppb_gain=0,mass=0,il6=0": 3
+          },
+          "incomplete_patterns": 3,
+          "sppb_gainers": {
+            "n": 19,
+            "joint_met": 2,
+            "joint_failed": 17,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            5.714285714285714,
+            5.714285714285714
+          ]
+        },
+        "social_support": {
+          "recipients": 23,
+          "definite_joint_successes": 2,
+          "definite_joint_failures": 21,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 2,
+          "proportion_range": [
+            0.08695652173913043,
+            0.08695652173913043
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.010709966037920975,
+            "upper_limit_at_possible_count": 0.2803793359094109,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 10,
+              "failed": 13,
+              "unknown": 0,
+              "possible": 10
+            },
+            "mass": {
+              "met": 12,
+              "failed": 9,
+              "unknown": 2,
+              "possible": 14
+            },
+            "il6": {
+              "met": 9,
+              "failed": 14,
+              "unknown": 0,
+              "possible": 9
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 2,
+            "sppb_gain=1,mass=1,il6=0": 6,
+            "sppb_gain=1,mass=0,il6=1": 0,
+            "sppb_gain=1,mass=0,il6=0": 2,
+            "sppb_gain=0,mass=1,il6=1": 3,
+            "sppb_gain=0,mass=1,il6=0": 1,
+            "sppb_gain=0,mass=0,il6=1": 3,
+            "sppb_gain=0,mass=0,il6=0": 4
+          },
+          "incomplete_patterns": 2,
+          "sppb_gainers": {
+            "n": 10,
+            "joint_met": 2,
+            "joint_failed": 8,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            8.695652173913043,
+            8.695652173913043
+          ]
+        }
+      },
+      "SPPB_Score, display precision": {
+        "training": {
+          "recipients": 35,
+          "definite_joint_successes": 2,
+          "definite_joint_failures": 33,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 2,
+          "proportion_range": [
+            0.05714285714285714,
+            0.05714285714285714
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.006996763628308792,
+            "upper_limit_at_possible_count": 0.19157140634523892,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 20,
+              "failed": 15,
+              "unknown": 0,
+              "possible": 20
+            },
+            "mass": {
+              "met": 18,
+              "failed": 14,
+              "unknown": 3,
+              "possible": 21
+            },
+            "il6": {
+              "met": 14,
+              "failed": 21,
+              "unknown": 0,
+              "possible": 14
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 2,
+            "sppb_gain=1,mass=1,il6=0": 7,
+            "sppb_gain=1,mass=0,il6=1": 4,
+            "sppb_gain=1,mass=0,il6=0": 5,
+            "sppb_gain=0,mass=1,il6=1": 5,
+            "sppb_gain=0,mass=1,il6=0": 4,
+            "sppb_gain=0,mass=0,il6=1": 2,
+            "sppb_gain=0,mass=0,il6=0": 3
+          },
+          "incomplete_patterns": 3,
+          "sppb_gainers": {
+            "n": 20,
+            "joint_met": 2,
+            "joint_failed": 18,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            5.714285714285714,
+            5.714285714285714
+          ]
+        },
+        "social_support": {
+          "recipients": 23,
+          "definite_joint_successes": 3,
+          "definite_joint_failures": 20,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 3,
+          "proportion_range": [
+            0.13043478260869565,
+            0.13043478260869565
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.02775150742279322,
+            "upper_limit_at_possible_count": 0.3358891375371209,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 13,
+              "failed": 9,
+              "unknown": 1,
+              "possible": 14
+            },
+            "mass": {
+              "met": 12,
+              "failed": 9,
+              "unknown": 2,
+              "possible": 14
+            },
+            "il6": {
+              "met": 9,
+              "failed": 14,
+              "unknown": 0,
+              "possible": 9
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 3,
+            "sppb_gain=1,mass=1,il6=0": 7,
+            "sppb_gain=1,mass=0,il6=1": 0,
+            "sppb_gain=1,mass=0,il6=0": 3,
+            "sppb_gain=0,mass=1,il6=1": 2,
+            "sppb_gain=0,mass=1,il6=0": 0,
+            "sppb_gain=0,mass=0,il6=1": 2,
+            "sppb_gain=0,mass=0,il6=0": 3
+          },
+          "incomplete_patterns": 3,
+          "sppb_gainers": {
+            "n": 13,
+            "joint_met": 3,
+            "joint_failed": 10,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            13.043478260869565,
+            13.043478260869565
+          ]
+        }
+      },
+      "SPPB_Score, full precision": {
+        "training": {
+          "recipients": 35,
+          "definite_joint_successes": 2,
+          "definite_joint_failures": 33,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 2,
+          "proportion_range": [
+            0.05714285714285714,
+            0.05714285714285714
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.006996763628308792,
+            "upper_limit_at_possible_count": 0.19157140634523892,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 20,
+              "failed": 15,
+              "unknown": 0,
+              "possible": 20
+            },
+            "mass": {
+              "met": 18,
+              "failed": 14,
+              "unknown": 3,
+              "possible": 21
+            },
+            "il6": {
+              "met": 14,
+              "failed": 21,
+              "unknown": 0,
+              "possible": 14
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 2,
+            "sppb_gain=1,mass=1,il6=0": 7,
+            "sppb_gain=1,mass=0,il6=1": 4,
+            "sppb_gain=1,mass=0,il6=0": 5,
+            "sppb_gain=0,mass=1,il6=1": 5,
+            "sppb_gain=0,mass=1,il6=0": 4,
+            "sppb_gain=0,mass=0,il6=1": 2,
+            "sppb_gain=0,mass=0,il6=0": 3
+          },
+          "incomplete_patterns": 3,
+          "sppb_gainers": {
+            "n": 20,
+            "joint_met": 2,
+            "joint_failed": 18,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            5.714285714285714,
+            5.714285714285714
+          ]
+        },
+        "social_support": {
+          "recipients": 23,
+          "definite_joint_successes": 3,
+          "definite_joint_failures": 20,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 3,
+          "proportion_range": [
+            0.13043478260869565,
+            0.13043478260869565
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.02775150742279322,
+            "upper_limit_at_possible_count": 0.3358891375371209,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 13,
+              "failed": 9,
+              "unknown": 1,
+              "possible": 14
+            },
+            "mass": {
+              "met": 12,
+              "failed": 9,
+              "unknown": 2,
+              "possible": 14
+            },
+            "il6": {
+              "met": 9,
+              "failed": 14,
+              "unknown": 0,
+              "possible": 9
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 3,
+            "sppb_gain=1,mass=1,il6=0": 7,
+            "sppb_gain=1,mass=0,il6=1": 0,
+            "sppb_gain=1,mass=0,il6=0": 3,
+            "sppb_gain=0,mass=1,il6=1": 2,
+            "sppb_gain=0,mass=1,il6=0": 0,
+            "sppb_gain=0,mass=0,il6=1": 2,
+            "sppb_gain=0,mass=0,il6=0": 3
+          },
+          "incomplete_patterns": 3,
+          "sppb_gainers": {
+            "n": 13,
+            "joint_met": 3,
+            "joint_failed": 10,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            13.043478260869565,
+            13.043478260869565
+          ]
+        }
+      }
+    },
+    "double_floor_unknown_sensitivity": {
+      "note": "Nominal display-precision tables with IL-6 at 2.0 on both visits unknown.",
+      "SPPB_Ges, display precision": {
+        "training": {
+          "recipients": 35,
+          "definite_joint_successes": 2,
+          "definite_joint_failures": 33,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 2,
+          "proportion_range": [
+            0.05714285714285714,
+            0.05714285714285714
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.006996763628308792,
+            "upper_limit_at_possible_count": 0.19157140634523892,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 19,
+              "failed": 16,
+              "unknown": 0,
+              "possible": 19
+            },
+            "mass": {
+              "met": 18,
+              "failed": 14,
+              "unknown": 3,
+              "possible": 21
+            },
+            "il6": {
+              "met": 12,
+              "failed": 21,
+              "unknown": 2,
+              "possible": 14
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 2,
+            "sppb_gain=1,mass=1,il6=0": 7,
+            "sppb_gain=1,mass=0,il6=1": 3,
+            "sppb_gain=1,mass=0,il6=0": 5,
+            "sppb_gain=0,mass=1,il6=1": 5,
+            "sppb_gain=0,mass=1,il6=0": 4,
+            "sppb_gain=0,mass=0,il6=1": 2,
+            "sppb_gain=0,mass=0,il6=0": 3
+          },
+          "incomplete_patterns": 4,
+          "sppb_gainers": {
+            "n": 19,
+            "joint_met": 2,
+            "joint_failed": 17,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            5.714285714285714,
+            5.714285714285714
+          ]
+        },
+        "social_support": {
+          "recipients": 23,
+          "definite_joint_successes": 2,
+          "definite_joint_failures": 21,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 2,
+          "proportion_range": [
+            0.08695652173913043,
+            0.08695652173913043
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.010709966037920975,
+            "upper_limit_at_possible_count": 0.2803793359094109,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 10,
+              "failed": 13,
+              "unknown": 0,
+              "possible": 10
+            },
+            "mass": {
+              "met": 12,
+              "failed": 9,
+              "unknown": 2,
+              "possible": 14
+            },
+            "il6": {
+              "met": 7,
+              "failed": 14,
+              "unknown": 2,
+              "possible": 9
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 2,
+            "sppb_gain=1,mass=1,il6=0": 6,
+            "sppb_gain=1,mass=0,il6=1": 0,
+            "sppb_gain=1,mass=0,il6=0": 2,
+            "sppb_gain=0,mass=1,il6=1": 2,
+            "sppb_gain=0,mass=1,il6=0": 1,
+            "sppb_gain=0,mass=0,il6=1": 2,
+            "sppb_gain=0,mass=0,il6=0": 4
+          },
+          "incomplete_patterns": 4,
+          "sppb_gainers": {
+            "n": 10,
+            "joint_met": 2,
+            "joint_failed": 8,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            8.695652173913043,
+            8.695652173913043
+          ]
+        }
+      },
+      "SPPB_Score, display precision": {
+        "training": {
+          "recipients": 35,
+          "definite_joint_successes": 2,
+          "definite_joint_failures": 33,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 2,
+          "proportion_range": [
+            0.05714285714285714,
+            0.05714285714285714
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.006996763628308792,
+            "upper_limit_at_possible_count": 0.19157140634523892,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 20,
+              "failed": 15,
+              "unknown": 0,
+              "possible": 20
+            },
+            "mass": {
+              "met": 18,
+              "failed": 14,
+              "unknown": 3,
+              "possible": 21
+            },
+            "il6": {
+              "met": 12,
+              "failed": 21,
+              "unknown": 2,
+              "possible": 14
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 2,
+            "sppb_gain=1,mass=1,il6=0": 7,
+            "sppb_gain=1,mass=0,il6=1": 4,
+            "sppb_gain=1,mass=0,il6=0": 5,
+            "sppb_gain=0,mass=1,il6=1": 5,
+            "sppb_gain=0,mass=1,il6=0": 4,
+            "sppb_gain=0,mass=0,il6=1": 1,
+            "sppb_gain=0,mass=0,il6=0": 3
+          },
+          "incomplete_patterns": 4,
+          "sppb_gainers": {
+            "n": 20,
+            "joint_met": 2,
+            "joint_failed": 18,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            5.714285714285714,
+            5.714285714285714
+          ]
+        },
+        "social_support": {
+          "recipients": 23,
+          "definite_joint_successes": 3,
+          "definite_joint_failures": 20,
+          "unknown_joint_status": 0,
+          "possible_joint_successes": 3,
+          "proportion_range": [
+            0.13043478260869565,
+            0.13043478260869565
+          ],
+          "clopper_pearson_envelope": {
+            "confidence": 0.95,
+            "lower_limit_at_definite_count": 0.02775150742279322,
+            "upper_limit_at_possible_count": 0.3358891375371209,
+            "note": "conditional descriptive interval for comparable independent recipients only"
+          },
+          "components": {
+            "sppb_gain": {
+              "met": 13,
+              "failed": 9,
+              "unknown": 1,
+              "possible": 14
+            },
+            "mass": {
+              "met": 12,
+              "failed": 9,
+              "unknown": 2,
+              "possible": 14
+            },
+            "il6": {
+              "met": 7,
+              "failed": 14,
+              "unknown": 2,
+              "possible": 9
+            }
+          },
+          "complete_binary_patterns": {
+            "sppb_gain=1,mass=1,il6=1": 3,
+            "sppb_gain=1,mass=1,il6=0": 7,
+            "sppb_gain=1,mass=0,il6=1": 0,
+            "sppb_gain=1,mass=0,il6=0": 3,
+            "sppb_gain=0,mass=1,il6=1": 1,
+            "sppb_gain=0,mass=1,il6=0": 0,
+            "sppb_gain=0,mass=0,il6=1": 2,
+            "sppb_gain=0,mass=0,il6=0": 3
+          },
+          "incomplete_patterns": 4,
+          "sppb_gainers": {
+            "n": 13,
+            "joint_met": 3,
+            "joint_failed": 10,
+            "joint_unknown": 0
+          },
+          "percent_range": [
+            13.043478260869565,
+            13.043478260869565
+          ]
+        }
+      }
+    },
+    "assigned_arm": {
+      "status": "not computed",
+      "reason": "H165A assigned-arm bounds stay not computed"
+    },
+    "environment": {
+      "python": "3.13.12",
+      "machine": "x86_64",
+      "device": "CPU only",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "PyYAML": "6.0.2",
+      "pyreadstat": "1.3.8"
+    },
+    "provenance": {
+      "input_sha256": "f3c29e78bc9e6a17f624adccd4c94532c2c3fedc69fd92dad1d5566728704440",
+      "code_sha256": {
+        "release_measure.py": "f1a9cb675f7f777cce45ff64e47b8611150106a5b7da7f669ef71f268387c2ba",
+        "measure.py": "a6fd71cbf4f3b8c2a09e42cac6951ea02d014ed129be61dcf8144f6b90787327",
+        "release_design.yaml": "60642bd070af06ca9f6e59ce87d5198ce4f7abf8f16fdf004e051c5ecac73a9a",
+        "release_brief.md": "2eeb153d38abd7f22f21c921b6ef0d212875ab861f673700093c3ec1e61aa277",
+        "design.yaml": "03adedd1fffb272c1f7c125d60b505262530c30418bc870ba4aa9c28765183d6"
+      }
+    }
+  }
+}

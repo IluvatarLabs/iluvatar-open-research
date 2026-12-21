@@ -1,0 +1,2681 @@
+{
+  "exp_160_feng": {
+    "status": "completed",
+    "hypotheses": [
+      "H160A",
+      "H160B"
+    ],
+    "registration_sha256": {
+      "brief.md": "809944c9cf535f0be4da83c092a929069be895f9cf6e070286e6eaba385ba8b7",
+      "design.yaml": "09c257db50f6af8f7573b26b0bf635c5d3c3516f3031ea49812a5bec5d8f13fa",
+      "inputs.sha256": "3762fac4bdf6d007369fe5a7af785f348a0c6223478731c6d3d825e7b56b576b"
+    },
+    "inputs": {
+      "article.xml": {
+        "source": "storage/inputs/article.xml",
+        "expected_sha256": "ba3789b8549ba40dda10b812138700ce9e8bb3825916d80f15540d53a8e47e82",
+        "bytes": 174266,
+        "sha256": "ba3789b8549ba40dda10b812138700ce9e8bb3825916d80f15540d53a8e47e82",
+        "status": "verified"
+      },
+      "Fig4.jpg": {
+        "source": "storage/inputs/Fig4.jpg",
+        "expected_sha256": "fb95c8c060260d73c38de3ea80882f4c7e285773ce2577b83719c4be42a85865",
+        "bytes": 255965,
+        "sha256": "fb95c8c060260d73c38de3ea80882f4c7e285773ce2577b83719c4be42a85865",
+        "status": "verified"
+      },
+      "source.zip": {
+        "source": "storage/inputs/source.zip",
+        "expected_sha256": "2ec9f68b95a7907f2c2bd61973380acc09f76324fdb4573d4815b75d1ff831ee",
+        "bytes": 6585210,
+        "sha256": "2ec9f68b95a7907f2c2bd61973380acc09f76324fdb4573d4815b75d1ff831ee",
+        "status": "verified"
+      },
+      "comparator.xml": {
+        "source": "storage/inputs/comparator.xml",
+        "expected_sha256": "de3316a8b4153bf875f5ca8901e18718202e496bcc88e99ea99bea97358bbf74",
+        "bytes": 114999,
+        "sha256": "de3316a8b4153bf875f5ca8901e18718202e496bcc88e99ea99bea97358bbf74",
+        "status": "verified"
+      },
+      "supp3.pdf": {
+        "source": "storage/inputs/supp3.pdf",
+        "expected_sha256": "b21b9563c9b7dcea49d460ab985f456ca1db31deb74e6eff70ee177fbea1544a",
+        "bytes": 2232963,
+        "sha256": "b21b9563c9b7dcea49d460ab985f456ca1db31deb74e6eff70ee177fbea1544a",
+        "status": "verified"
+      }
+    },
+    "session": {
+      "started_utc": "2026-11-26T08:54:41.828661+00:00",
+      "provider": "local",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "cpu_affinity": [
+        0
+      ],
+      "gpu": "unused (CPU only)",
+      "cuda": "unused (CPU only)",
+      "packages": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.2",
+        "statsmodels": "0.14.6",
+        "openpyxl": "3.1.5",
+        "PyYAML": "6.0.2"
+      },
+      "source_sha256": {
+        "measure.py": "2880483639332abd8d567fd2822ba3311d339368aadf9a4f1c812ae68a26eac5"
+      },
+      "seeds": [],
+      "runs": 1,
+      "deterministic": true,
+      "finished_utc": "2026-11-26T08:54:52.186236+00:00"
+    },
+    "workbook": {
+      "archive": "storage/inputs/source.zip",
+      "member": "Source data/Source data-Fig.4.xlsx",
+      "member_bytes": 336855,
+      "member_sha256": "1aa517e4d0e0498bfc8f3ce7544b25c3767d92bdba08ab676040773c2685e38f",
+      "status": "completed"
+    },
+    "endpoints": {
+      "grip_female": {
+        "status": "completed",
+        "sheet": "Fig.4b",
+        "sex": "female",
+        "age_months": 23,
+        "unit": "N/g",
+        "unit_label": "Normalized forelimb  strength (N/g)",
+        "age_source": "Fig.4b column A",
+        "sex_source": "Fig.4b block label",
+        "contextual": false,
+        "arms": {
+          "sedentary": {
+            "n": 22,
+            "mean": 0.08125224545454546,
+            "sd": 0.008188099931621281,
+            "median": 0.0800946,
+            "min": 0.0666667,
+            "max": 0.0937831,
+            "entries": [
+              {
+                "cell": "Fig.4b!B7",
+                "value": 0.0883333
+              },
+              {
+                "cell": "Fig.4b!C7",
+                "value": 0.0923642
+              },
+              {
+                "cell": "Fig.4b!D7",
+                "value": 0.0893082
+              },
+              {
+                "cell": "Fig.4b!E7",
+                "value": 0.0722449
+              },
+              {
+                "cell": "Fig.4b!F7",
+                "value": 0.0806785
+              },
+              {
+                "cell": "Fig.4b!G7",
+                "value": 0.0795107
+              },
+              {
+                "cell": "Fig.4b!H7",
+                "value": 0.0878151
+              },
+              {
+                "cell": "Fig.4b!I7",
+                "value": 0.0735254
+              },
+              {
+                "cell": "Fig.4b!J7",
+                "value": 0.0670886
+              },
+              {
+                "cell": "Fig.4b!K7",
+                "value": 0.0918403
+              },
+              {
+                "cell": "Fig.4b!L7",
+                "value": 0.0787105
+              },
+              {
+                "cell": "Fig.4b!M7",
+                "value": 0.0781931
+              },
+              {
+                "cell": "Fig.4b!N7",
+                "value": 0.0937831
+              },
+              {
+                "cell": "Fig.4b!O7",
+                "value": 0.0867841
+              },
+              {
+                "cell": "Fig.4b!P7",
+                "value": 0.0793522
+              },
+              {
+                "cell": "Fig.4b!Q7",
+                "value": 0.0900327
+              },
+              {
+                "cell": "Fig.4b!R7",
+                "value": 0.0859779
+              },
+              {
+                "cell": "Fig.4b!S7",
+                "value": 0.0752076
+              },
+              {
+                "cell": "Fig.4b!T7",
+                "value": 0.0728788
+              },
+              {
+                "cell": "Fig.4b!U7",
+                "value": 0.0824859
+              },
+              {
+                "cell": "Fig.4b!V7",
+                "value": 0.0747676
+              },
+              {
+                "cell": "Fig.4b!W7",
+                "value": 0.0666667
+              }
+            ]
+          },
+          "exercise": {
+            "n": 25,
+            "mean": 0.081998548,
+            "sd": 0.011758458223449194,
+            "median": 0.0860697,
+            "min": 0.0623364,
+            "max": 0.1112094,
+            "entries": [
+              {
+                "cell": "Fig.4b!B13",
+                "value": 0.0922118
+              },
+              {
+                "cell": "Fig.4b!C13",
+                "value": 0.0757672
+              },
+              {
+                "cell": "Fig.4b!D13",
+                "value": 0.0830556
+              },
+              {
+                "cell": "Fig.4b!E13",
+                "value": 0.0863578
+              },
+              {
+                "cell": "Fig.4b!F13",
+                "value": 0.0860697
+              },
+              {
+                "cell": "Fig.4b!G13",
+                "value": 0.0753968
+              },
+              {
+                "cell": "Fig.4b!H13",
+                "value": 0.0909722
+              },
+              {
+                "cell": "Fig.4b!I13",
+                "value": 0.0882195
+              },
+              {
+                "cell": "Fig.4b!J13",
+                "value": 0.0883065
+              },
+              {
+                "cell": "Fig.4b!K13",
+                "value": 0.0954876
+              },
+              {
+                "cell": "Fig.4b!L13",
+                "value": 0.0641098
+              },
+              {
+                "cell": "Fig.4b!M13",
+                "value": 0.0866667
+              },
+              {
+                "cell": "Fig.4b!N13",
+                "value": 0.0688218
+              },
+              {
+                "cell": "Fig.4b!O13",
+                "value": 0.0827731
+              },
+              {
+                "cell": "Fig.4b!P13",
+                "value": 0.0700258
+              },
+              {
+                "cell": "Fig.4b!Q13",
+                "value": 0.063388
+              },
+              {
+                "cell": "Fig.4b!R13",
+                "value": 0.0893082
+              },
+              {
+                "cell": "Fig.4b!S13",
+                "value": 0.0876053
+              },
+              {
+                "cell": "Fig.4b!T13",
+                "value": 0.1112094
+              },
+              {
+                "cell": "Fig.4b!U13",
+                "value": 0.090847
+              },
+              {
+                "cell": "Fig.4b!V13",
+                "value": 0.0811881
+              },
+              {
+                "cell": "Fig.4b!W13",
+                "value": 0.0702768
+              },
+              {
+                "cell": "Fig.4b!X13",
+                "value": 0.0623364
+              },
+              {
+                "cell": "Fig.4b!Y13",
+                "value": 0.0698507
+              },
+              {
+                "cell": "Fig.4b!Z13",
+                "value": 0.0897119
+              }
+            ]
+          }
+        },
+        "difference": 0.0007463025454545469,
+        "se": 0.0029288142148138478,
+        "df": 42.86296266544265,
+        "t": 0.25481389078206423,
+        "p_zero": 0.800085488659016,
+        "ci95": [
+          -0.005160760379481388,
+          0.006653365470390454
+        ],
+        "ci_bonferroni": [
+          -0.007148315431828428,
+          0.008640920522737494
+        ],
+        "difference_percent_of_sedentary_mean": 0.9185008257673903,
+        "bonferroni_coverage": 0.99,
+        "half_width_95": 0.005907062924935921,
+        "half_width_bonferroni": 0.00789461797728296,
+        "half_width_bonferroni_percent_of_sedentary_mean": 9.716184375112942,
+        "margin": 0.01,
+        "aim": "above",
+        "margin_percent_of_sedentary_mean": 12.307352177232136,
+        "decision": "EXCLUDES",
+        "decision_interval": "two-sided Bonferroni Welch, strict margin",
+        "point_margin_met": false,
+        "single_entry_omission": {
+          "coverage": 0.99,
+          "n_omissions": 47,
+          "n_failed": 0,
+          "difference_min": -0.00047081628787878915,
+          "difference_max": 0.001565558712121204,
+          "decision_changes": [],
+          "runs": [
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!B7",
+              "value": 0.0883333,
+              "difference": 0.0010834956190476225,
+              "df": 42.7241413391917,
+              "ci_bonferroni": [
+                -0.0068945775913637625,
+                0.00906156882945898
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!C7",
+              "value": 0.0923642,
+              "difference": 0.001275443238095239,
+              "df": 42.30991646157291,
+              "ci_bonferroni": [
+                -0.006622463601125851,
+                0.009173350077316329
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!D7",
+              "value": 0.0893082,
+              "difference": 0.0011299194285714353,
+              "df": 42.64634220126375,
+              "ci_bonferroni": [
+                -0.006832044645596664,
+                0.009091883502739534
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!E7",
+              "value": 0.0722449,
+              "difference": 0.0003173813333333386,
+              "df": 42.557564058957645,
+              "ci_bonferroni": [
+                -0.007626848005386379,
+                0.008261610672053056
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!F7",
+              "value": 0.0806785,
+              "difference": 0.0007189813333333406,
+              "df": 42.96683190269441,
+              "ci_bonferroni": [
+                -0.007313378904339838,
+                0.008751341571006491
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!G7",
+              "value": 0.0795107,
+              "difference": 0.0006633718095238189,
+              "df": 42.954432321941695,
+              "ci_bonferroni": [
+                -0.007366045338682313,
+                0.008692788957729895
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!H7",
+              "value": 0.0878151,
+              "difference": 0.0010588194285714309,
+              "df": 42.76044737198947,
+              "ci_bonferroni": [
+                -0.006926967642826663,
+                0.009044606499969497
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!I7",
+              "value": 0.0735254,
+              "difference": 0.00037835752380953325,
+              "df": 42.674039570248844,
+              "ci_bonferroni": [
+                -0.00758927806372571,
+                0.008345993111344749
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!J7",
+              "value": 0.0670886,
+              "difference": 7.184323809523996e-05,
+              "df": 41.796751333338904,
+              "ci_bonferroni": [
+                -0.007741457368477877,
+                0.007885143844668357
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!K7",
+              "value": 0.0918403,
+              "difference": 0.001250495619047623,
+              "df": 42.378721255183066,
+              "ci_bonferroni": [
+                -0.006659857191710559,
+                0.009160848429805777
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!L7",
+              "value": 0.0787105,
+              "difference": 0.0006252670476190464,
+              "df": 42.93858803166046,
+              "ci_bonferroni": [
+                -0.0074004186665189205,
+                0.008650952761756986
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!M7",
+              "value": 0.0781931,
+              "difference": 0.0006006289523809577,
+              "df": 42.92508176892856,
+              "ci_bonferroni": [
+                -0.0074219013545356,
+                0.008623159259297488
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!N7",
+              "value": 0.0937831,
+              "difference": 0.0013430099047619104,
+              "df": 42.0967736631995,
+              "ci_bonferroni": [
+                -0.00651813418563512,
+                0.009204153995158913
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!O7",
+              "value": 0.0867841,
+              "difference": 0.0010097241904761939,
+              "df": 42.82296636157725,
+              "ci_bonferroni": [
+                -0.0069896608810642545,
+                0.009009109262016615
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!P7",
+              "value": 0.0793522,
+              "difference": 0.0006558241904761897,
+              "df": 42.951773993631726,
+              "ci_bonferroni": [
+                -0.007372964628206833,
+                0.008684613009159185
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!Q7",
+              "value": 0.0900327,
+              "difference": 0.0011644194285714282,
+              "df": 42.579950112592236,
+              "ci_bonferroni": [
+                -0.0067842202356153646,
+                0.009113059092758193
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!R7",
+              "value": 0.0859779,
+              "difference": 0.0009713337142857187,
+              "df": 42.86337184993057,
+              "ci_bonferroni": [
+                -0.0070370644822461605,
+                0.00897973191081757
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!S7",
+              "value": 0.0752076,
+              "difference": 0.00045846228571429226,
+              "df": 42.793443259150564,
+              "ci_bonferroni": [
+                -0.007534450370288959,
+                0.008451374941717488
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!T7",
+              "value": 0.0728788,
+              "difference": 0.00034756704761905455,
+              "df": 42.61818340777618,
+              "ci_bonferroni": [
+                -0.007608700119337657,
+                0.008303834214575739
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!U7",
+              "value": 0.0824859,
+              "difference": 0.0008050480000000027,
+              "df": 42.961372880923896,
+              "ci_bonferroni": [
+                -0.007226014011146635,
+                0.008836110011146613
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!V7",
+              "value": 0.0747676,
+              "difference": 0.0004375099047619069,
+              "df": 42.76563587564059,
+              "ci_bonferroni": [
+                -0.007549390260136228,
+                0.008424410069660014
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!W7",
+              "value": 0.0666667,
+              "difference": 5.175276190476363e-05,
+              "df": 41.708515441610714,
+              "ci_bonferroni": [
+                -0.007748218991464396,
+                0.007851724515273896
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!B13",
+              "value": 0.0922118,
+              "difference": 0.0003207503787878707,
+              "df": 41.07088654352682,
+              "ci_bonferroni": [
+                -0.007719762412870739,
+                0.008361263170446508
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!C13",
+              "value": 0.0757672,
+              "difference": 0.0010059420454545387,
+              "df": 40.874530839860654,
+              "ci_bonferroni": [
+                -0.0070923159203855595,
+                0.009104200011294637
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!D13",
+              "value": 0.0830556,
+              "difference": 0.0007022587121212065,
+              "df": 40.76171750327024,
+              "ci_bonferroni": [
+                -0.007429099880849346,
+                0.00883361730509176
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!E13",
+              "value": 0.0863578,
+              "difference": 0.0005646670454545477,
+              "df": 40.81519021578372,
+              "ci_bonferroni": [
+                -0.007551007188228475,
+                0.008680341279137542
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!F13",
+              "value": 0.0860697,
+              "difference": 0.0005766712121212103,
+              "df": 40.80792543152933,
+              "ci_bonferroni": [
+                -0.007541134384791948,
+                0.008694476809034369
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!G13",
+              "value": 0.0753968,
+              "difference": 0.001021375378787881,
+              "df": 40.88876683527161,
+              "ci_bonferroni": [
+                -0.007072702398638338,
+                0.0091154531562141
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!H13",
+              "value": 0.0909722,
+              "difference": 0.000372400378787871,
+              "df": 40.999512151462696,
+              "ci_bonferroni": [
+                -0.0076891268533397315,
+                0.008433927610915501
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!I13",
+              "value": 0.0882195,
+              "difference": 0.0004870962121212019,
+              "df": 40.87414318254008,
+              "ci_bonferroni": [
+                -0.007611275572110296,
+                0.008585467996352727
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!J13",
+              "value": 0.0883065,
+              "difference": 0.0004834712121212087,
+              "df": 40.877407369782965,
+              "ci_bonferroni": [
+                -0.007613942169520594,
+                0.008580884593763011
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!K13",
+              "value": 0.0954876,
+              "difference": 0.0001842587121212158,
+              "df": 41.30406360601697,
+              "ci_bonferroni": [
+                -0.007787329923644814,
+                0.008155847347887218
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!L13",
+              "value": 0.0641098,
+              "difference": 0.001491667045454545,
+              "df": 41.717460359695416,
+              "ci_bonferroni": [
+                -0.006356135744404606,
+                0.009339469835313696
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!M13",
+              "value": 0.0866667,
+              "difference": 0.0005517962121212028,
+              "df": 40.8235323695898,
+              "ci_bonferroni": [
+                -0.0075614303687552425,
+                0.008665022792997676
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!N13",
+              "value": 0.0688218,
+              "difference": 0.001295333712121205,
+              "df": 41.27905407705513,
+              "ci_bonferroni": [
+                -0.0066836712365648775,
+                0.009274338660807315
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!O13",
+              "value": 0.0827731,
+              "difference": 0.0007140295454545476,
+              "df": 40.760171453711905,
+              "ci_bonferroni": [
+                -0.007417782411355345,
+                0.00884584150226444
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!P13",
+              "value": 0.0700258,
+              "difference": 0.0012451670454545483,
+              "df": 41.18810763022844,
+              "ci_bonferroni": [
+                -0.006760755393446949,
+                0.009251089484356045
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!Q13",
+              "value": 0.063388,
+              "difference": 0.0015217420454545494,
+              "df": 41.795866062434435,
+              "ci_bonferroni": [
+                -0.006302255194696916,
+                0.009345739285606015
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!R13",
+              "value": 0.0893082,
+              "difference": 0.00044173371212120893,
+              "df": 40.918271024405854,
+              "ci_bonferroni": [
+                -0.007643677871569294,
+                0.008527145295811712
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!S13",
+              "value": 0.0876053,
+              "difference": 0.0005126878787878736,
+              "df": 40.85239318798374,
+              "ci_bonferroni": [
+                -0.007592068896599868,
+                0.008617444654175615
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!T13",
+              "value": 0.1112094,
+              "difference": -0.00047081628787878915,
+              "df": 43.1961073429545,
+              "ci_bonferroni": [
+                -0.007824815020547497,
+                0.006883182444789917
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!U13",
+              "value": 0.090847,
+              "difference": 0.00037761704545453967,
+              "df": 40.99281874513715,
+              "ci_bonferroni": [
+                -0.00768587932262252,
+                0.0084411134135316
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!V13",
+              "value": 0.0811881,
+              "difference": 0.0007800712121212028,
+              "df": 40.76034145106293,
+              "ci_bonferroni": [
+                -0.007351690894928237,
+                0.008911833319170642
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!W13",
+              "value": 0.0702768,
+              "difference": 0.0012347087121212103,
+              "df": 41.17024500054372,
+              "ci_bonferroni": [
+                -0.006776491756349607,
+                0.009245909180592028
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!X13",
+              "value": 0.0623364,
+              "difference": 0.001565558712121204,
+              "df": 41.91516066472416,
+              "ci_bonferroni": [
+                -0.006221955950645156,
+                0.009353073374887564
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!Y13",
+              "value": 0.0698507,
+              "difference": 0.0012524628787878717,
+              "df": 41.20079318601082,
+              "ci_bonferroni": [
+                -0.0067497095798077535,
+                0.009254635337383497
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!Z13",
+              "value": 0.0897119,
+              "difference": 0.0004249128787878753,
+              "df": 40.9364475621954,
+              "ci_bonferroni": [
+                -0.007655157801299191,
+                0.008504983558874914
+              ],
+              "decision": "EXCLUDES"
+            }
+          ]
+        }
+      },
+      "grip_male": {
+        "status": "completed",
+        "sheet": "Fig.4b",
+        "sex": "male",
+        "age_months": 23,
+        "unit": "N/g",
+        "unit_label": "Normalized forelimb  strength (N/g)",
+        "age_source": "Fig.4b column A",
+        "sex_source": "Fig.4b block label",
+        "contextual": false,
+        "arms": {
+          "sedentary": {
+            "n": 25,
+            "mean": 0.0705857944,
+            "sd": 0.013973683907957748,
+            "median": 0.07179487,
+            "min": 0.04302326,
+            "max": 0.0973903,
+            "entries": [
+              {
+                "cell": "Fig.4b!B19",
+                "value": 0.07179487
+              },
+              {
+                "cell": "Fig.4b!C19",
+                "value": 0.07425743
+              },
+              {
+                "cell": "Fig.4b!D19",
+                "value": 0.07592593
+              },
+              {
+                "cell": "Fig.4b!E19",
+                "value": 0.06066176
+              },
+              {
+                "cell": "Fig.4b!F19",
+                "value": 0.06688742
+              },
+              {
+                "cell": "Fig.4b!G19",
+                "value": 0.08043478
+              },
+              {
+                "cell": "Fig.4b!H19",
+                "value": 0.0554878
+              },
+              {
+                "cell": "Fig.4b!I19",
+                "value": 0.06977612
+              },
+              {
+                "cell": "Fig.4b!J19",
+                "value": 0.04302326
+              },
+              {
+                "cell": "Fig.4b!K19",
+                "value": 0.05378788
+              },
+              {
+                "cell": "Fig.4b!L19",
+                "value": 0.05582192
+              },
+              {
+                "cell": "Fig.4b!M19",
+                "value": 0.05328947
+              },
+              {
+                "cell": "Fig.4b!N19",
+                "value": 0.05536232
+              },
+              {
+                "cell": "Fig.4b!O19",
+                "value": 0.0973903
+              },
+              {
+                "cell": "Fig.4b!P19",
+                "value": 0.094579
+              },
+              {
+                "cell": "Fig.4b!Q19",
+                "value": 0.0728571
+              },
+              {
+                "cell": "Fig.4b!R19",
+                "value": 0.0787778
+              },
+              {
+                "cell": "Fig.4b!S19",
+                "value": 0.0970256
+              },
+              {
+                "cell": "Fig.4b!T19",
+                "value": 0.0795818
+              },
+              {
+                "cell": "Fig.4b!U19",
+                "value": 0.0696252
+              },
+              {
+                "cell": "Fig.4b!V19",
+                "value": 0.0734954
+              },
+              {
+                "cell": "Fig.4b!W19",
+                "value": 0.0708889
+              },
+              {
+                "cell": "Fig.4b!X19",
+                "value": 0.0781566
+              },
+              {
+                "cell": "Fig.4b!Y19",
+                "value": 0.077534
+              },
+              {
+                "cell": "Fig.4b!Z19",
+                "value": 0.0582222
+              }
+            ]
+          },
+          "exercise": {
+            "n": 25,
+            "mean": 0.0682778656,
+            "sd": 0.005878701304474825,
+            "median": 0.06794814,
+            "min": 0.05983216,
+            "max": 0.07869302,
+            "entries": [
+              {
+                "cell": "Fig.4b!B25",
+                "value": 0.06344695
+              },
+              {
+                "cell": "Fig.4b!C25",
+                "value": 0.06457135
+              },
+              {
+                "cell": "Fig.4b!D25",
+                "value": 0.06286027
+              },
+              {
+                "cell": "Fig.4b!E25",
+                "value": 0.07610693
+              },
+              {
+                "cell": "Fig.4b!F25",
+                "value": 0.07465146
+              },
+              {
+                "cell": "Fig.4b!G25",
+                "value": 0.06216333
+              },
+              {
+                "cell": "Fig.4b!H25",
+                "value": 0.07362673
+              },
+              {
+                "cell": "Fig.4b!I25",
+                "value": 0.07869302
+              },
+              {
+                "cell": "Fig.4b!J25",
+                "value": 0.07313637
+              },
+              {
+                "cell": "Fig.4b!K25",
+                "value": 0.06206187
+              },
+              {
+                "cell": "Fig.4b!L25",
+                "value": 0.06694668
+              },
+              {
+                "cell": "Fig.4b!M25",
+                "value": 0.06356579
+              },
+              {
+                "cell": "Fig.4b!N25",
+                "value": 0.07266665
+              },
+              {
+                "cell": "Fig.4b!O25",
+                "value": 0.07233314
+              },
+              {
+                "cell": "Fig.4b!P25",
+                "value": 0.06064162
+              },
+              {
+                "cell": "Fig.4b!Q25",
+                "value": 0.06305057
+              },
+              {
+                "cell": "Fig.4b!R25",
+                "value": 0.0762526
+              },
+              {
+                "cell": "Fig.4b!S25",
+                "value": 0.06419473
+              },
+              {
+                "cell": "Fig.4b!T25",
+                "value": 0.07383777
+              },
+              {
+                "cell": "Fig.4b!U25",
+                "value": 0.07293535
+              },
+              {
+                "cell": "Fig.4b!V25",
+                "value": 0.06933333
+              },
+              {
+                "cell": "Fig.4b!W25",
+                "value": 0.05983216
+              },
+              {
+                "cell": "Fig.4b!X25",
+                "value": 0.06794814
+              },
+              {
+                "cell": "Fig.4b!Y25",
+                "value": 0.06040392
+              },
+              {
+                "cell": "Fig.4b!Z25",
+                "value": 0.07168591
+              }
+            ]
+          }
+        },
+        "difference": -0.0023079287999999976,
+        "se": 0.0030319826581743595,
+        "df": 32.237338799625114,
+        "t": -0.7611945911952054,
+        "p_zero": 0.4520734105561428,
+        "ci95": [
+          -0.008482092630209832,
+          0.003866235030209864
+        ],
+        "ci_bonferroni": [
+          -0.0106071180989271,
+          0.005991260498927132
+        ],
+        "difference_percent_of_sedentary_mean": -3.269678863315304,
+        "bonferroni_coverage": 0.99,
+        "half_width_95": 0.006174163830209849,
+        "half_width_bonferroni": 0.008299189298927116,
+        "half_width_bonferroni_percent_of_sedentary_mean": 11.757591409819304,
+        "margin": 0.01,
+        "aim": "above",
+        "margin_percent_of_sedentary_mean": 14.167156557495654,
+        "decision": "EXCLUDES",
+        "decision_interval": "two-sided Bonferroni Welch, strict margin",
+        "point_margin_met": false,
+        "single_entry_omission": {
+          "coverage": 0.99,
+          "n_omissions": 50,
+          "n_failed": 0,
+          "difference_min": -0.0034563677333333265,
+          "difference_max": -0.0011910744000000056,
+          "decision_changes": [],
+          "runs": [
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!B19",
+              "value": 0.07179487,
+              "difference": -0.0022575506499999953,
+              "df": 30.331539672313937,
+              "ci_bonferroni": [
+                -0.010890454536300026,
+                0.006375353236300035
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!C19",
+              "value": 0.07425743,
+              "difference": -0.002154943983333338,
+              "df": 30.35027384158526,
+              "ci_bonferroni": [
+                -0.010777568669661586,
+                0.0064676807029949105
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!D19",
+              "value": 0.07592593,
+              "difference": -0.0020854231500000014,
+              "df": 30.373842314704792,
+              "ci_bonferroni": [
+                -0.010695171501455897,
+                0.006524325201455895
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!E19",
+              "value": 0.06066176,
+              "difference": -0.0027214302333333357,
+              "df": 30.485477367675486,
+              "ci_bonferroni": [
+                -0.011271011973716674,
+                0.005828151507050003
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!F19",
+              "value": 0.06688742,
+              "difference": -0.00246202773333333,
+              "df": 30.350581784618846,
+              "ci_bonferroni": [
+                -0.011084483781871216,
+                0.006160428315204528
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!G19",
+              "value": 0.08043478,
+              "difference": -0.001897554400000001,
+              "df": 30.483075683978086,
+              "ci_bonferroni": [
+                -0.010448416445300328,
+                0.006653307645300326
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!H19",
+              "value": 0.0554878,
+              "difference": -0.0029370118999999945,
+              "df": 30.70092808831511,
+              "ci_bonferroni": [
+                -0.011374171212032966,
+                0.0055001474120329776
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!I19",
+              "value": 0.06977612,
+              "difference": -0.0023416652333333315,
+              "df": 30.330286225531285,
+              "ci_bonferroni": [
+                -0.010975258268714599,
+                0.006291927802047936
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!J19",
+              "value": 0.04302326,
+              "difference": -0.0034563677333333265,
+              "df": 31.727615987631943,
+              "ci_bonferroni": [
+                -0.011415700772928262,
+                0.004502965306261609
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!K19",
+              "value": 0.05378788,
+              "difference": -0.0030078419000000023,
+              "df": 30.794775627445556,
+              "ci_bonferroni": [
+                -0.011397483718945828,
+                0.0053817999189458236
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!L19",
+              "value": 0.05582192,
+              "difference": -0.002923090233333328,
+              "df": 30.683896851294943,
+              "ci_bonferroni": [
+                -0.01136896531105871,
+                0.005522784844392026
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!M19",
+              "value": 0.05328947,
+              "difference": -0.0030286089833333335,
+              "df": 30.824645579704526,
+              "ci_bonferroni": [
+                -0.01140330489505261,
+                0.005346086928385943
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!N19",
+              "value": 0.05536232,
+              "difference": -0.0029422402333333375,
+              "df": 30.707441972662078,
+              "ci_bonferroni": [
+                -0.011376073630408335,
+                0.00549159316374166
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!O19",
+              "value": 0.0973903,
+              "difference": -0.0011910744000000056,
+              "df": 31.638735425881144,
+              "ci_bonferroni": [
+                -0.009188424492208061,
+                0.006806275692208078
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!P19",
+              "value": 0.094579,
+              "difference": -0.0013082118999999948,
+              "df": 31.343775450928536,
+              "ci_bonferroni": [
+                -0.009435973699812422,
+                0.006819549899812432
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!Q19",
+              "value": 0.0728571,
+              "difference": -0.0022132910666666644,
+              "df": 30.337292256944,
+              "ci_bonferroni": [
+                -0.010843034416999306,
+                0.006416452283665977
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!R19",
+              "value": 0.0787778,
+              "difference": -0.0019665952333333264,
+              "df": 30.435011467519722,
+              "ci_bonferroni": [
+                -0.010543209130340982,
+                0.006610018663674302
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!S19",
+              "value": 0.0970256,
+              "difference": -0.0012062702333333342,
+              "df": 31.597456615444294,
+              "ci_bonferroni": [
+                -0.009221473068937787,
+                0.006808932602271119
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!T19",
+              "value": 0.0795818,
+              "difference": -0.0019330952333333346,
+              "df": 30.457155734547168,
+              "ci_bonferroni": [
+                -0.010497813935994804,
+                0.006631623469328135
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!U19",
+              "value": 0.0696252,
+              "difference": -0.0023479535666666718,
+              "df": 30.330701515746586,
+              "ci_bonferroni": [
+                -0.010981318254670672,
+                0.006285411121337356
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!V19",
+              "value": 0.0734954,
+              "difference": -0.0021866952333333273,
+              "df": 30.342445452925517,
+              "ci_bonferroni": [
+                -0.01081361049677465,
+                0.006440220030107996
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!W19",
+              "value": 0.0708889,
+              "difference": -0.002295299399999992,
+              "df": 30.329410155152665,
+              "ci_bonferroni": [
+                -0.010929374206113403,
+                0.0063387754061134186
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!X19",
+              "value": 0.0781566,
+              "difference": -0.001992478566666664,
+              "df": 30.41939791055237,
+              "ci_bonferroni": [
+                -0.010577511368476945,
+                0.006592554235143617
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!Y19",
+              "value": 0.077534,
+              "difference": -0.0020184202333333318,
+              "df": 30.405040454904764,
+              "ci_bonferroni": [
+                -0.010611217993994091,
+                0.0065743775273274276
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4b!Z19",
+              "value": 0.0582222,
+              "difference": -0.0028230785666666647,
+              "df": 30.5745201434476,
+              "ci_bonferroni": [
+                -0.0113256206101368,
+                0.005679463476803471
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!B25",
+              "value": 0.06344695,
+              "difference": -0.0021066406499999912,
+              "df": 32.61363072663143,
+              "ci_bonferroni": [
+                -0.01043414898366583,
+                0.006220867683665875
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!C25",
+              "value": 0.06457135,
+              "difference": -0.0021534906499999923,
+              "df": 32.71252504460265,
+              "ci_bonferroni": [
+                -0.010487580685885406,
+                0.006180599385885421
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!D25",
+              "value": 0.06286027,
+              "difference": -0.0020821956499999933,
+              "df": 32.5515475324753,
+              "ci_bonferroni": [
+                -0.010405583263312312,
+                0.006241191963312354
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!E25",
+              "value": 0.07610693,
+              "difference": -0.0026341398166666585,
+              "df": 32.219913854626775,
+              "ci_bonferroni": [
+                -0.010935657471841737,
+                0.005667377838508448
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!F25",
+              "value": 0.07465146,
+              "difference": -0.002573495233333334,
+              "df": 32.43486393614599,
+              "ci_bonferroni": [
+                -0.010889160954219974,
+                0.005742170487553362
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!G25",
+              "value": 0.06216333,
+              "difference": -0.002053156483333332,
+              "df": 32.468390644395214,
+              "ci_bonferroni": [
+                -0.010371037896533155,
+                0.006264724929866546
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!H25",
+              "value": 0.07362673,
+              "difference": -0.0025307981499999993,
+              "df": 32.55919417347959,
+              "ci_bonferroni": [
+                -0.01085469284365169,
+                0.0057930965436517184
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!I25",
+              "value": 0.07869302,
+              "difference": -0.002741893566666667,
+              "df": 31.724714701783657,
+              "ci_bonferroni": [
+                -0.011011183674849118,
+                0.0055273965415158395
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!J25",
+              "value": 0.07313637,
+              "difference": -0.0025103664833333317,
+              "df": 32.61087281644545,
+              "ci_bonferroni": [
+                -0.010837691582153777,
+                0.005816958615487141
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!K25",
+              "value": 0.06206187,
+              "difference": -0.002048928983333337,
+              "df": 32.45542934011682,
+              "ci_bonferroni": [
+                -0.010365953528452355,
+                0.0062680955617857095
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!L25",
+              "value": 0.06694668,
+              "difference": -0.0022524627333333352,
+              "df": 32.83540992618526,
+              "ci_bonferroni": [
+                -0.010594761742256016,
+                0.006089836275589374
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!M25",
+              "value": 0.06356579,
+              "difference": -0.0021115923166666606,
+              "df": 32.62532863016103,
+              "ci_bonferroni": [
+                -0.010439878043553638,
+                0.006216693410220344
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!N25",
+              "value": 0.07266665,
+              "difference": -0.0024907948166666694,
+              "df": 32.65565908003529,
+              "ci_bonferroni": [
+                -0.010821097593272908,
+                0.005839507959939597
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!O25",
+              "value": 0.07233314,
+              "difference": -0.002476898566666663,
+              "df": 32.68466566917838,
+              "ci_bonferroni": [
+                -0.010809132271048391,
+                0.0058553351377150925
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!P25",
+              "value": 0.06064162,
+              "difference": -0.001989751900000003,
+              "df": 32.25099875208016,
+              "ci_bonferroni": [
+                -0.010293309481858215,
+                0.006313805681858237
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!Q25",
+              "value": 0.06305057,
+              "difference": -0.0020901248166666636,
+              "df": 32.572476271424875,
+              "ci_bonferroni": [
+                -0.010414900607121974,
+                0.006234650973788674
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!R25",
+              "value": 0.0762526,
+              "difference": -0.002640209399999996,
+              "df": 32.19589835064732,
+              "ci_bonferroni": [
+                -0.010940152448562874,
+                0.00565973364856291
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!S25",
+              "value": 0.06419473,
+              "difference": -0.002137798149999995,
+              "df": 32.68233107724527,
+              "ci_bonferroni": [
+                -0.010469876374323658,
+                0.006194280074323669
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!T25",
+              "value": 0.07383777,
+              "difference": -0.0025395914833333255,
+              "df": 32.53539935483152,
+              "ci_bonferroni": [
+                -0.010861908666676816,
+                0.005782725700010193
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!U25",
+              "value": 0.07293535,
+              "difference": -0.002501990649999994,
+              "df": 32.63060333929632,
+              "ci_bonferroni": [
+                -0.010830627011115097,
+                0.005826645711115137
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!V25",
+              "value": 0.06933333,
+              "difference": -0.0023519064833333325,
+              "df": 32.84215497222093,
+              "ci_bonferroni": [
+                -0.010694657068215405,
+                0.005990844101548768
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!W25",
+              "value": 0.05983216,
+              "difference": -0.001956024399999992,
+              "df": 32.115111416588974,
+              "ci_bonferroni": [
+                -0.010250679431125223,
+                0.0063386306311252385
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!X25",
+              "value": 0.06794814,
+              "difference": -0.0022941902333333264,
+              "df": 32.85245664221709,
+              "ci_bonferroni": [
+                -0.010637630708123217,
+                0.006049250241456592
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!Y25",
+              "value": 0.06040392,
+              "difference": -0.0019798477333333314,
+              "df": 32.21256344950932,
+              "ci_bonferroni": [
+                -0.010280883321001319,
+                0.0063211878543346835
+              ],
+              "decision": "EXCLUDES"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4b!Z25",
+              "value": 0.07168591,
+              "difference": -0.002449930650000001,
+              "df": 32.73436369342432,
+              "ci_bonferroni": [
+                -0.01078547706130603,
+                0.005885615761306083
+              ],
+              "decision": "EXCLUDES"
+            }
+          ]
+        }
+      },
+      "matrix_female": {
+        "status": "completed",
+        "sheet": "Fig.4g",
+        "sex": "female",
+        "age_months": 25,
+        "unit": "percentage points of collagen per fibre volume",
+        "unit_label": "Collagen volume fraction (%)",
+        "sex_source": "Fig.4g row label",
+        "age_source": "design.yaml (25 mo) from the Fig. 4g panel label; the worksheet carries no age",
+        "contextual": false,
+        "arms": {
+          "sedentary": {
+            "n": 6,
+            "mean": 1.7532353333333335,
+            "sd": 0.22090435416411938,
+            "median": 1.7341175,
+            "min": 1.464118,
+            "max": 2.116471,
+            "entries": [
+              {
+                "cell": "Fig.4g!B3",
+                "value": 1.850588
+              },
+              {
+                "cell": "Fig.4g!C3",
+                "value": 2.116471
+              },
+              {
+                "cell": "Fig.4g!D3",
+                "value": 1.464118
+              },
+              {
+                "cell": "Fig.4g!E3",
+                "value": 1.718235
+              },
+              {
+                "cell": "Fig.4g!F3",
+                "value": 1.62
+              },
+              {
+                "cell": "Fig.4g!G3",
+                "value": 1.75
+              }
+            ]
+          },
+          "exercise": {
+            "n": 6,
+            "mean": 1.159902,
+            "sd": 0.1745172220544437,
+            "median": 1.145,
+            "min": 0.967059,
+            "max": 1.447059,
+            "entries": [
+              {
+                "cell": "Fig.4g!B4",
+                "value": 1.230588
+              },
+              {
+                "cell": "Fig.4g!C4",
+                "value": 1.447059
+              },
+              {
+                "cell": "Fig.4g!D4",
+                "value": 1.078235
+              },
+              {
+                "cell": "Fig.4g!E4",
+                "value": 1.211765
+              },
+              {
+                "cell": "Fig.4g!F4",
+                "value": 1.024706
+              },
+              {
+                "cell": "Fig.4g!G4",
+                "value": 0.967059
+              }
+            ]
+          }
+        },
+        "difference": -0.5933333333333335,
+        "se": 0.11493113480273502,
+        "df": 9.491604024897095,
+        "t": -5.16251174541795,
+        "p_zero": 0.0005006084221221883,
+        "ci95": [
+          -0.8512873419189296,
+          -0.3353793247477369
+        ],
+        "ci_bonferroni": [
+          -0.9619967943544085,
+          -0.22466987231225805
+        ],
+        "difference_percent_of_sedentary_mean": -33.84219574249968,
+        "bonferroni_coverage": 0.99,
+        "half_width_95": 0.25795400858559636,
+        "half_width_bonferroni": 0.3686634610210753,
+        "half_width_bonferroni_percent_of_sedentary_mean": 21.02760844547634,
+        "margin": 0.5,
+        "aim": "below",
+        "margin_percent_of_sedentary_mean": 28.518704277387364,
+        "decision": "SUPPORTS",
+        "decision_interval": "two-sided Bonferroni Welch, strict margin",
+        "point_margin_met": true,
+        "single_entry_omission": {
+          "coverage": 0.99,
+          "n_omissions": 12,
+          "n_failed": 0,
+          "difference_min": -0.6511568000000001,
+          "difference_max": -0.5206862000000001,
+          "decision_changes": [],
+          "runs": [
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!B3",
+              "value": 1.850588,
+              "difference": -0.5738628000000001,
+              "df": 7.161958659283906,
+              "ci_bonferroni": [
+                -1.022728128531397,
+                -0.1249974714686034
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!C3",
+              "value": 2.116471,
+              "difference": -0.5206862000000001,
+              "df": 8.99364987749982,
+              "ci_bonferroni": [
+                -0.8351430793515557,
+                -0.20622932064844451
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!D3",
+              "value": 1.464118,
+              "difference": -0.6511568000000001,
+              "df": 8.32461223991073,
+              "ci_bonferroni": [
+                -1.018516223142064,
+                -0.2837973768579364
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!E3",
+              "value": 1.718235,
+              "difference": -0.6003334,
+              "df": 7.060035556754522,
+              "ci_bonferroni": [
+                -1.0579894721964989,
+                -0.1426773278035008
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!F3",
+              "value": 1.62,
+              "difference": -0.6199804,
+              "df": 7.269684633363113,
+              "ci_bonferroni": [
+                -1.0599633220205045,
+                -0.17999747797949556
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!G3",
+              "value": 1.75,
+              "difference": -0.5939804,
+              "df": 7.045485935552963,
+              "ci_bonferroni": [
+                -1.0529243571660096,
+                -0.1350364428339898
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!B4",
+              "value": 1.230588,
+              "difference": -0.6074705333333335,
+              "df": 8.969342080635528,
+              "ci_bonferroni": [
+                -1.0117343403290011,
+                -0.20320672633766534
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!C4",
+              "value": 1.447059,
+              "difference": -0.6507647333333335,
+              "df": 7.771794485339214,
+              "ci_bonferroni": [
+                -1.002456970587282,
+                -0.29907249607938463
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!D4",
+              "value": 1.078235,
+              "difference": -0.5769999333333335,
+              "df": 8.976161459793776,
+              "ci_bonferroni": [
+                -0.9798703405742633,
+                -0.17412952609240334
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!E4",
+              "value": 1.211765,
+              "difference": -0.6037059333333334,
+              "df": 8.958728837664507,
+              "ci_bonferroni": [
+                -1.0098990218393278,
+                -0.19751284482733872
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!F4",
+              "value": 1.024706,
+              "difference": -0.5662941333333333,
+              "df": 8.999993784272144,
+              "ci_bonferroni": [
+                -0.9596519920363886,
+                -0.17293627463027766
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!G4",
+              "value": 0.967059,
+              "difference": -0.5547647333333334,
+              "df": 8.922899473190183,
+              "ci_bonferroni": [
+                -0.9334113315635071,
+                -0.17611813510315932
+              ],
+              "decision": "SUPPORTS"
+            }
+          ]
+        }
+      },
+      "matrix_male": {
+        "status": "completed",
+        "sheet": "Fig.4g",
+        "sex": "male",
+        "age_months": 24,
+        "unit": "percentage points of collagen per fibre volume",
+        "unit_label": "Collagen volume fraction (%)",
+        "sex_source": "Fig.4g row label",
+        "age_source": "design.yaml (24 mo) from the Fig. 4g panel label; the worksheet carries no age",
+        "contextual": false,
+        "arms": {
+          "sedentary": {
+            "n": 6,
+            "mean": 2.4356861666666667,
+            "sd": 0.4793089945279211,
+            "median": 2.4349999999999996,
+            "min": 1.804706,
+            "max": 2.961176,
+            "entries": [
+              {
+                "cell": "Fig.4g!B5",
+                "value": 2.149412
+              },
+              {
+                "cell": "Fig.4g!C5",
+                "value": 2.720588
+              },
+              {
+                "cell": "Fig.4g!D5",
+                "value": 2.961176
+              },
+              {
+                "cell": "Fig.4g!E5",
+                "value": 2.098235
+              },
+              {
+                "cell": "Fig.4g!F5",
+                "value": 1.804706
+              },
+              {
+                "cell": "Fig.4g!G5",
+                "value": 2.88
+              }
+            ]
+          },
+          "exercise": {
+            "n": 6,
+            "mean": 1.5815685,
+            "sd": 0.25499825288323064,
+            "median": 1.652647,
+            "min": 1.195882,
+            "max": 1.874706,
+            "entries": [
+              {
+                "cell": "Fig.4g!B6",
+                "value": 1.195882
+              },
+              {
+                "cell": "Fig.4g!C6",
+                "value": 1.62
+              },
+              {
+                "cell": "Fig.4g!D6",
+                "value": 1.874706
+              },
+              {
+                "cell": "Fig.4g!E6",
+                "value": 1.752941
+              },
+              {
+                "cell": "Fig.4g!F6",
+                "value": 1.685294
+              },
+              {
+                "cell": "Fig.4g!G6",
+                "value": 1.360588
+              }
+            ]
+          }
+        },
+        "difference": -0.8541176666666668,
+        "se": 0.2216458215294793,
+        "df": 7.6204464068638105,
+        "t": -3.85352478459905,
+        "p_zero": 0.005324020311426209,
+        "ci95": [
+          -1.369699125803358,
+          -0.33853620752997426
+        ],
+        "ci_bonferroni": [
+          -1.6087166536631905,
+          -0.09951867967014172
+        ],
+        "difference_percent_of_sedentary_mean": -35.066819295342995,
+        "bonferroni_coverage": 0.99,
+        "half_width_95": 0.5155814591366918,
+        "half_width_bonferroni": 0.7545989869965244,
+        "half_width_bonferroni_percent_of_sedentary_mean": 30.980961230700057,
+        "margin": 0.5,
+        "aim": "below",
+        "margin_percent_of_sedentary_mean": 20.528096223671948,
+        "decision": "SUPPORTS",
+        "decision_interval": "two-sided Bonferroni Welch, strict margin",
+        "point_margin_met": true,
+        "single_entry_omission": {
+          "coverage": 0.99,
+          "n_omissions": 12,
+          "n_failed": 0,
+          "difference_min": -0.9803137,
+          "difference_max": -0.7490196999999998,
+          "decision_changes": [],
+          "runs": [
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!B5",
+              "value": 2.149412,
+              "difference": -0.9113725000000001,
+              "df": 5.629425421414846,
+              "ci_bonferroni": [
+                -1.8703048415679655,
+                0.04755984156796644
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!C5",
+              "value": 2.720588,
+              "difference": -0.7971373000000002,
+              "df": 5.6280340126235515,
+              "ci_bonferroni": [
+                -1.7565308425914312,
+                0.16225624259143134
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!D5",
+              "value": 2.961176,
+              "difference": -0.7490196999999998,
+              "df": 6.061804840847465,
+              "ci_bonferroni": [
+                -1.5885093822512197,
+                0.09046998225122038
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!E5",
+              "value": 2.098235,
+              "difference": -0.9216079000000001,
+              "df": 5.6881019031083735,
+              "ci_bonferroni": [
+                -1.8616233021510264,
+                0.01840750215102749
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!F5",
+              "value": 1.804706,
+              "difference": -0.9803137,
+              "df": 6.462368202205129,
+              "ci_bonferroni": [
+                -1.7389358306284761,
+                -0.22169156937152246
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4g!G5",
+              "value": 2.88,
+              "difference": -0.7652549,
+              "df": 5.862730448280843,
+              "ci_bonferroni": [
+                -1.654460050596135,
+                0.12395025059613651
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!B6",
+              "value": 1.195882,
+              "difference": -0.7769803666666666,
+              "df": 6.786873125411739,
+              "ci_bonferroni": [
+                -1.5324962588206865,
+                -0.021464474512646214
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!C6",
+              "value": 1.62,
+              "difference": -0.8618039666666668,
+              "df": 8.270655194746482,
+              "ci_bonferroni": [
+                -1.6374285538489697,
+                -0.08617937948436316
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!D6",
+              "value": 1.874706,
+              "difference": -0.9127451666666666,
+              "df": 7.528360243740674,
+              "ci_bonferroni": [
+                -1.672217926518261,
+                -0.1532724068150717
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!E6",
+              "value": 1.752941,
+              "difference": -0.8883921666666668,
+              "df": 8.05843811725006,
+              "ci_bonferroni": [
+                -1.657658808853832,
+                -0.11912552447950053
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!F6",
+              "value": 1.685294,
+              "difference": -0.8748627666666666,
+              "df": 8.203582285329444,
+              "ci_bonferroni": [
+                -1.648277203285797,
+                -0.10144833004753573
+              ],
+              "decision": "SUPPORTS"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4g!G6",
+              "value": 1.360588,
+              "difference": -0.8099215666666666,
+              "df": 7.891182821315529,
+              "ci_bonferroni": [
+                -1.5752989136638744,
+                -0.04454421966945776
+              ],
+              "decision": "SUPPORTS"
+            }
+          ]
+        }
+      },
+      "specific_force_male": {
+        "status": "completed",
+        "sheet": "Fig.4d",
+        "sex": "male",
+        "age_months": 16,
+        "unit": "N/cm2",
+        "unit_label": "Specific force (N/cm2)",
+        "frequency_hz": 200,
+        "sex_source": "Fig.4d header",
+        "age_source": "design.yaml (16 mo); the worksheet carries no age",
+        "contextual": true,
+        "arms": {
+          "sedentary": {
+            "n": 6,
+            "mean": 17.529157833333333,
+            "sd": 0.9720239677724861,
+            "median": 17.875675,
+            "min": 15.996,
+            "max": 18.6381,
+            "entries": [
+              {
+                "cell": "Fig.4d!B11",
+                "value": 17.79048
+              },
+              {
+                "cell": "Fig.4d!C11",
+                "value": 16.741667
+              },
+              {
+                "cell": "Fig.4d!D11",
+                "value": 18.04783
+              },
+              {
+                "cell": "Fig.4d!E11",
+                "value": 17.96087
+              },
+              {
+                "cell": "Fig.4d!F11",
+                "value": 15.996
+              },
+              {
+                "cell": "Fig.4d!G11",
+                "value": 18.6381
+              }
+            ]
+          },
+          "exercise": {
+            "n": 6,
+            "mean": 20.373310166666666,
+            "sd": 2.3675882612025614,
+            "median": 19.2957855,
+            "min": 18.384,
+            "max": 24.5,
+            "entries": [
+              {
+                "cell": "Fig.4d!H11",
+                "value": 18.85
+              },
+              {
+                "cell": "Fig.4d!I11",
+                "value": 19.188
+              },
+              {
+                "cell": "Fig.4d!J11",
+                "value": 24.5
+              },
+              {
+                "cell": "Fig.4d!K11",
+                "value": 18.384
+              },
+              {
+                "cell": "Fig.4d!L11",
+                "value": 21.91429
+              },
+              {
+                "cell": "Fig.4d!M11",
+                "value": 19.403571
+              }
+            ]
+          }
+        },
+        "difference": 2.8441523333333336,
+        "se": 1.0448528419916634,
+        "df": 6.638984967577199,
+        "t": 2.722060197407231,
+        "p_zero": 0.031244061196163818,
+        "ci95": [
+          0.3459699119404389,
+          5.342334754726228
+        ],
+        "ci_bonferroni": [
+          -0.881034014123729,
+          6.569338680790397
+        ],
+        "difference_percent_of_sedentary_mean": 16.225265128966505,
+        "bonferroni_coverage": 0.99,
+        "half_width_95": 2.4981824213928947,
+        "half_width_bonferroni": 3.725186347457063,
+        "half_width_bonferroni_percent_of_sedentary_mean": 21.251370903702362,
+        "margin": 2.0,
+        "aim": "above",
+        "margin_percent_of_sedentary_mean": 11.409561252262861,
+        "decision": "UNRESOLVED",
+        "decision_interval": "two-sided Bonferroni Welch, strict margin",
+        "point_margin_met": true,
+        "single_entry_omission": {
+          "coverage": 0.99,
+          "n_omissions": 12,
+          "n_failed": 0,
+          "difference_min": 2.0188143666666676,
+          "difference_max": 3.242014366666666,
+          "decision_changes": [],
+          "runs": [
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4d!B11",
+              "value": 17.79048,
+              "difference": 2.8964167666666647,
+              "df": 7.234873481505695,
+              "ci_bonferroni": [
+                -0.8415215976749049,
+                6.634355131008235
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4d!C11",
+              "value": 16.741667,
+              "difference": 2.686654166666667,
+              "df": 6.962061143203406,
+              "ci_bonferroni": [
+                -1.0456107570434585,
+                6.418919090376793
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4d!D11",
+              "value": 18.04783,
+              "difference": 2.9478867666666666,
+              "df": 7.1379129331589874,
+              "ci_bonferroni": [
+                -0.7873020275620752,
+                6.683075560895409
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4d!E11",
+              "value": 17.96087,
+              "difference": 2.9304947666666656,
+              "df": 7.178153507910737,
+              "ci_bonferroni": [
+                -0.8057353844118764,
+                6.666724917745208
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4d!F11",
+              "value": 15.996,
+              "difference": 2.537520766666667,
+              "df": 5.992865699373966,
+              "ci_bonferroni": [
+                -1.2258859490578748,
+                6.3009274823912085
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "sedentary",
+              "cell": "Fig.4d!G11",
+              "value": 18.6381,
+              "difference": 3.0659407666666674,
+              "df": 6.638841819408869,
+              "ci_bonferroni": [
+                -0.6677117435774913,
+                6.7995932769108265
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4d!H11",
+              "value": 18.85,
+              "difference": 3.1488143666666666,
+              "df": 4.998148474236306,
+              "ci_bonferroni": [
+                -1.6562978705177454,
+                7.9539266038510785
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4d!I11",
+              "value": 19.188,
+              "difference": 3.081214366666668,
+              "df": 4.956988675658324,
+              "ci_bonferroni": [
+                -1.8369841938321345,
+                7.99941292716547
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4d!J11",
+              "value": 24.5,
+              "difference": 2.0188143666666676,
+              "df": 7.038136456521198,
+              "ci_bonferroni": [
+                -0.5410478870624047,
+                4.578676620395733
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4d!K11",
+              "value": 18.384,
+              "difference": 3.242014366666666,
+              "df": 5.081159371545178,
+              "ci_bonferroni": [
+                -1.3551509380413886,
+                7.839179671374728
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4d!L11",
+              "value": 21.91429,
+              "difference": 2.5359563666666673,
+              "df": 5.000692513745803,
+              "ci_bonferroni": [
+                -2.2623976520459177,
+                7.334310385379252
+              ],
+              "decision": "UNRESOLVED"
+            },
+            {
+              "omitted_arm": "exercise",
+              "cell": "Fig.4d!M11",
+              "value": 19.403571,
+              "difference": 3.0381001666666663,
+              "df": 4.937360375695779,
+              "ci_bonferroni": [
+                -1.9366495492592213,
+                8.012849882592555
+              ],
+              "decision": "UNRESOLVED"
+            }
+          ]
+        }
+      }
+    },
+    "preconditions": {
+      "storage": "CIFS-backed native production cwd and output",
+      "unit": "One deposited entry per reported biological replicate (grip: mouse mean of five pulls); intervals are conditional on independent animals per entry. Tank, cage, litter and cross-assay identity are unknown. No outlier exclusion or imputation.",
+      "cells": "Workbook positions identify arms only; no cross-panel or cross-age pairing."
+    },
+    "design": {
+      "iteration": 160,
+      "experiment": "exp_160_feng",
+      "pursuit": "G3BD",
+      "hypotheses": [
+        "H160A",
+        "H160B"
+      ],
+      "contrast": "exercise minus sedentary in each sex",
+      "input_archive": "storage/inputs/source.zip",
+      "member": "Source data/Source data-Fig.4.xlsx",
+      "endpoints": {
+        "grip_female": {
+          "sheet": "Fig.4b",
+          "age_months": 23,
+          "sedentary_n": 22,
+          "exercise_n": 25,
+          "unit": "N/g",
+          "margin": 0.01,
+          "aim": "above"
+        },
+        "grip_male": {
+          "sheet": "Fig.4b",
+          "age_months": 23,
+          "sedentary_n": 25,
+          "exercise_n": 25,
+          "unit": "N/g",
+          "margin": 0.01,
+          "aim": "above"
+        },
+        "matrix_female": {
+          "sheet": "Fig.4g",
+          "age_months": 25,
+          "sedentary_n": 6,
+          "exercise_n": 6,
+          "unit": "percentage points of collagen per fibre volume",
+          "margin": 0.5,
+          "aim": "below"
+        },
+        "matrix_male": {
+          "sheet": "Fig.4g",
+          "age_months": 24,
+          "sedentary_n": 6,
+          "exercise_n": 6,
+          "unit": "percentage points of collagen per fibre volume",
+          "margin": 0.5,
+          "aim": "below"
+        },
+        "specific_force_male": {
+          "sheet": "Fig.4d",
+          "age_months": 16,
+          "frequency_hz": 200,
+          "sedentary_n": 6,
+          "exercise_n": 6,
+          "unit": "N/cm2",
+          "margin": 2.0,
+          "aim": "above",
+          "contextual": true
+        }
+      },
+      "family": {
+        "comparisons": 5,
+        "alpha": 0.05,
+        "two_sided_intervals": "Bonferroni Welch",
+        "zero_tests": "Holm",
+        "omission_interval_coverage": 0.99
+      },
+      "compute": {
+        "provider": "local",
+        "cpu": 1,
+        "stochastic_seeds": 0
+      }
+    },
+    "family": {
+      "status": "completed",
+      "size": 5,
+      "alpha": 0.05,
+      "simultaneous_confidence_per_contrast": 0.99,
+      "method": "Holm for two-sided zero-null Welch tests; two-sided Bonferroni Welch intervals for margins",
+      "endpoints": {
+        "grip_female": {
+          "p_zero": 0.800085488659016,
+          "p_holm": 0.9041468211122856
+        },
+        "grip_male": {
+          "p_zero": 0.4520734105561428,
+          "p_holm": 0.9041468211122856
+        },
+        "matrix_female": {
+          "p_zero": 0.0005006084221221883,
+          "p_holm": 0.0025030421106109414
+        },
+        "matrix_male": {
+          "p_zero": 0.005324020311426209,
+          "p_holm": 0.021296081245704836
+        },
+        "specific_force_male": {
+          "p_zero": 0.031244061196163818,
+          "p_holm": 0.09373218358849145
+        }
+      }
+    },
+    "decisions": {
+      "H160A": {
+        "decision": "EXCLUDED",
+        "components": {
+          "grip_female": "EXCLUDES",
+          "matrix_female": "SUPPORTS"
+        },
+        "both_point_margins": false
+      },
+      "H160B": {
+        "decision": "EXCLUDED",
+        "components": {
+          "grip_male": "EXCLUDES",
+          "matrix_male": "SUPPORTS"
+        },
+        "both_point_margins": false
+      },
+      "specific_force_male_context": {
+        "decision": "UNRESOLVED",
+        "point_margin_met": true,
+        "affects_primary_hypotheses": false
+      }
+    },
+    "unavailable_tests": [],
+    "failed_stages": []
+  }
+}

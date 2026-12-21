@@ -1,0 +1,325 @@
+{
+  "exp_169_joint_recovery": {
+    "environment": {
+      "python": "3.13.12",
+      "statsmodels": "0.14.6",
+      "provider": "local CPU",
+      "cores_requested": 1,
+      "seeds": []
+    },
+    "inputs": {
+      "community-bioc.xml": "f596ea9dfd5b7e7883860354a75314edc2bc714c1cf139fc7aed132c318e9f2c",
+      "pubmed.xml": "b4575e2ef22eb6b857680ade8294df8dfd6e97a0c5c520bd5d236fc12b307b99"
+    },
+    "metrics": {
+      "units": {
+        "count": "participants",
+        "proportion": "count / n within one arm of the reported subgroup (0-1)",
+        "risk_difference": "active minus placebo proportion; x100 = percentage points",
+        "ci95": "two-sided nominal 95% Newcombe hybrid Wilson score interval (statsmodels confint_proportions_2indep, compare=\"diff\", method=\"newcomb\"), conditional on the reported subgroup",
+        "position": "per threshold: 'above' = lower limit > threshold, 'below' = upper limit < threshold, else 'contains'"
+      },
+      "source_document": "PMC7573681",
+      "source_passage_offset": "17928",
+      "cells": {
+        "active": {
+          "n": 63,
+          "both": 14,
+          "gait_only": 19,
+          "mass_only": 11,
+          "neither": 19
+        },
+        "placebo": {
+          "n": 37,
+          "both": 1,
+          "gait_only": 18,
+          "mass_only": 4,
+          "neither": 14
+        }
+      },
+      "endpoints": {
+        "both": {
+          "role": "primary",
+          "active": {
+            "count": 14,
+            "n": 63,
+            "proportion": 0.2222222222222222
+          },
+          "placebo": {
+            "count": 1,
+            "n": 37,
+            "proportion": 0.02702702702702703
+          },
+          "risk_difference": 0.19519519519519518,
+          "ci95": [
+            0.05523539336877317,
+            0.3141925381341945
+          ],
+          "position": {
+            "0.00": "above",
+            "0.10": "contains"
+          }
+        },
+        "gait": {
+          "role": "secondary_descriptive",
+          "active": {
+            "count": 33,
+            "n": 63,
+            "proportion": 0.5238095238095238
+          },
+          "placebo": {
+            "count": 19,
+            "n": 37,
+            "proportion": 0.5135135135135135
+          },
+          "risk_difference": 0.01029601029601035,
+          "ci95": [
+            -0.18406827841679327,
+            0.20497902212318003
+          ],
+          "position": {
+            "0.00": "contains",
+            "0.10": "contains"
+          }
+        },
+        "mass": {
+          "role": "secondary_descriptive",
+          "active": {
+            "count": 25,
+            "n": 63,
+            "proportion": 0.3968253968253968
+          },
+          "placebo": {
+            "count": 5,
+            "n": 37,
+            "proportion": 0.13513513513513514
+          },
+          "risk_difference": 0.26169026169026166,
+          "ci95": [
+            0.07905925073654835,
+            0.40658801664478134
+          ],
+          "position": {
+            "0.00": "above",
+            "0.10": "contains"
+          }
+        },
+        "either": {
+          "role": "secondary_descriptive",
+          "active": {
+            "count": 44,
+            "n": 63,
+            "proportion": 0.6984126984126984
+          },
+          "placebo": {
+            "count": 23,
+            "n": 37,
+            "proportion": 0.6216216216216216
+          },
+          "risk_difference": 0.07679107679107677,
+          "ci95": [
+            -0.10721943996337585,
+            0.26557832231119727
+          ],
+          "position": {
+            "0.00": "contains",
+            "0.10": "contains"
+          }
+        },
+        "exactly_one": {
+          "role": "secondary_descriptive",
+          "active": {
+            "count": 30,
+            "n": 63,
+            "proportion": 0.47619047619047616
+          },
+          "placebo": {
+            "count": 22,
+            "n": 37,
+            "proportion": 0.5945945945945946
+          },
+          "risk_difference": -0.11840411840411846,
+          "ci95": [
+            -0.3032237683116264,
+            0.08205013273283845
+          ],
+          "position": {
+            "0.00": "contains",
+            "0.10": "below"
+          }
+        }
+      },
+      "both_minus_either": {
+        "definition": "RD(both) - RD(either) = -RD(exactly_one)",
+        "estimate": 0.11840411840411846,
+        "ci95": [
+          -0.08205013273283845,
+          0.3032237683116264
+        ],
+        "position": {
+          "0.00": "contains",
+          "0.10": "contains"
+        }
+      },
+      "independence": {
+        "expected_both": {
+          "active": 0.20786092214663643,
+          "placebo": 0.06939371804236669
+        },
+        "expected_both_difference": 0.13846720410426974,
+        "observed_minus_expected": {
+          "active": 0.014361300075585781,
+          "placebo": -0.04236669101533966
+        }
+      },
+      "full_cohort_both": {
+        "randomized": {
+          "active": 113,
+          "placebo": 67
+        },
+        "unreported": {
+          "active": 50,
+          "placebo": 30
+        },
+        "risk_difference_range": [
+          -0.3387927618544446,
+          0.5514463082816008
+        ],
+        "position": {
+          "0.00": "contains",
+          "0.10": "contains"
+        },
+        "basis": "sharp extrema if every randomized participant outside the printed table may take either dual status; identification limits, not estimates of omitted outcomes"
+      },
+      "primary": {
+        "endpoint": "both",
+        "pattern": "positive_sign_only"
+      }
+    },
+    "status": "completed"
+  },
+  "exp_169_gait_margins": {
+    "environment": {
+      "python": "3.13.12",
+      "statsmodels": "0.14.6",
+      "provider": "local CPU",
+      "cores_requested": 1,
+      "seeds": []
+    },
+    "inputs": {
+      "NCT02333331.json": "46c6fb1890f5fb7890ceb9ca1bff4faca74ffa28a35e3063563c5d03c7b0199a",
+      "NCT02152761.json": "eeda6293b930b7b47e0c6e56d718cba18294ca9d0d990fe378c965c8b819795a"
+    },
+    "metrics": {
+      "trials": {
+        "community": {
+          "nct_id": "NCT02333331",
+          "measure_title": "Change From Baseline to Week 25 in Usual Gait Speed (GS) Over 4 Meters",
+          "time_frame": "baseline, week 25",
+          "unit": "m/sec",
+          "arms": {
+            "active": {
+              "id": "OG002",
+              "title": "BYM338 700 mg"
+            },
+            "placebo": {
+              "id": "OG003",
+              "title": "Placebo"
+            }
+          },
+          "analysis_group_ids": [
+            "OG002",
+            "OG003"
+          ],
+          "param_type": "Mean Difference (Net)",
+          "statistical_method": "Mixed Models Analysis",
+          "point_m_per_s": "0.03",
+          "ci95_lower_m_per_s": "-0.03",
+          "ci95_upper_m_per_s": "0.09",
+          "upper_last_digit_m_per_s": "0.01",
+          "upper_adjusted_m_per_s": "0.095",
+          "raw_upper_below": {
+            "0.05": false,
+            "0.10": true
+          },
+          "adjusted_upper_below": {
+            "0.05": false,
+            "0.10": true
+          },
+          "overall_analyzed_n": {
+            "active": 113,
+            "placebo": 67
+          },
+          "observed_visit": "Week 25",
+          "observed_at_visit_n": {
+            "active": 94,
+            "placebo": 62
+          }
+        },
+        "hip_fracture": {
+          "nct_id": "NCT02152761",
+          "measure_title": "Change From Baseline in Gait Speed at Week 24 (Meters/Sec)",
+          "time_frame": "Baseline, Week 24",
+          "unit": "meters per second",
+          "arms": {
+            "active": {
+              "id": "OG000",
+              "title": "Bimagrumab 700 mg"
+            },
+            "placebo": {
+              "id": "OG002",
+              "title": "Placebo"
+            }
+          },
+          "analysis_group_ids": [
+            "OG000",
+            "OG002"
+          ],
+          "param_type": "LS Mean of Treatment Difference",
+          "statistical_method": "Mixed Models Analysis",
+          "point_m_per_s": "-0.071",
+          "ci95_lower_m_per_s": "-0.175",
+          "ci95_upper_m_per_s": "0.034",
+          "upper_last_digit_m_per_s": "0.001",
+          "upper_adjusted_m_per_s": "0.0345",
+          "raw_upper_below": {
+            "0.05": true,
+            "0.10": true
+          },
+          "adjusted_upper_below": {
+            "0.05": true,
+            "0.10": true
+          },
+          "overall_analyzed_n": {
+            "active": 75,
+            "placebo": 72
+          },
+          "observed_visit": null,
+          "observed_at_visit_n": null
+        }
+      },
+      "mixture_by_community_weight": {
+        "0": {
+          "point_m_per_s": "-0.071",
+          "upper_envelope_m_per_s": "0.0345"
+        },
+        "0.5": {
+          "point_m_per_s": "-0.0205",
+          "upper_envelope_m_per_s": "0.06475"
+        },
+        "1": {
+          "point_m_per_s": "0.030",
+          "upper_envelope_m_per_s": "0.0950"
+        }
+      },
+      "max_upper_envelope_over_all_weights": {
+        "m_per_s": "0.095",
+        "below": {
+          "0.05": false,
+          "0.10": true
+        }
+      }
+    },
+    "status": "completed"
+  }
+}

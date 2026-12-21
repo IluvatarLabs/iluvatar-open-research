@@ -1,93 +1,72 @@
 # Skeletal Muscle Aging: Analysis Code
 
-Scripts are organized into logical analysis steps. Each step contains Python scripts and their corresponding outputs (in `../results/<step>/`).
+Scripts are organized into **nine thematic modules** (`01_` through `09_`) holding **137 scripts** (`136` Python, `1` R) that back the quantitative claims, figures, tables, and reported negative/cautionary findings in Cycle 2. Each module directory in `code/` maps 1-to-1 to its verified summary outputs in `../results/<module>/` (**151 files**: `108` JSON, `43` CSV).
 
-All scripts reference local data files (`.h5ad` single-cell objects, GTEx matrices, eQTL tables) that must be obtained from the original sources listed in [sources.md](../sources.md). Scripts are published as-run and have not been modified.
+## Provenance and archival scope
+
+These scripts are released as the **as-run archival record for inspection**, rebuilt directly from the internal experiment scripts under the following rules:
+
+- **No logic edits:** Executed control flow, statistical definitions, gene/sample lists, thresholds, and internal run/experiment identifiers are preserved exactly as executed. Only private infrastructure literals (machine-local home/storage paths, LAN share addresses, hostnames, usernames, and private contact strings) were replaced by neutral placeholders (`<REPO_ROOT>`, `<DATA_ROOT>`, `contact@publiccorpus.org`), and internal review comments or runner notes were removed from comments and docstrings.
+- **Automated equivalence verification:** Against the internal originals, `136/136` Python scripts pass `py_compile`, `0` new `pyflakes` warnings are introduced, and `136/136` pass normalized AST equivalence (modulo docstrings and the documented private-path string swaps). The `1` R script (`02_endothelial_perturbations/endothelial_pathway_differential.R`) is byte-identical to its internal original. Across all `151` result files (`43` verbatim CSVs and `108` JSONs), `0` retained values are mutated: JSON cleaning removes only explicitly named local-machine, commit-hash, and runner-report metadata keys while preserving all numeric estimates, sample/cell identifiers, and recorded run/failure statuses.
+- **Not a turnkey re-execution pipeline:** Archival scripts retain their original runtime launch guards and expect their original internal input manifests, checksum files, environment variables, and local copies of raw public datasets obtained from the primary repositories listed in [sources.md](../sources.md). They are provided so readers can audit the exact code that produced each released result file.
+
+### Withheld script
+
+- **`09_genetics_and_physical_assay_design/junb_ala254_pro254_sequence_audit.py` (1 script withheld):** Omitted because its executed logic directly queries an internal SQLite literature-citation database that cannot be removed without altering executed code. Its canonical UniProt `Ala254`/`Pro254` sequence verification output is retained in `../results/09_genetics_and_physical_assay_design/junb_ala254_pro254_sequence_results.json` (with the internal citation-database trace key removed).
+
+### Negative-comparator analyses included in Cycle 2
+
+Four additional negative/cautionary comparator analyses restored in Cycle 2 (alongside FUSION v6, adult-mouse Junb RNAi GSE18664, and mouse C1q GSE309478):
+
+- **Tomatidine (older human myobundle cytokine RNA, `GSE296683`):** `06_engineered_human_myobundles/tomatidine_older_myobundle_cytokine_rna.py` → `../results/06_engineered_human_myobundles/tomatidine_older_myobundle_cytokine_rna_results.json`
+- **UA-30 (aged mouse gastrocnemius `Col1a1` RNA, `GSE341601`):** `07_aged_mouse_in_vivo_benchmarks/ua30_aged_col1a1_rna.py` → `../results/07_aged_mouse_in_vivo_benchmarks/ua30_aged_col1a1_rna_results.json`
+- **HSF1 (aged mouse grip/fibrosis digitization & human cohort markers, `PMC12931205`, `GSE111006`/`GSE111010`/`GSE111016`):** `07_aged_mouse_in_vivo_benchmarks/hsf1_aged_grip_fibrosis_human_marker.py`, `hsf1_aged_mouse_figure_scoring.py`, `hsf1_aged_mouse_figure_preparation.py` → `../results/07_aged_mouse_in_vivo_benchmarks/hsf1_aged_grip_fibrosis_human_marker_results.json`
+- **Early-life swim (late-life mouse strength and matrix contrasts, Feng et al. Fig. 4):** `07_aged_mouse_in_vivo_benchmarks/early_life_swim_late_strength_matrix.py` → `../results/07_aged_mouse_in_vivo_benchmarks/early_life_swim_late_strength_matrix_results.json`
 
 ---
 
-## Analysis steps
+## Module index and claim traceability
 
-### 01_data_qc_and_preprocessing
-HLMA atlas quality control and GRN viability assessment. Cell/nuclei counts, gene detection rates, and feasibility checks for downstream regulatory network inference.
-- **Findings supported:** Prerequisite for all findings
+| Module | Scripts | Result files | Scope | Hypotheses / tables / figures backed |
+|---|---:|---:|---|---|
+| `01_atlas_compartment_and_confounders` | 25 | 47 | Canonical donor-level TF–SASP screens across Lai and Kedlian atlases (12-gene, 11-gene, z-scored), vascular robustness (`IL6`-exclusion, LOO, `ICAM1`/`VCAM1`/`SELE`), pySCENIC unpruned modules, `CDKN1A` partial correlations, nuclear-fraction & older-nuclei country audits, country vs. age confounds, 49 vascular–FAP L–R pairs, FAP growth factors, `RUNX2`⁺ & `FOS`–collagen checks | Card 1, Cycle 1 Cards 1–5 & 7–8; Table 1, Fig. 1, Table S2 |
+| `02_endothelial_perturbations` | 10 | 6 | Harmonized human endothelial perturbations (`GSE299261` IL-6 `siJUNB`, `GSE291636` glucose `JUNB` KD/OE, `PRJNA925697` high-glucose `JUNB` RNAi, `GSE278347` aortic `CEBPB` OE, `GSE249642` retinal `siATF3`), genome-wide `limma-voom` pathway splitting, and `GSE210681` Perturb-seq coverage | Card 2; Table 2, Fig. 2, Table S1 |
+| `03_perturbation_forecast_benchmarks` | 18 | 10 | Unperturbed Lai MuSC `MYOD1` zero-clamp control, within-protocol aortic `ERG` LODO repeatability (`GSE89970`), eight external endothelial perturbation holdouts (`JUNB`, `KLF2`, `YAP1` [`GSE61989`/`GSE87554`], five `ERG` preparations), eight-study simultaneous synthesis, plus the archived 3-seed **GEARS** & **scGPT** training attempt (`standard_model_*`) on `GSE210681` (shortened training; yields no valid holdout score) | Card 3; Table 3, Fig. 3, Table S1 |
+| `04_human_exercise_and_junb_growth` | 9 | 7 | Acute unilateral exercise (`GSE249921`, 3 h & 48 h), 5-day bed rest (`GSE113165`), 10-day lower-limb unloading (`GSE211204`, `unloading_ten_day_junb.py`), MASTERS baseline & Δ`JUNB` vs. 14-week training (week-16 CT; `GSE163434`/`GSE157585`), contralateral MRI training (`GSE277819`), and Von Ruff / Ahmadi inflammatory adaptation checks | Card 4; Table S1, Table S3 |
+| `05_human_myoblast_and_fap_perturbations` | 7 | 7 | Older-donor oral metformin fusion + RNA overlap (`GSE153953`), digitized human FAP C1q α-SMA⁺ activation (Kanugovi Fig. 3E/F), NAM/PN older myotube yield (3 donors aged 81–92), DM1 A1155463 myogenin/SA-β-gal/apoptosis, `siNFIX` (`GSE305570`), `miR-339-5p` (`GSE327356`), and human OPMD FAP `COL6A3` siRNA co-culture (`S-SCDT-10_1038-S44319-026-00834-0`) | Cards 4, 5, 6; Table 4, Figs. 4A & 5C, Table S1 |
+| `06_engineered_human_myobundles` | 8 | 6 | Donor-matched 3D human myobundle analyses: RA tofacitinib myosin vs. force, older healthy IFN-γ/IL-6 force, SAA nuclear fraction, and paired bulk RNA (`GSE283881`), 17-donor statin force vs. striation concordance, plus older myobundle tomatidine cytokine RNA (`GSE296683`) | Cards 4, 5; Figs. 4B–C, Table S3 |
+| `07_aged_mouse_in_vivo_benchmarks` | 18 | 15 | Mouse in vivo comparators: aged rMETRNL (force + 637,875 Sirius Red partitions), geriatric D+Q & anti-CD36, old-mouse overload D+Q (`GSE195707`), aged NAM/PN, BI01 (`GSE294565`), TGF-β1, anti-SPP1 + anti-IL-6R, AAV9-sRAGE (cryo vs. BaCl₂), adult-mouse mFATBLOCK (`GSE292861`), plus negative/cautionary comparators: `Junb` RNAi arrays (`GSE18664`), mouse C1q FAP RNA-seq (`GSE309478`), aged HSF1 (`PMC12931205`), early-life swim, and UA-30 (`GSE341601`) | Cards 1, 6, 7; Table 4, Figs. 5A–B, Table S1 |
+| `08_clinical_endpoint_concordance` | 30 | 21 | Participant-level functional vs. tissue/mass/inflammatory responder reclassification across Vienna, MASTERS, Rooks bimagrumab, and Liu vitamin C/E; Utah bed-rest FAP/collagen covariance; Kay baseline-retest & Baxter detraining; I'M FIT, TKA, Leuven, Konca IMT, Terrassa hemodialysis, IBM, IMNM, and Mainz/Pavia/Ripolone Pompe cohorts | Card 5; Fig. 4D, Table S3 |
+| `09_genetics_and_physical_assay_design` | 12 | 32 | GTEx v8 portal `JUNB` cis-eQTL & NNLS ischemic deconvolution, eQTL Catalogue `QTD000281` × UKB grip colocalization, inconclusive FUSION v6 endothelial eQTL (`JUNB` q = 0.701, `CEBPB` q = 0.604), OneK1K sc-eQTL, Open Targets 54-pair grid, hypoxia 0/100 overlap audit, driver-bystander + SenMayo 0.857 check, JUNB `Ala254`/`Pro254` UniProt result (audit script withheld), Tabula Muris Senis polarity, Gong design audit, and prospective biopsy assay precision planning | Card 1, Cycle 1 Cards 2–3 & 6–8; Table S2, open questions |
+| **Total** | **137** | **151** | **Nine thematic modules (1-to-1 parity with `../results/`; 1 script withheld in Module 09)** | **All Cycle 2 & preserved Cycle 1 claims** |
 
-### 02_donor_level_tf_sasp_screen
-Unbiased donor-level Spearman correlation screen of transcription factors against SASP composite scores across vascular, FAP, and MuSC compartments. Includes JUNB specificity testing.
-- **Findings supported:** 1, 2, 3
+---
 
-### 03_cross_atlas_replication
-Replication of TF-SASP correlations in the independent Nature Aging atlas. Includes vascular JUNB-SASP replication, FAP subtype cross-atlas validation, MuSC cross-atlas analysis, unbiased TF screen in Nature Aging endothelium, and canonical reconciliation of panel discrepancies.
-- **Findings supported:** 1, 2, 3
+## Detailed module descriptions
 
-### 04_fap_subtype_and_growth_factors
-FAP subtype-specific analyses: JUNB-SASP quantification within MME+/CD55+/GPC3+ subtypes, pro-regenerative secretome characterization (FGF7, HGF, IGF1 age trajectories), growth factor compensation sufficiency testing, ligand-receptor crosstalk, and surface marker identification.
-- **Findings supported:** 2, 4, 5
+### 01_atlas_compartment_and_confounders (25 scripts · 47 result files)
+Canonical donor-level Spearman correlation screens between 21 transcription factors and the 12-gene SASP composite across vascular endothelial, MuSC, FAP, and immune compartments in Lai (`OMIX004308`) and Kedlian (`E-MTAB-13874`), including Kedlian 11-gene (`0.643`), canonical 12-gene (`0.720`), z-scored (`0.776`, `q=0.071`), and matched same-filter panel comparisons. Also includes vascular `IL6`-exclusion (`0.9262` vs. `0.9287`), LOO (`≥0.9185`), and `ICAM1`/`VCAM1`/`SELE`/`CDKN1A` verification; country (`0.626`) vs. age (`0.042`) confound decomposition; nuclear-fraction vs. first-row technology sensitivity; immune nuclei-only filtering (`n=8`); older endothelial nuclei (`3,771` nuclei, `n=13`, China vs. Spain); pySCENIC unpruned co-expression modules; `CDKN1A` partial correlations (alternate 12-gene panel); 49 vascular–FAP L–R pairs (`CXCL2`–`CXCR2`, `VEGFA`–`KDR`, `ANGPT2`–`TIE1`); FAP growth-factor DE (`FGF7`, `HGF`, `IGF2`) and MuSC sufficiency; `RUNX2`⁺ FAP subtype (`0.086`, `4.37×`) and cross-compartment module overlap; `FOS`–collagen cross-atlas reversal; and CMap/LINCS connectivity check.
 
-### 05_musc_compartment_analysis
-MuSC (muscle stem cell) compartment aging analysis. Within-compartment JUNB-SASP correlation, DDR/NF-kB/JUNB pattern extension from FAPs to MuSCs.
-- **Findings supported:** 2, 6
+### 02_endothelial_perturbations (10 scripts · 6 result files)
+Harmonized human endothelial RNA-seq reanalyses across six experimental contrasts (`GSE299261` IL-6 `siJUNB`, `GSE291636` low-glucose (LG) and high-glucose `JUNB` KD/OE, `PRJNA925697` high-glucose `JUNB` RNAi, `GSE278347` aortic `CEBPB` OE, `GSE249642` retinal `siATF3`) using `limma-voom` (`endothelial_pathway_differential.R`), decomposing 7-gene cytokines, 5-gene matrix/plasminogen, 6-gene endothelial identity, and four MSigDB Hallmark programs, plus Schnitzler `GSE210681` Perturb-seq screen coverage.
 
-### 06_jnk_mapk_pathway_characterization
-JNK/MAPK signaling pathway characterization: p38 MAPK transcriptional co-activation with JUNB, MAP2K4/MAP2K7 expression analysis, MAP3K upstream activator profiling.
-- **Findings supported:** 7, 8
+### 03_perturbation_forecast_benchmarks (18 scripts · 10 result files)
+Unperturbed Lai MuSC `MYOD1` zero-clamp linear control (`2,892` nuclei, 15 sample labels), within-protocol aortic `ERG` leave-one-donor-out repeatability (`GSE89970`, `+0.0730`), all eight held-out external endothelial perturbation benchmarks (`GSE299261`, `GSE267813`, `GSE292727`, `GSE89970`, `GSE61989`/`GSE87554`, `GSE267348`, `GSE32984`, `GSE237895`) scored against simple baselines, the eight-study simultaneous synthesis, and the archived 3-seed **GEARS** (`cell-gears 0.1.2`) and **scGPT** training attempt (`standard_model_prepare_data.py`, `standard_model_run_gears.py`, `standard_model_run_scgpt.py`, `standard_model_evaluate_holdouts.py` → `standard_model_gears_scgpt_results.json`) on `GSE210681` teloHAEC Perturb-seq (`214,449` singlets). Because training in that run was shortened and the fitted models did not learn perturbation-specific predictions, the run yields no valid holdout score and is archived strictly as an unscored attempt. Note that the untouched archival JSON still retains pre-audit scorer `decision: "REFUTED"` (and `"INCONCLUSIVE"`) fields and post-hoc `oracle_rescaling_ceiling` keys that are superseded as invalid (`no valid model score`; see [manuscript.md](../manuscript/manuscript.md) and [hypotheses.md](../hypotheses.md)).
 
-### 07_p21_cdkn1a_regulatory_hierarchy
-CDKN1A/p21 regulatory hierarchy analysis: p21 vs JUNB as vascular senescence biomarkers, cross-compartment p21-SASP generalization, partial-correlation decomposition of the JUNB-p21-SASP cascade.
-- **Findings supported:** 6, 7
+### 04_human_exercise_and_junb_growth (9 scripts · 7 result files)
+Human adaptation cohorts testing whether inflammatory or `JUNB` transcripts track muscle remodeling: acute unilateral resistance exercise (`GSE249921`, 3 h & 48 h), 5-day bed rest (`GSE113165`), 10-day unilateral lower-limb unloading (`GSE211204`, `unloading_ten_day_junb.py` → `unloading_ten_day_junb_results.json`), MASTERS baseline and Δ`JUNB` vs. 14-week training / week-16 CT area (`GSE163434`/`GSE157585`), contralateral-leg 10-week MRI training (`GSE277819`), and Von Ruff (2025) / Ahmadi (2022) inflammatory RNA and macrophage checks.
 
-### 08_scenic_regulon_validation
-pySCENIC (GRNBoost2 + AUCell) regulon inference and validation across all three compartments. Includes AUCell-SASP donor-level correlations, CEBPB country stratification, KLF10 driver-bystander validation at the regulon level, differential expression, GSEA, and UMAP visualizations.
-- **Findings supported:** 1, 2, 3
+### 05_human_myoblast_and_fap_perturbations (7 scripts · 7 result files)
+Primary human myoblast and FAP perturbation studies: older-adult oral metformin proliferating RNA and day-8 fusion overlap bounds (`GSE153953`), digitized human muscle FAP C1q α-SMA⁺ activation (Kanugovi PNAS Fig. 3E/F), NAM/PN myotube nuclear yield vs. fusion index (3 older donors aged 81–92), DM1 A1155463 myogenin vs. SA-β-gal bounds and unlinked apoptosis doubling, `siNFIX` (`GSE305570`), donor-paired `miR-339-5p` mimic (`GSE327356`), and human OPMD FAP `COL6A3` siRNA supernatant protein and day-3 fusion recovery with leave-one-out and fourth-reference bounds.
 
-### 09_nfkb_and_immune_compartment
-NF-kB pathway activity in FAPs (alternative SASP mechanism) and immune compartment TF-SASP analysis. Includes technology adjustment, power analysis, and cross-compartment comparison.
-- **Findings supported:** 2
+### 06_engineered_human_myobundles (8 scripts · 6 result files)
+Donor-matched 3D human skeletal-muscle myobundle analyses: rheumatoid arthritis tofacitinib myosin heavy chain vs. specific tetanic force (`GSE283881`), older healthy donor IFN-γ and IL-6 specific force, SAA⁺ nuclear fraction, and pooled bulk RNA (`GSE283881`), 17-donor statin tetanic force vs. fibre-striation loss with raw XML verification, plus the older-donor tomatidine myobundle cytokine RNA comparator (`GSE296683`).
 
-### 10_within_technology_and_panel_sensitivity
-Technical sensitivity analyses: within-technology (snRNA-only) replication of vascular JUNB-SASP, SASP gene panel reconciliation, FAP per-gene decomposition with corrected panel, and 10,000-permutation null distribution testing.
-- **Findings supported:** 1, 2
+### 07_aged_mouse_in_vivo_benchmarks (18 scripts · 15 result files)
+Mouse in vivo functional, histological, and transcriptomic comparators: aged rMETRNL (day-14 specific force + exact enumeration over 637,875 day-5 Sirius Red assignments), geriatric D+Q (injury histology + 1,575 day-10 EDL force assignments) and anti-CD36, old-mouse synergist-ablation overload D+Q (`GSE195707`), aged NAM/PN, BI01 (`GSE294565` torque, R-CHP, RNA), TGF-β1, anti-SPP1 + anti-IL-6R, AAV9-sRAGE (cryoinjury vs. BaCl₂), adult-mouse mFATBLOCK (`GSE292861`), plus five explicit negative/cautionary mouse comparators: slide-confounded adult-mouse `Junb` RNAi arrays (`GSE18664`, ~20% smaller day-12 fibre area), mouse C1q FAP RNA-seq (`GSE309478`, directionally concordant higher arm means with `Col1a1` 9/9 and `Axin2` 8/9, though strict joint 9/9 rank separation unmet), aged HSF1 grip/fibrosis digitization and human markers (`PMC12931205`, `GSE111006`/`GSE111010`/`GSE111016`), early-life swim late-life strength and matrix contrasts (Feng et al. Fig. 4), and aged mouse UA-30 gastrocnemius `Col1a1` RNA (`GSE341601`).
 
-### 11_confound_adjustment_and_statistical_rigor
-Confound analysis (age, sex, sequencing technology), cell-count sensitivity, power analysis, continuous age regression, replication tiering across datasets, and QC metrics compilation.
-- **Findings supported:** 1, 2, 7
+### 08_clinical_endpoint_concordance (30 scripts · 21 result files)
+Participant-level functional vs. tissue/mass/inflammatory endpoint concordance across four reclassification trials (Vienna frailty, MASTERS placebo, Rooks bimagrumab, Liu vitamin C/E), MASTERS torque and gait vs. Sirius Red collagen, Utah bed-rest recovery FAP SA-β-gal vs. Sirius Red within-arm covariance decomposition, Kay baseline-retest sensitivity and Baxter detraining, plus auxiliary longitudinal cohorts (I'M FIT, TKA, Leuven retraining, Konca inspiratory training, Terrassa hemodialysis, IBM, IMNM, and Mainz/Pavia/Ripolone late-onset Pompe).
 
-### 12_partial_correlations_and_mediation
-Joint partial correlations adjusting for sex, technology, and age simultaneously. JUNB and CEBPB partial rho computation across vascular, FAP, and MuSC compartments.
-- **Findings supported:** 2, 7
-
-### 13_integrative_meta_analysis
-Cross-dataset integrative meta-analysis: Fisher-z pooling, direction voting, rank correlations, mixed-effects modeling, and cross-dataset filtering. Canonical findings table reconciliation.
-- **Findings supported:** 1, 2, 3
-
-### 14_sasp_burden_and_driver_bystander_classification
-SASP burden quantification per donor, driver-bystander delta classification for 20+ TFs (mRNA rho vs AUCell rho), permutation-based null distributions, and cross-species (Tabula Muris Senis) direction-of-effect comparison.
-- **Findings supported:** 1, 3
-
-### 15_genetic_causal_support_and_eqtl
-Genetic causal evidence: Open Targets colocalization grid, Mendelian randomization feasibility, OneK1K single-cell eQTL validation, GTEx NNLS deconvolution with age regression, MoTrPAC exercise plasticity analysis, hypoxia pathway contamination audit, and ssGSEA scoring.
-- **Findings supported:** 6, 7, 8
-
-### 16_signal_decomposition_and_pharmacology
-Signal decomposition (age vs technology contributions), sex-stratified analysis, I-squared heterogeneity, CMap/LINCS connectivity query for therapeutic candidates, and GWAS colocalization.
-- **Findings supported:** 1, 2, 8
-
-### 17_vascular_fap_paracrine_axis
-Vascular-to-FAP paracrine signaling: ligand-receptor analysis mapping age-dependent vascular ligands to FAP receptors, JUNB-dependent vs JUNB-independent axes (CXCL2/CXCR2 vs ANGPT2/Tie1/Tie2), cross-compartment SASP composition comparison.
-- **Findings supported:** 4, 5
-
-### 18_reviewer_defense_and_robustness
-Pre-submission robustness hardening: DESeq2 age-effect DE with technology covariates, jackknife donor-leave-one-out stability, cell-count sensitivity, ligand-receptor multiple testing correction, four-compartment TF coupling analysis, JUNB age slopes, EGR2 polarity check, and RUNX2 FAP analysis.
-- **Findings supported:** 1, 2, 4
-
-### 19_supplementary_tables
-Supplementary tables 1-5 and reviewer items (partial-rho donors, tone review, confidence intervals).
-- **Findings supported:** All
-
-### 20_sex_effects_and_stratification
-Sex-stratified analysis of JUNB-SASP correlations, JUNB-FAP characterization, and cross-atlas validation results.
-- **Findings supported:** 1, 2
-
-### 21_fap_clustering_and_klf10_framing
-FAP subtype proportion analysis, de novo clustering with snRNA-only cells (FAP, MuSC, vascular), cluster-level DE, KLF10 driver-bystander framing (JUNB vs KLF10 comparison), and KLF10 country-level sensitivity analysis.
-- **Findings supported:** 2, 3
+### 09_genetics_and_physical_assay_design (12 scripts · 32 result files)
+Human genetics, sequence verification, cross-species, and prospective assay planning: GTEx v8 bulk `JUNB` cis-eQTL and NNLS ischemic-time deconvolution, eQTL Catalogue `QTD000281` (n = 702) × UKB grip colocalization, inconclusive FUSION v6 single-nucleus endothelial eQTL scan (`JUNB` q = 0.701, `CEBPB` q = 0.604), OneK1K single-cell immune eQTLs, Open Targets 54-pair grid, hypoxia 0/100 overlap audit, driver-bystander classification with SenMayo `0.857` leakage check, canonical UniProt `Ala254`/`Pro254` JUNB sequence verification result (internal database audit script withheld), Tabula Muris Senis polarity check, Gong centenarian design-confounding audit, and normal-theory biopsy assay precision planning (`n = 9, 18, 49`).
