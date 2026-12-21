@@ -18,8 +18,8 @@
 - `manifest.md` — Per-cycle record of scope changes, dataset additions, hypothesis dispositions, and repository reorganization (Cycle 1 archived at GitHub tag `junb-sasp-skeletal-muscle/cycle-1`)
 - `manuscript/` — Concise full manuscript PDF, markdown and LaTeX source, and supplementary tables archive (`supplementary_tables.zip`)
 - `figures/` — Publication figures supporting the website page and manuscript
-- `code/` — Claim-backing 9-module analysis pipeline (`01_` through `09_`, 137 as-run scripts: 136 Python, 1 R) rebuilt from the internal originals with private infrastructure paths and internal review comments stripped and executed logic unchanged (one sequence-audit script is withheld while its result JSON is shipped)
-- `results/` — Numerically verified summary tables and structured JSON outputs (151 files: 108 JSON, 43 CSV) with 1-to-1 folder parity to `code/`
+- `code/` — Nine-module analysis archive for inspection (`01_` through `09_`, 137 as-run scripts: 136 Python, 1 R) rebuilt from the internal originals with private infrastructure paths and internal review comments stripped and executed logic unchanged (one sequence-audit script is withheld while its result JSON is shipped)
+- `results/` — 108 JSON files and 43 CSVs across the same nine modules. See [how to read the archived results](code/README.md#reading-the-archived-results) for the sample counts, superseded decisions and missing diagnostics.
 
 ## Contribute to this project
 

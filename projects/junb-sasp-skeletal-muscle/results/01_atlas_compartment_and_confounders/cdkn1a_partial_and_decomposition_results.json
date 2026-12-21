@@ -136,8 +136,8 @@
     "df_residual": 17.0,
     "n_outliers": 0,
     "outlier_threshold": 3.0,
-    "max_studentized_resid": NaN,
-    "max_cooks_d": NaN,
+    "max_studentized_resid": null,
+    "max_cooks_d": null,
     "coefficients": {
       "intercept": 0.06057848584148212,
       "JUNB": 0.12681756270352207,
@@ -194,7 +194,7 @@
         0.08033067402209779,
         0.14892189232623726,
         0.059522516695218526,
-        NaN
+        null
       ],
       "cooks_d": [
         0.19943815171616197,
@@ -219,7 +219,7 @@
         0.0002426339296325581,
         0.001545499394047231,
         0.00017154083063075615,
-        NaN
+        null
       ]
     }
   },
