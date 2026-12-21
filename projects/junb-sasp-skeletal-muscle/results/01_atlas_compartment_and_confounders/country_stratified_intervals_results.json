@@ -1,0 +1,325 @@
+{
+  "iteration": 85,
+  "experiment_ids": [
+    "exp_085_country_intervals"
+  ],
+  "status": "completed",
+  "seeds": [],
+  "runs": 1,
+  "provenance": {
+    "script_sha256": "d32e3a6555f1d4d5560e804ded80011fa8fb4dd998c9d4ca161ae1e6c71c05c0",
+    "script_git_status": "clean",
+    "registered_files_git_status": "clean",
+    "sha256": {
+      "brief.md": "0108a323df266f84e0f6b92bc848ae6b4858d498ed0e5737e26db1b8cbb1a6a1",
+      "design.yaml": "79f2a02096f3664db982a18db38db95ec14a4488558234df22214ab13c43e40e"
+    }
+  },
+  "exp_085_country_intervals": {
+    "status": "completed",
+    "inputs": {
+      "historical": {
+        "path": "experiments/batch_051/f1_confound_analysis.csv",
+        "bytes": 5709,
+        "sha256": "63ee2ef2aab3b797b2bc6884f135fec567df05a268529998d6b9662c51bdae77",
+        "expected_sha256": "63ee2ef2aab3b797b2bc6884f135fec567df05a268529998d6b9662c51bdae77",
+        "match": true
+      },
+      "older": {
+        "path": "experiments/batch_084/results.json",
+        "bytes": 114576,
+        "sha256": "cee510937197de3e0879b227a31a43e8332db59f6cfb2431de25956157833d44",
+        "expected_sha256": "cee510937197de3e0879b227a31a43e8332db59f6cfb2431de25956157833d44",
+        "match": true
+      }
+    },
+    "historical_row": {
+      "dataset": "HLMA_Vascular",
+      "tf": "JUNB",
+      "n": "23",
+      "rho_raw": "0.92125096762891",
+      "ci_95_raw": "[0.821, 0.966]",
+      "ci_95_raw_note": "pooled interval; not a country-specific interval; not used"
+    },
+    "records": [
+      {
+        "record": "China",
+        "label": "Historical all-age China",
+        "source": "batch_051",
+        "source_path": "experiments/batch_051/f1_confound_analysis.csv",
+        "source_sha256": "63ee2ef2aab3b797b2bc6884f135fec567df05a268529998d6b9662c51bdae77",
+        "source_columns": [
+          "within_China_rho",
+          "within_China_n"
+        ],
+        "rho": 0.9472527472527472,
+        "n": 14,
+        "ci95": [
+          0.8376873318056561,
+          0.9835217453450892
+        ],
+        "interval_origin": "calculated",
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(n - 3)), the Pearson Fisher-z standard error applied to Spearman rho; coverage uncalibrated for small samples and ties",
+        "excludes_zero": true,
+        "display": {
+          "rho": "0.947",
+          "ci95": [
+            "0.838",
+            "0.984"
+          ]
+        }
+      },
+      {
+        "record": "Spain",
+        "label": "Historical all-age Spain",
+        "source": "batch_051",
+        "source_path": "experiments/batch_051/f1_confound_analysis.csv",
+        "source_sha256": "63ee2ef2aab3b797b2bc6884f135fec567df05a268529998d6b9662c51bdae77",
+        "source_columns": [
+          "within_Spain_rho",
+          "within_Spain_n"
+        ],
+        "rho": 0.5254992153061281,
+        "n": 9,
+        "ci95": [
+          -0.2129503204980937,
+          0.881860161190969
+        ],
+        "interval_origin": "calculated",
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(n - 3)), the Pearson Fisher-z standard error applied to Spearman rho; coverage uncalibrated for small samples and ties",
+        "excludes_zero": false,
+        "display": {
+          "rho": "0.525",
+          "ci95": [
+            "-0.213",
+            "0.882"
+          ]
+        }
+      },
+      {
+        "record": "matched_nuclei",
+        "label": "Age-confirmed older pooled, nuclei only",
+        "source": "batch_084",
+        "source_path": "experiments/batch_084/results.json",
+        "source_sha256": "cee510937197de3e0879b227a31a43e8332db59f6cfb2431de25956157833d44",
+        "source_key": "exp_084_older_endothelium.fits.matched_nuclei",
+        "rho": 0.7867957924694432,
+        "n": 13,
+        "nuclei": 3771,
+        "country_support": {
+          "China": 7,
+          "Spain": 6
+        },
+        "ci95": [
+          0.4162586646978977,
+          0.9332201936053152
+        ],
+        "interval_origin": "carried_forward",
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "excludes_zero": true,
+        "display": {
+          "rho": "0.787",
+          "ci95": [
+            "0.416",
+            "0.933"
+          ]
+        }
+      },
+      {
+        "record": "matched_nuclei_China",
+        "label": "Age-confirmed older China, nuclei only",
+        "source": "batch_084",
+        "source_path": "experiments/batch_084/results.json",
+        "source_sha256": "cee510937197de3e0879b227a31a43e8332db59f6cfb2431de25956157833d44",
+        "source_key": "exp_084_older_endothelium.fits.matched_nuclei_China",
+        "rho": 0.4642857142857144,
+        "n": 7,
+        "nuclei": 1884,
+        "country_support": {
+          "China": 7
+        },
+        "ci95": [
+          -0.44402974931319683,
+          0.9019839781305152
+        ],
+        "interval_origin": "carried_forward",
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "excludes_zero": false,
+        "display": {
+          "rho": "0.464",
+          "ci95": [
+            "-0.444",
+            "0.902"
+          ]
+        }
+      },
+      {
+        "record": "matched_nuclei_Spain",
+        "label": "Age-confirmed older Spain, nuclei only",
+        "source": "batch_084",
+        "source_path": "experiments/batch_084/results.json",
+        "source_sha256": "cee510937197de3e0879b227a31a43e8332db59f6cfb2431de25956157833d44",
+        "source_key": "exp_084_older_endothelium.fits.matched_nuclei_Spain",
+        "rho": 0.550782483869826,
+        "n": 6,
+        "nuclei": 1887,
+        "country_support": {
+          "Spain": 6
+        },
+        "ci95": [
+          -0.47158188574935306,
+          0.941501780586756
+        ],
+        "interval_origin": "carried_forward",
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "excludes_zero": false,
+        "display": {
+          "rho": "0.551",
+          "ci95": [
+            "-0.472",
+            "0.942"
+          ]
+        }
+      }
+    ],
+    "reporting_check": {
+      "rule": "historical China lower > 0 and Spain lower <= 0 <= upper (unrounded)",
+      "china_lower_above_zero": true,
+      "spain_interval_includes_zero": true,
+      "classification": "positive_pattern",
+      "scope": "retrospective reporting check; no hypothesis support, replication, country or age effect"
+    }
+  },
+  "interpretation_limits": [
+    "One deterministic run; no seed, tests, p-values, multiplicity, delta test, pooling or age effect.",
+    "Pearson-variance Fisher-z applied to Spearman rho; coverage uncalibrated for small samples and ties.",
+    "The five estimates overlap within one atlas and are not independent observations.",
+    "Historical and older protocols differ in age, modality, panel, endothelial mask and observation floor."
+  ],
+  "environment": {
+    "python": "3.13.12",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "packages": {
+      "PyYAML": "6.0.2"
+    },
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ],
+    "gpu": "not used",
+    "network": "not used",
+    "started_utc": "2026-11-18T06:52:21.193842+00:00",
+    "finished_utc": "2026-11-18T06:52:21.269849+00:00",
+    "elapsed_seconds": 0.07600237289443612
+  }
+}

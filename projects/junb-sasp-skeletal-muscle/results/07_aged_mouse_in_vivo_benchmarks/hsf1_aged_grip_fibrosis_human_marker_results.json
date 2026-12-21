@@ -1,0 +1,3815 @@
+{
+  "exp_159_hsf1": {
+    "status": "completed",
+    "hypotheses": [
+      "H159A",
+      "H159B"
+    ],
+    "registration_sha256": {
+      "brief.md": "6460e849245bd6dcd71065119829e9e3a3670addc311f5fc73a46c3356616127",
+      "design.yaml": "00db29ee4d8e0363cc8fe4329b4c76aa93cbf2d1c3f04a635555a10f4fb1a3bf",
+      "inputs.sha256": "d64cc60b4e7900fbe406a87e3fed40ae562c90fec24bf639887e26378782d033"
+    },
+    "inputs": {
+      "PMC12931205.1.pdf": {
+        "source": "data/runs/iteration_159/inputs/PMC12931205.1.pdf",
+        "expected_sha256": "809422ca0add83482b8678f9a4aaaef1a2949c9fc52feb98677a915a3a5e9ea2",
+        "bytes": 5668068,
+        "sha256": "809422ca0add83482b8678f9a4aaaef1a2949c9fc52feb98677a915a3a5e9ea2",
+        "status": "verified"
+      },
+      "ADVS-13-e10368-s001.pdf": {
+        "source": "data/runs/iteration_159/inputs/ADVS-13-e10368-s001.pdf",
+        "expected_sha256": "79532bcfb8acf37eed4e44da3054abbfd7469a66df3c5532828a360250d94143",
+        "bytes": 9301418,
+        "sha256": "79532bcfb8acf37eed4e44da3054abbfd7469a66df3c5532828a360250d94143",
+        "status": "verified"
+      },
+      "GSE111006_family.soft.gz": {
+        "source": "data/runs/iteration_159/inputs/GSE111006_family.soft.gz",
+        "expected_sha256": "d782019dcb1cb680e5ba384dc01416d85013804753a7776000d9e75dc1d571f9",
+        "bytes": 4235,
+        "sha256": "d782019dcb1cb680e5ba384dc01416d85013804753a7776000d9e75dc1d571f9",
+        "status": "verified"
+      },
+      "GSE111006_lcpmy1_hss_forGEO.csv.gz": {
+        "source": "data/runs/iteration_159/inputs/GSE111006_lcpmy1_hss_forGEO.csv.gz",
+        "expected_sha256": "18a6f286cdadd4482cc9ee226d5f9653de961ad441093e2e6a1325b1b492f590",
+        "bytes": 3624209,
+        "sha256": "18a6f286cdadd4482cc9ee226d5f9653de961ad441093e2e6a1325b1b492f590",
+        "status": "verified"
+      },
+      "GSE111010_family.soft.gz": {
+        "source": "data/runs/iteration_159/inputs/GSE111010_family.soft.gz",
+        "expected_sha256": "0c59b9a9c6f35a8cc40ded53a19d0b49256ae4b7edfef2b429495f51cc0afe07",
+        "bytes": 4248,
+        "sha256": "0c59b9a9c6f35a8cc40ded53a19d0b49256ae4b7edfef2b429495f51cc0afe07",
+        "status": "verified"
+      },
+      "GSE111010_lcpmy1_jss_forGEO.csv.gz": {
+        "source": "data/runs/iteration_159/inputs/GSE111010_lcpmy1_jss_forGEO.csv.gz",
+        "expected_sha256": "9a42550ab7a11ee14a03689c6eb9bec8b7595d6f1a0276dc128f2184db25271b",
+        "bytes": 3419165,
+        "sha256": "9a42550ab7a11ee14a03689c6eb9bec8b7595d6f1a0276dc128f2184db25271b",
+        "status": "verified"
+      },
+      "GSE111016_family.soft.gz": {
+        "source": "data/runs/iteration_159/inputs/GSE111016_family.soft.gz",
+        "expected_sha256": "7028cc040d90be954ca578df1c4934330a018a3da354977298cb33575c1acff8",
+        "bytes": 4187,
+        "sha256": "7028cc040d90be954ca578df1c4934330a018a3da354977298cb33575c1acff8",
+        "status": "verified"
+      },
+      "GSE111016_lcpmy1_sss_forGEO.csv.gz": {
+        "source": "data/runs/iteration_159/inputs/GSE111016_lcpmy1_sss_forGEO.csv.gz",
+        "expected_sha256": "7be226fbf78c13a2ae3ed9788799b332d279e4e255e7a9483245d2a0b413ede4",
+        "bytes": 3561419,
+        "sha256": "7be226fbf78c13a2ae3ed9788799b332d279e4e255e7a9483245d2a0b413ede4",
+        "status": "verified"
+      },
+      "41467_2019_13694_MOESM4_ESM.xlsx": {
+        "source": "data/runs/iteration_159/inputs/41467_2019_13694_MOESM4_ESM.xlsx",
+        "expected_sha256": "a34d2e491b27a08e632dde3ee63917b6446e1cee7114d4bc2eef301928437a26",
+        "bytes": 9724300,
+        "sha256": "a34d2e491b27a08e632dde3ee63917b6446e1cee7114d4bc2eef301928437a26",
+        "status": "verified"
+      },
+      "41467_2019_13694_MOESM3_ESM.xlsx": {
+        "source": "data/runs/iteration_159/inputs/41467_2019_13694_MOESM3_ESM.xlsx",
+        "expected_sha256": "21b9c27fa40c4c330dd0e9dee4f4f803439e2623ba6d255f2f55f7ef0b147b7b",
+        "bytes": 25017,
+        "sha256": "21b9c27fa40c4c330dd0e9dee4f4f803439e2623ba6d255f2f55f7ef0b147b7b",
+        "status": "verified"
+      }
+    },
+    "session": {
+      "started_utc": "2026-11-26T07:10:41.894295+00:00",
+      "provider": "local",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "cpu_affinity": [
+        0
+      ],
+      "gpu": "unused (CPU only)",
+      "cuda": "unused (CPU only)",
+      "packages": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.2",
+        "statsmodels": "0.14.6",
+        "openpyxl": "3.1.5",
+        "PyYAML": "6.0.2",
+        "Pillow": "12.2.0",
+        "pandas": "2.3.2"
+      },
+      "source_sha256": {
+        "measure.py": "aba5332d8e58d499ac60facf1a80da0af1f9becf52355b6aeb2a2a93fd86ae19",
+        "mouse.py": "67d6cc680a1100519883368855241c50bac68a1bac91b23aae1c586fc46fb9d1",
+        "prepare.py": "f2cc0a9437e69bc84ecedea54580695712735d86e0f09c48012583e57458b6f6"
+      },
+      "seeds": [],
+      "runs": 1,
+      "deterministic": true,
+      "finished_utc": "2026-11-26T07:10:44.195814+00:00"
+    },
+    "human": {
+      "primary": {
+        "status": "completed",
+        "noncase_minus_case_log2_cpm": 0.06899908643598177,
+        "se": 0.05769643335060564,
+        "df": 29.215089061144024,
+        "ci95": [
+          -0.04896564444750817,
+          0.1869638173194717
+        ],
+        "bonferroni_ci": [
+          -0.07753631656240831,
+          0.21553448943437184
+        ],
+        "geometric_mean_ratio": 1.048988663319109,
+        "ratio_ci95": [
+          0.9666291155692105,
+          1.138365478598316
+        ],
+        "ratio_bonferroni_ci": [
+          0.9476746050979485,
+          1.1611340114556299
+        ],
+        "p_zero": 0.24135256470961255,
+        "n": 118,
+        "noncase_case": {
+          "GSE111016": [
+            20,
+            19
+          ],
+          "GSE111006": [
+            36,
+            4
+          ],
+          "GSE111010": [
+            30,
+            9
+          ]
+        },
+        "weights": {
+          "GSE111016": 0.4807692307692307,
+          "GSE111006": 0.17763157894736845,
+          "GSE111010": 0.34159919028340086
+        },
+        "cohort_differences": {
+          "GSE111016": 0.06582001772631596,
+          "GSE111006": 0.0625344922222224,
+          "GSE111010": 0.07683492027777739
+        },
+        "variance_contributions_and_df": [
+          [
+            0.0001893520243318815,
+            19
+          ],
+          [
+            0.0004561014414422431,
+            18
+          ],
+          [
+            1.902058964866038e-05,
+            35
+          ],
+          [
+            0.000516754632710039,
+            3
+          ],
+          [
+            0.0007064586578187833,
+            29
+          ],
+          [
+            0.0014411910754292716,
+            8
+          ]
+        ],
+        "df_method": "Satterthwaite across independent arm variances",
+        "margin_log2_cpm": 0.32192809488736235,
+        "margin_strictly_below_which_supported": -0.07753631656240831,
+        "margin_strictly_above_which_refuted": 0.21553448943437184,
+        "decision": "REFUTED"
+      },
+      "cohorts": {
+        "GSE111016": {
+          "status": "completed",
+          "participants": [
+            {
+              "sample": "Sample 1",
+              "title": "Sample 1 [sss]",
+              "gsm": "GSM3020405",
+              "biosample": "SAMN08581464",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 69.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.38284203,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 2",
+              "title": "Sample 2 [sss]",
+              "gsm": "GSM3020406",
+              "biosample": "SAMN08581460",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 69.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.289359114,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 3",
+              "title": "Sample 3 [sss]",
+              "gsm": "GSM3020407",
+              "biosample": "SAMN08581459",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 69.0,
+              "group": "case",
+              "primary_included": false,
+              "log2_cpm": null,
+              "log2_cpm_source_status": "literal NA"
+            },
+            {
+              "sample": "Sample 4",
+              "title": "Sample 4 [sss]",
+              "gsm": "GSM3020408",
+              "biosample": "SAMN08581458",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 73.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 4.886534306,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 5",
+              "title": "Sample 5 [sss]",
+              "gsm": "GSM3020409",
+              "biosample": "SAMN08581465",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.37311107,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 6",
+              "title": "Sample 6 [sss]",
+              "gsm": "GSM3020410",
+              "biosample": "SAMN08581463",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 65.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.573790674,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 7",
+              "title": "Sample 7 [sss]",
+              "gsm": "GSM3020411",
+              "biosample": "SAMN08581462",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 78.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.381936741,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 8",
+              "title": "Sample 8 [sss]",
+              "gsm": "GSM3020412",
+              "biosample": "SAMN08581461",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 66.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.259657159,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 9",
+              "title": "Sample 9 [sss]",
+              "gsm": "GSM3020413",
+              "biosample": "SAMN08581466",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.342345843,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 10",
+              "title": "Sample 10 [sss]",
+              "gsm": "GSM3020414",
+              "biosample": "SAMN08581446",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 67.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.215139499,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 11",
+              "title": "Sample 11 [sss]",
+              "gsm": "GSM3020415",
+              "biosample": "SAMN08581467",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 4.910149695,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 12",
+              "title": "Sample 12 [sss]",
+              "gsm": "GSM3020416",
+              "biosample": "SAMN08581468",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 76.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.323902931,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 13",
+              "title": "Sample 13 [sss]",
+              "gsm": "GSM3020417",
+              "biosample": "SAMN08581469",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.263707106,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 14",
+              "title": "Sample 14 [sss]",
+              "gsm": "GSM3020418",
+              "biosample": "SAMN08581470",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 77.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.172709117,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 15",
+              "title": "Sample 15 [sss]",
+              "gsm": "GSM3020419",
+              "biosample": "SAMN08581471",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.358157876,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 16",
+              "title": "Sample 16 [sss]",
+              "gsm": "GSM3020420",
+              "biosample": "SAMN08581448",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.302210886,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 17",
+              "title": "Sample 17 [sss]",
+              "gsm": "GSM3020421",
+              "biosample": "SAMN08581447",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 65.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.463257931,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 18",
+              "title": "Sample 18 [sss]",
+              "gsm": "GSM3020422",
+              "biosample": "SAMN08581478",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 66.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.352992248,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 19",
+              "title": "Sample 19 [sss]",
+              "gsm": "GSM3020423",
+              "biosample": "SAMN08581481",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 74.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.286057101,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 20",
+              "title": "Sample 20 [sss]",
+              "gsm": "GSM3020424",
+              "biosample": "SAMN08581480",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.359006969,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 21",
+              "title": "Sample 21 [sss]",
+              "gsm": "GSM3020425",
+              "biosample": "SAMN08581479",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.163159985,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 22",
+              "title": "Sample 22 [sss]",
+              "gsm": "GSM3020426",
+              "biosample": "SAMN08581482",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 78.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.039000344,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 23",
+              "title": "Sample 23 [sss]",
+              "gsm": "GSM3020427",
+              "biosample": "SAMN08581443",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 74.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.583044615,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 24",
+              "title": "Sample 24 [sss]",
+              "gsm": "GSM3020428",
+              "biosample": "SAMN08581444",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.189352652,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 25",
+              "title": "Sample 25 [sss]",
+              "gsm": "GSM3020429",
+              "biosample": "SAMN08581445",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 67.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.489663676,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 26",
+              "title": "Sample 26 [sss]",
+              "gsm": "GSM3020430",
+              "biosample": "SAMN08581449",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 66.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.46126968,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 27",
+              "title": "Sample 27 [sss]",
+              "gsm": "GSM3020431",
+              "biosample": "SAMN08581450",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 69.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.167788182,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 28",
+              "title": "Sample 28 [sss]",
+              "gsm": "GSM3020432",
+              "biosample": "SAMN08581451",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 76.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.07418578,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 29",
+              "title": "Sample 29 [sss]",
+              "gsm": "GSM3020433",
+              "biosample": "SAMN08581454",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 70.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.214507001,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 30",
+              "title": "Sample 30 [sss]",
+              "gsm": "GSM3020434",
+              "biosample": "SAMN08581453",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 70.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.531521062,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 31",
+              "title": "Sample 31 [sss]",
+              "gsm": "GSM3020435",
+              "biosample": "SAMN08581452",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 78.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.490738776,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 32",
+              "title": "Sample 32 [sss]",
+              "gsm": "GSM3020436",
+              "biosample": "SAMN08581455",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 79.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.298270893,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 33",
+              "title": "Sample 33 [sss]",
+              "gsm": "GSM3020437",
+              "biosample": "SAMN08581456",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 74.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.224986954,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 34",
+              "title": "Sample 34 [sss]",
+              "gsm": "GSM3020438",
+              "biosample": "SAMN08581457",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 69.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.398725867,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 35",
+              "title": "Sample 35 [sss]",
+              "gsm": "GSM3020439",
+              "biosample": "SAMN08581472",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 69.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.319203554,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 36",
+              "title": "Sample 36 [sss]",
+              "gsm": "GSM3020440",
+              "biosample": "SAMN08581474",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 74.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.367353706,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 37",
+              "title": "Sample 37 [sss]",
+              "gsm": "GSM3020441",
+              "biosample": "SAMN08581473",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 78.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 4.993075593,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 38",
+              "title": "Sample 38 [sss]",
+              "gsm": "GSM3020442",
+              "biosample": "SAMN08581477",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 65.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.201199761,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 39",
+              "title": "Sample 39 [sss]",
+              "gsm": "GSM3020443",
+              "biosample": "SAMN08581476",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 68.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.159181995,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 40",
+              "title": "Sample 40 [sss]",
+              "gsm": "GSM3020444",
+              "biosample": "SAMN08581475",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 66.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.339134243,
+              "log2_cpm_source_status": "finite"
+            }
+          ],
+          "deposited_n": 40,
+          "matrix_columns": [
+            "Sample 1",
+            "Sample 2",
+            "Sample 3",
+            "Sample 4",
+            "Sample 5",
+            "Sample 6",
+            "Sample 7",
+            "Sample 8",
+            "Sample 9",
+            "Sample 10",
+            "Sample 11",
+            "Sample 12",
+            "Sample 13",
+            "Sample 14",
+            "Sample 15",
+            "Sample 16",
+            "Sample 17",
+            "Sample 18",
+            "Sample 19",
+            "Sample 20",
+            "Sample 21",
+            "Sample 22",
+            "Sample 23",
+            "Sample 24",
+            "Sample 25",
+            "Sample 26",
+            "Sample 27",
+            "Sample 28",
+            "Sample 29",
+            "Sample 30",
+            "Sample 31",
+            "Sample 32",
+            "Sample 33",
+            "Sample 34",
+            "Sample 35",
+            "Sample 36",
+            "Sample 37",
+            "Sample 38",
+            "Sample 39",
+            "Sample 40"
+          ],
+          "target_id": "ENSG00000185122",
+          "join": "Exact matrix column = SOFT title with only its cohort suffix removed",
+          "finite_target_values": 39,
+          "unique_gsm": 40,
+          "unique_biosample": 40,
+          "primary": {
+            "status": "completed",
+            "groups": {
+              "noncase": {
+                "n": 20,
+                "age_years": {
+                  "mean": 70.2,
+                  "median": 69.5,
+                  "sd": 4.09878030638384,
+                  "min": 65.0,
+                  "max": 79.0
+                },
+                "log2_cpm": {
+                  "mean": 5.3193028962,
+                  "median": 5.3087372235,
+                  "sd": 0.12800098422039202,
+                  "min": 5.163159985,
+                  "max": 5.583044615
+                }
+              },
+              "case": {
+                "n": 19,
+                "age_years": {
+                  "mean": 72.94736842105263,
+                  "median": 74.0,
+                  "sd": 4.196211045038479,
+                  "min": 66.0,
+                  "max": 78.0
+                },
+                "log2_cpm": {
+                  "mean": 5.253482878473684,
+                  "median": 5.302210886,
+                  "sd": 0.19362920298565167,
+                  "min": 4.886534306,
+                  "max": 5.531521062
+                }
+              }
+            },
+            "age_noncase_minus_case_years": -2.7473684210526272,
+            "age_overlap_years": [
+              66.0,
+              78.0
+            ],
+            "outside_age_overlap": {
+              "noncase": 4,
+              "case": 0
+            },
+            "extrapolation_flag": true,
+            "zero_dispersion_groups": [],
+            "gsms": [
+              "GSM3020405",
+              "GSM3020406",
+              "GSM3020408",
+              "GSM3020409",
+              "GSM3020410",
+              "GSM3020411",
+              "GSM3020412",
+              "GSM3020413",
+              "GSM3020414",
+              "GSM3020415",
+              "GSM3020416",
+              "GSM3020417",
+              "GSM3020418",
+              "GSM3020419",
+              "GSM3020420",
+              "GSM3020421",
+              "GSM3020422",
+              "GSM3020423",
+              "GSM3020424",
+              "GSM3020425",
+              "GSM3020426",
+              "GSM3020427",
+              "GSM3020428",
+              "GSM3020429",
+              "GSM3020430",
+              "GSM3020431",
+              "GSM3020432",
+              "GSM3020433",
+              "GSM3020434",
+              "GSM3020435",
+              "GSM3020436",
+              "GSM3020437",
+              "GSM3020438",
+              "GSM3020439",
+              "GSM3020440",
+              "GSM3020441",
+              "GSM3020442",
+              "GSM3020443",
+              "GSM3020444"
+            ],
+            "contrast": {
+              "status": "completed",
+              "noncase_minus_case_log2_cpm": 0.06582001772631596,
+              "se": 0.052844014555341774,
+              "df": 30.988090623373576,
+              "ci95": [
+                -0.04195773936177158,
+                0.1735977748144035
+              ],
+              "bonferroni_ci": [
+                -0.0679271935168792,
+                0.19956722896951112
+              ],
+              "geometric_mean_ratio": 1.0466796961352172,
+              "ratio_ci95": [
+                0.9713359483155929,
+                1.1278676427053882
+              ],
+              "ratio_bonferroni_ci": [
+                0.9540076939115444,
+                1.1483538270114715
+              ],
+              "p_zero": 0.22226453130840654,
+              "n": 39,
+              "noncase_case": {
+                "GSE111016": [
+                  20,
+                  19
+                ]
+              },
+              "weights": {
+                "GSE111016": 1.0
+              },
+              "cohort_differences": {
+                "GSE111016": 0.06582001772631596
+              },
+              "variance_contributions_and_df": [
+                [
+                  0.0008192125980694524,
+                  19
+                ],
+                [
+                  0.001973277276255721,
+                  18
+                ]
+              ],
+              "df_method": "Satterthwaite across independent arm variances"
+            },
+            "age_adjusted": {
+              "status": "completed",
+              "noncase_minus_case_log2_cpm": 0.03358923748621656,
+              "se": 0.05195701466329941,
+              "df": 36.0,
+              "ci95": [
+                -0.07178447226127428,
+                0.1389629472337074
+              ],
+              "bonferroni_ci": [
+                -0.09687692307145299,
+                0.1640553980438861
+              ],
+              "geometric_mean_ratio": 1.0235554333824466,
+              "ratio_ci95": [
+                0.9514604067108695,
+                1.1011133178189028
+              ],
+              "ratio_bonferroni_ci": [
+                0.9350549642862986,
+                1.1204322368432986
+              ],
+              "p_zero": 0.5220682043696867,
+              "age_slope_log2_cpm_per_year": -0.011731510049078353,
+              "age_slope_ci95": [
+                -0.024353183462642473,
+                0.0008901633644857656
+              ],
+              "maximum_leverage": 0.1717327994175463,
+              "model": "OLS intercept + noncase + centered age (years), within cohort; HC3 covariance"
+            }
+          },
+          "full_deposit": {
+            "status": "not_estimable",
+            "decision": "NOT ESTIMABLE",
+            "reason": "GSE111016 Sample 3 (GSM3020407) has literal NA for deposited ENSG00000185122 log2 CPM.",
+            "registered_n": 40,
+            "finite_target_values": 39,
+            "noncase_minus_case_log2_cpm": null,
+            "p_zero": null
+          }
+        },
+        "GSE111006": {
+          "status": "completed",
+          "participants": [
+            {
+              "sample": "Sample 1",
+              "title": "Sample 1 [hss]",
+              "gsm": "GSM3020021",
+              "biosample": "SAMN08580986",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 73.7,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.861038597,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 2",
+              "title": "Sample 2 [hss]",
+              "gsm": "GSM3020022",
+              "biosample": "SAMN08580985",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.5,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 6.008687342,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 3",
+              "title": "Sample 3 [hss]",
+              "gsm": "GSM3020023",
+              "biosample": "SAMN08580984",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 76.8,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.885357581,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 4",
+              "title": "Sample 4 [hss]",
+              "gsm": "GSM3020024",
+              "biosample": "SAMN08580991",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.2,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.545880089,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 5",
+              "title": "Sample 5 [hss]",
+              "gsm": "GSM3020025",
+              "biosample": "SAMN08580990",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 76.7,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.753815686,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 6",
+              "title": "Sample 6 [hss]",
+              "gsm": "GSM3020026",
+              "biosample": "SAMN08580989",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.929460711,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 7",
+              "title": "Sample 7 [hss]",
+              "gsm": "GSM3020027",
+              "biosample": "SAMN08580988",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 76.2,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.617769665,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 8",
+              "title": "Sample 8 [hss]",
+              "gsm": "GSM3020028",
+              "biosample": "SAMN08580987",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 69.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.930594102,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 9",
+              "title": "Sample 9 [hss]",
+              "gsm": "GSM3020029",
+              "biosample": "SAMN08580983",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.8,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.777874298,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 10",
+              "title": "Sample 10 [hss]",
+              "gsm": "GSM3020030",
+              "biosample": "SAMN08580982",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.2,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.848167183,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 11",
+              "title": "Sample 11 [hss]",
+              "gsm": "GSM3020031",
+              "biosample": "SAMN08580981",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.5,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.695544497,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 12",
+              "title": "Sample 12 [hss]",
+              "gsm": "GSM3020032",
+              "biosample": "SAMN08580980",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 74.2,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.876540093,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 13",
+              "title": "Sample 13 [hss]",
+              "gsm": "GSM3020033",
+              "biosample": "SAMN08580979",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.4,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.903269408,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 14",
+              "title": "Sample 14 [hss]",
+              "gsm": "GSM3020034",
+              "biosample": "SAMN08580978",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 68.8,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 6.040768528,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 15",
+              "title": "Sample 15 [hss]",
+              "gsm": "GSM3020035",
+              "biosample": "SAMN08580977",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.563027783,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 16",
+              "title": "Sample 16 [hss]",
+              "gsm": "GSM3020036",
+              "biosample": "SAMN08580976",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 74.6,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.809475475,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 17",
+              "title": "Sample 17 [hss]",
+              "gsm": "GSM3020037",
+              "biosample": "SAMN08581001",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 73.9,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.815167948,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 18",
+              "title": "Sample 18 [hss]",
+              "gsm": "GSM3020038",
+              "biosample": "SAMN08580973",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 70.3,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.883601339,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 19",
+              "title": "Sample 19 [hss]",
+              "gsm": "GSM3020039",
+              "biosample": "SAMN08580972",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 70.4,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.820430846,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 20",
+              "title": "Sample 20 [hss]",
+              "gsm": "GSM3020040",
+              "biosample": "SAMN08580971",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 76.5,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.785750352,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 21",
+              "title": "Sample 21 [hss]",
+              "gsm": "GSM3020041",
+              "biosample": "SAMN08580975",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.1,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.737735774,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 22",
+              "title": "Sample 22 [hss]",
+              "gsm": "GSM3020042",
+              "biosample": "SAMN08580974",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.7,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.795042925,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 23",
+              "title": "Sample 23 [hss]",
+              "gsm": "GSM3020043",
+              "biosample": "SAMN08581000",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 68.4,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.922972073,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 24",
+              "title": "Sample 24 [hss]",
+              "gsm": "GSM3020044",
+              "biosample": "SAMN08580970",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 76.6,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.738865878,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 25",
+              "title": "Sample 25 [hss]",
+              "gsm": "GSM3020045",
+              "biosample": "SAMN08580969",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 70.8,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.939373214,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 26",
+              "title": "Sample 26 [hss]",
+              "gsm": "GSM3020046",
+              "biosample": "SAMN08580968",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.8,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.806836952,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 27",
+              "title": "Sample 27 [hss]",
+              "gsm": "GSM3020047",
+              "biosample": "SAMN08580967",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 73.5,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.639790794,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 28",
+              "title": "Sample 28 [hss]",
+              "gsm": "GSM3020048",
+              "biosample": "SAMN08580966",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 73.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.672670431,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 29",
+              "title": "Sample 29 [hss]",
+              "gsm": "GSM3020049",
+              "biosample": "SAMN08581013",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.812540875,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 30",
+              "title": "Sample 30 [hss]",
+              "gsm": "GSM3020050",
+              "biosample": "SAMN08581012",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.3,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.812860043,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 31",
+              "title": "Sample 31 [hss]",
+              "gsm": "GSM3020051",
+              "biosample": "SAMN08581011",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 74.5,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.470907723,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 32",
+              "title": "Sample 32 [hss]",
+              "gsm": "GSM3020052",
+              "biosample": "SAMN08581010",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 70.3,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.914545508,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 33",
+              "title": "Sample 33 [hss]",
+              "gsm": "GSM3020053",
+              "biosample": "SAMN08581009",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 73.2,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 6.042481953,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 34",
+              "title": "Sample 34 [hss]",
+              "gsm": "GSM3020054",
+              "biosample": "SAMN08581008",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.3,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.753302041,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 35",
+              "title": "Sample 35 [hss]",
+              "gsm": "GSM3020055",
+              "biosample": "SAMN08581007",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.3,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.771080037,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 36",
+              "title": "Sample 36 [hss]",
+              "gsm": "GSM3020056",
+              "biosample": "SAMN08581006",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 70.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.55200584,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 37",
+              "title": "Sample 37 [hss]",
+              "gsm": "GSM3020057",
+              "biosample": "SAMN08581005",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 69.3,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.541187144,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 38",
+              "title": "Sample 38 [hss]",
+              "gsm": "GSM3020058",
+              "biosample": "SAMN08581004",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 76.2,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.36655182,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 39",
+              "title": "Sample 39 [hss]",
+              "gsm": "GSM3020059",
+              "biosample": "SAMN08581003",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.8,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 6.029424912,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 40",
+              "title": "Sample 40 [hss]",
+              "gsm": "GSM3020060",
+              "biosample": "SAMN08581002",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 70.5,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.78123703,
+              "log2_cpm_source_status": "finite"
+            }
+          ],
+          "deposited_n": 40,
+          "matrix_columns": [
+            "Sample 1",
+            "Sample 2",
+            "Sample 3",
+            "Sample 4",
+            "Sample 5",
+            "Sample 6",
+            "Sample 7",
+            "Sample 8",
+            "Sample 9",
+            "Sample 10",
+            "Sample 11",
+            "Sample 12",
+            "Sample 13",
+            "Sample 14",
+            "Sample 15",
+            "Sample 16",
+            "Sample 17",
+            "Sample 18",
+            "Sample 19",
+            "Sample 20",
+            "Sample 21",
+            "Sample 22",
+            "Sample 23",
+            "Sample 24",
+            "Sample 25",
+            "Sample 26",
+            "Sample 27",
+            "Sample 28",
+            "Sample 29",
+            "Sample 30",
+            "Sample 31",
+            "Sample 32",
+            "Sample 33",
+            "Sample 34",
+            "Sample 35",
+            "Sample 36",
+            "Sample 37",
+            "Sample 38",
+            "Sample 39",
+            "Sample 40"
+          ],
+          "target_id": "ENSG00000185122",
+          "join": "Exact matrix column = SOFT title with only its cohort suffix removed",
+          "finite_target_values": 40,
+          "unique_gsm": 40,
+          "unique_biosample": 40,
+          "primary": {
+            "status": "completed",
+            "groups": {
+              "noncase": {
+                "n": 36,
+                "age_years": {
+                  "mean": 72.78333333333333,
+                  "median": 72.3,
+                  "sd": 2.3054593592477093,
+                  "min": 68.4,
+                  "max": 76.7
+                },
+                "log2_cpm": {
+                  "mean": 5.7925943114722225,
+                  "median": 5.8081562135,
+                  "sd": 0.14731367444554952,
+                  "min": 5.470907723,
+                  "max": 6.042481953
+                }
+              },
+              "case": {
+                "n": 4,
+                "age_years": {
+                  "mean": 74.275,
+                  "median": 75.65,
+                  "sd": 3.5864327680858588,
+                  "min": 69.0,
+                  "max": 76.8
+                },
+                "log2_cpm": {
+                  "mean": 5.73005981925,
+                  "median": 5.8115466775,
+                  "sd": 0.2559481582682183,
+                  "min": 5.36655182,
+                  "max": 5.930594102
+                }
+              }
+            },
+            "age_noncase_minus_case_years": -1.4916666666666742,
+            "age_overlap_years": [
+              69.0,
+              76.7
+            ],
+            "outside_age_overlap": {
+              "noncase": 2,
+              "case": 1
+            },
+            "extrapolation_flag": true,
+            "zero_dispersion_groups": [],
+            "gsms": [
+              "GSM3020021",
+              "GSM3020022",
+              "GSM3020023",
+              "GSM3020024",
+              "GSM3020025",
+              "GSM3020026",
+              "GSM3020027",
+              "GSM3020028",
+              "GSM3020029",
+              "GSM3020030",
+              "GSM3020031",
+              "GSM3020032",
+              "GSM3020033",
+              "GSM3020034",
+              "GSM3020035",
+              "GSM3020036",
+              "GSM3020037",
+              "GSM3020038",
+              "GSM3020039",
+              "GSM3020040",
+              "GSM3020041",
+              "GSM3020042",
+              "GSM3020043",
+              "GSM3020044",
+              "GSM3020045",
+              "GSM3020046",
+              "GSM3020047",
+              "GSM3020048",
+              "GSM3020049",
+              "GSM3020050",
+              "GSM3020051",
+              "GSM3020052",
+              "GSM3020053",
+              "GSM3020054",
+              "GSM3020055",
+              "GSM3020056",
+              "GSM3020057",
+              "GSM3020058",
+              "GSM3020059",
+              "GSM3020060"
+            ],
+            "contrast": {
+              "status": "completed",
+              "noncase_minus_case_log2_cpm": 0.0625344922222224,
+              "se": 0.13030801716687845,
+              "df": 3.224536648650516,
+              "ci95": [
+                -0.33629656695563465,
+                0.46136555140007945
+              ],
+              "bonferroni_ci": [
+                -0.534376515470855,
+                0.6594454999152998
+              ],
+              "geometric_mean_ratio": 1.0442987494183062,
+              "ratio_ci95": [
+                0.7920719722707448,
+                1.3768444235063337
+              ],
+              "ratio_bonferroni_ci": [
+                0.6904570046471257,
+                1.5794754353951332
+              ],
+              "p_zero": 0.6619891456444782,
+              "n": 40,
+              "noncase_case": {
+                "GSE111006": [
+                  36,
+                  4
+                ]
+              },
+              "weights": {
+                "GSE111006": 1.0
+              },
+              "cohort_differences": {
+                "GSE111006": 0.0625344922222224
+              },
+              "variance_contributions_and_df": [
+                [
+                  0.0006028144077402597,
+                  35
+                ],
+                [
+                  0.016377364930223234,
+                  3
+                ]
+              ],
+              "df_method": "Satterthwaite across independent arm variances"
+            },
+            "age_adjusted": {
+              "status": "completed",
+              "noncase_minus_case_log2_cpm": 0.03625758900030841,
+              "se": 0.13602455906407476,
+              "df": 37.0,
+              "ci95": [
+                -0.23935434736217787,
+                0.31186952536279466
+              ],
+              "bonferroni_ci": [
+                -0.3048561493749996,
+                0.3773713273756164
+              ],
+              "geometric_mean_ratio": 1.0254503127129329,
+              "ratio_ci95": [
+                0.8471243430522764,
+                1.2413152242257786
+              ],
+              "ratio_bonferroni_ci": [
+                0.809522929775554,
+                1.2989728952268234
+              ],
+              "p_zero": 0.7912942233059268,
+              "age_slope_log2_cpm_per_year": -0.017615801042624238,
+              "age_slope_ci95": [
+                -0.039657401028450494,
+                0.004425798943202018
+              ],
+              "maximum_leverage": 0.3738800405133168,
+              "model": "OLS intercept + noncase + centered age (years), within cohort; HC3 covariance"
+            }
+          },
+          "full_deposit": {
+            "status": "completed",
+            "groups": {
+              "noncase": {
+                "n": 36,
+                "age_years": {
+                  "mean": 72.78333333333333,
+                  "median": 72.3,
+                  "sd": 2.3054593592477093,
+                  "min": 68.4,
+                  "max": 76.7
+                },
+                "log2_cpm": {
+                  "mean": 5.7925943114722225,
+                  "median": 5.8081562135,
+                  "sd": 0.14731367444554952,
+                  "min": 5.470907723,
+                  "max": 6.042481953
+                }
+              },
+              "case": {
+                "n": 4,
+                "age_years": {
+                  "mean": 74.275,
+                  "median": 75.65,
+                  "sd": 3.5864327680858588,
+                  "min": 69.0,
+                  "max": 76.8
+                },
+                "log2_cpm": {
+                  "mean": 5.73005981925,
+                  "median": 5.8115466775,
+                  "sd": 0.2559481582682183,
+                  "min": 5.36655182,
+                  "max": 5.930594102
+                }
+              }
+            },
+            "age_noncase_minus_case_years": -1.4916666666666742,
+            "age_overlap_years": [
+              69.0,
+              76.7
+            ],
+            "outside_age_overlap": {
+              "noncase": 2,
+              "case": 1
+            },
+            "extrapolation_flag": true,
+            "zero_dispersion_groups": [],
+            "gsms": [
+              "GSM3020021",
+              "GSM3020022",
+              "GSM3020023",
+              "GSM3020024",
+              "GSM3020025",
+              "GSM3020026",
+              "GSM3020027",
+              "GSM3020028",
+              "GSM3020029",
+              "GSM3020030",
+              "GSM3020031",
+              "GSM3020032",
+              "GSM3020033",
+              "GSM3020034",
+              "GSM3020035",
+              "GSM3020036",
+              "GSM3020037",
+              "GSM3020038",
+              "GSM3020039",
+              "GSM3020040",
+              "GSM3020041",
+              "GSM3020042",
+              "GSM3020043",
+              "GSM3020044",
+              "GSM3020045",
+              "GSM3020046",
+              "GSM3020047",
+              "GSM3020048",
+              "GSM3020049",
+              "GSM3020050",
+              "GSM3020051",
+              "GSM3020052",
+              "GSM3020053",
+              "GSM3020054",
+              "GSM3020055",
+              "GSM3020056",
+              "GSM3020057",
+              "GSM3020058",
+              "GSM3020059",
+              "GSM3020060"
+            ],
+            "contrast": {
+              "status": "completed",
+              "noncase_minus_case_log2_cpm": 0.0625344922222224,
+              "se": 0.13030801716687845,
+              "df": 3.224536648650516,
+              "ci95": [
+                -0.33629656695563465,
+                0.46136555140007945
+              ],
+              "bonferroni_ci": [
+                -0.534376515470855,
+                0.6594454999152998
+              ],
+              "geometric_mean_ratio": 1.0442987494183062,
+              "ratio_ci95": [
+                0.7920719722707448,
+                1.3768444235063337
+              ],
+              "ratio_bonferroni_ci": [
+                0.6904570046471257,
+                1.5794754353951332
+              ],
+              "p_zero": 0.6619891456444782,
+              "n": 40,
+              "noncase_case": {
+                "GSE111006": [
+                  36,
+                  4
+                ]
+              },
+              "weights": {
+                "GSE111006": 1.0
+              },
+              "cohort_differences": {
+                "GSE111006": 0.0625344922222224
+              },
+              "variance_contributions_and_df": [
+                [
+                  0.0006028144077402597,
+                  35
+                ],
+                [
+                  0.016377364930223234,
+                  3
+                ]
+              ],
+              "df_method": "Satterthwaite across independent arm variances"
+            }
+          }
+        },
+        "GSE111010": {
+          "status": "completed",
+          "participants": [
+            {
+              "sample": "Sample 1",
+              "title": "Sample 1 [jss]",
+              "gsm": "GSM3020155",
+              "biosample": "SAMN08581165",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 86.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.202734249,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 2",
+              "title": "Sample 2 [jss]",
+              "gsm": "GSM3020156",
+              "biosample": "SAMN08581164",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 80.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.175751287,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 3",
+              "title": "Sample 3 [jss]",
+              "gsm": "GSM3020157",
+              "biosample": "SAMN08581167",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 65.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 6.013942855,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 4",
+              "title": "Sample 4 [jss]",
+              "gsm": "GSM3020158",
+              "biosample": "SAMN08581166",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 64.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.69377739,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 5",
+              "title": "Sample 5 [jss]",
+              "gsm": "GSM3020159",
+              "biosample": "SAMN08581170",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 74.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.172947346,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 6",
+              "title": "Sample 6 [jss]",
+              "gsm": "GSM3020160",
+              "biosample": "SAMN08581169",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 89.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.499090323,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 7",
+              "title": "Sample 7 [jss]",
+              "gsm": "GSM3020161",
+              "biosample": "SAMN08581168",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 4.971625645,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 8",
+              "title": "Sample 8 [jss]",
+              "gsm": "GSM3020162",
+              "biosample": "SAMN08581171",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 80.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.194345076,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 9",
+              "title": "Sample 9 [jss]",
+              "gsm": "GSM3020163",
+              "biosample": "SAMN08581158",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 82.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.000377851,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 10",
+              "title": "Sample 10 [jss]",
+              "gsm": "GSM3020164",
+              "biosample": "SAMN08581159",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 65.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.841261537,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 11",
+              "title": "Sample 11 [jss]",
+              "gsm": "GSM3020165",
+              "biosample": "SAMN08581160",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 70.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.261772255,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 12",
+              "title": "Sample 12 [jss]",
+              "gsm": "GSM3020166",
+              "biosample": "SAMN08581162",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 85.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 4.917651617,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 13",
+              "title": "Sample 13 [jss]",
+              "gsm": "GSM3020167",
+              "biosample": "SAMN08581161",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 89.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.304078309,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 14",
+              "title": "Sample 14 [jss]",
+              "gsm": "GSM3020168",
+              "biosample": "SAMN08581163",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 80.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.703636165,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 15",
+              "title": "Sample 15 [jss]",
+              "gsm": "GSM3020169",
+              "biosample": "SAMN08581123",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 64.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 4.919601566,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 16",
+              "title": "Sample 16 [jss]",
+              "gsm": "GSM3020170",
+              "biosample": "SAMN08581124",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.706518142,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 17",
+              "title": "Sample 17 [jss]",
+              "gsm": "GSM3020171",
+              "biosample": "SAMN08581157",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 84.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 4.907083466,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 18",
+              "title": "Sample 18 [jss]",
+              "gsm": "GSM3020172",
+              "biosample": "SAMN08581156",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 85.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.475383364,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 19",
+              "title": "Sample 19 [jss]",
+              "gsm": "GSM3020173",
+              "biosample": "SAMN08581155",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 64.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.034169912,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 20",
+              "title": "Sample 20 [jss]",
+              "gsm": "GSM3020174",
+              "biosample": "SAMN08581154",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 78.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 4.685825463,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 21",
+              "title": "Sample 21 [jss]",
+              "gsm": "GSM3020175",
+              "biosample": "SAMN08581153",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 78.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.238328468,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 22",
+              "title": "Sample 22 [jss]",
+              "gsm": "GSM3020176",
+              "biosample": "SAMN08581152",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 4.687192831,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 23",
+              "title": "Sample 23 [jss]",
+              "gsm": "GSM3020177",
+              "biosample": "SAMN08581151",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 83.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.379166937,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 24",
+              "title": "Sample 24 [jss]",
+              "gsm": "GSM3020178",
+              "biosample": "SAMN08581150",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 63.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.693898618,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 25",
+              "title": "Sample 25 [jss]",
+              "gsm": "GSM3020179",
+              "biosample": "SAMN08581149",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 71.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 6.018534772,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 26",
+              "title": "Sample 26 [jss]",
+              "gsm": "GSM3020180",
+              "biosample": "SAMN08581148",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 81.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 4.625119309,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 27",
+              "title": "Sample 27 [jss]",
+              "gsm": "GSM3020181",
+              "biosample": "SAMN08581147",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 81.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.038246974,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 28",
+              "title": "Sample 28 [jss]",
+              "gsm": "GSM3020182",
+              "biosample": "SAMN08581146",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 76.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.26795438,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 29",
+              "title": "Sample 29 [jss]",
+              "gsm": "GSM3020183",
+              "biosample": "SAMN08581145",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.655961984,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 30",
+              "title": "Sample 30 [jss]",
+              "gsm": "GSM3020184",
+              "biosample": "SAMN08581144",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 73.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 4.918222442,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 31",
+              "title": "Sample 31 [jss]",
+              "gsm": "GSM3020185",
+              "biosample": "SAMN08581143",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 87.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 6.130777328,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 32",
+              "title": "Sample 32 [jss]",
+              "gsm": "GSM3020186",
+              "biosample": "SAMN08581142",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 77.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 4.725849164,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 33",
+              "title": "Sample 33 [jss]",
+              "gsm": "GSM3020187",
+              "biosample": "SAMN08581141",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 73.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.47163901,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 34",
+              "title": "Sample 34 [jss]",
+              "gsm": "GSM3020188",
+              "biosample": "SAMN08581140",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.609368962,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 35",
+              "title": "Sample 35 [jss]",
+              "gsm": "GSM3020189",
+              "biosample": "SAMN08581139",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 75.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.843872023,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 36",
+              "title": "Sample 36 [jss]",
+              "gsm": "GSM3020190",
+              "biosample": "SAMN08581138",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 72.0,
+              "group": "noncase",
+              "primary_included": true,
+              "log2_cpm": 5.498188836,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 37",
+              "title": "Sample 37 [jss]",
+              "gsm": "GSM3020191",
+              "biosample": "SAMN08581137",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 77.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 4.879713588,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 38",
+              "title": "Sample 38 [jss]",
+              "gsm": "GSM3020192",
+              "biosample": "SAMN08581136",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 67.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.319824873,
+              "log2_cpm_source_status": "finite"
+            },
+            {
+              "sample": "Sample 39",
+              "title": "Sample 39 [jss]",
+              "gsm": "GSM3020193",
+              "biosample": "SAMN08581135",
+              "sex": "male",
+              "tissue": "vastus lateralis muscle",
+              "age": 65.0,
+              "group": "case",
+              "primary_included": true,
+              "log2_cpm": 5.7454842,
+              "log2_cpm_source_status": "finite"
+            }
+          ],
+          "deposited_n": 39,
+          "matrix_columns": [
+            "Sample 1",
+            "Sample 2",
+            "Sample 3",
+            "Sample 4",
+            "Sample 5",
+            "Sample 6",
+            "Sample 7",
+            "Sample 8",
+            "Sample 9",
+            "Sample 10",
+            "Sample 11",
+            "Sample 12",
+            "Sample 13",
+            "Sample 14",
+            "Sample 15",
+            "Sample 16",
+            "Sample 17",
+            "Sample 18",
+            "Sample 19",
+            "Sample 20",
+            "Sample 21",
+            "Sample 22",
+            "Sample 23",
+            "Sample 24",
+            "Sample 25",
+            "Sample 26",
+            "Sample 27",
+            "Sample 28",
+            "Sample 29",
+            "Sample 30",
+            "Sample 31",
+            "Sample 32",
+            "Sample 33",
+            "Sample 34",
+            "Sample 35",
+            "Sample 36",
+            "Sample 37",
+            "Sample 38",
+            "Sample 39"
+          ],
+          "target_id": "ENSG00000185122",
+          "join": "Exact matrix column = SOFT title with only its cohort suffix removed",
+          "finite_target_values": 39,
+          "unique_gsm": 39,
+          "unique_biosample": 39,
+          "primary": {
+            "status": "completed",
+            "groups": {
+              "noncase": {
+                "n": 30,
+                "age_years": {
+                  "mean": 75.2,
+                  "median": 75.0,
+                  "sd": 7.594916630265908,
+                  "min": 63.0,
+                  "max": 89.0
+                },
+                "log2_cpm": {
+                  "mean": 5.336421353833333,
+                  "median": 5.2648633175,
+                  "sd": 0.42617421583517706,
+                  "min": 4.625119309,
+                  "max": 6.130777328
+                }
+              },
+              "case": {
+                "n": 9,
+                "age_years": {
+                  "mean": 76.77777777777777,
+                  "median": 77.0,
+                  "sd": 7.8545811119654525,
+                  "min": 65.0,
+                  "max": 89.0
+                },
+                "log2_cpm": {
+                  "mean": 5.2595864335555556,
+                  "median": 5.304078309,
+                  "sd": 0.3333996996017316,
+                  "min": 4.725849164,
+                  "max": 5.7454842
+                }
+              }
+            },
+            "age_noncase_minus_case_years": -1.5777777777777686,
+            "age_overlap_years": [
+              65.0,
+              89.0
+            ],
+            "outside_age_overlap": {
+              "noncase": 4,
+              "case": 0
+            },
+            "extrapolation_flag": true,
+            "zero_dispersion_groups": [],
+            "gsms": [
+              "GSM3020155",
+              "GSM3020156",
+              "GSM3020157",
+              "GSM3020158",
+              "GSM3020159",
+              "GSM3020160",
+              "GSM3020161",
+              "GSM3020162",
+              "GSM3020163",
+              "GSM3020164",
+              "GSM3020165",
+              "GSM3020166",
+              "GSM3020167",
+              "GSM3020168",
+              "GSM3020169",
+              "GSM3020170",
+              "GSM3020171",
+              "GSM3020172",
+              "GSM3020173",
+              "GSM3020174",
+              "GSM3020175",
+              "GSM3020176",
+              "GSM3020177",
+              "GSM3020178",
+              "GSM3020179",
+              "GSM3020180",
+              "GSM3020181",
+              "GSM3020182",
+              "GSM3020183",
+              "GSM3020184",
+              "GSM3020185",
+              "GSM3020186",
+              "GSM3020187",
+              "GSM3020188",
+              "GSM3020189",
+              "GSM3020190",
+              "GSM3020191",
+              "GSM3020192",
+              "GSM3020193"
+            ],
+            "contrast": {
+              "status": "completed",
+              "noncase_minus_case_log2_cpm": 0.07683492027777739,
+              "se": 0.13566408612097067,
+              "df": 16.66096001708709,
+              "ci95": [
+                -0.20983561573597165,
+                0.3635054562915264
+              ],
+              "bonferroni_ci": [
+                -0.2841460816378469,
+                0.43781592219340165
+              ],
+              "geometric_mean_ratio": 1.0547016264105207,
+              "ratio_ci95": [
+                0.8646357444442637,
+                1.286548153833241
+              ],
+              "ratio_bonferroni_ci": [
+                0.8212275422640415,
+                1.3545521350711585
+              ],
+              "p_zero": 0.5786980136633517,
+              "n": 39,
+              "noncase_case": {
+                "GSE111010": [
+                  30,
+                  9
+                ]
+              },
+              "weights": {
+                "GSE111010": 1.0
+              },
+              "cohort_differences": {
+                "GSE111010": 0.07683492027777739
+              },
+              "variance_contributions_and_df": [
+                [
+                  0.006054148741424269,
+                  29
+                ],
+                [
+                  0.012350595521613876,
+                  8
+                ]
+              ],
+              "df_method": "Satterthwaite across independent arm variances"
+            },
+            "age_adjusted": {
+              "status": "completed",
+              "noncase_minus_case_log2_cpm": 0.06029749341734325,
+              "se": 0.14166338894876637,
+              "df": 36.0,
+              "ci95": [
+                -0.22700917586821012,
+                0.3476041627028966
+              ],
+              "bonferroni_ci": [
+                -0.2954249930939645,
+                0.41601997992865103
+              ],
+              "geometric_mean_ratio": 1.0426807464549683,
+              "ratio_ci95": [
+                0.8544043066669584,
+                1.272445761970705
+              ],
+              "ratio_bonferroni_ci": [
+                0.8148322615035132,
+                1.3342416475040397
+              ],
+              "p_zero": 0.6729046654262547,
+              "age_slope_log2_cpm_per_year": -0.01048146772844305,
+              "age_slope_ci95": [
+                -0.0299675624983884,
+                0.0090046270415023
+              ],
+              "maximum_leverage": 0.18006688139835467,
+              "model": "OLS intercept + noncase + centered age (years), within cohort; HC3 covariance"
+            }
+          },
+          "full_deposit": {
+            "status": "completed",
+            "groups": {
+              "noncase": {
+                "n": 30,
+                "age_years": {
+                  "mean": 75.2,
+                  "median": 75.0,
+                  "sd": 7.594916630265908,
+                  "min": 63.0,
+                  "max": 89.0
+                },
+                "log2_cpm": {
+                  "mean": 5.336421353833333,
+                  "median": 5.2648633175,
+                  "sd": 0.42617421583517706,
+                  "min": 4.625119309,
+                  "max": 6.130777328
+                }
+              },
+              "case": {
+                "n": 9,
+                "age_years": {
+                  "mean": 76.77777777777777,
+                  "median": 77.0,
+                  "sd": 7.8545811119654525,
+                  "min": 65.0,
+                  "max": 89.0
+                },
+                "log2_cpm": {
+                  "mean": 5.2595864335555556,
+                  "median": 5.304078309,
+                  "sd": 0.3333996996017316,
+                  "min": 4.725849164,
+                  "max": 5.7454842
+                }
+              }
+            },
+            "age_noncase_minus_case_years": -1.5777777777777686,
+            "age_overlap_years": [
+              65.0,
+              89.0
+            ],
+            "outside_age_overlap": {
+              "noncase": 4,
+              "case": 0
+            },
+            "extrapolation_flag": true,
+            "zero_dispersion_groups": [],
+            "gsms": [
+              "GSM3020155",
+              "GSM3020156",
+              "GSM3020157",
+              "GSM3020158",
+              "GSM3020159",
+              "GSM3020160",
+              "GSM3020161",
+              "GSM3020162",
+              "GSM3020163",
+              "GSM3020164",
+              "GSM3020165",
+              "GSM3020166",
+              "GSM3020167",
+              "GSM3020168",
+              "GSM3020169",
+              "GSM3020170",
+              "GSM3020171",
+              "GSM3020172",
+              "GSM3020173",
+              "GSM3020174",
+              "GSM3020175",
+              "GSM3020176",
+              "GSM3020177",
+              "GSM3020178",
+              "GSM3020179",
+              "GSM3020180",
+              "GSM3020181",
+              "GSM3020182",
+              "GSM3020183",
+              "GSM3020184",
+              "GSM3020185",
+              "GSM3020186",
+              "GSM3020187",
+              "GSM3020188",
+              "GSM3020189",
+              "GSM3020190",
+              "GSM3020191",
+              "GSM3020192",
+              "GSM3020193"
+            ],
+            "contrast": {
+              "status": "completed",
+              "noncase_minus_case_log2_cpm": 0.07683492027777739,
+              "se": 0.13566408612097067,
+              "df": 16.66096001708709,
+              "ci95": [
+                -0.20983561573597165,
+                0.3635054562915264
+              ],
+              "bonferroni_ci": [
+                -0.2841460816378469,
+                0.43781592219340165
+              ],
+              "geometric_mean_ratio": 1.0547016264105207,
+              "ratio_ci95": [
+                0.8646357444442637,
+                1.286548153833241
+              ],
+              "ratio_bonferroni_ci": [
+                0.8212275422640415,
+                1.3545521350711585
+              ],
+              "p_zero": 0.5786980136633517,
+              "n": 39,
+              "noncase_case": {
+                "GSE111010": [
+                  30,
+                  9
+                ]
+              },
+              "weights": {
+                "GSE111010": 1.0
+              },
+              "cohort_differences": {
+                "GSE111010": 0.07683492027777739
+              },
+              "variance_contributions_and_df": [
+                [
+                  0.006054148741424269,
+                  29
+                ],
+                [
+                  0.012350595521613876,
+                  8
+                ]
+              ],
+              "df_method": "Satterthwaite across independent arm variances"
+            }
+          }
+        }
+      },
+      "age_adjusted": {
+        "status": "completed",
+        "noncase_minus_case_log2_cpm": 0.04318673957880601,
+        "se": 0.059578326934863604,
+        "df": 73.09980096186894,
+        "ci95": [
+          -0.07554996373203146,
+          0.1619234428896435
+        ],
+        "bonferroni_ci": [
+          -0.10279916726919289,
+          0.1891726464268049
+        ],
+        "geometric_mean_ratio": 1.0303873162751636,
+        "ratio_ci95": [
+          0.9489802951875042,
+          1.1187777311339835
+        ],
+        "ratio_bonferroni_ci": [
+          0.9312244434346887,
+          1.1401097007557188
+        ],
+        "p_zero": 0.47084372246283757,
+        "n": 118,
+        "noncase_case": {
+          "GSE111016": [
+            20,
+            19
+          ],
+          "GSE111006": [
+            36,
+            4
+          ],
+          "GSE111010": [
+            30,
+            9
+          ]
+        },
+        "weights": {
+          "GSE111016": 0.4807692307692307,
+          "GSE111006": 0.17763157894736845,
+          "GSE111010": 0.34159919028340086
+        },
+        "cohort_differences": {
+          "GSE111016": 0.03358923748621656,
+          "GSE111006": 0.03625758900030841,
+          "GSE111010": 0.06029749341734325
+        },
+        "variance_contributions_and_df": [
+          [
+            0.0006239671257216876,
+            36.0
+          ],
+          [
+            0.0005838146731038729,
+            37.0
+          ],
+          [
+            0.002341795241531933,
+            36.0
+          ]
+        ],
+        "df_method": "Satterthwaite approximation using independent cohort HC3 contrast variances and cohort residual df"
+      },
+      "full_deposit_119": {
+        "status": "not_estimable",
+        "decision": "NOT ESTIMABLE",
+        "reason": "GSE111016 Sample 3 (GSM3020407) has literal NA for deposited ENSG00000185122 log2 CPM.",
+        "registered_n": 119,
+        "finite_target_values": 118,
+        "noncase_minus_case_log2_cpm": null,
+        "p_zero": null
+      },
+      "leave_one_cohort_out": {
+        "GSE111016": {
+          "status": "completed",
+          "noncase_minus_case_log2_cpm": 0.07194266857456122,
+          "se": 0.09976640123188193,
+          "df": 19.681715216767316,
+          "ci95": [
+            -0.13638235877784247,
+            0.2802676959269649
+          ],
+          "bonferroni_ci": [
+            -0.18908823799618651,
+            0.33297357514530895
+          ],
+          "geometric_mean_ratio": 1.0511311372356347,
+          "ratio_ci95": [
+            0.9097976676226572,
+            1.214420202409808
+          ],
+          "ratio_bonferroni_ci": [
+            0.877159898310143,
+            1.2596069083810537
+          ],
+          "p_zero": 0.4793200916251662,
+          "n": 79,
+          "noncase_case": {
+            "GSE111006": [
+              36,
+              4
+            ],
+            "GSE111010": [
+              30,
+              9
+            ]
+          },
+          "weights": {
+            "GSE111006": 0.34210526315789475,
+            "GSE111010": 0.6578947368421053
+          },
+          "cohort_differences": {
+            "GSE111006": 0.0625344922222224,
+            "GSE111010": 0.07683492027777739
+          },
+          "variance_contributions_and_df": [
+            [
+              7.055099370367306e-05,
+              35
+            ],
+            [
+              0.0019167414634402539,
+              3
+            ],
+            [
+              0.002620389863843607,
+              29
+            ],
+            [
+              0.005345652493773319,
+              8
+            ]
+          ],
+          "df_method": "Satterthwaite across independent arm variances"
+        },
+        "GSE111006": {
+          "status": "completed",
+          "noncase_minus_case_log2_cpm": 0.07039543878615379,
+          "se": 0.06426537795620081,
+          "df": 26.875244833829097,
+          "ci95": [
+            -0.06149487169381515,
+            0.20228574926612272
+          ],
+          "bonferroni_ci": [
+            -0.09368947732677665,
+            0.23448035489908423
+          ],
+          "geometric_mean_ratio": 1.0500044475463637,
+          "ratio_ci95": [
+            0.9582706771384423,
+            1.1505197499723385
+          ],
+          "ratio_bonferroni_ci": [
+            0.9371231295956917,
+            1.1764829028847106
+          ],
+          "p_zero": 0.2830669605506281,
+          "n": 78,
+          "noncase_case": {
+            "GSE111016": [
+              20,
+              19
+            ],
+            "GSE111010": [
+              30,
+              9
+            ]
+          },
+          "weights": {
+            "GSE111016": 0.5846153846153846,
+            "GSE111010": 0.41538461538461546
+          },
+          "cohort_differences": {
+            "GSE111016": 0.06582001772631596,
+            "GSE111010": 0.07683492027777739
+          },
+          "variance_contributions_and_df": [
+            [
+              0.0002799865068904827,
+              19
+            ],
+            [
+              0.0006744171329972216,
+              18
+            ],
+            [
+              0.0010446093331356909,
+              29
+            ],
+            [
+              0.002131025830829945,
+              8
+            ]
+          ],
+          "df_method": "Satterthwaite across independent arm variances"
+        },
+        "GSE111010": {
+          "status": "completed",
+          "noncase_minus_case_log2_cpm": 0.06493360769408166,
+          "se": 0.052200737243196814,
+          "df": 13.617168773359802,
+          "ci95": [
+            -0.04732185777366239,
+            0.1771890731618257
+          ],
+          "bonferroni_ci": [
+            -0.0774698182917758,
+            0.2073370336799391
+          ],
+          "geometric_mean_ratio": 1.0460368004482343,
+          "ratio_ci95": [
+            0.9677311070234709,
+            1.1306787391153286
+          ],
+          "ratio_bonferroni_ci": [
+            0.9477182873543932,
+            1.154555106187175
+          ],
+          "p_zero": 0.2345165491076434,
+          "n": 79,
+          "noncase_case": {
+            "GSE111016": [
+              20,
+              19
+            ],
+            "GSE111006": [
+              36,
+              4
+            ]
+          },
+          "weights": {
+            "GSE111016": 0.7302075326671791,
+            "GSE111006": 0.2697924673328209
+          },
+          "cohort_differences": {
+            "GSE111016": 0.06582001772631596,
+            "GSE111006": 0.0625344922222224
+          },
+          "variance_contributions_and_df": [
+            [
+              0.0004368066483227179,
+              19
+            ],
+            [
+              0.001052157443969836,
+              18
+            ],
+            [
+              4.3877640299165455e-05,
+              35
+            ],
+            [
+              0.0011920752361415554,
+              3
+            ]
+          ],
+          "df_method": "Satterthwaite across independent arm variances"
+        }
+      },
+      "deposited_qc": {
+        "status": "completed",
+        "deposited_n": 119,
+        "unique_gsms": 119,
+        "unique_biosamples": 119,
+        "primary_n": 118,
+        "finite_target_values": 118,
+        "excluded": {
+          "gsm": "GSM3020407",
+          "biosample": "SAMN08581459",
+          "title": "Sample 3 [sss]",
+          "group": "case",
+          "log2_cpm": null,
+          "log2_cpm_source_status": "literal NA",
+          "primary_included": false
+        }
+      }
+    },
+    "mouse": {
+      "status": "completed",
+      "grip": {
+        "status": "completed",
+        "decision": "INCONCLUSIVE",
+        "p_zero": 0.08557152708797487,
+        "unit": "gf",
+        "margin": 15.4,
+        "ci95": [
+          -2.209806483666247,
+          29.844600424047364
+        ],
+        "bonferroni_ci": [
+          -6.507585597687468,
+          34.14237953806859
+        ],
+        "outer_bonferroni_ci": [
+          -34.62657232298693,
+          61.63699078950994
+        ],
+        "outer_ci95": [
+          -24.214812383150466,
+          51.22523084967348
+        ],
+        "point_margin_met": false,
+        "possible_point_pass": true,
+        "possible_point_fail": true,
+        "reading_error_changes_point_decision": true,
+        "readers": [
+          {
+            "sha256": "0825af1ac3f652473d618854b2c0d5a8a67655aebd00237438f571f74efa93d3",
+            "reader": "reader1",
+            "annotation": {
+              "status": "ok",
+              "image_sha256": "0c2fe3d5a15cbc2d88f26ec06a832bdd29e9cc30bdc10de5b41ec3e680ce4cee",
+              "unit": "gf",
+              "panel_xyxy": [
+                247,
+                347,
+                549,
+                819
+              ],
+              "native_pixel_px": 1.0,
+              "stroke_width_px": 4.5,
+              "ticks": [
+                {
+                  "value": 0,
+                  "xy": [
+                    379,
+                    799.8,
+                    3.5
+                  ]
+                },
+                {
+                  "value": 200,
+                  "xy": [
+                    379,
+                    492.8,
+                    3.5
+                  ]
+                }
+              ],
+              "arms": {
+                "GFP": {
+                  "mean": [
+                    427.3,
+                    571.4,
+                    4
+                  ],
+                  "sem_cap": {
+                    "side": "upper",
+                    "xy": [
+                      427.3,
+                      562,
+                      6
+                    ]
+                  },
+                  "dots": [
+                    [
+                      427.2,
+                      537.2,
+                      10
+                    ],
+                    [
+                      427.3,
+                      544.8,
+                      10
+                    ],
+                    [
+                      433.5,
+                      560.5,
+                      10
+                    ],
+                    [
+                      421.1,
+                      565.0,
+                      10
+                    ],
+                    [
+                      433.6,
+                      577.4,
+                      10
+                    ],
+                    [
+                      421.1,
+                      578.8,
+                      10
+                    ],
+                    [
+                      433.6,
+                      595.6,
+                      10
+                    ],
+                    [
+                      421.1,
+                      599.5,
+                      10
+                    ]
+                  ]
+                },
+                "active": {
+                  "mean": [
+                    493,
+                    549.6,
+                    4.5
+                  ],
+                  "sem_cap": {
+                    "side": "upper",
+                    "xy": [
+                      493,
+                      542,
+                      4
+                    ]
+                  }
+                }
+              },
+              "reading_note": "Figure 5A left, gray AAV-GFP and pink AAV-aHSF1. Both means use the top outline of the bar. Two GFP dots overlap the upper cap. Its straight upper edge is visible around x=418–426 and the stem below is centered near x=427. The cap center is less certain than the other line centers, so its allowance spans six pixels. The eight GFP markers have distinct centers, including both lobes of the top vertical pair.",
+              "scale_note": "The embedded 1953 × 2501 figure maps to about 1953 × 2500 rendered pixels. At x=379 the calibration ticks have approximately three dark rows. The exposed active upper cap at x=488 has a roughly three- to four-pixel stroke, and individual dots are about ten pixels across."
+            }
+          },
+          {
+            "sha256": "e2d92eb15d3062b1dde5f0969c9d47d9b0d1f032c3c67b24bf09faee05c678e1",
+            "reader": "reader2",
+            "annotation": {
+              "status": "ok",
+              "image_sha256": "0c2fe3d5a15cbc2d88f26ec06a832bdd29e9cc30bdc10de5b41ec3e680ce4cee",
+              "unit": "gf",
+              "panel_xyxy": [
+                257,
+                352,
+                541,
+                814
+              ],
+              "native_pixel_px": 1.0,
+              "stroke_width_px": 5,
+              "ticks": [
+                {
+                  "value": 0,
+                  "xy": [
+                    379,
+                    799.8
+                  ]
+                },
+                {
+                  "value": 200,
+                  "xy": [
+                    379,
+                    492.9
+                  ]
+                }
+              ],
+              "arms": {
+                "GFP": {
+                  "mean": [
+                    411,
+                    571.4
+                  ],
+                  "sem_cap": null,
+                  "dots": [
+                    [
+                      427,
+                      537,
+                      11
+                    ],
+                    [
+                      427,
+                      545,
+                      11
+                    ],
+                    [
+                      433.5,
+                      560.5,
+                      11
+                    ],
+                    [
+                      421,
+                      565.5,
+                      11
+                    ],
+                    [
+                      433.5,
+                      577.5,
+                      11
+                    ],
+                    [
+                      420.5,
+                      578.5,
+                      11
+                    ],
+                    [
+                      433.5,
+                      595.5,
+                      11
+                    ],
+                    [
+                      421,
+                      599.8,
+                      11
+                    ]
+                  ],
+                  "note": "The grey bar top is exposed on its left. Two dots cover opposite portions of the upper cap near its junction with the stem. I can identify both dots from their rounded outer edges, but cannot independently locate the centerline of the cap with the same confidence."
+                },
+                "active": {
+                  "mean": [
+                    488,
+                    549.3
+                  ],
+                  "sem_cap": {
+                    "side": "upper",
+                    "xy": [
+                      487,
+                      541.9
+                    ]
+                  }
+                }
+              },
+              "measurement_note": "5A left, grey AAV-GFP and pink AAV-aHSF1. The embedded 1953 by 2501 figure raster maps to 1.000 rendered pixel horizontally and 0.9997 vertically per source pixel. The y=800 baseline and the upper cap near x=487 span about four to five rows including their antialiased shoulders. Isolated lower dots span about ten to eleven pixels."
+            }
+          }
+        ],
+        "render": {
+          "pdf": "PMC12931205.1.pdf",
+          "pdf_sha256": "809422ca0add83482b8678f9a4aaaef1a2949c9fc52feb98677a915a3a5e9ea2",
+          "render_options": [
+            "-f",
+            "10",
+            "-l",
+            "10",
+            "-singlefile",
+            "-r",
+            "300",
+            "-png"
+          ],
+          "path": "landmarks/grip.png",
+          "sha256": "0c2fe3d5a15cbc2d88f26ec06a832bdd29e9cc30bdc10de5b41ec3e680ce4cee",
+          "width_px": 2481,
+          "height_px": 3260,
+          "status": "ok",
+          "page": 10,
+          "dpi": 300,
+          "page_box": "MediaBox",
+          "renderer": "pdftoppm version 26.01.0"
+        },
+        "calibration": {
+          "tick_values": [
+            0.0,
+            200.0
+          ],
+          "low_y": 799.8,
+          "low_y_bounds": [
+            797.3,
+            802.3
+          ],
+          "high_y": 492.85,
+          "high_y_bounds": [
+            490.4,
+            495.4
+          ],
+          "units_per_upward_px": 0.6515719172503667,
+          "scale_bounds": [
+            0.6412311638345624,
+            0.662471016893011
+          ],
+          "GFP_left": true
+        },
+        "arms": {
+          "GFP": {
+            "reader_methods": [
+              "mean_sem",
+              "dots"
+            ],
+            "dot_indices_zero_based": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                3
+              ],
+              [
+                4
+              ],
+              [
+                5
+              ],
+              [
+                6
+              ],
+              [
+                7
+              ]
+            ],
+            "dot_centers_y": [
+              537.0,
+              545.0,
+              560.5,
+              565.5,
+              577.5,
+              578.5,
+              595.5,
+              599.8
+            ],
+            "dot_boxes_y": [
+              [
+                531.5,
+                542.5
+              ],
+              [
+                539.5,
+                550.5
+              ],
+              [
+                555.0,
+                566.0
+              ],
+              [
+                560.0,
+                571.0
+              ],
+              [
+                572.0,
+                583.0
+              ],
+              [
+                573.0,
+                584.0
+              ],
+              [
+                590.0,
+                601.0
+              ],
+              [
+                594.3,
+                605.3
+              ]
+            ],
+            "mean_y": 570.65625,
+            "mean_y_bounds": [
+              564.4125,
+              575.4125
+            ],
+            "sem_px": 8.647890909577983,
+            "sem_upper_px": 16.412500000000023,
+            "n_mice": 8,
+            "mean": 149.30363251343869,
+            "sem": 5.634722860125744
+          },
+          "active": {
+            "reader_methods": [
+              "mean_sem",
+              "mean_sem"
+            ],
+            "mean_y": 549.45,
+            "mean_y_bounds": [
+              546.8,
+              551.85
+            ],
+            "sem_px": 7.5,
+            "sem_upper_px": 12.450000000000045,
+            "n_mice": 8,
+            "mean": 163.12102948362923,
+            "sem": 4.88678937937775
+          }
+        },
+        "active_minus_GFP": 13.81739697019056,
+        "effect_pixel_bounds": [
+          12.5625,
+          28.612500000000068
+        ],
+        "reading_only_bounds": [
+          8.05546649567169,
+          18.954951970851322
+        ],
+        "relative_difference_percent": 9.254561819818328,
+        "se": 7.458606582252668,
+        "df": 13.725352912306988,
+        "outer_se_upper": 13.647106451304158,
+        "outer_df": 7,
+        "support_margin_boundary_exclusive": -34.62657232298693
+      },
+      "stain": {
+        "status": "completed",
+        "decision": "INCONCLUSIVE",
+        "p_zero": 0.513970215467969,
+        "unit": "percentage points",
+        "margin": 1.0,
+        "ci95": [
+          -1.9556526713234628,
+          1.025593147513939
+        ],
+        "bonferroni_ci": [
+          -2.354770342332057,
+          1.424710818522533
+        ],
+        "outer_bonferroni_ci": [
+          -3.5189190714879595,
+          2.5841129654022508
+        ],
+        "outer_ci95": [
+          -2.8134436110016683,
+          1.8786375049159596
+        ],
+        "point_margin_met": true,
+        "possible_point_pass": true,
+        "possible_point_fail": false,
+        "reading_error_changes_point_decision": false,
+        "readers": [
+          {
+            "sha256": "0825af1ac3f652473d618854b2c0d5a8a67655aebd00237438f571f74efa93d3",
+            "reader": "reader1",
+            "annotation": {
+              "status": "ok",
+              "image_sha256": "1e99484cddcfc420cb52715f1861aa320682f08351bfea205fb9ad52a6e4157a",
+              "unit": "%",
+              "panel_xyxy": [
+                1450,
+                389,
+                1732,
+                759
+              ],
+              "native_pixel_px": 1.004,
+              "stroke_width_px": 4,
+              "ticks": [
+                {
+                  "value": 0,
+                  "xy": [
+                    1547,
+                    747.4,
+                    3.5
+                  ]
+                },
+                {
+                  "value": 10,
+                  "xy": [
+                    1547,
+                    478.6,
+                    3.5
+                  ]
+                }
+              ],
+              "arms": {
+                "GFP": {
+                  "mean": [
+                    1590.4,
+                    562.1,
+                    4
+                  ],
+                  "sem_cap": {
+                    "side": "upper",
+                    "xy": [
+                      1590.4,
+                      549.8,
+                      3.5
+                    ]
+                  }
+                },
+                "active": {
+                  "mean": [
+                    1648.3,
+                    574.7,
+                    4
+                  ],
+                  "sem_cap": {
+                    "side": "upper",
+                    "xy": [
+                      1648.3,
+                      560.8,
+                      3.5
+                    ]
+                  }
+                }
+              },
+              "reading_note": "Figure S6A, numerical fibrotic-area graph beside the Sirius red images. The legend assigns gray to AAV-GFP and pink to AAV-aHSF1. The bar-top outlines and lateral segments of both upper SEM caps are visible. The GFP cap has a clear horizontal segment to the right of its central stem.",
+              "scale_note": "The 1887 × 79 raster strips containing the marks span about 1887.2 × 79.25 rendered pixels. The full stroke allowances include the antialiased edges around the dark core, checked at x=1547 on the ticks, x=1577 and 1661 on the bar tops, and x=1655 on the active cap."
+            }
+          },
+          {
+            "sha256": "e2d92eb15d3062b1dde5f0969c9d47d9b0d1f032c3c67b24bf09faee05c678e1",
+            "reader": "reader2",
+            "annotation": {
+              "status": "ok",
+              "image_sha256": "1e99484cddcfc420cb52715f1861aa320682f08351bfea205fb9ad52a6e4157a",
+              "unit": "%",
+              "panel_xyxy": [
+                1452,
+                388,
+                1735,
+                760
+              ],
+              "native_pixel_px": 1.0032,
+              "stroke_width_px": 4,
+              "ticks": [
+                {
+                  "value": 0,
+                  "xy": [
+                    1547,
+                    747.4
+                  ]
+                },
+                {
+                  "value": 10,
+                  "xy": [
+                    1547,
+                    478.6
+                  ]
+                }
+              ],
+              "arms": {
+                "GFP": {
+                  "mean": [
+                    1580,
+                    562.2
+                  ],
+                  "sem_cap": {
+                    "side": "upper",
+                    "xy": [
+                      1597,
+                      549.6
+                    ]
+                  }
+                },
+                "active": {
+                  "mean": [
+                    1633,
+                    574.6
+                  ],
+                  "sem_cap": {
+                    "side": "upper",
+                    "xy": [
+                      1655,
+                      560.7
+                    ]
+                  }
+                }
+              },
+              "measurement_note": "S6A numerical fibrotic area axis beside the Sirius red images, grey AAV-GFP and pink AAV-aHSF1. The embedded raster strips across the plot map to 1.00013 rendered pixels horizontally and 1.00316 vertically per source pixel. Exposed horizontal tick, bar-top and cap strokes occupy about three to four rows. Cap positions were read on their exposed right wings."
+            }
+          }
+        ],
+        "render": {
+          "pdf": "ADVS-13-e10368-s001.pdf",
+          "pdf_sha256": "79532bcfb8acf37eed4e44da3054abbfd7469a66df3c5532828a360250d94143",
+          "render_options": [
+            "-f",
+            "10",
+            "-l",
+            "10",
+            "-singlefile",
+            "-r",
+            "300",
+            "-png"
+          ],
+          "path": "landmarks/stain.png",
+          "sha256": "1e99484cddcfc420cb52715f1861aa320682f08351bfea205fb9ad52a6e4157a",
+          "width_px": 2481,
+          "height_px": 3508,
+          "status": "ok",
+          "page": 10,
+          "dpi": 300,
+          "page_box": "MediaBox",
+          "renderer": "pdftoppm version 26.01.0"
+        },
+        "calibration": {
+          "tick_values": [
+            0.0,
+            10.0
+          ],
+          "low_y": 747.4,
+          "low_y_bounds": [
+            745.4,
+            749.4
+          ],
+          "high_y": 478.6,
+          "high_y_bounds": [
+            476.6,
+            480.6
+          ],
+          "units_per_upward_px": 0.03720238095238096,
+          "scale_bounds": [
+            0.03665689149560118,
+            0.03776435045317221
+          ],
+          "GFP_left": true
+        },
+        "arms": {
+          "GFP": {
+            "reader_methods": [
+              "mean_sem",
+              "mean_sem"
+            ],
+            "mean_y": 562.1500000000001,
+            "mean_y_bounds": [
+              560.1,
+              564.2
+            ],
+            "sem_px": 12.450000000000045,
+            "sem_upper_px": 16.600000000000023,
+            "n_mice": 8,
+            "mean": 6.8917410714285685,
+            "sem": 0.4631696428571446
+          },
+          "active": {
+            "reader_methods": [
+              "mean_sem",
+              "mean_sem"
+            ],
+            "mean_y": 574.6500000000001,
+            "mean_y_bounds": [
+              572.6,
+              576.7
+            ],
+            "sem_px": 13.900000000000034,
+            "sem_upper_px": 18.0,
+            "n_mice": 8,
+            "mean": 6.426711309523807,
+            "sem": 0.5171130952380966
+          }
+        },
+        "active_minus_GFP": -0.465029761904762,
+        "effect_pixel_bounds": [
+          -16.600000000000023,
+          -8.399999999999977
+        ],
+        "reading_only_bounds": [
+          -0.6268882175226596,
+          -0.3079178885630491
+        ],
+        "relative_difference_percent": -6.747638326585699,
+        "se": 0.6942132751043728,
+        "df": 13.833452123209675,
+        "outer_se_upper": 0.9246946494802163,
+        "outer_df": 7,
+        "support_margin_boundary_exclusive": 2.5841129654022508
+      },
+      "decision": "INCONCLUSIVE",
+      "both_point_margins": false,
+      "reading_error_changes_joint_point_decision": true,
+      "reading_error_interpretation": "True means the conservative envelope cannot exclude a classification change.",
+      "method": "Approximate graphical estimates. Central readings give equal weight to the two readers. One independent mouse per observation, eight per group. Welch permits unequal arm variances. Plots cannot establish raw-outcome normality, randomization or blinding. The simultaneous outer intervals relax dependence among landmarks and use seven df; their extreme bounds need not be jointly attainable."
+    },
+    "planning": {
+      "status": "completed",
+      "mouse_equal_sd": {
+        "df": 14,
+        "grip_reference_sd_gf": 22.8,
+        "grip_half_width_gf": 30.982408817219007,
+        "grip_gain_must_exceed_gf": 46.38240881721901,
+        "stain_half_width_at_1_pp_sd": 1.358877579702588,
+        "stain_sd_must_be_below_pp_at_zero": 0.7359014637792949
+      },
+      "mouse_graphical_before_reading_error": {
+        "df": 7,
+        "grip_reference_sd_gf": 22.8,
+        "grip_half_width_gf": 35.65409592640861,
+        "grip_gain_must_exceed_gf": 51.05409592640861,
+        "stain_half_width_at_1_pp_sd": 1.5637761371231846,
+        "stain_sd_must_be_below_pp_at_zero": 0.6394777207942688
+      },
+      "human_equal_sd": {
+        "noncase_case": {
+          "GSE111016": [
+            20,
+            19
+          ],
+          "GSE111006": [
+            36,
+            4
+          ],
+          "GSE111010": [
+            30,
+            9
+          ]
+        },
+        "weights": {
+          "GSE111016": 0.4807692307692307,
+          "GSE111006": 0.17763157894736845,
+          "GSE111010": 0.34159919028340086
+        },
+        "design_df": 42.30500605580886,
+        "se_per_common_sd": 0.22213082915965965,
+        "half_width_log2_cpm_at_1_log2_cpm_sd": 0.5537545834804934,
+        "sd_must_be_below_log2_cpm_at_zero": 0.5813551787941139,
+        "margin_log2_cpm": 0.32192809488736235
+      }
+    },
+    "qc_workbook": {
+      "status": "completed",
+      "source": "41467_2019_13694_MOESM3_ESM.xlsx",
+      "exclusions": [
+        {
+          "sheet": "SSS",
+          "sample": "Sample 3",
+          "note": "sample excluded because of low number of reads and low fraction of uniquely mapped reads",
+          "read_counts": {
+            "Total number of reads": 77293596,
+            "Number of uniquely mapped reads": 34239977,
+            "Fraction of uniquely mapped reads": 0.442985949314611
+          }
+        }
+      ]
+    },
+    "singapore_grip": {
+      "status": "completed",
+      "source": "41467_2019_13694_MOESM4_ESM.xlsx",
+      "sheet": "Grip Strength",
+      "gene": "ENSG00000185122",
+      "coef_grip": 0.00407768611522541,
+      "modt_grip": 1.11189386459298,
+      "pval_grip": 0.272657053645048,
+      "adjp_grip": 0.836573107365636,
+      "family_member": false,
+      "model": "Singapore, 39 overlapping people; limma moderated t, genome-wide BH (paper Fig. 4/Methods)",
+      "coefficient_scale": "Published log2 expression change per unit of grip predictor (Fig. 4a). Predictor scaling in the fitted design matrix is unverified.",
+      "moderated_df": null,
+      "df_reason": "Workbook does not give the moderated model degrees of freedom."
+    },
+    "preconditions": {
+      "storage": "CIFS-backed native production cwd and output",
+      "human": "Independent biopsied participants within and across three fixed cohorts. QC checks sample identifiers, phenotype, matrix joins and dispersion. Case definitions differ; bulk RNA is not a measure of nuclear activity.",
+      "age": "Within each cohort the case and noncase groups share a linear age slope. Outside-overlap counts flag reliance on extrapolation.",
+      "mouse": "Independent arms, 8 mice each per endpoint, animal matching across endpoints unknown. SEM and reading uncertainty from two readers. Randomization and blinding unknown."
+    },
+    "design": {
+      "iteration": 159,
+      "experiment": "exp_159_hsf1",
+      "pursuit": "G3BC",
+      "hypotheses": [
+        "H159A",
+        "H159B"
+      ],
+      "mouse": {
+        "comparison": "active-HSF1 minus GFP",
+        "arm_sizes": [
+          8,
+          8
+        ],
+        "grip_gf_margin": 15.4,
+        "quadriceps_area_pp_maximum_increase": 1.0,
+        "sources": [
+          "main Figure 5A left",
+          "supplemental Figure S6A quantification"
+        ],
+        "page": 10,
+        "render_dpi": 300,
+        "readers": 2,
+        "graphical_bound_df": 7
+      },
+      "human": {
+        "gene": "ENSG00000185122",
+        "direction": "noncase minus case",
+        "primary_noncase_case": {
+          "GSE111016": [
+            20,
+            19
+          ],
+          "GSE111006": [
+            36,
+            4
+          ],
+          "GSE111010": [
+            30,
+            9
+          ]
+        },
+        "exclude": "GSM3020407",
+        "full_deposit_sensitivity": 119,
+        "normalized_geometric_mean_ratio_margin": 1.25,
+        "cohort_weight": "n_case * n_noncase / n_total, then normalize"
+      },
+      "family": {
+        "number_of_primary_contrasts": 3,
+        "alpha": 0.05,
+        "intervals": "two-sided Bonferroni",
+        "zero_null_tests": "Holm"
+      },
+      "compute": {
+        "provider": "local",
+        "cpu": 1,
+        "storage": "local",
+        "stochastic_seeds": 0
+      }
+    },
+    "family": {
+      "status": "completed",
+      "size": 3,
+      "alpha": 0.05,
+      "simultaneous_confidence_per_contrast": 0.9833333333333333,
+      "method": "Holm for two-sided zero-null tests; two-sided Bonferroni intervals for margin decisions",
+      "endpoints": {
+        "grip": {
+          "p_zero": 0.08557152708797487,
+          "p_holm": 0.2567145812639246
+        },
+        "stain": {
+          "p_zero": 0.513970215467969,
+          "p_holm": 0.513970215467969
+        },
+        "human": {
+          "p_zero": 0.24135256470961255,
+          "p_holm": 0.4827051294192251
+        }
+      }
+    },
+    "decisions": {
+      "H159A": "INCONCLUSIVE",
+      "H159B": "REFUTED"
+    },
+    "unavailable_primary_tests": [],
+    "failed_stages": []
+  }
+}

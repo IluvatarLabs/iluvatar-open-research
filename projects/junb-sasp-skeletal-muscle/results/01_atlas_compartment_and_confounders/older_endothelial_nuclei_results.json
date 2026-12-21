@@ -1,0 +1,4226 @@
+{
+  "iteration": 84,
+  "experiment_ids": [
+    "exp_084_older_endothelium"
+  ],
+  "status": "completed",
+  "seeds": [],
+  "runs": 1,
+  "provenance": {
+    "script_sha256": "629584a470ca8ec45198c7c83277ae4a8dbd018dc1f5d0760f6dcfabe088d64c",
+    "script_git_status": "clean",
+    "registered_sha256": {
+      "brief.md": "4d3a354a05e388337e42f78dd5f3a9e1f02ca9f6f9b569516f2f840bbc9ad5ee",
+      "design.yaml": "b094910103bf2bc54d2e3ab2dc39588f3851ff619a4015b30b84b5afa0acdcdd",
+      "inputs.sha256": "b9c6e8f7a2b534d899373a8920d87f76f5da5099f14ea0ce47c689fbffae837f"
+    },
+    "frozen_code": "experiments/batch_083/run.py"
+  },
+  "hypothesis": "H084A",
+  "inputs": {
+    "data/Vascular_scsn_RNA.h5ad": {
+      "bytes": 834547704,
+      "sha256": "caf18e345913214378535911afdb9feb1c038e1064552a402b6bbdff2069671f",
+      "expected_sha256": "caf18e345913214378535911afdb9feb1c038e1064552a402b6bbdff2069671f",
+      "match": true,
+      "unchanged_during_hash": true
+    },
+    "data/runs/iteration_082/sources/MOESM3.xlsx": {
+      "bytes": 12117,
+      "sha256": "55a69c768a6862ea5e1317c81a96f75dee7733b4ae406df8b22a67d630fe0773",
+      "expected_sha256": "55a69c768a6862ea5e1317c81a96f75dee7733b4ae406df8b22a67d630fe0773",
+      "match": true,
+      "unchanged_during_hash": true
+    },
+    "data/runs/iteration_082/sources/MOESM4.xlsx": {
+      "bytes": 22313,
+      "sha256": "f5c4f3f0719802b68d9c187176003d6edea9490528267c477eb11d09aa1da33a",
+      "expected_sha256": "f5c4f3f0719802b68d9c187176003d6edea9490528267c477eb11d09aa1da33a",
+      "match": true,
+      "unchanged_during_hash": true
+    },
+    "experiments/batch_083/run.py": {
+      "bytes": 40515,
+      "sha256": "cfb3ac8f5f61bd2dee495a08d36c29a282fa5d30c5ffbab1c4fa7a9aaaf812b4",
+      "expected_sha256": "cfb3ac8f5f61bd2dee495a08d36c29a282fa5d30c5ffbab1c4fa7a9aaaf812b4",
+      "match": true,
+      "unchanged_during_hash": true
+    }
+  },
+  "exp_084_older_endothelium": {
+    "hypothesis": "H084A",
+    "input_read": {
+      "file": "data/Vascular_scsn_RNA.h5ad",
+      "n_obs": 28160,
+      "n_vars": 48355,
+      "obs_columns_in_file": [
+        "orig.ident",
+        "nCount_RNA",
+        "nFeature_RNA",
+        "sample",
+        "percent.mt",
+        "age",
+        "tech",
+        "Sex",
+        "Country",
+        "age_pop",
+        "Annotation"
+      ],
+      "obs_columns_read": [
+        "Annotation",
+        "sample",
+        "tech",
+        "age",
+        "age_pop",
+        "Sex",
+        "Country",
+        "orig.ident"
+      ],
+      "X": {
+        "encoding": "csr_matrix",
+        "stored_dtype": "float32"
+      },
+      "read": "X only (no raw, layers or normalization); anndata.io.sparse_dataset CSR row slices of 4096",
+      "feature_rule": "var index as gene symbols (0 of 48355 entries Ensembl-form)",
+      "genes": {
+        "JUNB": {
+          "status": "mapped",
+          "var_positions": [
+            14293
+          ],
+          "var_index": [
+            "JUNB"
+          ]
+        },
+        "CCL2": {
+          "status": "mapped",
+          "var_positions": [
+            13195
+          ],
+          "var_index": [
+            "CCL2"
+          ]
+        },
+        "CCL7": {
+          "status": "mapped",
+          "var_positions": [
+            43298
+          ],
+          "var_index": [
+            "CCL7"
+          ]
+        },
+        "CCL8": {
+          "status": "mapped",
+          "var_positions": [
+            13196
+          ],
+          "var_index": [
+            "CCL8"
+          ]
+        },
+        "CXCL6": {
+          "status": "mapped",
+          "var_positions": [
+            30054
+          ],
+          "var_index": [
+            "CXCL6"
+          ]
+        },
+        "CXCL8": {
+          "status": "mapped",
+          "var_positions": [
+            4057
+          ],
+          "var_index": [
+            "CXCL8"
+          ]
+        },
+        "IL6": {
+          "status": "mapped",
+          "var_positions": [
+            17833
+          ],
+          "var_index": [
+            "IL6"
+          ]
+        },
+        "IL1B": {
+          "status": "mapped",
+          "var_positions": [
+            16942
+          ],
+          "var_index": [
+            "IL1B"
+          ]
+        },
+        "MMP1": {
+          "status": "mapped",
+          "var_positions": [
+            35122
+          ],
+          "var_index": [
+            "MMP1"
+          ]
+        },
+        "MMP3": {
+          "status": "mapped",
+          "var_positions": [
+            32829
+          ],
+          "var_index": [
+            "MMP3"
+          ]
+        },
+        "SERPINE1": {
+          "status": "mapped",
+          "var_positions": [
+            6716
+          ],
+          "var_index": [
+            "SERPINE1"
+          ]
+        },
+        "PLAU": {
+          "status": "mapped",
+          "var_positions": [
+            8636
+          ],
+          "var_index": [
+            "PLAU"
+          ]
+        }
+      },
+      "nonfinite_values": {
+        "JUNB": 0,
+        "CCL2": 0,
+        "CCL7": 0,
+        "CCL8": 0,
+        "CXCL6": 0,
+        "CXCL8": 0,
+        "IL6": 0,
+        "IL1B": 0,
+        "MMP1": 0,
+        "MMP3": 0,
+        "SERPINE1": 0,
+        "PLAU": 0
+      }
+    },
+    "unit": "one equally weighted sample label matching one Table 1 Donor exactly; documentary linkage, no genotype or physical identity check",
+    "sample_audit": {
+      "scope": "every stored sample label, including labels with zero eligible rows",
+      "annotations": [
+        "CapEC",
+        "VenEC",
+        "ArtEC"
+      ],
+      "annotation_counts_all_rows": {
+        "ArtEC": 1274,
+        "CD44+ MC": 551,
+        "CapEC": 11857,
+        "IL6+ VenEC": 1542,
+        "Pericyte": 5632,
+        "SMC": 4278,
+        "VenEC": 3026
+      },
+      "n_file_observations": 28160,
+      "n_selected_rows": 16157,
+      "n_selected_rows_without_sample": 0,
+      "by_status": {
+        "older_eligible": [
+          "OM3",
+          "OM8",
+          "OM1",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9",
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3",
+          "OM4"
+        ],
+        "younger_excluded": [
+          "YM1",
+          "YM3",
+          "P13",
+          "P26",
+          "P5",
+          "YM2",
+          "YM4",
+          "YM5"
+        ]
+      },
+      "labels_without_table1_row": [
+        "YM5"
+      ],
+      "labels_with_multiple_table1_rows": [],
+      "table1_donors_without_file_label": [
+        "P1",
+        "P10",
+        "P11",
+        "P18",
+        "P25",
+        "P28",
+        "P32",
+        "P4",
+        "P9"
+      ],
+      "age_differences_vs_table1": {
+        "P26": -1.0
+      },
+      "sex_disagreements_vs_table1": [],
+      "internal_or_cross_bin_inconsistencies": [],
+      "identity_review_required": [],
+      "reconciliation": {
+        "selected_rows_by_age_pop_and_tech": {
+          "old_pop": {
+            "scRNA": 10077,
+            "snRNA": 3778
+          },
+          "young_pop": {
+            "scRNA": 1089,
+            "snRNA": 1213
+          }
+        },
+        "selected_rows_by_audit_status_and_tech": {
+          "older_eligible": {
+            "labels": 15,
+            "scRNA": 10077,
+            "snRNA": 3778,
+            "other_or_missing": 0
+          },
+          "younger_excluded": {
+            "labels": 8,
+            "scRNA": 1089,
+            "snRNA": 1213,
+            "other_or_missing": 0
+          }
+        },
+        "per_label_rows_sum_to_selected_rows_with_sample": true
+      },
+      "labels": {
+        "OM3": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 5965,
+          "file_age_values": [
+            84.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 84.0,
+          "age_pop": {
+            "old_pop": 5965
+          },
+          "Country": {
+            "China": 5965
+          },
+          "country": "China",
+          "Sex": {
+            "Male": 5965
+          },
+          "eligible_rows": {
+            "total": 3115,
+            "scRNA": 3079,
+            "snRNA": 36,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "OM3_Dam1",
+            "OM3_Dam2",
+            "OM3_Dam3",
+            "OM3_Dam4",
+            "OM3_N2",
+            "OM3_N3",
+            "OM3_N4",
+            "OM3_N5",
+            "OM3_N6",
+            "OM3_Nor1",
+            "OM3_Nor2",
+            "OM3_Nor3",
+            "OM3_Nor4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 84,
+              "Sex": "Male",
+              "Muscle": "Gluteus medius/vastus lateralis",
+              "Cohort": "Asian Chinese",
+              "Data": "scRNA-seq/snRNA-seq/scATAC-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "OM8": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 165,
+          "file_age_values": [
+            84.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 84.0,
+          "age_pop": {
+            "old_pop": 165
+          },
+          "Country": {
+            "China": 165
+          },
+          "country": "China",
+          "Sex": {
+            "Female": 165
+          },
+          "eligible_rows": {
+            "total": 110,
+            "scRNA": 0,
+            "snRNA": 110,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "OM8_1",
+            "OM8_2",
+            "OM8_3",
+            "OM8_4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 84,
+              "Sex": "Female",
+              "Muscle": "Gluteus medius/vastus lateralis",
+              "Cohort": "Asian Chinese",
+              "Data": "snRNA-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "YM1": {
+          "status": "younger_excluded",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": false,
+            "age_pop_old_pop": false,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": false
+          },
+          "n_file_rows": 1021,
+          "file_age_values": [
+            15.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 15.0,
+          "age_pop": {
+            "young_pop": 1021
+          },
+          "Country": {
+            "China": 1021
+          },
+          "country": "China",
+          "Sex": {
+            "Male": 1021
+          },
+          "eligible_rows": {
+            "total": 438,
+            "scRNA": 11,
+            "snRNA": 427,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "YM1_Gluteo_1",
+            "YM1_Gluteo_2",
+            "YM1_Gluto1",
+            "YM1_Gluto2",
+            "YM1_Gluto3",
+            "YM1_Sem1",
+            "YM1_Sem2",
+            "YM1_Semit_1",
+            "YM1_Semit_3"
+          ],
+          "table1_rows": [
+            {
+              "Age": 15,
+              "Sex": "Male",
+              "Muscle": "Semitendinosus/gracilis",
+              "Cohort": "Asian Chinese",
+              "Data": "scRNA-seq/snRNA-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "younger",
+            "age_pop": "younger",
+            "table1_age": "younger"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "YM3": {
+          "status": "younger_excluded",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": false,
+            "age_pop_old_pop": false,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": false
+          },
+          "n_file_rows": 610,
+          "file_age_values": [
+            34.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 34.0,
+          "age_pop": {
+            "young_pop": 610
+          },
+          "Country": {
+            "China": 610
+          },
+          "country": "China",
+          "Sex": {
+            "Male": 610
+          },
+          "eligible_rows": {
+            "total": 278,
+            "scRNA": 0,
+            "snRNA": 278,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "YM3_1",
+            "YM3_2",
+            "YM3_3"
+          ],
+          "table1_rows": [
+            {
+              "Age": 34,
+              "Sex": "Male",
+              "Muscle": "Gracilis",
+              "Cohort": "Asian Chinese",
+              "Data": "scRNA-seq/snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "younger",
+            "age_pop": "younger",
+            "table1_age": "younger"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "OM1": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 5824,
+          "file_age_values": [
+            82.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 82.0,
+          "age_pop": {
+            "old_pop": 5824
+          },
+          "Country": {
+            "China": 5824
+          },
+          "country": "China",
+          "Sex": {
+            "Female": 5824
+          },
+          "eligible_rows": {
+            "total": 3875,
+            "scRNA": 3868,
+            "snRNA": 7,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "OM1_Dam1",
+            "OM1_Dam2",
+            "OM1_Dam3",
+            "OM1_N1",
+            "OM1_N2",
+            "OM1_Nor1",
+            "OM1_Nor2",
+            "OM1_Nor3",
+            "OM1_Nor4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 82,
+              "Sex": "Female",
+              "Muscle": "Gluteus medius/vastus lateralis",
+              "Cohort": "Asian Chinese",
+              "Data": "scRNA-seq/snRNA-seq/scATAC-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "OM2": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 4498,
+          "file_age_values": [
+            79.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 79.0,
+          "age_pop": {
+            "old_pop": 4498
+          },
+          "Country": {
+            "China": 4498
+          },
+          "country": "China",
+          "Sex": {
+            "Female": 4498
+          },
+          "eligible_rows": {
+            "total": 2293,
+            "scRNA": 2195,
+            "snRNA": 98,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "OM2_Dam1",
+            "OM2_Dam2",
+            "OM2_Dam3",
+            "OM2_N1",
+            "OM2_N2",
+            "OM2_Nor1",
+            "OM2_Nor2",
+            "OM2_Nor3",
+            "OM2_Nor4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 79,
+              "Sex": "Female",
+              "Muscle": "Gluteus medius",
+              "Cohort": "Asian Chinese",
+              "Data": "scRNA-seq/snRNA-seq/scATAC-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "OM7": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 498,
+          "file_age_values": [
+            82.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 82.0,
+          "age_pop": {
+            "old_pop": 498
+          },
+          "Country": {
+            "China": 498
+          },
+          "country": "China",
+          "Sex": {
+            "Male": 498
+          },
+          "eligible_rows": {
+            "total": 277,
+            "scRNA": 0,
+            "snRNA": 277,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "OM7_D1",
+            "OM7_D2",
+            "OM7_D3",
+            "OM7_D4",
+            "OM7_N1",
+            "OM7_N2",
+            "OM7_N3",
+            "OM7_N4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 82,
+              "Sex": "Male",
+              "Muscle": "Gluteus medius/vastus lateralis",
+              "Cohort": "Asian Chinese",
+              "Data": "snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "OM5": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 534,
+          "file_age_values": [
+            82.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 82.0,
+          "age_pop": {
+            "old_pop": 534
+          },
+          "Country": {
+            "China": 534
+          },
+          "country": "China",
+          "Sex": {
+            "Male": 534
+          },
+          "eligible_rows": {
+            "total": 249,
+            "scRNA": 0,
+            "snRNA": 249,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "OM5_D1",
+            "OM5_D2",
+            "OM5_D3",
+            "OM5_D4",
+            "OM5_N1",
+            "OM5_N2",
+            "OM5_N3",
+            "OM5_N4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 82,
+              "Sex": "Male",
+              "Muscle": "Gluteus medius/vastus lateralis",
+              "Cohort": "Asian Chinese",
+              "Data": "scRNA-seq/snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "OM6": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 395,
+          "file_age_values": [
+            80.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 80.0,
+          "age_pop": {
+            "old_pop": 395
+          },
+          "Country": {
+            "China": 395
+          },
+          "country": "China",
+          "Sex": {
+            "Female": 395
+          },
+          "eligible_rows": {
+            "total": 217,
+            "scRNA": 0,
+            "snRNA": 217,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "OM6_1",
+            "OM6_2",
+            "OM6_3",
+            "OM6_4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 80,
+              "Sex": "Female",
+              "Muscle": "Gluteus medius/vastus lateralis",
+              "Cohort": "Asian Chinese",
+              "Data": "snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "OM9": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 1909,
+          "file_age_values": [
+            80.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 80.0,
+          "age_pop": {
+            "old_pop": 1909
+          },
+          "Country": {
+            "China": 1909
+          },
+          "country": "China",
+          "Sex": {
+            "Female": 1909
+          },
+          "eligible_rows": {
+            "total": 897,
+            "scRNA": 0,
+            "snRNA": 897,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "OM9_D1",
+            "OM9_D2",
+            "OM9_D3",
+            "OM9_D4",
+            "OM9_N1",
+            "OM9_N2",
+            "OM9_N3",
+            "OM9_N4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 80,
+              "Sex": "Female",
+              "Muscle": "Gluteus medius/vastus lateralis",
+              "Cohort": "Asian Chinese",
+              "Data": "snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "P17": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 58,
+          "file_age_values": [
+            88.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 88.0,
+          "age_pop": {
+            "old_pop": 58
+          },
+          "Country": {
+            "Spain": 58
+          },
+          "country": "Spain",
+          "Sex": {
+            "Male": 58
+          },
+          "eligible_rows": {
+            "total": 37,
+            "scRNA": 0,
+            "snRNA": 37,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "P17_1",
+            "P17_2",
+            "P17_3",
+            "P17_4",
+            "P17_5"
+          ],
+          "table1_rows": [
+            {
+              "Age": 88,
+              "Sex": "Male",
+              "Muscle": "Vastus lateralis",
+              "Cohort": "European",
+              "Data": "snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "P21": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 620,
+          "file_age_values": [
+            89.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 89.0,
+          "age_pop": {
+            "old_pop": 620
+          },
+          "Country": {
+            "Spain": 620
+          },
+          "country": "Spain",
+          "Sex": {
+            "Female": 620
+          },
+          "eligible_rows": {
+            "total": 452,
+            "scRNA": 0,
+            "snRNA": 452,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "P21_1",
+            "P21_2",
+            "P21_3",
+            "P21_4",
+            "P21_5",
+            "P21_6"
+          ],
+          "table1_rows": [
+            {
+              "Age": 89,
+              "Sex": "Female",
+              "Muscle": "Gluteus medius",
+              "Cohort": "European",
+              "Data": "snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "P23": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 402,
+          "file_age_values": [
+            85.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 85.0,
+          "age_pop": {
+            "old_pop": 402
+          },
+          "Country": {
+            "Spain": 402
+          },
+          "country": "Spain",
+          "Sex": {
+            "Male": 402
+          },
+          "eligible_rows": {
+            "total": 289,
+            "scRNA": 0,
+            "snRNA": 289,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "P23_1",
+            "P23_2",
+            "P23_3",
+            "P23_4",
+            "P23_5",
+            "P23_6"
+          ],
+          "table1_rows": [
+            {
+              "Age": 85,
+              "Sex": "Male",
+              "Muscle": "Gluteus medius",
+              "Cohort": "European",
+              "Data": "snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "P27": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 82,
+          "file_age_values": [
+            99.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 99.0,
+          "age_pop": {
+            "old_pop": 82
+          },
+          "Country": {
+            "Spain": 82
+          },
+          "country": "Spain",
+          "Sex": {
+            "Female": 82
+          },
+          "eligible_rows": {
+            "total": 55,
+            "scRNA": 0,
+            "snRNA": 55,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "P27_1",
+            "P27_2",
+            "P27_4",
+            "P27_5",
+            "P27_6"
+          ],
+          "table1_rows": [
+            {
+              "Age": 99,
+              "Sex": "Female",
+              "Muscle": "Gluteus medius",
+              "Cohort": "European",
+              "Data": "snRNA-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "P29": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 432,
+          "file_age_values": [
+            77.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 77.0,
+          "age_pop": {
+            "old_pop": 432
+          },
+          "Country": {
+            "Spain": 432
+          },
+          "country": "Spain",
+          "Sex": {
+            "Male": 432
+          },
+          "eligible_rows": {
+            "total": 301,
+            "scRNA": 0,
+            "snRNA": 301,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "P29_1",
+            "P29_2",
+            "P29_3",
+            "P29_4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 77,
+              "Sex": "Male",
+              "Muscle": "Gluteus medius",
+              "Cohort": "European",
+              "Data": "snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "P3": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 983,
+          "file_age_values": [
+            92.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 92.0,
+          "age_pop": {
+            "old_pop": 983
+          },
+          "Country": {
+            "Spain": 983
+          },
+          "country": "Spain",
+          "Sex": {
+            "Female": 983
+          },
+          "eligible_rows": {
+            "total": 753,
+            "scRNA": 0,
+            "snRNA": 753,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "P3_1",
+            "P3_2",
+            "P3_3",
+            "P3_4",
+            "P3_5",
+            "P3_6"
+          ],
+          "table1_rows": [
+            {
+              "Age": 92,
+              "Sex": "Female",
+              "Muscle": "Gluteus medius",
+              "Cohort": "European",
+              "Data": "snRNA-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "P13": {
+          "status": "younger_excluded",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": false,
+            "age_pop_old_pop": false,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": false
+          },
+          "n_file_rows": 110,
+          "file_age_values": [
+            38.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 38.0,
+          "age_pop": {
+            "young_pop": 110
+          },
+          "Country": {
+            "Spain": 110
+          },
+          "country": "Spain",
+          "Sex": {
+            "Male": 110
+          },
+          "eligible_rows": {
+            "total": 72,
+            "scRNA": 0,
+            "snRNA": 72,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "P13_1",
+            "P13_3",
+            "P13_4",
+            "P13_5"
+          ],
+          "table1_rows": [
+            {
+              "Age": 38,
+              "Sex": "Male",
+              "Muscle": "Gluteus medius",
+              "Cohort": "European",
+              "Data": "snRNA-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "younger",
+            "age_pop": "younger",
+            "table1_age": "younger"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "P26": {
+          "status": "younger_excluded",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": false,
+            "age_pop_old_pop": false,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": false
+          },
+          "n_file_rows": 205,
+          "file_age_values": [
+            17.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 17.0,
+          "age_pop": {
+            "young_pop": 205
+          },
+          "Country": {
+            "Spain": 205
+          },
+          "country": "Spain",
+          "Sex": {
+            "Female": 205
+          },
+          "eligible_rows": {
+            "total": 155,
+            "scRNA": 0,
+            "snRNA": 155,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "P26_1",
+            "P26_2",
+            "P26_4",
+            "P26_5"
+          ],
+          "table1_rows": [
+            {
+              "Age": 18,
+              "Sex": "Female",
+              "Muscle": "Semitendinosus",
+              "Cohort": "European",
+              "Data": "snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "younger",
+            "age_pop": "younger",
+            "table1_age": "younger"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": -1.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "P5": {
+          "status": "younger_excluded",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": false,
+            "age_pop_old_pop": false,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": false
+          },
+          "n_file_rows": 186,
+          "file_age_values": [
+            45.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 45.0,
+          "age_pop": {
+            "young_pop": 186
+          },
+          "Country": {
+            "Spain": 186
+          },
+          "country": "Spain",
+          "Sex": {
+            "Male": 186
+          },
+          "eligible_rows": {
+            "total": 134,
+            "scRNA": 0,
+            "snRNA": 134,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "P5_1",
+            "P5_2",
+            "P5_3",
+            "P5_4",
+            "P5_5",
+            "P5_6"
+          ],
+          "table1_rows": [
+            {
+              "Age": 45,
+              "Sex": "Male",
+              "Muscle": "Tibialis anterior",
+              "Cohort": "European",
+              "Data": "snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "younger",
+            "age_pop": "younger",
+            "table1_age": "younger"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "YM2": {
+          "status": "younger_excluded",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": false,
+            "age_pop_old_pop": false,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": false
+          },
+          "n_file_rows": 54,
+          "file_age_values": [
+            34.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 34.0,
+          "age_pop": {
+            "young_pop": 54
+          },
+          "Country": {
+            "China": 54
+          },
+          "country": "China",
+          "Sex": {
+            "Female": 54
+          },
+          "eligible_rows": {
+            "total": 21,
+            "scRNA": 0,
+            "snRNA": 21,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "YM2_1",
+            "YM2_2"
+          ],
+          "table1_rows": [
+            {
+              "Age": 34,
+              "Sex": "Female",
+              "Muscle": "Semitendinosus/gracilis",
+              "Cohort": "Asian Chinese",
+              "Data": "snRNA-seq/scATAC-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "younger",
+            "age_pop": "younger",
+            "table1_age": "younger"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "YM4": {
+          "status": "younger_excluded",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": false,
+            "age_pop_old_pop": false,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": false
+          },
+          "n_file_rows": 254,
+          "file_age_values": [
+            18.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 18.0,
+          "age_pop": {
+            "young_pop": 254
+          },
+          "Country": {
+            "China": 254
+          },
+          "country": "China",
+          "Sex": {
+            "Male": 254
+          },
+          "eligible_rows": {
+            "total": 161,
+            "scRNA": 35,
+            "snRNA": 126,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "YM4_1",
+            "YM4_2",
+            "YM4_3",
+            "YM4_4"
+          ],
+          "table1_rows": [
+            {
+              "Age": 18,
+              "Sex": "Male",
+              "Muscle": "Semitendinosus",
+              "Cohort": "Asian Chinese",
+              "Data": "scRNA-seq/snRNA-seq/snATAC-seq"
+            }
+          ],
+          "age_bins": {
+            "file_age": "younger",
+            "age_pop": "younger",
+            "table1_age": "younger"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "OM4": {
+          "status": "older_eligible",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": true,
+            "age_pop_old_pop": true,
+            "one_exact_table1_donor": true,
+            "table1_age_74_99": true
+          },
+          "n_file_rows": 1515,
+          "file_age_values": [
+            79.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 79.0,
+          "age_pop": {
+            "old_pop": 1515
+          },
+          "Country": {
+            "China": 1515
+          },
+          "country": "China",
+          "Sex": {
+            "Male": 1515
+          },
+          "eligible_rows": {
+            "total": 935,
+            "scRNA": 935,
+            "snRNA": 0,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "OM4_Nor1",
+            "OM4_Nor2",
+            "OM4_Nor3"
+          ],
+          "table1_rows": [
+            {
+              "Age": 79,
+              "Sex": "Male",
+              "Muscle": "Gluteus medius/vastus lateralis",
+              "Cohort": "Asian Chinese",
+              "Data": "scRNA-seq/snRNA-seq/"
+            }
+          ],
+          "age_bins": {
+            "file_age": "older",
+            "age_pop": "older",
+            "table1_age": "older"
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": 0.0,
+          "sex_vs_table1": "agree",
+          "identity_review_required": false
+        },
+        "YM5": {
+          "status": "younger_excluded",
+          "checks": {
+            "one_complete_file_age": true,
+            "file_age_74_99": false,
+            "age_pop_old_pop": false,
+            "one_exact_table1_donor": false,
+            "table1_age_74_99": false
+          },
+          "n_file_rows": 1840,
+          "file_age_values": [
+            29.0
+          ],
+          "file_age_n_missing": 0,
+          "file_age": 29.0,
+          "age_pop": {
+            "young_pop": 1840
+          },
+          "Country": {
+            "China": 1840
+          },
+          "country": "China",
+          "Sex": {
+            "Female": 1840
+          },
+          "eligible_rows": {
+            "total": 1043,
+            "scRNA": 1043,
+            "snRNA": 0,
+            "other_or_missing": 0
+          },
+          "orig_ident_on_eligible_rows": [
+            "YM5_1",
+            "YM5_2"
+          ],
+          "table1_rows": [],
+          "age_bins": {
+            "file_age": "younger",
+            "age_pop": "younger",
+            "table1_age": null
+          },
+          "age_bins_consistent": true,
+          "file_age_minus_table1_age": null,
+          "sex_vs_table1": "unavailable",
+          "identity_review_required": false
+        }
+      }
+    },
+    "donor_table": {
+      "source": "data/runs/iteration_082/sources/MOESM3.xlsx",
+      "note": "Table 1 donor-level muscle as published",
+      "rows": [
+        {
+          "Donor": "YM1",
+          "Sex": "Male",
+          "Age": 15,
+          "Muscle": "Semitendinosus/gracilis",
+          "Cohort": "Asian Chinese",
+          "Data": "scRNA-seq/snRNA-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P26",
+          "Sex": "Female",
+          "Age": 18,
+          "Muscle": "Semitendinosus",
+          "Cohort": "European",
+          "Data": "snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "YM4",
+          "Sex": "Male",
+          "Age": 18,
+          "Muscle": "Semitendinosus",
+          "Cohort": "Asian Chinese",
+          "Data": "scRNA-seq/snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P32",
+          "Sex": "Female",
+          "Age": 25,
+          "Muscle": "Semitendinosus",
+          "Cohort": "European",
+          "Data": "-",
+          "file_label": false
+        },
+        {
+          "Donor": "YM2",
+          "Sex": "Female",
+          "Age": 34,
+          "Muscle": "Semitendinosus/gracilis",
+          "Cohort": "Asian Chinese",
+          "Data": "snRNA-seq/scATAC-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "YM3",
+          "Sex": "Male",
+          "Age": 34,
+          "Muscle": "Gracilis",
+          "Cohort": "Asian Chinese",
+          "Data": "scRNA-seq/snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P13",
+          "Sex": "Male",
+          "Age": 38,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "snRNA-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P1",
+          "Sex": "Male",
+          "Age": 39,
+          "Muscle": "Vastus lateralis",
+          "Cohort": "European",
+          "Data": "-",
+          "file_label": false
+        },
+        {
+          "Donor": "P11",
+          "Sex": "Female",
+          "Age": 43,
+          "Muscle": "Pectoralis major",
+          "Cohort": "European",
+          "Data": "-",
+          "file_label": false
+        },
+        {
+          "Donor": "P5",
+          "Sex": "Male",
+          "Age": 45,
+          "Muscle": "Tibialis anterior",
+          "Cohort": "European",
+          "Data": "snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P25",
+          "Sex": "Male",
+          "Age": 45,
+          "Muscle": "Biceps brachii",
+          "Cohort": "European",
+          "Data": "-",
+          "file_label": false
+        },
+        {
+          "Donor": "P9",
+          "Sex": "Male",
+          "Age": 46,
+          "Muscle": "Vastus lateralis",
+          "Cohort": "European",
+          "Data": "-",
+          "file_label": false
+        },
+        {
+          "Donor": "P18",
+          "Sex": "Male",
+          "Age": 74,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "-",
+          "file_label": false
+        },
+        {
+          "Donor": "P29",
+          "Sex": "Male",
+          "Age": 77,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "OM2",
+          "Sex": "Female",
+          "Age": 79,
+          "Muscle": "Gluteus medius",
+          "Cohort": "Asian Chinese",
+          "Data": "scRNA-seq/snRNA-seq/scATAC-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "OM4",
+          "Sex": "Male",
+          "Age": 79,
+          "Muscle": "Gluteus medius/vastus lateralis",
+          "Cohort": "Asian Chinese",
+          "Data": "scRNA-seq/snRNA-seq/",
+          "file_label": true
+        },
+        {
+          "Donor": "OM9",
+          "Sex": "Female",
+          "Age": 80,
+          "Muscle": "Gluteus medius/vastus lateralis",
+          "Cohort": "Asian Chinese",
+          "Data": "snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "OM6",
+          "Sex": "Female",
+          "Age": 80,
+          "Muscle": "Gluteus medius/vastus lateralis",
+          "Cohort": "Asian Chinese",
+          "Data": "snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "OM7",
+          "Sex": "Male",
+          "Age": 82,
+          "Muscle": "Gluteus medius/vastus lateralis",
+          "Cohort": "Asian Chinese",
+          "Data": "snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "OM5",
+          "Sex": "Male",
+          "Age": 82,
+          "Muscle": "Gluteus medius/vastus lateralis",
+          "Cohort": "Asian Chinese",
+          "Data": "scRNA-seq/snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "OM1",
+          "Sex": "Female",
+          "Age": 82,
+          "Muscle": "Gluteus medius/vastus lateralis",
+          "Cohort": "Asian Chinese",
+          "Data": "scRNA-seq/snRNA-seq/scATAC-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "OM8",
+          "Sex": "Female",
+          "Age": 84,
+          "Muscle": "Gluteus medius/vastus lateralis",
+          "Cohort": "Asian Chinese",
+          "Data": "snRNA-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "OM3",
+          "Sex": "Male",
+          "Age": 84,
+          "Muscle": "Gluteus medius/vastus lateralis",
+          "Cohort": "Asian Chinese",
+          "Data": "scRNA-seq/snRNA-seq/scATAC-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P4",
+          "Sex": "Female",
+          "Age": 84,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "-",
+          "file_label": false
+        },
+        {
+          "Donor": "P23",
+          "Sex": "Male",
+          "Age": 85,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P17",
+          "Sex": "Male",
+          "Age": 88,
+          "Muscle": "Vastus lateralis",
+          "Cohort": "European",
+          "Data": "snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P28",
+          "Sex": "Male",
+          "Age": 88,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "-",
+          "file_label": false
+        },
+        {
+          "Donor": "P21",
+          "Sex": "Female",
+          "Age": 89,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "snRNA-seq/snATAC-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P10",
+          "Sex": "Female",
+          "Age": 90,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "-",
+          "file_label": false
+        },
+        {
+          "Donor": "P3",
+          "Sex": "Female",
+          "Age": 92,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "snRNA-seq",
+          "file_label": true
+        },
+        {
+          "Donor": "P27",
+          "Sex": "Female",
+          "Age": 99,
+          "Muscle": "Gluteus medius",
+          "Cohort": "European",
+          "Data": "snRNA-seq",
+          "file_label": true
+        }
+      ]
+    },
+    "fits": {
+      "all_older": {
+        "n_labels": 15,
+        "labels": [
+          "OM3",
+          "OM8",
+          "OM1",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9",
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3",
+          "OM4"
+        ],
+        "contributing_technology": {
+          "OM3": {
+            "scRNA": 3079,
+            "snRNA": 36
+          },
+          "OM8": {
+            "scRNA": 0,
+            "snRNA": 110
+          },
+          "OM1": {
+            "scRNA": 3868,
+            "snRNA": 7
+          },
+          "OM2": {
+            "scRNA": 2195,
+            "snRNA": 98
+          },
+          "OM7": {
+            "scRNA": 0,
+            "snRNA": 277
+          },
+          "OM5": {
+            "scRNA": 0,
+            "snRNA": 249
+          },
+          "OM6": {
+            "scRNA": 0,
+            "snRNA": 217
+          },
+          "OM9": {
+            "scRNA": 0,
+            "snRNA": 897
+          },
+          "P17": {
+            "scRNA": 0,
+            "snRNA": 37
+          },
+          "P21": {
+            "scRNA": 0,
+            "snRNA": 452
+          },
+          "P23": {
+            "scRNA": 0,
+            "snRNA": 289
+          },
+          "P27": {
+            "scRNA": 0,
+            "snRNA": 55
+          },
+          "P29": {
+            "scRNA": 0,
+            "snRNA": 301
+          },
+          "P3": {
+            "scRNA": 0,
+            "snRNA": 753
+          },
+          "OM4": {
+            "scRNA": 935,
+            "snRNA": 0
+          }
+        },
+        "contributing_rows": {
+          "scRNA": 10077,
+          "snRNA": 3778
+        },
+        "country_support": {
+          "China": {
+            "n_labels": 9,
+            "labels": [
+              "OM3",
+              "OM8",
+              "OM1",
+              "OM2",
+              "OM7",
+              "OM5",
+              "OM6",
+              "OM9",
+              "OM4"
+            ],
+            "file_age_range": [
+              79.0,
+              84.0
+            ],
+            "table1_age_range": [
+              79,
+              84
+            ]
+          },
+          "Spain": {
+            "n_labels": 6,
+            "labels": [
+              "P17",
+              "P21",
+              "P23",
+              "P27",
+              "P29",
+              "P3"
+            ],
+            "file_age_range": [
+              77.0,
+              99.0
+            ],
+            "table1_age_range": [
+              77,
+              99
+            ]
+          }
+        },
+        "blockers": [],
+        "N": 15,
+        "field_degeneracy": {
+          "JUNB": {
+            "n_nonfinite": 0,
+            "n_distinct": 14
+          },
+          "SASP": {
+            "n_nonfinite": 0,
+            "n_distinct": 15
+          }
+        },
+        "status": "estimated",
+        "rho": 0.918677757364245,
+        "ci95": [
+          0.7676919021365131,
+          0.9730294132457036
+        ],
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "tied_labels": {
+          "JUNB": [
+            [
+              "P17",
+              "P27"
+            ]
+          ],
+          "SASP": []
+        },
+        "value_dtypes": {
+          "JUNB": "float32",
+          "SASP": "float32"
+        },
+        "per_label": [
+          {
+            "label": "OM3",
+            "n_rows": 3115,
+            "JUNB": 2.32134747505188,
+            "SASP": 0.1504976898431778,
+            "gene_means": {
+              "CCL2": 0.7347624897956848,
+              "CCL7": 0.0,
+              "CCL8": 0.016809538006782532,
+              "CXCL6": 0.0,
+              "CXCL8": 0.06160647049546242,
+              "IL6": 0.2743757665157318,
+              "IL1B": 0.0025140377692878246,
+              "MMP1": 0.0004886617534793913,
+              "MMP3": 0.009730260819196701,
+              "SERPINE1": 0.30183884501457214,
+              "PLAU": 0.2533486783504486
+            }
+          },
+          {
+            "label": "OM8",
+            "n_rows": 110,
+            "JUNB": 1.7938483953475952,
+            "SASP": 0.06021773815155029,
+            "gene_means": {
+              "CCL2": 0.16695795953273773,
+              "CCL7": 0.0,
+              "CCL8": 0.02025756984949112,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.19715839624404907,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2780212163925171,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "OM1",
+            "n_rows": 3875,
+            "JUNB": 2.3113462924957275,
+            "SASP": 0.3159930408000946,
+            "gene_means": {
+              "CCL2": 1.7459182739257812,
+              "CCL7": 0.0020466616842895746,
+              "CCL8": 0.068428635597229,
+              "CXCL6": 0.0010534586617723107,
+              "CXCL8": 0.2211761623620987,
+              "IL6": 0.5181882381439209,
+              "IL1B": 0.04091650992631912,
+              "MMP1": 0.026199733838438988,
+              "MMP3": 0.012725024484097958,
+              "SERPINE1": 0.27188840508461,
+              "PLAU": 0.5673818588256836
+            }
+          },
+          {
+            "label": "OM2",
+            "n_rows": 2293,
+            "JUNB": 2.264043092727661,
+            "SASP": 0.24970212578773499,
+            "gene_means": {
+              "CCL2": 1.5105905532836914,
+              "CCL7": 0.0,
+              "CCL8": 0.0429263599216938,
+              "CXCL6": 0.0,
+              "CXCL8": 0.13879086077213287,
+              "IL6": 0.599205493927002,
+              "IL1B": 0.009432920254766941,
+              "MMP1": 0.004613897297531366,
+              "MMP3": 0.0,
+              "SERPINE1": 0.1973569244146347,
+              "PLAU": 0.24380643665790558
+            }
+          },
+          {
+            "label": "OM7",
+            "n_rows": 277,
+            "JUNB": 1.4045301675796509,
+            "SASP": 0.1452273279428482,
+            "gene_means": {
+              "CCL2": 0.3727477490901947,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.033519987016916275,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 1.1682989597320557,
+              "PLAU": 0.02293378859758377
+            }
+          },
+          {
+            "label": "OM5",
+            "n_rows": 249,
+            "JUNB": 0.6533244848251343,
+            "SASP": 0.05861647054553032,
+            "gene_means": {
+              "CCL2": 0.13233411312103271,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.09080943465232849,
+              "IL1B": 0.0,
+              "MMP1": 0.016499152407050133,
+              "MMP3": 0.0,
+              "SERPINE1": 0.22780199348926544,
+              "PLAU": 0.17733648419380188
+            }
+          },
+          {
+            "label": "OM6",
+            "n_rows": 217,
+            "JUNB": 1.2136952877044678,
+            "SASP": 0.06223718822002411,
+            "gene_means": {
+              "CCL2": 0.14540165662765503,
+              "CCL7": 0.0,
+              "CCL8": 0.010761106386780739,
+              "CXCL6": 0.0,
+              "CXCL8": 0.008857748471200466,
+              "IL6": 0.027857840061187744,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2437211126089096,
+              "PLAU": 0.2480095773935318
+            }
+          },
+          {
+            "label": "OM9",
+            "n_rows": 897,
+            "JUNB": 0.2790796458721161,
+            "SASP": 0.039483312517404556,
+            "gene_means": {
+              "CCL2": 0.15456317365169525,
+              "CCL7": 0.0,
+              "CCL8": 0.0038764027412980795,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0015164987416937947,
+              "IL6": 0.021398894488811493,
+              "IL1B": 0.0016556988703086972,
+              "MMP1": 0.0020242049358785152,
+              "MMP3": 0.0,
+              "SERPINE1": 0.058554623275995255,
+              "PLAU": 0.19072698056697845
+            }
+          },
+          {
+            "label": "P17",
+            "n_rows": 37,
+            "JUNB": 0.0,
+            "SASP": 0.01310183759778738,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0747707188129425,
+              "PLAU": 0.0693494901061058
+            }
+          },
+          {
+            "label": "P21",
+            "n_rows": 452,
+            "JUNB": 0.06667817384004593,
+            "SASP": 0.02079855650663376,
+            "gene_means": {
+              "CCL2": 0.05041474103927612,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.005183624103665352,
+              "CXCL8": 0.0,
+              "IL6": 0.018605614081025124,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.05239790678024292,
+              "PLAU": 0.10218224674463272
+            }
+          },
+          {
+            "label": "P23",
+            "n_rows": 289,
+            "JUNB": 0.04120025411248207,
+            "SASP": 0.03368254750967026,
+            "gene_means": {
+              "CCL2": 0.18016928434371948,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0941513255238533,
+              "PLAU": 0.09618741273880005
+            }
+          },
+          {
+            "label": "P27",
+            "n_rows": 55,
+            "JUNB": 0.0,
+            "SASP": 0.0038127207662910223,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.041939929127693176,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P29",
+            "n_rows": 301,
+            "JUNB": 0.16489821672439575,
+            "SASP": 0.009973417967557907,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.03037939965724945,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.04361768066883087,
+              "PLAU": 0.03571050986647606
+            }
+          },
+          {
+            "label": "P3",
+            "n_rows": 753,
+            "JUNB": 0.3387872576713562,
+            "SASP": 0.11549074947834015,
+            "gene_means": {
+              "CCL2": 0.37564942240715027,
+              "CCL7": 0.0,
+              "CCL8": 0.04010501503944397,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.12402363121509552,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23664000630378723,
+              "PLAU": 0.49398013949394226
+            }
+          },
+          {
+            "label": "OM4",
+            "n_rows": 935,
+            "JUNB": 2.5229272842407227,
+            "SASP": 0.27168703079223633,
+            "gene_means": {
+              "CCL2": 1.7808778285980225,
+              "CCL7": 0.0,
+              "CCL8": 0.14939972758293152,
+              "CXCL6": 0.0,
+              "CXCL8": 0.18317577242851257,
+              "IL6": 0.22696267068386078,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.31393229961395264,
+              "PLAU": 0.33420899510383606
+            }
+          }
+        ],
+        "population_direction": "approximate interval excludes zero (positive)",
+        "abs_rho_needed_for_interval_to_exclude_zero": 0.5122705124091989
+      },
+      "matched_all": {
+        "n_labels": 13,
+        "labels": [
+          "OM3",
+          "OM8",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9",
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3"
+        ],
+        "contributing_technology": {
+          "OM3": {
+            "scRNA": 3079,
+            "snRNA": 36
+          },
+          "OM8": {
+            "scRNA": 0,
+            "snRNA": 110
+          },
+          "OM2": {
+            "scRNA": 2195,
+            "snRNA": 98
+          },
+          "OM7": {
+            "scRNA": 0,
+            "snRNA": 277
+          },
+          "OM5": {
+            "scRNA": 0,
+            "snRNA": 249
+          },
+          "OM6": {
+            "scRNA": 0,
+            "snRNA": 217
+          },
+          "OM9": {
+            "scRNA": 0,
+            "snRNA": 897
+          },
+          "P17": {
+            "scRNA": 0,
+            "snRNA": 37
+          },
+          "P21": {
+            "scRNA": 0,
+            "snRNA": 452
+          },
+          "P23": {
+            "scRNA": 0,
+            "snRNA": 289
+          },
+          "P27": {
+            "scRNA": 0,
+            "snRNA": 55
+          },
+          "P29": {
+            "scRNA": 0,
+            "snRNA": 301
+          },
+          "P3": {
+            "scRNA": 0,
+            "snRNA": 753
+          }
+        },
+        "contributing_rows": {
+          "scRNA": 5274,
+          "snRNA": 3771
+        },
+        "country_support": {
+          "China": {
+            "n_labels": 7,
+            "labels": [
+              "OM3",
+              "OM8",
+              "OM2",
+              "OM7",
+              "OM5",
+              "OM6",
+              "OM9"
+            ],
+            "file_age_range": [
+              79.0,
+              84.0
+            ],
+            "table1_age_range": [
+              79,
+              84
+            ]
+          },
+          "Spain": {
+            "n_labels": 6,
+            "labels": [
+              "P17",
+              "P21",
+              "P23",
+              "P27",
+              "P29",
+              "P3"
+            ],
+            "file_age_range": [
+              77.0,
+              99.0
+            ],
+            "table1_age_range": [
+              77,
+              99
+            ]
+          }
+        },
+        "blockers": [],
+        "N": 13,
+        "field_degeneracy": {
+          "JUNB": {
+            "n_nonfinite": 0,
+            "n_distinct": 12
+          },
+          "SASP": {
+            "n_nonfinite": 0,
+            "n_distinct": 13
+          }
+        },
+        "status": "estimated",
+        "rho": 0.896837162045589,
+        "ci95": [
+          0.6836903317648672,
+          0.968998577890545
+        ],
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "tied_labels": {
+          "JUNB": [
+            [
+              "P17",
+              "P27"
+            ]
+          ],
+          "SASP": []
+        },
+        "value_dtypes": {
+          "JUNB": "float32",
+          "SASP": "float32"
+        },
+        "per_label": [
+          {
+            "label": "OM3",
+            "n_rows": 3115,
+            "JUNB": 2.32134747505188,
+            "SASP": 0.1504976898431778,
+            "gene_means": {
+              "CCL2": 0.7347624897956848,
+              "CCL7": 0.0,
+              "CCL8": 0.016809538006782532,
+              "CXCL6": 0.0,
+              "CXCL8": 0.06160647049546242,
+              "IL6": 0.2743757665157318,
+              "IL1B": 0.0025140377692878246,
+              "MMP1": 0.0004886617534793913,
+              "MMP3": 0.009730260819196701,
+              "SERPINE1": 0.30183884501457214,
+              "PLAU": 0.2533486783504486
+            }
+          },
+          {
+            "label": "OM8",
+            "n_rows": 110,
+            "JUNB": 1.7938483953475952,
+            "SASP": 0.06021773815155029,
+            "gene_means": {
+              "CCL2": 0.16695795953273773,
+              "CCL7": 0.0,
+              "CCL8": 0.02025756984949112,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.19715839624404907,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2780212163925171,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "OM2",
+            "n_rows": 2293,
+            "JUNB": 2.264043092727661,
+            "SASP": 0.24970212578773499,
+            "gene_means": {
+              "CCL2": 1.5105905532836914,
+              "CCL7": 0.0,
+              "CCL8": 0.0429263599216938,
+              "CXCL6": 0.0,
+              "CXCL8": 0.13879086077213287,
+              "IL6": 0.599205493927002,
+              "IL1B": 0.009432920254766941,
+              "MMP1": 0.004613897297531366,
+              "MMP3": 0.0,
+              "SERPINE1": 0.1973569244146347,
+              "PLAU": 0.24380643665790558
+            }
+          },
+          {
+            "label": "OM7",
+            "n_rows": 277,
+            "JUNB": 1.4045301675796509,
+            "SASP": 0.1452273279428482,
+            "gene_means": {
+              "CCL2": 0.3727477490901947,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.033519987016916275,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 1.1682989597320557,
+              "PLAU": 0.02293378859758377
+            }
+          },
+          {
+            "label": "OM5",
+            "n_rows": 249,
+            "JUNB": 0.6533244848251343,
+            "SASP": 0.05861647054553032,
+            "gene_means": {
+              "CCL2": 0.13233411312103271,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.09080943465232849,
+              "IL1B": 0.0,
+              "MMP1": 0.016499152407050133,
+              "MMP3": 0.0,
+              "SERPINE1": 0.22780199348926544,
+              "PLAU": 0.17733648419380188
+            }
+          },
+          {
+            "label": "OM6",
+            "n_rows": 217,
+            "JUNB": 1.2136952877044678,
+            "SASP": 0.06223718822002411,
+            "gene_means": {
+              "CCL2": 0.14540165662765503,
+              "CCL7": 0.0,
+              "CCL8": 0.010761106386780739,
+              "CXCL6": 0.0,
+              "CXCL8": 0.008857748471200466,
+              "IL6": 0.027857840061187744,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2437211126089096,
+              "PLAU": 0.2480095773935318
+            }
+          },
+          {
+            "label": "OM9",
+            "n_rows": 897,
+            "JUNB": 0.2790796458721161,
+            "SASP": 0.039483312517404556,
+            "gene_means": {
+              "CCL2": 0.15456317365169525,
+              "CCL7": 0.0,
+              "CCL8": 0.0038764027412980795,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0015164987416937947,
+              "IL6": 0.021398894488811493,
+              "IL1B": 0.0016556988703086972,
+              "MMP1": 0.0020242049358785152,
+              "MMP3": 0.0,
+              "SERPINE1": 0.058554623275995255,
+              "PLAU": 0.19072698056697845
+            }
+          },
+          {
+            "label": "P17",
+            "n_rows": 37,
+            "JUNB": 0.0,
+            "SASP": 0.01310183759778738,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0747707188129425,
+              "PLAU": 0.0693494901061058
+            }
+          },
+          {
+            "label": "P21",
+            "n_rows": 452,
+            "JUNB": 0.06667817384004593,
+            "SASP": 0.02079855650663376,
+            "gene_means": {
+              "CCL2": 0.05041474103927612,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.005183624103665352,
+              "CXCL8": 0.0,
+              "IL6": 0.018605614081025124,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.05239790678024292,
+              "PLAU": 0.10218224674463272
+            }
+          },
+          {
+            "label": "P23",
+            "n_rows": 289,
+            "JUNB": 0.04120025411248207,
+            "SASP": 0.03368254750967026,
+            "gene_means": {
+              "CCL2": 0.18016928434371948,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0941513255238533,
+              "PLAU": 0.09618741273880005
+            }
+          },
+          {
+            "label": "P27",
+            "n_rows": 55,
+            "JUNB": 0.0,
+            "SASP": 0.0038127207662910223,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.041939929127693176,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P29",
+            "n_rows": 301,
+            "JUNB": 0.16489821672439575,
+            "SASP": 0.009973417967557907,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.03037939965724945,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.04361768066883087,
+              "PLAU": 0.03571050986647606
+            }
+          },
+          {
+            "label": "P3",
+            "n_rows": 753,
+            "JUNB": 0.3387872576713562,
+            "SASP": 0.11549074947834015,
+            "gene_means": {
+              "CCL2": 0.37564942240715027,
+              "CCL7": 0.0,
+              "CCL8": 0.04010501503944397,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.12402363121509552,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23664000630378723,
+              "PLAU": 0.49398013949394226
+            }
+          }
+        ],
+        "population_direction": "approximate interval excludes zero (positive)",
+        "abs_rho_needed_for_interval_to_exclude_zero": 0.5509932335253598
+      },
+      "matched_nuclei": {
+        "n_labels": 13,
+        "labels": [
+          "OM3",
+          "OM8",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9",
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3"
+        ],
+        "contributing_technology": {
+          "OM3": {
+            "scRNA": 0,
+            "snRNA": 36
+          },
+          "OM8": {
+            "scRNA": 0,
+            "snRNA": 110
+          },
+          "OM2": {
+            "scRNA": 0,
+            "snRNA": 98
+          },
+          "OM7": {
+            "scRNA": 0,
+            "snRNA": 277
+          },
+          "OM5": {
+            "scRNA": 0,
+            "snRNA": 249
+          },
+          "OM6": {
+            "scRNA": 0,
+            "snRNA": 217
+          },
+          "OM9": {
+            "scRNA": 0,
+            "snRNA": 897
+          },
+          "P17": {
+            "scRNA": 0,
+            "snRNA": 37
+          },
+          "P21": {
+            "scRNA": 0,
+            "snRNA": 452
+          },
+          "P23": {
+            "scRNA": 0,
+            "snRNA": 289
+          },
+          "P27": {
+            "scRNA": 0,
+            "snRNA": 55
+          },
+          "P29": {
+            "scRNA": 0,
+            "snRNA": 301
+          },
+          "P3": {
+            "scRNA": 0,
+            "snRNA": 753
+          }
+        },
+        "contributing_rows": {
+          "scRNA": 0,
+          "snRNA": 3771
+        },
+        "country_support": {
+          "China": {
+            "n_labels": 7,
+            "labels": [
+              "OM3",
+              "OM8",
+              "OM2",
+              "OM7",
+              "OM5",
+              "OM6",
+              "OM9"
+            ],
+            "file_age_range": [
+              79.0,
+              84.0
+            ],
+            "table1_age_range": [
+              79,
+              84
+            ]
+          },
+          "Spain": {
+            "n_labels": 6,
+            "labels": [
+              "P17",
+              "P21",
+              "P23",
+              "P27",
+              "P29",
+              "P3"
+            ],
+            "file_age_range": [
+              77.0,
+              99.0
+            ],
+            "table1_age_range": [
+              77,
+              99
+            ]
+          }
+        },
+        "blockers": [],
+        "N": 13,
+        "field_degeneracy": {
+          "JUNB": {
+            "n_nonfinite": 0,
+            "n_distinct": 12
+          },
+          "SASP": {
+            "n_nonfinite": 0,
+            "n_distinct": 13
+          }
+        },
+        "status": "estimated",
+        "rho": 0.7867957924694432,
+        "ci95": [
+          0.4162586646978977,
+          0.9332201936053152
+        ],
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "tied_labels": {
+          "JUNB": [
+            [
+              "P17",
+              "P27"
+            ]
+          ],
+          "SASP": []
+        },
+        "value_dtypes": {
+          "JUNB": "float32",
+          "SASP": "float32"
+        },
+        "per_label": [
+          {
+            "label": "OM3",
+            "n_rows": 36,
+            "JUNB": 0.849890947341919,
+            "SASP": 0.09765682369470596,
+            "gene_means": {
+              "CCL2": 0.5631210803985596,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.37685251235961914,
+              "PLAU": 0.13425149023532867
+            }
+          },
+          {
+            "label": "OM8",
+            "n_rows": 110,
+            "JUNB": 1.7938483953475952,
+            "SASP": 0.06021773815155029,
+            "gene_means": {
+              "CCL2": 0.16695795953273773,
+              "CCL7": 0.0,
+              "CCL8": 0.02025756984949112,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.19715839624404907,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2780212163925171,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "OM2",
+            "n_rows": 98,
+            "JUNB": 1.257989764213562,
+            "SASP": 0.04503820091485977,
+            "gene_means": {
+              "CCL2": 0.12613198161125183,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.11026239395141602,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23352229595184326,
+              "PLAU": 0.025503531098365784
+            }
+          },
+          {
+            "label": "OM7",
+            "n_rows": 277,
+            "JUNB": 1.4045301675796509,
+            "SASP": 0.1452273279428482,
+            "gene_means": {
+              "CCL2": 0.3727477490901947,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.033519987016916275,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 1.1682989597320557,
+              "PLAU": 0.02293378859758377
+            }
+          },
+          {
+            "label": "OM5",
+            "n_rows": 249,
+            "JUNB": 0.6533244848251343,
+            "SASP": 0.05861647054553032,
+            "gene_means": {
+              "CCL2": 0.13233411312103271,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.09080943465232849,
+              "IL1B": 0.0,
+              "MMP1": 0.016499152407050133,
+              "MMP3": 0.0,
+              "SERPINE1": 0.22780199348926544,
+              "PLAU": 0.17733648419380188
+            }
+          },
+          {
+            "label": "OM6",
+            "n_rows": 217,
+            "JUNB": 1.2136952877044678,
+            "SASP": 0.06223718822002411,
+            "gene_means": {
+              "CCL2": 0.14540165662765503,
+              "CCL7": 0.0,
+              "CCL8": 0.010761106386780739,
+              "CXCL6": 0.0,
+              "CXCL8": 0.008857748471200466,
+              "IL6": 0.027857840061187744,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2437211126089096,
+              "PLAU": 0.2480095773935318
+            }
+          },
+          {
+            "label": "OM9",
+            "n_rows": 897,
+            "JUNB": 0.2790796458721161,
+            "SASP": 0.039483312517404556,
+            "gene_means": {
+              "CCL2": 0.15456317365169525,
+              "CCL7": 0.0,
+              "CCL8": 0.0038764027412980795,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0015164987416937947,
+              "IL6": 0.021398894488811493,
+              "IL1B": 0.0016556988703086972,
+              "MMP1": 0.0020242049358785152,
+              "MMP3": 0.0,
+              "SERPINE1": 0.058554623275995255,
+              "PLAU": 0.19072698056697845
+            }
+          },
+          {
+            "label": "P17",
+            "n_rows": 37,
+            "JUNB": 0.0,
+            "SASP": 0.01310183759778738,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0747707188129425,
+              "PLAU": 0.0693494901061058
+            }
+          },
+          {
+            "label": "P21",
+            "n_rows": 452,
+            "JUNB": 0.06667817384004593,
+            "SASP": 0.02079855650663376,
+            "gene_means": {
+              "CCL2": 0.05041474103927612,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.005183624103665352,
+              "CXCL8": 0.0,
+              "IL6": 0.018605614081025124,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.05239790678024292,
+              "PLAU": 0.10218224674463272
+            }
+          },
+          {
+            "label": "P23",
+            "n_rows": 289,
+            "JUNB": 0.04120025411248207,
+            "SASP": 0.03368254750967026,
+            "gene_means": {
+              "CCL2": 0.18016928434371948,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0941513255238533,
+              "PLAU": 0.09618741273880005
+            }
+          },
+          {
+            "label": "P27",
+            "n_rows": 55,
+            "JUNB": 0.0,
+            "SASP": 0.0038127207662910223,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.041939929127693176,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P29",
+            "n_rows": 301,
+            "JUNB": 0.16489821672439575,
+            "SASP": 0.009973417967557907,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.03037939965724945,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.04361768066883087,
+              "PLAU": 0.03571050986647606
+            }
+          },
+          {
+            "label": "P3",
+            "n_rows": 753,
+            "JUNB": 0.3387872576713562,
+            "SASP": 0.11549074947834015,
+            "gene_means": {
+              "CCL2": 0.37564942240715027,
+              "CCL7": 0.0,
+              "CCL8": 0.04010501503944397,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.12402363121509552,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23664000630378723,
+              "PLAU": 0.49398013949394226
+            }
+          }
+        ],
+        "population_direction": "approximate interval excludes zero (positive)",
+        "abs_rho_needed_for_interval_to_exclude_zero": 0.5509932335253598
+      },
+      "matched_nuclei_China": {
+        "n_labels": 7,
+        "labels": [
+          "OM3",
+          "OM8",
+          "OM2",
+          "OM7",
+          "OM5",
+          "OM6",
+          "OM9"
+        ],
+        "contributing_technology": {
+          "OM3": {
+            "scRNA": 0,
+            "snRNA": 36
+          },
+          "OM8": {
+            "scRNA": 0,
+            "snRNA": 110
+          },
+          "OM2": {
+            "scRNA": 0,
+            "snRNA": 98
+          },
+          "OM7": {
+            "scRNA": 0,
+            "snRNA": 277
+          },
+          "OM5": {
+            "scRNA": 0,
+            "snRNA": 249
+          },
+          "OM6": {
+            "scRNA": 0,
+            "snRNA": 217
+          },
+          "OM9": {
+            "scRNA": 0,
+            "snRNA": 897
+          }
+        },
+        "contributing_rows": {
+          "scRNA": 0,
+          "snRNA": 1884
+        },
+        "country_support": {
+          "China": {
+            "n_labels": 7,
+            "labels": [
+              "OM3",
+              "OM8",
+              "OM2",
+              "OM7",
+              "OM5",
+              "OM6",
+              "OM9"
+            ],
+            "file_age_range": [
+              79.0,
+              84.0
+            ],
+            "table1_age_range": [
+              79,
+              84
+            ]
+          }
+        },
+        "blockers": [],
+        "N": 7,
+        "field_degeneracy": {
+          "JUNB": {
+            "n_nonfinite": 0,
+            "n_distinct": 7
+          },
+          "SASP": {
+            "n_nonfinite": 0,
+            "n_distinct": 7
+          }
+        },
+        "status": "estimated",
+        "rho": 0.4642857142857144,
+        "ci95": [
+          -0.44402974931319683,
+          0.9019839781305152
+        ],
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "tied_labels": {
+          "JUNB": [],
+          "SASP": []
+        },
+        "value_dtypes": {
+          "JUNB": "float32",
+          "SASP": "float32"
+        },
+        "per_label": [
+          {
+            "label": "OM3",
+            "n_rows": 36,
+            "JUNB": 0.849890947341919,
+            "SASP": 0.09765682369470596,
+            "gene_means": {
+              "CCL2": 0.5631210803985596,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.37685251235961914,
+              "PLAU": 0.13425149023532867
+            }
+          },
+          {
+            "label": "OM8",
+            "n_rows": 110,
+            "JUNB": 1.7938483953475952,
+            "SASP": 0.06021773815155029,
+            "gene_means": {
+              "CCL2": 0.16695795953273773,
+              "CCL7": 0.0,
+              "CCL8": 0.02025756984949112,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.19715839624404907,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2780212163925171,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "OM2",
+            "n_rows": 98,
+            "JUNB": 1.257989764213562,
+            "SASP": 0.04503820091485977,
+            "gene_means": {
+              "CCL2": 0.12613198161125183,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.11026239395141602,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23352229595184326,
+              "PLAU": 0.025503531098365784
+            }
+          },
+          {
+            "label": "OM7",
+            "n_rows": 277,
+            "JUNB": 1.4045301675796509,
+            "SASP": 0.1452273279428482,
+            "gene_means": {
+              "CCL2": 0.3727477490901947,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.033519987016916275,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 1.1682989597320557,
+              "PLAU": 0.02293378859758377
+            }
+          },
+          {
+            "label": "OM5",
+            "n_rows": 249,
+            "JUNB": 0.6533244848251343,
+            "SASP": 0.05861647054553032,
+            "gene_means": {
+              "CCL2": 0.13233411312103271,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.09080943465232849,
+              "IL1B": 0.0,
+              "MMP1": 0.016499152407050133,
+              "MMP3": 0.0,
+              "SERPINE1": 0.22780199348926544,
+              "PLAU": 0.17733648419380188
+            }
+          },
+          {
+            "label": "OM6",
+            "n_rows": 217,
+            "JUNB": 1.2136952877044678,
+            "SASP": 0.06223718822002411,
+            "gene_means": {
+              "CCL2": 0.14540165662765503,
+              "CCL7": 0.0,
+              "CCL8": 0.010761106386780739,
+              "CXCL6": 0.0,
+              "CXCL8": 0.008857748471200466,
+              "IL6": 0.027857840061187744,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.2437211126089096,
+              "PLAU": 0.2480095773935318
+            }
+          },
+          {
+            "label": "OM9",
+            "n_rows": 897,
+            "JUNB": 0.2790796458721161,
+            "SASP": 0.039483312517404556,
+            "gene_means": {
+              "CCL2": 0.15456317365169525,
+              "CCL7": 0.0,
+              "CCL8": 0.0038764027412980795,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0015164987416937947,
+              "IL6": 0.021398894488811493,
+              "IL1B": 0.0016556988703086972,
+              "MMP1": 0.0020242049358785152,
+              "MMP3": 0.0,
+              "SERPINE1": 0.058554623275995255,
+              "PLAU": 0.19072698056697845
+            }
+          }
+        ],
+        "population_direction": "approximate interval spans zero: population direction INCONCLUSIVE",
+        "abs_rho_needed_for_interval_to_exclude_zero": 0.753065904869552
+      },
+      "matched_nuclei_Spain": {
+        "n_labels": 6,
+        "labels": [
+          "P17",
+          "P21",
+          "P23",
+          "P27",
+          "P29",
+          "P3"
+        ],
+        "contributing_technology": {
+          "P17": {
+            "scRNA": 0,
+            "snRNA": 37
+          },
+          "P21": {
+            "scRNA": 0,
+            "snRNA": 452
+          },
+          "P23": {
+            "scRNA": 0,
+            "snRNA": 289
+          },
+          "P27": {
+            "scRNA": 0,
+            "snRNA": 55
+          },
+          "P29": {
+            "scRNA": 0,
+            "snRNA": 301
+          },
+          "P3": {
+            "scRNA": 0,
+            "snRNA": 753
+          }
+        },
+        "contributing_rows": {
+          "scRNA": 0,
+          "snRNA": 1887
+        },
+        "country_support": {
+          "Spain": {
+            "n_labels": 6,
+            "labels": [
+              "P17",
+              "P21",
+              "P23",
+              "P27",
+              "P29",
+              "P3"
+            ],
+            "file_age_range": [
+              77.0,
+              99.0
+            ],
+            "table1_age_range": [
+              77,
+              99
+            ]
+          }
+        },
+        "blockers": [],
+        "N": 6,
+        "field_degeneracy": {
+          "JUNB": {
+            "n_nonfinite": 0,
+            "n_distinct": 5
+          },
+          "SASP": {
+            "n_nonfinite": 0,
+            "n_distinct": 6
+          }
+        },
+        "status": "estimated",
+        "rho": 0.550782483869826,
+        "ci95": [
+          -0.47158188574935306,
+          0.941501780586756
+        ],
+        "interval": "approximate: tanh(atanh(rho) +/- 1.96/sqrt(N - 3)) over sample means, i.e. the Pearson Fisher-z standard error applied to Spearman rho, for finite rho with N >= 5 and |rho| < 1 (registered approximation, brief.md); no exact Spearman interval is claimed",
+        "tied_labels": {
+          "JUNB": [
+            [
+              "P17",
+              "P27"
+            ]
+          ],
+          "SASP": []
+        },
+        "value_dtypes": {
+          "JUNB": "float32",
+          "SASP": "float32"
+        },
+        "per_label": [
+          {
+            "label": "P17",
+            "n_rows": 37,
+            "JUNB": 0.0,
+            "SASP": 0.01310183759778738,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0747707188129425,
+              "PLAU": 0.0693494901061058
+            }
+          },
+          {
+            "label": "P21",
+            "n_rows": 452,
+            "JUNB": 0.06667817384004593,
+            "SASP": 0.02079855650663376,
+            "gene_means": {
+              "CCL2": 0.05041474103927612,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.005183624103665352,
+              "CXCL8": 0.0,
+              "IL6": 0.018605614081025124,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.05239790678024292,
+              "PLAU": 0.10218224674463272
+            }
+          },
+          {
+            "label": "P23",
+            "n_rows": 289,
+            "JUNB": 0.04120025411248207,
+            "SASP": 0.03368254750967026,
+            "gene_means": {
+              "CCL2": 0.18016928434371948,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.0941513255238533,
+              "PLAU": 0.09618741273880005
+            }
+          },
+          {
+            "label": "P27",
+            "n_rows": 55,
+            "JUNB": 0.0,
+            "SASP": 0.0038127207662910223,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.0,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.041939929127693176,
+              "PLAU": 0.0
+            }
+          },
+          {
+            "label": "P29",
+            "n_rows": 301,
+            "JUNB": 0.16489821672439575,
+            "SASP": 0.009973417967557907,
+            "gene_means": {
+              "CCL2": 0.0,
+              "CCL7": 0.0,
+              "CCL8": 0.0,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.03037939965724945,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.04361768066883087,
+              "PLAU": 0.03571050986647606
+            }
+          },
+          {
+            "label": "P3",
+            "n_rows": 753,
+            "JUNB": 0.3387872576713562,
+            "SASP": 0.11549074947834015,
+            "gene_means": {
+              "CCL2": 0.37564942240715027,
+              "CCL7": 0.0,
+              "CCL8": 0.04010501503944397,
+              "CXCL6": 0.0,
+              "CXCL8": 0.0,
+              "IL6": 0.12402363121509552,
+              "IL1B": 0.0,
+              "MMP1": 0.0,
+              "MMP3": 0.0,
+              "SERPINE1": 0.23664000630378723,
+              "PLAU": 0.49398013949394226
+            }
+          }
+        ],
+        "population_direction": "approximate interval spans zero: population direction INCONCLUSIVE",
+        "abs_rho_needed_for_interval_to_exclude_zero": 0.8115683766431483
+      }
+    },
+    "H084A": {
+      "classification": "SUPPORTED",
+      "statement": "pooled and both country nuclear coefficients are finite and > 0",
+      "coefficients": {
+        "matched_nuclei": 0.7867957924694432,
+        "matched_nuclei_China": 0.4642857142857144,
+        "matched_nuclei_Spain": 0.550782483869826
+      },
+      "geographical_discordance": false,
+      "scope": "finite sign pattern for these labels in this file; a population direction is INCONCLUSIVE wherever its approximate interval spans zero; not replication, not an age or country effect"
+    },
+    "status": "completed",
+    "warnings": [],
+    "muscle_inventory": {
+      "attribution": "Table 2 catalogue membership: muscles listed for a donor x modality. The H5AD has no muscle field; neither Country nor orig.ident assigns an observation to a muscle.",
+      "source": "data/runs/iteration_082/sources/MOESM4.xlsx",
+      "library_rows_read": {
+        "scRNA": 38,
+        "snRNA": 106
+      },
+      "rows_without_donor_or_muscle": {},
+      "table2_donors_without_file_label": {
+        "scRNA": [],
+        "snRNA": []
+      },
+      "per_label": {
+        "OM3": {
+          "scRNA": {
+            "eligible_rows": 3079,
+            "library_muscles": [
+              "Gluteus medius",
+              "Vastus lateralis"
+            ],
+            "possibility": "multiple"
+          },
+          "snRNA": {
+            "eligible_rows": 36,
+            "library_muscles": [
+              "Vastus lateralis"
+            ],
+            "possibility": "single"
+          }
+        },
+        "OM8": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 110,
+            "library_muscles": [
+              "Vastus lateralis"
+            ],
+            "possibility": "single"
+          }
+        },
+        "YM1": {
+          "scRNA": {
+            "eligible_rows": 11,
+            "library_muscles": [
+              "Gracilis",
+              "Semitendinosus"
+            ],
+            "possibility": "multiple"
+          },
+          "snRNA": {
+            "eligible_rows": 427,
+            "library_muscles": [
+              "Gracilis",
+              "Semitendinosus"
+            ],
+            "possibility": "multiple"
+          }
+        },
+        "YM3": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 278,
+            "library_muscles": [
+              "Gracilis"
+            ],
+            "possibility": "single"
+          }
+        },
+        "OM1": {
+          "scRNA": {
+            "eligible_rows": 3868,
+            "library_muscles": [
+              "Gluteus medius",
+              "Vastus lateralis"
+            ],
+            "possibility": "multiple"
+          },
+          "snRNA": {
+            "eligible_rows": 7,
+            "library_muscles": [
+              "Gluteus medius",
+              "Vastus lateralis"
+            ],
+            "possibility": "multiple"
+          }
+        },
+        "OM2": {
+          "scRNA": {
+            "eligible_rows": 2195,
+            "library_muscles": [
+              "Gluteus medius",
+              "Vastus lateralis"
+            ],
+            "possibility": "multiple"
+          },
+          "snRNA": {
+            "eligible_rows": 98,
+            "library_muscles": [
+              "Vastus lateralis"
+            ],
+            "possibility": "single"
+          }
+        },
+        "OM7": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 277,
+            "library_muscles": [
+              "Gluteus medius",
+              "Vastus lateralis"
+            ],
+            "possibility": "multiple"
+          }
+        },
+        "OM5": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 249,
+            "library_muscles": [
+              "Gluteus medius",
+              "Vastus lateralis"
+            ],
+            "possibility": "multiple"
+          }
+        },
+        "OM6": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 217,
+            "library_muscles": [
+              "Vastus lateralis"
+            ],
+            "possibility": "single"
+          }
+        },
+        "OM9": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 897,
+            "library_muscles": [
+              "Gluteus medius",
+              "Vastus lateralis"
+            ],
+            "possibility": "multiple"
+          }
+        },
+        "P17": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 37,
+            "library_muscles": [
+              "Vastus lateralis"
+            ],
+            "possibility": "single"
+          }
+        },
+        "P21": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 452,
+            "library_muscles": [
+              "Gluteus medius"
+            ],
+            "possibility": "single"
+          }
+        },
+        "P23": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 289,
+            "library_muscles": [
+              "Gluteus medius"
+            ],
+            "possibility": "single"
+          }
+        },
+        "P27": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 55,
+            "library_muscles": [
+              "Gluteus medius"
+            ],
+            "possibility": "single"
+          }
+        },
+        "P29": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 301,
+            "library_muscles": [
+              "Gluteus medius"
+            ],
+            "possibility": "single"
+          }
+        },
+        "P3": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 753,
+            "library_muscles": [
+              "Gluteus medius"
+            ],
+            "possibility": "single"
+          }
+        },
+        "P13": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 72,
+            "library_muscles": [
+              "Gluteus medius"
+            ],
+            "possibility": "single"
+          }
+        },
+        "P26": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 155,
+            "library_muscles": [
+              "Semitendinosus"
+            ],
+            "possibility": "single"
+          }
+        },
+        "P5": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 134,
+            "library_muscles": [
+              "Tibialis anterior"
+            ],
+            "possibility": "single"
+          }
+        },
+        "YM2": {
+          "scRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          },
+          "snRNA": {
+            "eligible_rows": 21,
+            "library_muscles": [
+              "Semitendinosus"
+            ],
+            "possibility": "single"
+          }
+        },
+        "YM4": {
+          "scRNA": {
+            "eligible_rows": 35,
+            "library_muscles": [
+              "Gracilis"
+            ],
+            "possibility": "single"
+          },
+          "snRNA": {
+            "eligible_rows": 126,
+            "library_muscles": [
+              "Semitendinosus"
+            ],
+            "possibility": "single"
+          }
+        },
+        "OM4": {
+          "scRNA": {
+            "eligible_rows": 935,
+            "library_muscles": [
+              "Gluteus medius"
+            ],
+            "possibility": "single"
+          },
+          "snRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [
+              "Gluteus medius"
+            ],
+            "possibility": "single"
+          }
+        },
+        "YM5": {
+          "scRNA": {
+            "eligible_rows": 1043,
+            "library_muscles": [
+              "Semitendinosus"
+            ],
+            "possibility": "single"
+          },
+          "snRNA": {
+            "eligible_rows": 0,
+            "library_muscles": [],
+            "possibility": "empty"
+          }
+        }
+      },
+      "support_by_fit": {
+        "all_older": [
+          {
+            "country": "China",
+            "library_muscles": "scRNA: Gluteus medius",
+            "n_labels": 1,
+            "labels": [
+              "OM4"
+            ]
+          },
+          {
+            "country": "China",
+            "library_muscles": "scRNA: Gluteus medius | Vastus lateralis; snRNA: Gluteus medius | Vastus lateralis",
+            "n_labels": 1,
+            "labels": [
+              "OM1"
+            ]
+          },
+          {
+            "country": "China",
+            "library_muscles": "scRNA: Gluteus medius | Vastus lateralis; snRNA: Vastus lateralis",
+            "n_labels": 2,
+            "labels": [
+              "OM3",
+              "OM2"
+            ]
+          },
+          {
+            "country": "China",
+            "library_muscles": "snRNA: Gluteus medius | Vastus lateralis",
+            "n_labels": 3,
+            "labels": [
+              "OM7",
+              "OM5",
+              "OM9"
+            ]
+          },
+          {
+            "country": "China",
+            "library_muscles": "snRNA: Vastus lateralis",
+            "n_labels": 2,
+            "labels": [
+              "OM8",
+              "OM6"
+            ]
+          },
+          {
+            "country": "Spain",
+            "library_muscles": "snRNA: Gluteus medius",
+            "n_labels": 5,
+            "labels": [
+              "P21",
+              "P23",
+              "P27",
+              "P29",
+              "P3"
+            ]
+          },
+          {
+            "country": "Spain",
+            "library_muscles": "snRNA: Vastus lateralis",
+            "n_labels": 1,
+            "labels": [
+              "P17"
+            ]
+          }
+        ],
+        "matched_all": [
+          {
+            "country": "China",
+            "library_muscles": "scRNA: Gluteus medius | Vastus lateralis; snRNA: Vastus lateralis",
+            "n_labels": 2,
+            "labels": [
+              "OM3",
+              "OM2"
+            ]
+          },
+          {
+            "country": "China",
+            "library_muscles": "snRNA: Gluteus medius | Vastus lateralis",
+            "n_labels": 3,
+            "labels": [
+              "OM7",
+              "OM5",
+              "OM9"
+            ]
+          },
+          {
+            "country": "China",
+            "library_muscles": "snRNA: Vastus lateralis",
+            "n_labels": 2,
+            "labels": [
+              "OM8",
+              "OM6"
+            ]
+          },
+          {
+            "country": "Spain",
+            "library_muscles": "snRNA: Gluteus medius",
+            "n_labels": 5,
+            "labels": [
+              "P21",
+              "P23",
+              "P27",
+              "P29",
+              "P3"
+            ]
+          },
+          {
+            "country": "Spain",
+            "library_muscles": "snRNA: Vastus lateralis",
+            "n_labels": 1,
+            "labels": [
+              "P17"
+            ]
+          }
+        ],
+        "matched_nuclei": [
+          {
+            "country": "China",
+            "library_muscles": "snRNA: Gluteus medius | Vastus lateralis",
+            "n_labels": 3,
+            "labels": [
+              "OM7",
+              "OM5",
+              "OM9"
+            ]
+          },
+          {
+            "country": "China",
+            "library_muscles": "snRNA: Vastus lateralis",
+            "n_labels": 4,
+            "labels": [
+              "OM3",
+              "OM8",
+              "OM2",
+              "OM6"
+            ]
+          },
+          {
+            "country": "Spain",
+            "library_muscles": "snRNA: Gluteus medius",
+            "n_labels": 5,
+            "labels": [
+              "P21",
+              "P23",
+              "P27",
+              "P29",
+              "P3"
+            ]
+          },
+          {
+            "country": "Spain",
+            "library_muscles": "snRNA: Vastus lateralis",
+            "n_labels": 1,
+            "labels": [
+              "P17"
+            ]
+          }
+        ],
+        "matched_nuclei_China": [
+          {
+            "country": "China",
+            "library_muscles": "snRNA: Gluteus medius | Vastus lateralis",
+            "n_labels": 3,
+            "labels": [
+              "OM7",
+              "OM5",
+              "OM9"
+            ]
+          },
+          {
+            "country": "China",
+            "library_muscles": "snRNA: Vastus lateralis",
+            "n_labels": 4,
+            "labels": [
+              "OM3",
+              "OM8",
+              "OM2",
+              "OM6"
+            ]
+          }
+        ],
+        "matched_nuclei_Spain": [
+          {
+            "country": "Spain",
+            "library_muscles": "snRNA: Gluteus medius",
+            "n_labels": 5,
+            "labels": [
+              "P21",
+              "P23",
+              "P27",
+              "P29",
+              "P3"
+            ]
+          },
+          {
+            "country": "Spain",
+            "library_muscles": "snRNA: Vastus lateralis",
+            "n_labels": 1,
+            "labels": [
+              "P17"
+            ]
+          }
+        ]
+      },
+      "status": "completed",
+      "warnings": []
+    }
+  },
+  "interpretation_limits": [
+    "One deterministic run; no seed, tests, p-values or multiplicity family.",
+    "Approximate Fisher-z intervals apply the Pearson standard error to Spearman rho over label means; coverage with few labels and ties is uncalibrated.",
+    "Sample labels are documentary donor identifiers; fits share labels and are not independent replication.",
+    "Country is recruitment geography; muscle sets are catalogue membership, not observation-level attribution."
+  ],
+  "environment": {
+    "python": "3.13.12",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "packages": {
+      "anndata": "0.12.10",
+      "h5py": "3.16.0",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "PyYAML": "6.0.2",
+      "openpyxl": "3.1.5"
+    },
+    "cpu_affinity": [
+      0,
+      1
+    ],
+    "thread_env": {
+      "OMP_NUM_THREADS": "2",
+      "OPENBLAS_NUM_THREADS": "2",
+      "MKL_NUM_THREADS": "2",
+      "NUMEXPR_NUM_THREADS": "2"
+    },
+    "peak_rss_gb": 0.43077850341796875,
+    "gpu": "not used",
+    "network": "not used",
+    "started_utc": "2026-11-18T05:49:17.377642+00:00",
+    "finished_utc": "2026-11-18T05:49:25.120634+00:00",
+    "elapsed_seconds": 7.742987296078354
+  }
+}

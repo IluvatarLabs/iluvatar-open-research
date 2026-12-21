@@ -1,0 +1,462 @@
+{
+  "exp_202_col6_fusion": {
+    "experiment_id": "exp_202_col6_fusion",
+    "hypothesis": "H202A",
+    "status": "completed",
+    "sources": {
+      "experiments/batch_202/brief.md": {
+        "expected_sha256": "05d60210dcc5a9ece1c30ca5e8f71b738e001ea7bfc9d76376197446afc72128",
+        "sha256": "05d60210dcc5a9ece1c30ca5e8f71b738e001ea7bfc9d76376197446afc72128"
+      },
+      "experiments/batch_202/design.yaml": {
+        "expected_sha256": "6c07457fb4a78ddadddb9889b7875d9ec5e80420d4ae9627110c30e22364e120",
+        "sha256": "6c07457fb4a78ddadddb9889b7875d9ec5e80420d4ae9627110c30e22364e120"
+      },
+      "experiments/batch_202/source_identity.md": {
+        "expected_sha256": "5d2a96f7468a1da29a4aa7619b796fe6b5035acadca7e51abe7e6de57b5c2c38",
+        "sha256": "5d2a96f7468a1da29a4aa7619b796fe6b5035acadca7e51abe7e6de57b5c2c38"
+      },
+      "Figure 5/5F/Fusion index %.xlsx": {
+        "expected_sha256": "688a1cfbb8c3ac212e93847128f24ee0459c269de502eed3e98992268ba9ddc6",
+        "sha256": "688a1cfbb8c3ac212e93847128f24ee0459c269de502eed3e98992268ba9ddc6"
+      },
+      "Figure 5/5E/Relative COL6A3 protein expression.xlsx": {
+        "expected_sha256": "8e7ca847ced5da396c9c53599fdaf2142f91ec3efe3463f242f7f3d4523e76e2",
+        "sha256": "8e7ca847ced5da396c9c53599fdaf2142f91ec3efe3463f242f7f3d4523e76e2"
+      }
+    },
+    "panels": {
+      "fusion": {
+        "sheet": "Feuil1",
+        "header": "Fusion index%",
+        "unit": "percent",
+        "arms": {
+          "R": {
+            "label": "w/o FAPs",
+            "observed_header": [
+              "s",
+              "w/o FAPs"
+            ],
+            "original_cells": {
+              "A4": "59.230769000000002",
+              "A5": "59.169550000000001",
+              "A6": "55.516013999999998",
+              "A7": null
+            },
+            "valid_numeric_count": 3,
+            "expected_count": 3,
+            "errors": [],
+            "mean": {
+              "value": 57.972111,
+              "exact": "173916333000000001/3000000000000000"
+            },
+            "min": {
+              "value": 55.516014,
+              "exact": "27758006999999999/500000000000000"
+            },
+            "max": {
+              "value": 59.230769,
+              "exact": "29615384500000001/500000000000000"
+            }
+          },
+          "C": {
+            "label": "FAPs siCTL",
+            "observed_header": [
+              "s",
+              "FAPs siCTL"
+            ],
+            "original_cells": {
+              "B4": "24.675325000000001",
+              "B5": "32.908704999999998",
+              "B6": "35.94041",
+              "B7": "33.273055999999997"
+            },
+            "valid_numeric_count": 4,
+            "expected_count": 4,
+            "errors": [],
+            "mean": {
+              "value": 31.699374,
+              "exact": "31699373999999999/1000000000000000"
+            },
+            "min": {
+              "value": 24.675325,
+              "exact": "24675325000000001/1000000000000000"
+            },
+            "max": {
+              "value": 35.94041,
+              "exact": "3594041/100000"
+            }
+          },
+          "T": {
+            "label": "FAPs siCOL6",
+            "observed_header": [
+              "s",
+              "FAPs siCOL6"
+            ],
+            "original_cells": {
+              "C4": "47.553815999999998",
+              "C5": "43.781095000000001",
+              "C6": "46.456693000000001",
+              "C7": "44.308942999999999"
+            },
+            "valid_numeric_count": 4,
+            "expected_count": 4,
+            "errors": [],
+            "mean": {
+              "value": 45.52513675,
+              "exact": "182100546999999999/4000000000000000"
+            },
+            "min": {
+              "value": 43.781095,
+              "exact": "43781095000000001/1000000000000000"
+            },
+            "max": {
+              "value": 47.553816,
+              "exact": "23776907999999999/500000000000000"
+            }
+          }
+        },
+        "errors": [],
+        "contrasts": {
+          "T_minus_C_pp": {
+            "value": 13.82576275,
+            "exact": "55303051000000003/4000000000000000"
+          },
+          "R_minus_C_pp": {
+            "value": 26.272737000000003,
+            "exact": "19704552750000001/750000000000000"
+          },
+          "R_minus_T_pp": {
+            "value": 12.44697425,
+            "exact": "149363691000000007/12000000000000000"
+          },
+          "half_gap_margin_pp": {
+            "value": 0.6893942500000001,
+            "exact": "8272731000000001/12000000000000000"
+          },
+          "recovered_fraction": {
+            "value": 0.5262399098350506,
+            "exact": "165909153000000009/315272844000000016"
+          },
+          "positive_reference_gap": true,
+          "half_gap_met": true
+        },
+        "status": "completed"
+      },
+      "protein": {
+        "sheet": "Feuil1",
+        "header": "Relative COL6A3 protein expression",
+        "unit": "relative supernatant COL6A3 signal normalized to Ponceau red",
+        "arms": {
+          "R": {
+            "label": "w/o FAPs",
+            "observed_header": [
+              "s",
+              "w/o FAPs"
+            ],
+            "original_cells": {
+              "A4": "199.32988",
+              "A5": "313.53801099999998",
+              "A6": null,
+              "A7": null
+            },
+            "valid_numeric_count": 2,
+            "expected_count": 2,
+            "errors": [],
+            "mean": {
+              "value": 256.4339455,
+              "exact": "25643394549999999/100000000000000"
+            },
+            "min": {
+              "value": 199.32988,
+              "exact": "4983247/25000"
+            },
+            "max": {
+              "value": 313.538011,
+              "exact": "15676900549999999/50000000000000"
+            }
+          },
+          "C": {
+            "label": "FAPs siCTL",
+            "observed_header": [
+              "s",
+              "FAPs siCTL"
+            ],
+            "original_cells": {
+              "B4": "700.30634199999997",
+              "B5": "811.54787699999997",
+              "B6": "1765.4116799999999",
+              "B7": "948.67159600000002"
+            },
+            "valid_numeric_count": 4,
+            "expected_count": 4,
+            "errors": [],
+            "mean": {
+              "value": 1056.48437375,
+              "exact": "211296874749999993/200000000000000"
+            },
+            "min": {
+              "value": 700.306342,
+              "exact": "70030634199999997/100000000000000"
+            },
+            "max": {
+              "value": 1765.41168,
+              "exact": "17654116799999999/10000000000000"
+            }
+          },
+          "T": {
+            "label": "FAPs siCOL6",
+            "observed_header": [
+              "s",
+              "FAPs siCOL6"
+            ],
+            "original_cells": {
+              "C4": "163.13492400000001",
+              "C5": "180.689593",
+              "C6": "151.425647",
+              "C7": "168.52661000000001"
+            },
+            "valid_numeric_count": 4,
+            "expected_count": 4,
+            "errors": [],
+            "mean": {
+              "value": 165.9441935,
+              "exact": "33188838700000001/200000000000000"
+            },
+            "min": {
+              "value": 151.425647,
+              "exact": "151425647/1000000"
+            },
+            "max": {
+              "value": 180.689593,
+              "exact": "180689593/1000000"
+            }
+          }
+        },
+        "errors": [],
+        "contrasts": {
+          "T_minus_C_relative_signal": {
+            "value": -890.5401802499999,
+            "exact": "-22263504506249999/25000000000000"
+          },
+          "T_over_C": {
+            "value": 0.15707207567205156,
+            "exact": "33188838700000001/211296874749999993"
+          },
+          "percent_reduction": {
+            "value": 84.29279243279484,
+            "exact": "17810803604999999200/211296874749999993"
+          },
+          "protein_lower": true
+        },
+        "status": "completed"
+      }
+    },
+    "errors": [],
+    "conjunction": "pass",
+    "sensitivities": {
+      "fourth_reference": {
+        "hypothetical_x_percent": [
+          0,
+          100
+        ],
+        "reference_sum": {
+          "value": 173.916333,
+          "exact": "173916333000000001/1000000000000000"
+        },
+        "gap_bounds_pp": [
+          {
+            "value": 11.779709250000002,
+            "exact": "9423767400000001/800000000000000"
+          },
+          {
+            "value": 36.77970925,
+            "exact": "29423767400000001/800000000000000"
+          }
+        ],
+        "margin_bounds_pp": [
+          {
+            "value": -4.564091875,
+            "exact": "-36512734999999999/8000000000000000"
+          },
+          {
+            "value": 7.935908125,
+            "exact": "63487265000000001/8000000000000000"
+          }
+        ],
+        "positive_gap_x": {
+          "lower": 0,
+          "lower_inclusive": true,
+          "upper": 100,
+          "upper_inclusive": true
+        },
+        "zero_gap_x": {
+          "value": -47.118837000000006,
+          "exact": "-9423767400000001/200000000000000"
+        },
+        "zero_gap_in_domain": false,
+        "zero_margin_x": {
+          "value": 63.487265,
+          "exact": "63487265000000001/1000000000000000"
+        },
+        "zero_margin_in_domain": true,
+        "half_gap_met_on_positive_gap_x": {
+          "lower": 0,
+          "lower_inclusive": true,
+          "upper": {
+            "value": 63.487265,
+            "exact": "63487265000000001/1000000000000000"
+          },
+          "upper_inclusive": true
+        },
+        "unchanged_protein_lower": true,
+        "conjunction_on_positive_gap": "part",
+        "recovered_fraction_range": [
+          {
+            "value": 0.3759073421712816,
+            "exact": "55303051000000003/147118837000000005"
+          },
+          {
+            "value": 1.1736930391554443,
+            "exact": "55303051000000003/47118837000000005"
+          }
+        ],
+        "recovered_fraction_status": "defined_over_full_interval"
+      },
+      "leave_one_out": {
+        "deletions": 11,
+        "margin_pp_by_omitted_cell": {
+          "A4": {
+            "value": 1.0040587500000004,
+            "exact": "2008117500000001/2000000000000000"
+          },
+          "A5": {
+            "value": 0.9887540000000002,
+            "exact": "3955016000000001/4000000000000000"
+          },
+          "A6": {
+            "value": 0.0753699999999995,
+            "exact": "150739999999999/2000000000000000"
+          },
+          "B4": {
+            "value": -0.4812805833333329,
+            "exact": "-1155073399999999/2400000000000000"
+          },
+          "B5": {
+            "value": 0.8909494166666666,
+            "exact": "10691392999999999/12000000000000000"
+          },
+          "B6": {
+            "value": 1.3962335833333337,
+            "exact": "16754803000000003/12000000000000000"
+          },
+          "B7": {
+            "value": 0.9516745833333331,
+            "exact": "11420094999999997/12000000000000000"
+          },
+          "C4": {
+            "value": 0.013167833333334,
+            "exact": "6583916666667/500000000000000"
+          },
+          "C5": {
+            "value": 1.2707414999999997,
+            "exact": "3812224499999999/3000000000000000"
+          },
+          "C6": {
+            "value": 0.37887549999999964,
+            "exact": "1136626499999999/3000000000000000"
+          },
+          "C7": {
+            "value": 1.094792166666667,
+            "exact": "1094792166666667/1000000000000000"
+          }
+        },
+        "margin_range_pp": [
+          {
+            "value": -0.4812805833333329,
+            "exact": "-1155073399999999/2400000000000000"
+          },
+          {
+            "value": 1.3962335833333337,
+            "exact": "16754803000000003/12000000000000000"
+          }
+        ]
+      }
+    },
+    "estimand": "Day-3 condition means of released technical readings. Donor and well keys unknown.",
+    "environment": {
+      "provider": "local",
+      "cpu_request": 1,
+      "timeout_seconds": 60,
+      "gpu_type": "unused (CPU only)",
+      "cuda_version": "not applicable",
+      "stochastic_seeds": [],
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "PyYAML": "6.0.2"
+      },
+      "worker_pid": 3469073,
+      "script_sha256": "557a10f7ef3a977dfe8ec3bf092000b19fcdcf5195aa941ecd0e959e6657101a"
+    },
+    "registered_config": {
+      "id": "exp_202_col6_fusion",
+      "paper": "lit_doi_10.1038_s44319-026-00834-0",
+      "archive": "experiments/batch_201/storage/sources/44319_2026_834_MOESM7_ESM.zip",
+      "archive_sha256": "7dc56b91d205efd490da9f1f008726f9d1eb3f6fa2f1872da7aa5563286caee2",
+      "sheet": "Feuil1",
+      "arm_headers": [
+        "w/o FAPs",
+        "FAPs siCTL",
+        "FAPs siCOL6"
+      ],
+      "header_row": 3,
+      "measurement_rows": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "fusion": {
+        "member": "Figure 5/5F/Fusion index %.xlsx",
+        "sha256": "688a1cfbb8c3ac212e93847128f24ee0459c269de502eed3e98992268ba9ddc6",
+        "header": "Fusion index%",
+        "numeric_per_arm": [
+          3,
+          4,
+          4
+        ],
+        "unit": "percent",
+        "threshold_fraction": 0.5
+      },
+      "protein": {
+        "member": "Figure 5/5E/Relative COL6A3 protein expression.xlsx",
+        "sha256": "8e7ca847ced5da396c9c53599fdaf2142f91ec3efe3463f242f7f3d4523e76e2",
+        "header": "Relative COL6A3 protein expression",
+        "numeric_per_arm": [
+          2,
+          4,
+          4
+        ],
+        "unit": "relative supernatant COL6A3 signal normalized to Ponceau red"
+      },
+      "decision": "R>C required; T >= (R+C)/2 and P_T < P_C",
+      "sensitivity": {
+        "hypothetical_fourth_reference_percent": [
+          0,
+          100
+        ],
+        "omit_one_released_fusion_reading": true
+      },
+      "inferential_tests": [],
+      "sampling_ci": "unavailable for donors or independent culture preparations",
+      "run": {
+        "provider": "local",
+        "cpus": 1,
+        "timeout_seconds": 60,
+        "deterministic_runs": 1,
+        "stochastic_seeds": []
+      }
+    }
+  }
+}

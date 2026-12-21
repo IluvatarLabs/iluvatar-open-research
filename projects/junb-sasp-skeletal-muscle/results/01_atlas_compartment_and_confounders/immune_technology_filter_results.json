@@ -1,0 +1,1338 @@
+{
+  "iteration": 81,
+  "batch": "batch_081",
+  "hypothesis": "H081",
+  "status": "completed",
+  "seeds": [],
+  "runs": 1,
+  "inputs": {
+    "data/Immune_scsn_RNA.h5ad": {
+      "bytes": 586585785,
+      "sha256": "89273819fd3c009deb9887219daff75cd5a12367f64dc2507bbbe8118fd78607",
+      "expected_sha256": "89273819fd3c009deb9887219daff75cd5a12367f64dc2507bbbe8118fd78607",
+      "match": true
+    },
+    "experiments/batch_059/snrna_only_results.csv": {
+      "bytes": 1085,
+      "sha256": "2337a0cf1f270978862d688d358e22d0b81e0ae9ec04ab4be9b662bd31ae1b5b",
+      "expected_sha256": "2337a0cf1f270978862d688d358e22d0b81e0ae9ec04ab4be9b662bd31ae1b5b",
+      "match": true
+    },
+    "experiments/batch_059/run_immune_tfsasp.py": {
+      "bytes": 41218,
+      "sha256": "12895634a81d5a4942de8f939bbb3280a65eeba77676ac89b7cf343c236d7770",
+      "expected_sha256": "12895634a81d5a4942de8f939bbb3280a65eeba77676ac89b7cf343c236d7770",
+      "match": true
+    },
+    "experiments/batch_059/results.json": {
+      "bytes": 2612,
+      "sha256": "47b462861425a64ba44e4c9e7ac1f1d2f7d931bbee082ac795f4aed632306168",
+      "expected_sha256": "47b462861425a64ba44e4c9e7ac1f1d2f7d931bbee082ac795f4aed632306168",
+      "match": true
+    },
+    "experiments/batch_060/musc_partial.csv": {
+      "bytes": 411,
+      "sha256": "bee12938e6c6a5d4e270594a210ad55fc6383926936d97d700a9b2c762be87a3",
+      "expected_sha256": "bee12938e6c6a5d4e270594a210ad55fc6383926936d97d700a9b2c762be87a3",
+      "match": true
+    },
+    "experiments/batch_060/i2_partial_correlations.csv": {
+      "bytes": 1255,
+      "sha256": "8f6ff8026d7faf8df7427b91cdc0995bb255a06d00ba500785e34869a2ec59cd",
+      "expected_sha256": "8f6ff8026d7faf8df7427b91cdc0995bb255a06d00ba500785e34869a2ec59cd",
+      "match": true
+    },
+    "experiments/batch_060/run_i2_partial.py": {
+      "bytes": 20974,
+      "sha256": "b45e312bed0eebb2f416c3bafd3d33ab5009735ae995087f3c114c54133b71e6",
+      "expected_sha256": "b45e312bed0eebb2f416c3bafd3d33ab5009735ae995087f3c114c54133b71e6",
+      "match": true
+    },
+    "experiments/batch_030/results.json": {
+      "bytes": 3969,
+      "sha256": "8e3d1df28cc9559141e852c41044b46477ace516f41fb52ceb493cef985d4680",
+      "expected_sha256": "8e3d1df28cc9559141e852c41044b46477ace516f41fb52ceb493cef985d4680",
+      "match": true
+    },
+    "experiments/batch_030/run_batch030.py": {
+      "bytes": 18242,
+      "sha256": "c35007aa16b6fa6a2e6099655042afdee6791a312257a1b648880658e5f718d2",
+      "expected_sha256": "c35007aa16b6fa6a2e6099655042afdee6791a312257a1b648880658e5f718d2",
+      "match": true
+    },
+    "experiments/batch_050/canonical_tf_sasp_table_final.csv": {
+      "bytes": 8627,
+      "sha256": "952194b70770c75a4ed3bd941a0a3509717e23a36cab71ef25eed32d483e3af8",
+      "expected_sha256": "952194b70770c75a4ed3bd941a0a3509717e23a36cab71ef25eed32d483e3af8",
+      "match": true
+    },
+    "experiments/batch_007/results.json": {
+      "bytes": 20304,
+      "sha256": "bf7f1fcbe6317a3dd49a34f5c0600388987cf75023d5fde09de4e8c31909237e",
+      "expected_sha256": "bf7f1fcbe6317a3dd49a34f5c0600388987cf75023d5fde09de4e8c31909237e",
+      "match": true
+    },
+    "experiments/batch_024/results.json": {
+      "bytes": 20294,
+      "sha256": "145e7079136ac9da5faad5166f6166144f72ff4f0818488db891389eab4f44c3",
+      "expected_sha256": "145e7079136ac9da5faad5166f6166144f72ff4f0818488db891389eab4f44c3",
+      "match": true
+    },
+    "experiments/batch_031/results.json": {
+      "bytes": 11156,
+      "sha256": "e1de168756b5f04793f28d7e74d4581dd38b04bdb58c920ba6d055fb09f879bc",
+      "expected_sha256": "e1de168756b5f04793f28d7e74d4581dd38b04bdb58c920ba6d055fb09f879bc",
+      "match": true
+    },
+    "experiments/batch_060/results.json": {
+      "bytes": 2788,
+      "sha256": "a16a24645f1bfa7a02509bbacdf7055a183dfc8c935e5003004dd8125c3fa9bb",
+      "expected_sha256": "a16a24645f1bfa7a02509bbacdf7055a183dfc8c935e5003004dd8125c3fa9bb",
+      "match": true
+    }
+  },
+  "exp_081_immune": {
+    "status": "completed",
+    "code_convention": "Numeric technology codes are reported as stored. Project convention only: 0 = scRNA-seq, 1 = snRNA-seq (experiments/batch_007/run_qc.py 70-75; run_immune_tfsasp.py line 18). No independent codebook for this H5AD was located (experiments/batch_081/sources.md).",
+    "object": {
+      "n_obs": 13773,
+      "obs_columns": [
+        "orig.ident",
+        "nCount_RNA",
+        "nFeature_RNA",
+        "sample",
+        "percent.mt",
+        "age",
+        "tech",
+        "Sex",
+        "Country",
+        "age_pop",
+        "Annotation"
+      ],
+      "X_dtype": "float64",
+      "sample_dtype": "int32",
+      "tech_dtype": "int32",
+      "tech_code_counts": {
+        "0": 8300,
+        "1": 5473
+      }
+    },
+    "A_census": {
+      "per_sample": [
+        {
+          "sample": 0,
+          "n_all": 3418,
+          "n_code1": 34,
+          "n_code0": 3384,
+          "n_other_or_missing": 0,
+          "first_row_index": 325,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": false,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "sample": 1,
+          "n_all": 1182,
+          "n_code1": 54,
+          "n_code0": 1128,
+          "n_other_or_missing": 0,
+          "first_row_index": 359,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": true,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "sample": 2,
+          "n_all": 1125,
+          "n_code1": 47,
+          "n_code0": 1078,
+          "n_other_or_missing": 0,
+          "first_row_index": 0,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": false,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32
+          ]
+        },
+        {
+          "sample": 3,
+          "n_all": 75,
+          "n_code1": 13,
+          "n_code0": 62,
+          "n_other_or_missing": 0,
+          "first_row_index": 47,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": false,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            33,
+            34,
+            35,
+            36,
+            37
+          ]
+        },
+        {
+          "sample": 4,
+          "n_all": 1126,
+          "n_code1": 1126,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 754,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": true,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ]
+        },
+        {
+          "sample": 5,
+          "n_all": 285,
+          "n_code1": 285,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 1880,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": true,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            46,
+            47,
+            48,
+            49
+          ]
+        },
+        {
+          "sample": 6,
+          "n_all": 341,
+          "n_code1": 341,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 413,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": true,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57
+          ]
+        },
+        {
+          "sample": 7,
+          "n_all": 152,
+          "n_code1": 152,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 60,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": true,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            58,
+            59,
+            60,
+            61
+          ]
+        },
+        {
+          "sample": 8,
+          "n_all": 3185,
+          "n_code1": 3185,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 2165,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": true,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69
+          ]
+        },
+        {
+          "sample": 9,
+          "n_all": 30,
+          "n_code1": 30,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 5382,
+          "first_code": 1,
+          "archived_included": false,
+          "literal_included": false,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            1
+          ],
+          "orig_ident_values": [
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ]
+        },
+        {
+          "sample": 10,
+          "n_all": 12,
+          "n_code1": 12,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 5412,
+          "first_code": 1,
+          "archived_included": false,
+          "literal_included": false,
+          "age_pop_values": [
+            1
+          ],
+          "country_values": [
+            1
+          ],
+          "orig_ident_values": [
+            76,
+            77,
+            78,
+            81
+          ]
+        },
+        {
+          "sample": 13,
+          "n_all": 15,
+          "n_code1": 15,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 5350,
+          "first_code": 1,
+          "archived_included": false,
+          "literal_included": false,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            1
+          ],
+          "orig_ident_values": [
+            91,
+            92,
+            93,
+            95
+          ]
+        },
+        {
+          "sample": 14,
+          "n_all": 3,
+          "n_code1": 3,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 5365,
+          "first_code": 1,
+          "archived_included": false,
+          "literal_included": false,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            1
+          ],
+          "orig_ident_values": [
+            99
+          ]
+        },
+        {
+          "sample": 17,
+          "n_all": 14,
+          "n_code1": 14,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 5368,
+          "first_code": 1,
+          "archived_included": false,
+          "literal_included": false,
+          "age_pop_values": [
+            0
+          ],
+          "country_values": [
+            1
+          ],
+          "orig_ident_values": [
+            112,
+            113,
+            114,
+            115
+          ]
+        },
+        {
+          "sample": 18,
+          "n_all": 78,
+          "n_code1": 60,
+          "n_code0": 18,
+          "n_other_or_missing": 0,
+          "first_row_index": 212,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": true,
+          "age_pop_values": [
+            1
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            116,
+            117,
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126
+          ]
+        },
+        {
+          "sample": 19,
+          "n_all": 13,
+          "n_code1": 13,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 5424,
+          "first_code": 1,
+          "archived_included": false,
+          "literal_included": false,
+          "age_pop_values": [
+            1
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            127,
+            128,
+            129
+          ]
+        },
+        {
+          "sample": 20,
+          "n_all": 53,
+          "n_code1": 53,
+          "n_code0": 0,
+          "n_other_or_missing": 0,
+          "first_row_index": 272,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": true,
+          "age_pop_values": [
+            1
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            130,
+            131,
+            132
+          ]
+        },
+        {
+          "sample": 21,
+          "n_all": 2283,
+          "n_code1": 36,
+          "n_code0": 2247,
+          "n_other_or_missing": 0,
+          "first_row_index": 5437,
+          "first_code": 1,
+          "archived_included": true,
+          "literal_included": false,
+          "age_pop_values": [
+            1
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            133,
+            134,
+            135,
+            136
+          ]
+        },
+        {
+          "sample": 22,
+          "n_all": 383,
+          "n_code1": 0,
+          "n_code0": 383,
+          "n_other_or_missing": 0,
+          "first_row_index": 13390,
+          "first_code": 0,
+          "archived_included": false,
+          "literal_included": false,
+          "age_pop_values": [
+            1
+          ],
+          "country_values": [
+            0
+          ],
+          "orig_ident_values": [
+            137,
+            138,
+            139
+          ]
+        }
+      ],
+      "n_samples": 19,
+      "n_observations": 13773,
+      "donor_like_fields": "none found (searched obs names for donor/individual/patient/subject/person)",
+      "sample_equals_donor": "archived convention (script line 15); unverified",
+      "orig_ident_note": "Seurat identity field, reported per sample; not established as a donor identifier.",
+      "mixed_age_pop_samples": [],
+      "file_totals": {
+        "status": "ok",
+        "code_by_age_pop": {
+          "0": {
+            "0": 5652,
+            "1": 2648
+          },
+          "1": {
+            "0": 5299,
+            "1": 174
+          }
+        },
+        "batch_007_counts": {
+          "0": {
+            "0": 5652,
+            "1": 2648
+          },
+          "1": {
+            "0": 5299,
+            "1": 174
+          }
+        },
+        "equal_to_batch_007": true,
+        "note": "batch_007 counts predate the hash pin; context only."
+      },
+      "overlap": {
+        "archived": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          18,
+          20,
+          21
+        ],
+        "literal": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          18,
+          20
+        ],
+        "intersection": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          18,
+          20
+        ],
+        "archived_only": [
+          0,
+          2,
+          3,
+          21
+        ],
+        "literal_only": []
+      },
+      "archived_samples_with_code0": [
+        0,
+        1,
+        2,
+        3,
+        18,
+        21
+      ],
+      "archived_summed_observations": 13303,
+      "archived_summed_code0_observations": 7917,
+      "literal_summed_code1_observations": 5256,
+      "csv": {
+        "sha256": "662e346d5687303ca8ba9e66fbfdc5447ea66e039602d5c661e652b97000f4fa"
+      }
+    },
+    "expression": {
+      "matrix": "X (no raw, no layers, no normalization)",
+      "stored_dtype": "float64",
+      "score_dtype": "float64",
+      "var_positions": {
+        "CXCL1": 32813,
+        "CXCL2": 4059,
+        "CXCL3": 4058,
+        "CXCL8": 4057,
+        "IL1B": 16942,
+        "CCL2": 13195,
+        "CCL20": 29578,
+        "CXCL6": 30054,
+        "PLAU": 8636,
+        "PLAUR": 14639,
+        "TIMP1": 16026,
+        "MMP1": 35122,
+        "CEBPB": 15245,
+        "FOS": 11401,
+        "EGR1": 5041
+      },
+      "nonfinite_values": 0
+    },
+    "B_reconstruction": {
+      "samples": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        18,
+        20,
+        21
+      ],
+      "n_samples": 12,
+      "observations_in_means": 13303,
+      "code0_observations_in_means": 7917,
+      "per_sample": [
+        {
+          "sample": 0,
+          "n_all": 3418,
+          "n_code0": 3384,
+          "n_code1": 34,
+          "sasp12_mean": 0.7256343187177555,
+          "CEBPB_mean": 1.0722893296172564,
+          "FOS_mean": 3.3924916699101453,
+          "EGR1_mean": 0.9995019698592917
+        },
+        {
+          "sample": 1,
+          "n_all": 1182,
+          "n_code0": 1128,
+          "n_code1": 54,
+          "sasp12_mean": 0.587599166922662,
+          "CEBPB_mean": 0.8329961873250564,
+          "FOS_mean": 3.600308454329189,
+          "EGR1_mean": 1.4193992861838107
+        },
+        {
+          "sample": 2,
+          "n_all": 1125,
+          "n_code0": 1078,
+          "n_code1": 47,
+          "sasp12_mean": 0.2587671112970069,
+          "CEBPB_mean": 0.4370343427922991,
+          "FOS_mean": 3.2857455008824665,
+          "EGR1_mean": 1.3110405380460952
+        },
+        {
+          "sample": 3,
+          "n_all": 75,
+          "n_code0": 62,
+          "n_code1": 13,
+          "sasp12_mean": 0.21118636727333068,
+          "CEBPB_mean": 0.22785948197046915,
+          "FOS_mean": 2.9578096040089927,
+          "EGR1_mean": 0.9775835275650024
+        },
+        {
+          "sample": 4,
+          "n_all": 1126,
+          "n_code0": 0,
+          "n_code1": 1126,
+          "sasp12_mean": 0.12219034435636655,
+          "CEBPB_mean": 0.15768141778050318,
+          "FOS_mean": 1.7615880785943347,
+          "EGR1_mean": 0.27698115204158197
+        },
+        {
+          "sample": 5,
+          "n_all": 285,
+          "n_code0": 0,
+          "n_code1": 285,
+          "sasp12_mean": 0.15588182097638562,
+          "CEBPB_mean": 0.3349515998572634,
+          "FOS_mean": 2.4907060263449687,
+          "EGR1_mean": 0.8993479768435161
+        },
+        {
+          "sample": 6,
+          "n_all": 341,
+          "n_code0": 0,
+          "n_code1": 341,
+          "sasp12_mean": 0.06484093647432002,
+          "CEBPB_mean": 0.18317827940686357,
+          "FOS_mean": 2.7510045087757,
+          "EGR1_mean": 0.7609640443779506
+        },
+        {
+          "sample": 7,
+          "n_all": 152,
+          "n_code0": 0,
+          "n_code1": 152,
+          "sasp12_mean": 0.06960806446640115,
+          "CEBPB_mean": 0.11310937569329613,
+          "FOS_mean": 1.635663738180148,
+          "EGR1_mean": 0.33118187165574026
+        },
+        {
+          "sample": 8,
+          "n_all": 3185,
+          "n_code0": 0,
+          "n_code1": 3185,
+          "sasp12_mean": 0.060265127433369384,
+          "CEBPB_mean": 0.14005625889851497,
+          "FOS_mean": 0.5690676881389304,
+          "EGR1_mean": 0.12002621674135304
+        },
+        {
+          "sample": 18,
+          "n_all": 78,
+          "n_code0": 18,
+          "n_code1": 60,
+          "sasp12_mean": 0.1045291979725544,
+          "CEBPB_mean": 0.2688715564898955,
+          "FOS_mean": 0.8036164045333862,
+          "EGR1_mean": 0.3546908818758451
+        },
+        {
+          "sample": 20,
+          "n_all": 53,
+          "n_code0": 0,
+          "n_code1": 53,
+          "sasp12_mean": 0.016375506823917606,
+          "CEBPB_mean": 0.09865000787770974,
+          "FOS_mean": 0.0,
+          "EGR1_mean": 0.04514200282546709
+        },
+        {
+          "sample": 21,
+          "n_all": 2283,
+          "n_code0": 2247,
+          "n_code1": 36,
+          "sasp12_mean": 0.09397312172017214,
+          "CEBPB_mean": 0.08984852330600072,
+          "FOS_mean": 1.4638459220352373,
+          "EGR1_mean": 0.5579957640124057
+        }
+      ],
+      "correlations": {
+        "CEBPB": {
+          "n_samples": 12,
+          "rho": 0.8461538461538463,
+          "p_two_sided_asymptotic": 0.000521133700481005,
+          "ci95_fisher_z_approximate": [
+            0.5292710432120172,
+            0.9558742611877321
+          ],
+          "status": "estimated",
+          "archived": {
+            "file_line": 4,
+            "N": "12",
+            "rho": "0.8462",
+            "p": "0.000521133700481005",
+            "match_N": true,
+            "match_rho_4dp": true,
+            "match_p_3sf": true
+          }
+        },
+        "FOS": {
+          "n_samples": 12,
+          "rho": 0.8601398601398602,
+          "p_two_sided_asymptotic": 0.0003316683391269209,
+          "ci95_fisher_z_approximate": [
+            0.5652811989111246,
+            0.960101260855655
+          ],
+          "status": "estimated",
+          "archived": {
+            "file_line": 2,
+            "N": "12",
+            "rho": "0.8601",
+            "p": "0.0003316683391269209",
+            "match_N": true,
+            "match_rho_4dp": true,
+            "match_p_3sf": true
+          }
+        },
+        "EGR1": {
+          "n_samples": 12,
+          "rho": 0.8601398601398602,
+          "p_two_sided_asymptotic": 0.0003316683391269209,
+          "ci95_fisher_z_approximate": [
+            0.5652811989111246,
+            0.960101260855655
+          ],
+          "status": "estimated",
+          "archived": {
+            "file_line": 3,
+            "N": "12",
+            "rho": "0.8601",
+            "p": "0.0003316683391269209",
+            "match_N": true,
+            "match_rho_4dp": true,
+            "match_p_3sf": true
+          }
+        }
+      },
+      "gate": {
+        "passed": true,
+        "rule": "N=12 and each keyed rho at 4 dp and p at 3 sf equals experiments/batch_059/snrna_only_results.csv"
+      },
+      "context": "Archival raw p-values and approximate intervals; unadjusted Spearman on sample means."
+    },
+    "C_literal_code1": {
+      "samples": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        18,
+        20
+      ],
+      "n_samples": 8,
+      "code1_observations_in_means": 5256,
+      "per_sample": [
+        {
+          "sample": 1,
+          "n_all": 1182,
+          "n_code0": 1128,
+          "n_code1": 54,
+          "sasp12_mean": 0.05697517299357756,
+          "CEBPB_mean": 0.32598631028775815,
+          "FOS_mean": 2.279069520809032,
+          "EGR1_mean": 0.3499720538104022,
+          "n_kept_code1": 54
+        },
+        {
+          "sample": 4,
+          "n_all": 1126,
+          "n_code0": 0,
+          "n_code1": 1126,
+          "sasp12_mean": 0.12219034435636655,
+          "CEBPB_mean": 0.15768141778050318,
+          "FOS_mean": 1.7615880785943347,
+          "EGR1_mean": 0.27698115204158197,
+          "n_kept_code1": 1126
+        },
+        {
+          "sample": 5,
+          "n_all": 285,
+          "n_code0": 0,
+          "n_code1": 285,
+          "sasp12_mean": 0.15588182097638562,
+          "CEBPB_mean": 0.3349515998572634,
+          "FOS_mean": 2.4907060263449687,
+          "EGR1_mean": 0.8993479768435161,
+          "n_kept_code1": 285
+        },
+        {
+          "sample": 6,
+          "n_all": 341,
+          "n_code0": 0,
+          "n_code1": 341,
+          "sasp12_mean": 0.06484093647432002,
+          "CEBPB_mean": 0.18317827940686357,
+          "FOS_mean": 2.7510045087757,
+          "EGR1_mean": 0.7609640443779506,
+          "n_kept_code1": 341
+        },
+        {
+          "sample": 7,
+          "n_all": 152,
+          "n_code0": 0,
+          "n_code1": 152,
+          "sasp12_mean": 0.06960806446640115,
+          "CEBPB_mean": 0.11310937569329613,
+          "FOS_mean": 1.635663738180148,
+          "EGR1_mean": 0.33118187165574026,
+          "n_kept_code1": 152
+        },
+        {
+          "sample": 8,
+          "n_all": 3185,
+          "n_code0": 0,
+          "n_code1": 3185,
+          "sasp12_mean": 0.060265127433369384,
+          "CEBPB_mean": 0.14005625889851497,
+          "FOS_mean": 0.5690676881389304,
+          "EGR1_mean": 0.12002621674135304,
+          "n_kept_code1": 3185
+        },
+        {
+          "sample": 18,
+          "n_all": 78,
+          "n_code0": 18,
+          "n_code1": 60,
+          "sasp12_mean": 0.01835183658533626,
+          "CEBPB_mean": 0.1324470619360606,
+          "FOS_mean": 0.05830405950546265,
+          "EGR1_mean": 0.0,
+          "n_kept_code1": 60
+        },
+        {
+          "sample": 20,
+          "n_all": 53,
+          "n_code0": 0,
+          "n_code1": 53,
+          "sasp12_mean": 0.016375506823917606,
+          "CEBPB_mean": 0.09865000787770974,
+          "FOS_mean": 0.0,
+          "EGR1_mean": 0.04514200282546709,
+          "n_kept_code1": 53
+        }
+      ],
+      "correlations": {
+        "CEBPB": {
+          "n_samples": 8,
+          "rho": 0.5476190476190477,
+          "p_two_sided_asymptotic": 0.1600256425388966,
+          "ci95_fisher_z_approximate": [
+            -0.25574322778926784,
+            0.9035997673359198
+          ],
+          "status": "estimated",
+          "p_holm_family3": 0.17397095449371813
+        },
+        "FOS": {
+          "n_samples": 8,
+          "rho": 0.6666666666666669,
+          "p_two_sided_asymptotic": 0.07098765432098751,
+          "ci95_fisher_z_approximate": [
+            -0.07168043776226825,
+            0.9330224751810273
+          ],
+          "status": "estimated",
+          "p_holm_family3": 0.17397095449371813
+        },
+        "EGR1": {
+          "n_samples": 8,
+          "rho": 0.6904761904761906,
+          "p_two_sided_asymptotic": 0.057990318164572716,
+          "ci95_fisher_z_approximate": [
+            -0.027650231026866846,
+            0.9385085245958686
+          ],
+          "status": "estimated",
+          "p_holm_family3": 0.17397095449371813
+        }
+      },
+      "shared_sample_mean_agreement": [
+        {
+          "sample": 1,
+          "n_code0": 1128,
+          "max_abs_mean_difference": 1.3212389335201569,
+          "means_identical": false
+        },
+        {
+          "sample": 4,
+          "n_code0": 0,
+          "max_abs_mean_difference": 0.0,
+          "means_identical": true
+        },
+        {
+          "sample": 5,
+          "n_code0": 0,
+          "max_abs_mean_difference": 0.0,
+          "means_identical": true
+        },
+        {
+          "sample": 6,
+          "n_code0": 0,
+          "max_abs_mean_difference": 0.0,
+          "means_identical": true
+        },
+        {
+          "sample": 7,
+          "n_code0": 0,
+          "max_abs_mean_difference": 0.0,
+          "means_identical": true
+        },
+        {
+          "sample": 8,
+          "n_code0": 0,
+          "max_abs_mean_difference": 0.0,
+          "means_identical": true
+        },
+        {
+          "sample": 18,
+          "n_code0": 18,
+          "max_abs_mean_difference": 0.7453123450279235,
+          "means_identical": false
+        },
+        {
+          "sample": 20,
+          "n_code0": 0,
+          "max_abs_mean_difference": 0.0,
+          "means_identical": true
+        }
+      ],
+      "label": "Sensitivity re-estimate on the same file; not independent replication. Asymptotic SciPy p-values and approximate intervals do not decide purity."
+    },
+    "consistency_checks": {
+      "archived_subset_of_literal": false,
+      "pure_shared_samples_identical_means": true
+    },
+    "classification": "H081_REFUTED",
+    "decision": "6 of 12 archived samples include code-0 observations; technology-pure wording is not supported."
+  },
+  "exp_081_labels": {
+    "status": "completed",
+    "invalid_lookups": [],
+    "sampling": "finite source lookup; values copied from hash-verified files, no regeneration",
+    "musc_adjusted_rank": {
+      "status": "ok",
+      "source": "experiments/batch_060/musc_partial.csv",
+      "rows": [
+        {
+          "tf": "EGR1",
+          "n": 23,
+          "adjusted": "0.6215",
+          "p_adjusted": "0.001546",
+          "paired_unadjusted": "0.9165",
+          "p_unadjusted": "8.163752798730954e-10",
+          "rank_by_adjusted": 1,
+          "file_line": 6
+        },
+        {
+          "tf": "FOS",
+          "n": 23,
+          "adjusted": "0.5711",
+          "p_adjusted": "0.004419",
+          "paired_unadjusted": "0.837",
+          "p_unadjusted": "6.398094398087886e-07",
+          "rank_by_adjusted": 2,
+          "file_line": 7
+        },
+        {
+          "tf": "JUNB",
+          "n": 23,
+          "adjusted": "0.5128",
+          "p_adjusted": "0.012336",
+          "paired_unadjusted": "0.9179",
+          "p_unadjusted": "6.930239661526206e-10",
+          "rank_by_adjusted": 3,
+          "file_line": 2
+        },
+        {
+          "tf": "CDKN1A",
+          "n": 23,
+          "adjusted": "0.503",
+          "p_adjusted": "0.014434",
+          "paired_unadjusted": "0.9106",
+          "p_unadjusted": "1.6419820821220166e-09",
+          "rank_by_adjusted": 4,
+          "file_line": 3
+        },
+        {
+          "tf": "KLF10",
+          "n": 23,
+          "adjusted": "0.503",
+          "p_adjusted": "0.014434",
+          "paired_unadjusted": "0.8942",
+          "p_unadjusted": "8.93297985704752e-09",
+          "rank_by_adjusted": 4,
+          "file_line": 5
+        },
+        {
+          "tf": "CEBPB",
+          "n": 23,
+          "adjusted": "0.4407",
+          "p_adjusted": "0.035307",
+          "paired_unadjusted": "0.8325",
+          "p_unadjusted": "8.362586630293697e-07",
+          "rank_by_adjusted": 6,
+          "file_line": 4
+        }
+      ],
+      "factors_ranked_above_JUNB": [
+        "EGR1",
+        "FOS"
+      ],
+      "JUNB_rank": 3,
+      "JUNB_canonical_screen": {
+        "file_line": 23,
+        "n_donors": "23",
+        "rho": "0.934",
+        "p_value": "8.019906330773877e-11",
+        "ci_95_low": "0.848",
+        "ci_95_high": "0.972"
+      },
+      "note": "Archived lookup; the producer and runtime method of this table are not established. The canonical estimate is a separate screen, not the raw member of the adjusted contrast."
+    },
+    "fap_cebpb": {
+      "status": "ok",
+      "source": "experiments/batch_060/i2_partial_correlations.csv",
+      "file_line": 3,
+      "n": "22",
+      "paired_unadjusted": "0.8227",
+      "p_unadjusted": "2.6062512706429226e-06",
+      "adjusted": "0.8882",
+      "p_adjusted": "3.4457772727483276e-08",
+      "within_060_difference": "0.0655",
+      "stored_delta": "0.0655",
+      "difference_equals_stored_delta": true,
+      "canonical_screen": {
+        "file_line": 59,
+        "n_donors": "22",
+        "rho": "0.802",
+        "p_value": "7.050194126781894e-06",
+        "note": "CORRECTED: OMIX004308-02.h5ad, 22 donors"
+      }
+    },
+    "growth_factor": {
+      "status": "ok",
+      "source": "experiments/batch_030/results.json",
+      "activation": {
+        "pearson_rho": 0.1893805762995195,
+        "pearson_p": 0.4109692308430281,
+        "spearman_rho": 0.14155844155844155,
+        "spearman_p": 0.5404880300232261,
+        "n_matched_donors": 21
+      },
+      "control_inflammation": {
+        "pearson_rho": 0.16155588161691836,
+        "pearson_p": 0.484161014100813,
+        "n": "not archived"
+      },
+      "producer_lines": [
+        {
+          "line": 143,
+          "text": "valid = merged.dropna(subset=['gf_score', 'activation_score'])"
+        },
+        {
+          "line": 147,
+          "text": "rho_pearson, p_pearson = pearsonr(valid['gf_score'], valid['activation_score'])"
+        },
+        {
+          "line": 148,
+          "text": "rho_spearman, p_spearman = spearmanr(valid['gf_score'], valid['activation_score'])"
+        },
+        {
+          "line": 156,
+          "text": "rho_old, p_old = pearsonr(old_only['gf_score'], old_only['activation_score'])"
+        },
+        {
+          "line": 179,
+          "text": "valid_ctrl = merged.dropna(subset=['gf_score', 'inflammation_score'])"
+        },
+        {
+          "line": 181,
+          "text": "rho_ctrl, p_ctrl = pearsonr(valid_ctrl['gf_score'], valid_ctrl['inflammation_score'])"
+        },
+        {
+          "line": 387,
+          "text": "'pearson_rho': float(rho_pearson) if not np.isnan(rho_pearson) else None,"
+        },
+        {
+          "line": 397,
+          "text": "'pearson_rho': float(rho_ctrl) if not np.isnan(rho_ctrl) else None,"
+        }
+      ],
+      "identity": "The field named pearson_rho is a Pearson r if its producer line calls scipy pearsonr."
+    },
+    "adjusted_estimator": {
+      "status": "ok",
+      "archived_method_field": {
+        "approach": "Partial correlation controlling for age + sex + tech simultaneously",
+        "implementation": "pingouin.partial_corr (fallback: residualization)",
+        "correlation_type": "Spearman partial correlation"
+      },
+      "call_lines": [
+        {
+          "line": 171,
+          "text": "def compute_partial_correlation_pingouin(df, x_col, y_col, covar_cols):"
+        },
+        {
+          "line": 189,
+          "text": "result = pg.partial_corr(data=df, x=x_col, y=y_col, covar=covar_str)"
+        },
+        {
+          "line": 203,
+          "text": "def compute_partial_correlation_residualization(x, y, covariates):"
+        },
+        {
+          "line": 434,
+          "text": "partial_r, p_partial = compute_partial_correlation_pingouin("
+        },
+        {
+          "line": 447,
+          "text": "partial_r, p_partial = compute_partial_correlation_residualization("
+        }
+      ],
+      "pingouin_call_has_method_argument": false,
+      "installed_pingouin_now": {
+        "version": "0.6.1",
+        "partial_corr_method_default": "pearson"
+      },
+      "note": "The executed path (pingouin or rank-residualization fallback) is not archived; the installed package does not identify the original runtime. Use \"adjusted correlation\"."
+    }
+  },
+  "errors": [],
+  "interpretation_limits": [
+    "Deterministic enumerations: the significance criterion is not applicable (AGENTS.md line 73).",
+    "The immune values are unadjusted Spearman coefficients on sample means, not partial correlations.",
+    "Units are H5AD sample labels; sample = donor is the archived convention, unverified.",
+    "Arm C shares the data of arm B; it is a sensitivity re-estimate, never independent replication.",
+    "Fisher-z intervals and SciPy p-values are approximate; they do not decide purity or causal evidence.",
+    "Physical modality names for codes 0/1 are the project convention, not an independent codebook.",
+    "Lookups copy archived values; they do not establish how those tables were produced."
+  ],
+  "provenance": {
+    "script_sha256": "3c0f3196752ee9688ffc2389b2e3029b329efbf910c047851bff00479687cf5f",
+    "design_sha256": "9558f640181a6e8efdc2b4daf8be6a3da008e689d4b7093fc31026d4758e41c4",
+    "brief_sha256": "baab944b927c11f26f16124e6388aa36cbdfe74f62f1bb61726e49c97920cc2b",
+    "manifest_sha256": "3cadc5a11d84c67a96820c55d11d443128ac4261bc1ac9324a126b78c3455348",
+    "archived_script_executed": false
+  },
+  "environment": {
+    "python": "3.13.12",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "packages": {
+      "anndata": "0.12.10",
+      "h5py": "3.16.0",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "statsmodels": "0.14.6",
+      "PyYAML": "6.0.2"
+    },
+    "gpu": "not used",
+    "network": "not used",
+    "started_utc": "2026-11-18T01:08:11.174324+00:00",
+    "finished_utc": "2026-11-18T01:08:16.762982+00:00",
+    "elapsed_seconds": 5.5886596399359405
+  }
+}

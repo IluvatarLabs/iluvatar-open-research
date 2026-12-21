@@ -1,0 +1,2142 @@
+{
+  "exp_140_bedrest_junb": {
+    "id": "exp_140_bedrest_junb",
+    "started_utc": "2026-11-21T12:23:50.483074+00:00",
+    "status": "completed",
+    "runs": 1,
+    "seeds": [],
+    "across_seed_sd": null,
+    "inputs": {
+      "census": {
+        "bytes": 133451,
+        "expected_sha256": "1952afa33de996b275fa7f25aea975cd25b3607df600c99fdeb48c925074c6fa",
+        "sha256": "1952afa33de996b275fa7f25aea975cd25b3607df600c99fdeb48c925074c6fa"
+      },
+      "matrix": {
+        "bytes": 1971585,
+        "expected_sha256": "fd40b636d88a9a3571aa1153d0a9b530ea3bfadd6b8f226c730edc976a560015",
+        "sha256": "fd40b636d88a9a3571aa1153d0a9b530ea3bfadd6b8f226c730edc976a560015"
+      }
+    },
+    "arms": {
+      "primary_cpm": {
+        "status": "completed",
+        "n_people": 19,
+        "subjects": [
+          "2002",
+          "2003",
+          "2004",
+          "2005",
+          "2006",
+          "2007",
+          "2009",
+          "2011",
+          "2012",
+          "3005",
+          "3008",
+          "3010",
+          "3012",
+          "3013",
+          "3021",
+          "3024",
+          "3025",
+          "3026",
+          "3029"
+        ],
+        "fold": {
+          "median": 1.0756081069082448,
+          "central_ratios_exact": [
+            "320841489/298288463",
+            "320841489/298288463"
+          ],
+          "interval": [
+            0.6643906378186628,
+            3.1612975388185656
+          ],
+          "interval_exact": [
+            "40433029/60857313",
+            "44825590/14179491"
+          ]
+        },
+        "point_direction": "increase",
+        "signs": {
+          "positive": 10,
+          "negative": 9,
+          "ties": 0
+        },
+        "log2_fold": {
+          "median": 0.1051525340239123,
+          "interval": [
+            -0.5898963510087336,
+            1.6605168269465183
+          ]
+        },
+        "percent_change": {
+          "median": 7.560810690824482,
+          "interval": [
+            -33.56093621813372,
+            216.12975388185654
+          ]
+        },
+        "additive_change": {
+          "median": 0.2685296034826246,
+          "interval": [
+            -3.074308379925991,
+            9.207228038778025
+          ],
+          "median_exact": "11276513000000/41993556217833",
+          "interval_exact": [
+            "-318669768000000/103655758830437",
+            "3444970400000/374159343669"
+          ]
+        },
+        "order_ranks_one_based": [
+          5,
+          15
+        ],
+        "nominal_coverage": 0.95,
+        "continuous_binomial_reference_coverage": 0.9807891845703125,
+        "coverage_exact": "64277/65536",
+        "interval_direction": "includes_null",
+        "magnitude_class": "inconclusive",
+        "at_or_below_lower_margin": 6,
+        "at_or_above_upper_margin": 8,
+        "two_sided_sign_p": 1.0,
+        "sign_p_exact": "1",
+        "sign_test_n_including_ties": 19,
+        "age": "old",
+        "unit": "CPM",
+        "people": {
+          "2002": {
+            "age": "old",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098361",
+                "hci_id": "10876X19",
+                "column": 28,
+                "junb_count": 42,
+                "total": 8630887,
+                "cpm": 4.866243759187207
+              },
+              "post": {
+                "gsm": "GSM3098362",
+                "hci_id": "10876X20",
+                "column": 29,
+                "junb_count": 66,
+                "total": 15802167,
+                "cpm": 4.176642355444035
+              }
+            },
+            "fold": 0.8582887668869358,
+            "fold_exact": "94939757/110615169",
+            "log2_fold": -0.22046497808796148,
+            "additive_change": -0.6896014037431726
+          },
+          "2003": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098363",
+                "hci_id": "10876X21",
+                "column": 30,
+                "junb_count": 51,
+                "total": 15148073,
+                "cpm": 3.3667648683763276
+              },
+              "post": {
+                "gsm": "GSM3098364",
+                "hci_id": "10876X22",
+                "column": 31,
+                "junb_count": 99,
+                "total": 15555894,
+                "cpm": 6.364147248624862
+              }
+            },
+            "fold": 1.890285629508207,
+            "fold_exact": "166628803/88150066",
+            "log2_fold": 0.9186042477480887,
+            "additive_change": 2.9973823802485344
+          },
+          "2004": {
+            "age": "old",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098365",
+                "hci_id": "10876X23",
+                "column": 32,
+                "junb_count": 155,
+                "total": 10859125,
+                "cpm": 14.273709898357373
+              },
+              "post": {
+                "gsm": "GSM3098366",
+                "hci_id": "10876X24",
+                "column": 33,
+                "junb_count": 44,
+                "total": 12117078,
+                "cpm": 3.631238488355031
+              }
+            },
+            "fold": 0.25440046870876337,
+            "fold_exact": "47780150/187814709",
+            "log2_fold": -1.974826766233704,
+            "additive_change": -10.642471410002342
+          },
+          "2005": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098367",
+                "hci_id": "10876X25",
+                "column": 34,
+                "junb_count": 43,
+                "total": 12107226,
+                "cpm": 3.5515980291439178
+              },
+              "post": {
+                "gsm": "GSM3098368",
+                "hci_id": "10876X26",
+                "column": 35,
+                "junb_count": 53,
+                "total": 13873882,
+                "cpm": 3.8201276326265425
+              }
+            },
+            "fold": 1.0756081069082448,
+            "fold_exact": "320841489/298288463",
+            "log2_fold": 0.10515253402391242,
+            "additive_change": 0.2685296034826246
+          },
+          "2006": {
+            "age": "old",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098369",
+                "hci_id": "10876X27",
+                "column": 36,
+                "junb_count": 60,
+                "total": 15457100,
+                "cpm": 3.881711317129345
+              },
+              "post": {
+                "gsm": "GSM3098370",
+                "hci_id": "10876X28",
+                "column": 37,
+                "junb_count": 174,
+                "total": 14179491,
+                "cpm": 12.27124443324517
+              }
+            },
+            "fold": 3.1612975388185656,
+            "fold_exact": "44825590/14179491",
+            "log2_fold": 1.6605168269465183,
+            "additive_change": 8.389533116115826
+          },
+          "2007": {
+            "age": "old",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098371",
+                "hci_id": "10876X29",
+                "column": 38,
+                "junb_count": 56,
+                "total": 11107110,
+                "cpm": 5.041815557782358
+              },
+              "post": {
+                "gsm": "GSM3098372",
+                "hci_id": "10876X30",
+                "column": 39,
+                "junb_count": 168,
+                "total": 11790265,
+                "cpm": 14.249043596560382
+              }
+            },
+            "fold": 2.826173118246282,
+            "fold_exact": "6664266/2358053",
+            "log2_fold": 1.4988498411799096,
+            "additive_change": 9.207228038778025
+          },
+          "2009": {
+            "age": "old",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098373",
+                "hci_id": "10876X31",
+                "column": 40,
+                "junb_count": 157,
+                "total": 11418181,
+                "cpm": 13.750000985270772
+              },
+              "post": {
+                "gsm": "GSM3098374",
+                "hci_id": "10876X32",
+                "column": 41,
+                "junb_count": 211,
+                "total": 14147988,
+                "cpm": 14.913781380080334
+              }
+            },
+            "fold": 1.084638568103102,
+            "fold_exact": "2409236191/2221234116",
+            "log2_fold": 0.11721437642629544,
+            "additive_change": 1.1637803948095624
+          },
+          "2011": {
+            "age": "old",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098375",
+                "hci_id": "10876X33",
+                "column": 42,
+                "junb_count": 173,
+                "total": 13974035,
+                "cpm": 12.380103527721234
+              },
+              "post": {
+                "gsm": "GSM3098376",
+                "hci_id": "10876X34",
+                "column": 43,
+                "junb_count": 29,
+                "total": 11134256,
+                "cpm": 2.604574566993969
+              }
+            },
+            "fold": 0.21038390843516513,
+            "fold_exact": "405247015/1926226288",
+            "log2_fold": -2.2489037329785933,
+            "additive_change": -9.775528960727266
+          },
+          "2012": {
+            "age": "old",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098377",
+                "hci_id": "10876X35",
+                "column": 44,
+                "junb_count": 11585,
+                "total": 21278257,
+                "cpm": 544.4524896940571
+              },
+              "post": {
+                "gsm": "GSM3098378",
+                "hci_id": "10876X36",
+                "column": 45,
+                "junb_count": 235,
+                "total": 21087286,
+                "cpm": 11.144155772345478
+              }
+            },
+            "fold": 0.020468555077427758,
+            "fold_exact": "12988027/634535606",
+            "log2_fold": -5.610446926993541,
+            "additive_change": -533.3083339217117
+          },
+          "3005": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098323",
+                "hci_id": "14406X1",
+                "column": 10,
+                "junb_count": 106,
+                "total": 9205901,
+                "cpm": 11.514353673801185
+              },
+              "post": {
+                "gsm": "GSM3098324",
+                "hci_id": "14406X2",
+                "column": 11,
+                "junb_count": 50,
+                "total": 9738923,
+                "cpm": 5.134037921852345
+              }
+            },
+            "fold": 0.44588155508319266,
+            "fold_exact": "230147525/516162919",
+            "log2_fold": -1.165267574402174,
+            "additive_change": -6.3803157519488405
+          },
+          "3008": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098325",
+                "hci_id": "14406X3",
+                "column": 12,
+                "junb_count": 46,
+                "total": 10639578,
+                "cpm": 4.32347974703508
+              },
+              "post": {
+                "gsm": "GSM3098326",
+                "hci_id": "14406X4",
+                "column": 13,
+                "junb_count": 46,
+                "total": 12156044,
+                "cpm": 3.784125822512653
+              }
+            },
+            "fold": 0.8752500402269028,
+            "fold_exact": "5319789/6078022",
+            "log2_fold": -0.1922328719266398,
+            "additive_change": -0.5393539245224268
+          },
+          "3010": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098327",
+                "hci_id": "14406X5",
+                "column": 14,
+                "junb_count": 85,
+                "total": 12288115,
+                "cpm": 6.917252971672221
+              },
+              "post": {
+                "gsm": "GSM3098328",
+                "hci_id": "14406X6",
+                "column": 15,
+                "junb_count": 406,
+                "total": 13024823,
+                "cpm": 31.171248929831908
+              }
+            },
+            "fold": 4.506304606392957,
+            "fold_exact": "142542134/31631713",
+            "log2_fold": 2.171944836715734,
+            "additive_change": 24.253995958159685
+          },
+          "3012": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098331",
+                "hci_id": "14406X9",
+                "column": 18,
+                "junb_count": 52,
+                "total": 11201527,
+                "cpm": 4.642224225322137
+              },
+              "post": {
+                "gsm": "GSM3098332",
+                "hci_id": "14406X10",
+                "column": 46,
+                "junb_count": 36,
+                "total": 9366231,
+                "cpm": 3.843595145154972
+              }
+            },
+            "fold": 0.8279641306831219,
+            "fold_exact": "33604581/40587001",
+            "log2_fold": -0.2723598266875152,
+            "additive_change": -0.7986290801671647
+          },
+          "3013": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098329",
+                "hci_id": "14406X7",
+                "column": 16,
+                "junb_count": 99,
+                "total": 10481797,
+                "cpm": 9.444945365761233
+              },
+              "post": {
+                "gsm": "GSM3098330",
+                "hci_id": "14406X8",
+                "column": 17,
+                "junb_count": 63,
+                "total": 9889121,
+                "cpm": 6.370636985835243
+              }
+            },
+            "fold": 0.6745022590526959,
+            "fold_exact": "73372579/108780331",
+            "log2_fold": -0.5681048198106857,
+            "additive_change": -3.074308379925991
+          },
+          "3021": {
+            "age": "old",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098333",
+                "hci_id": "14406X11",
+                "column": 47,
+                "junb_count": 57,
+                "total": 9547155,
+                "cpm": 5.970364993550435
+              },
+              "post": {
+                "gsm": "GSM3098334",
+                "hci_id": "14406X12",
+                "column": 48,
+                "junb_count": 86,
+                "total": 9429517,
+                "cpm": 9.120297465925349
+              }
+            },
+            "fold": 1.5275946237420444,
+            "fold_exact": "273685110/179160823",
+            "log2_fold": 0.6112617476219387,
+            "additive_change": 3.1499324723749145
+          },
+          "3024": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098335",
+                "hci_id": "14406X13",
+                "column": 49,
+                "junb_count": 82,
+                "total": 11469221,
+                "cpm": 7.149570140814271
+              },
+              "post": {
+                "gsm": "GSM3098336",
+                "hci_id": "14406X14",
+                "column": 50,
+                "junb_count": 380,
+                "total": 11116020,
+                "cpm": 34.184897112455715
+              }
+            },
+            "fold": 4.781391949329469,
+            "fold_exact": "217915199/45575682",
+            "log2_fold": 2.2574306738672965,
+            "additive_change": 27.035326971641446
+          },
+          "3025": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098337",
+                "hci_id": "14406X15",
+                "column": 51,
+                "junb_count": 46,
+                "total": 10464207,
+                "cpm": 4.395937503912146
+              },
+              "post": {
+                "gsm": "GSM3098338",
+                "hci_id": "14406X16",
+                "column": 52,
+                "junb_count": 284,
+                "total": 10766049,
+                "cpm": 26.379222312660847
+              }
+            },
+            "fold": 6.000818321276126,
+            "fold_exact": "495305798/82539709",
+            "log2_fold": 2.585159251978803,
+            "additive_change": 21.983284808748703
+          },
+          "3026": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098339",
+                "hci_id": "14406X17",
+                "column": 53,
+                "junb_count": 132,
+                "total": 23104588,
+                "cpm": 5.713150998407762
+              },
+              "post": {
+                "gsm": "GSM3098340",
+                "hci_id": "14406X18",
+                "column": 54,
+                "junb_count": 70,
+                "total": 18441610,
+                "cpm": 3.7957640357864633
+              }
+            },
+            "fold": 0.6643906378186628,
+            "fold_exact": "40433029/60857313",
+            "log2_fold": -0.5898963510087336,
+            "additive_change": -1.9173869626212987
+          },
+          "3029": {
+            "age": "old",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098341",
+                "hci_id": "14406X19",
+                "column": 55,
+                "junb_count": 135,
+                "total": 19619626,
+                "cpm": 6.880865109253357
+              },
+              "post": {
+                "gsm": "GSM3098342",
+                "hci_id": "14406X20",
+                "column": 56,
+                "junb_count": 402,
+                "total": 18203455,
+                "cpm": 22.083719821319633
+              }
+            },
+            "fold": 3.2094394339487264,
+            "fold_exact": "2629029884/819155475",
+            "log2_fold": 1.6823213358258164,
+            "additive_change": 15.202854712066276
+          }
+        },
+        "sex_counts": {
+          "Female": 8,
+          "Male": 11
+        },
+        "interval_scope": "pointwise central order statistics under independent people with a common median"
+      },
+      "younger_cpm": {
+        "status": "completed",
+        "n_people": 9,
+        "subjects": [
+          "1003",
+          "1007",
+          "1009",
+          "1010",
+          "1011",
+          "1012",
+          "1013",
+          "1016",
+          "1017"
+        ],
+        "fold": {
+          "median": 1.1784036722953806,
+          "central_ratios_exact": [
+            "568181059/482161650",
+            "568181059/482161650"
+          ],
+          "interval": [
+            0.34956485638932355,
+            1.8068303100209906
+          ],
+          "interval_exact": [
+            "21326581/61008939",
+            "815469417/451325956"
+          ]
+        },
+        "point_direction": "increase",
+        "signs": {
+          "positive": 6,
+          "negative": 3,
+          "ties": 0
+        },
+        "log2_fold": {
+          "median": 0.23683383140805553,
+          "interval": [
+            -1.5163679445494305,
+            0.8534610206537271
+          ]
+        },
+        "percent_change": {
+          "median": 17.840367229538057,
+          "interval": [
+            -65.04351436106765,
+            80.68303100209907
+          ]
+        },
+        "additive_change": {
+          "median": 0.6750803979811448,
+          "interval": [
+            -7.795832335433426,
+            36.254452018495826
+          ],
+          "median_exact": "86019409000000/127420984607529",
+          "interval_exact": [
+            "-19841179000000/2545100785431",
+            "3638346986000000/100355867581279"
+          ]
+        },
+        "order_ranks_one_based": [
+          2,
+          8
+        ],
+        "nominal_coverage": 0.95,
+        "continuous_binomial_reference_coverage": 0.9609375,
+        "coverage_exact": "123/128",
+        "interval_direction": "includes_null",
+        "magnitude_class": "inconclusive",
+        "at_or_below_lower_margin": 3,
+        "at_or_above_upper_margin": 4,
+        "age": "young",
+        "unit": "CPM",
+        "people": {
+          "1003": {
+            "age": "young",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098343",
+                "hci_id": "10876X1",
+                "column": 1,
+                "junb_count": 990,
+                "total": 16194406,
+                "cpm": 61.13222059518577
+              },
+              "post": {
+                "gsm": "GSM3098344",
+                "hci_id": "10876X2",
+                "column": 2,
+                "junb_count": 1207,
+                "total": 12393893,
+                "cpm": 97.3866726136816
+              }
+            },
+            "fold": 1.5930498134293343,
+            "fold_exact": "9773324021/6134977035",
+            "log2_fold": 0.6717913795210181,
+            "additive_change": 36.254452018495826
+          },
+          "1007": {
+            "age": "young",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098345",
+                "hci_id": "10876X3",
+                "column": 3,
+                "junb_count": 50,
+                "total": 13213513,
+                "cpm": 3.7840050560361957
+              },
+              "post": {
+                "gsm": "GSM3098346",
+                "hci_id": "10876X4",
+                "column": 4,
+                "junb_count": 43,
+                "total": 9643233,
+                "cpm": 4.45908545401734
+              }
+            },
+            "fold": 1.1784036722953806,
+            "fold_exact": "568181059/482161650",
+            "log2_fold": 0.23683383140805553,
+            "additive_change": 0.6750803979811448
+          },
+          "1009": {
+            "age": "young",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098347",
+                "hci_id": "10876X5",
+                "column": 5,
+                "junb_count": 1118,
+                "total": 16034434,
+                "cpm": 69.7249432066015
+              },
+              "post": {
+                "gsm": "GSM3098348",
+                "hci_id": "10876X6",
+                "column": 6,
+                "junb_count": 43,
+                "total": 11932459,
+                "cpm": 3.6036159856069903
+              }
+            },
+            "fold": 0.05168331188064421,
+            "fold_exact": "616709/11932459",
+            "log2_fold": -4.274157668491159,
+            "additive_change": -66.1213272209945
+          },
+          "1010": {
+            "age": "young",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098349",
+                "hci_id": "10876X7",
+                "column": 7,
+                "junb_count": 107,
+                "total": 8927406,
+                "cpm": 11.985564451756758
+              },
+              "post": {
+                "gsm": "GSM3098350",
+                "hci_id": "10876X8",
+                "column": 8,
+                "junb_count": 43,
+                "total": 10263186,
+                "cpm": 4.1897321163233325
+              }
+            },
+            "fold": 0.34956485638932355,
+            "fold_exact": "21326581/61008939",
+            "log2_fold": -1.5163679445494305,
+            "additive_change": -7.795832335433426
+          },
+          "1011": {
+            "age": "young",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098351",
+                "hci_id": "10876X9",
+                "column": 9,
+                "junb_count": 63,
+                "total": 14318467,
+                "cpm": 4.3999123649200715
+              },
+              "post": {
+                "gsm": "GSM3098352",
+                "hci_id": "10876X10",
+                "column": 19,
+                "junb_count": 1198,
+                "total": 10930275,
+                "cpm": 109.60382972981009
+              }
+            },
+            "fold": 24.910457445395313,
+            "fold_exact": "17153523466/688607325",
+            "log2_fold": 4.638679609767745,
+            "additive_change": 105.20391736489002
+          },
+          "1012": {
+            "age": "young",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098353",
+                "hci_id": "10876X11",
+                "column": 20,
+                "junb_count": 68,
+                "total": 9800580,
+                "cpm": 6.938364872283069
+              },
+              "post": {
+                "gsm": "GSM3098354",
+                "hci_id": "10876X12",
+                "column": 21,
+                "junb_count": 81,
+                "total": 8320899,
+                "cpm": 9.734525079561715
+              }
+            },
+            "fold": 1.4029998794742788,
+            "fold_exact": "66153915/47151761",
+            "log2_fold": 0.48851488502205465,
+            "additive_change": 2.7961602072786467
+          },
+          "1013": {
+            "age": "young",
+            "sex": "Male",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098355",
+                "hci_id": "10876X13",
+                "column": 22,
+                "junb_count": 58,
+                "total": 12943959,
+                "cpm": 4.480854736947173
+              },
+              "post": {
+                "gsm": "GSM3098356",
+                "hci_id": "10876X14",
+                "column": 23,
+                "junb_count": 126,
+                "total": 15562964,
+                "cpm": 8.096144153517287
+              }
+            },
+            "fold": 1.8068303100209906,
+            "fold_exact": "815469417/451325956",
+            "log2_fold": 0.8534610206537271,
+            "additive_change": 3.615289416570113
+          },
+          "1016": {
+            "age": "young",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098357",
+                "hci_id": "10876X15",
+                "column": 24,
+                "junb_count": 49,
+                "total": 15978533,
+                "cpm": 3.0666144382591316
+              },
+              "post": {
+                "gsm": "GSM3098358",
+                "hci_id": "10876X16",
+                "column": 25,
+                "junb_count": 51,
+                "total": 15664193,
+                "cpm": 3.2558332242203605
+              }
+            },
+            "fold": 1.061702828891866,
+            "fold_exact": "814905183/767545457",
+            "log2_fold": 0.08638001164217507,
+            "additive_change": 0.18921878596122862
+          },
+          "1017": {
+            "age": "young",
+            "sex": "Female",
+            "visits": {
+              "pre": {
+                "gsm": "GSM3098359",
+                "hci_id": "10876X17",
+                "column": 26,
+                "junb_count": 248,
+                "total": 25471210,
+                "cpm": 9.73648287615704
+              },
+              "post": {
+                "gsm": "GSM3098360",
+                "hci_id": "10876X18",
+                "column": 27,
+                "junb_count": 93,
+                "total": 24131932,
+                "cpm": 3.8538149369888828
+              }
+            },
+            "fold": 0.39581181274669597,
+            "fold_exact": "38206815/96527728",
+            "log2_fold": -1.3371134255621484,
+            "additive_change": -5.882667939168159
+          }
+        },
+        "sex_counts": {
+          "Male": 2,
+          "Female": 7
+        },
+        "interval_scope": "pointwise central order statistics under independent people with a common median"
+      },
+      "roster_omissions": {
+        "status": "completed",
+        "by_omitted_subject": {
+          "2002": {
+            "n_people": 18,
+            "subjects": [
+              "2003",
+              "2004",
+              "2005",
+              "2006",
+              "2007",
+              "2009",
+              "2011",
+              "2012",
+              "3005",
+              "3008",
+              "3010",
+              "3012",
+              "3013",
+              "3021",
+              "3024",
+              "3025",
+              "3026",
+              "3029"
+            ],
+            "fold": {
+              "median": 1.0801138999740014,
+              "central_ratios_exact": [
+                "320841489/298288463",
+                "2409236191/2221234116"
+              ],
+              "interval": [
+                0.6643906378186628,
+                3.1612975388185656
+              ],
+              "interval_exact": [
+                "40433029/60857313",
+                "44825590/14179491"
+              ]
+            },
+            "point_direction": "increase",
+            "signs": {
+              "positive": 10,
+              "negative": 8,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": 0.11118345522510395,
+              "interval": [
+                -0.5898963510087336,
+                1.6605168269465183
+              ]
+            },
+            "percent_change": {
+              "median": 8.011389997400142,
+              "interval": [
+                -33.56093621813372,
+                216.12975388185654
+              ]
+            },
+            "additive_change": {
+              "median": 0.7161549991460935,
+              "interval": [
+                -3.074308379925991,
+                9.207228038778025
+              ],
+              "median_exact": "404855498612248435551625000/565318260844338672177745227",
+              "interval_exact": [
+                "-318669768000000/103655758830437",
+                "3444970400000/374159343669"
+              ]
+            },
+            "order_ranks_one_based": [
+              5,
+              14
+            ],
+            "nominal_coverage": 0.95,
+            "continuous_binomial_reference_coverage": 0.9691162109375,
+            "coverage_exact": "7939/8192",
+            "interval_direction": "includes_null",
+            "magnitude_class": "inconclusive",
+            "at_or_below_lower_margin": 6,
+            "at_or_above_upper_margin": 8,
+            "point_direction_changed": false,
+            "point_direction_reversed": false,
+            "interval_direction_changed": false,
+            "magnitude_class_changed": false
+          },
+          "2004": {
+            "n_people": 18,
+            "subjects": [
+              "2002",
+              "2003",
+              "2005",
+              "2006",
+              "2007",
+              "2009",
+              "2011",
+              "2012",
+              "3005",
+              "3008",
+              "3010",
+              "3012",
+              "3013",
+              "3021",
+              "3024",
+              "3025",
+              "3026",
+              "3029"
+            ],
+            "fold": {
+              "median": 1.0801138999740014,
+              "central_ratios_exact": [
+                "320841489/298288463",
+                "2409236191/2221234116"
+              ],
+              "interval": [
+                0.6745022590526959,
+                3.1612975388185656
+              ],
+              "interval_exact": [
+                "73372579/108780331",
+                "44825590/14179491"
+              ]
+            },
+            "point_direction": "increase",
+            "signs": {
+              "positive": 10,
+              "negative": 8,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": 0.11118345522510395,
+              "interval": [
+                -0.5681048198106857,
+                1.6605168269465183
+              ]
+            },
+            "percent_change": {
+              "median": 8.011389997400142,
+              "interval": [
+                -32.54977409473042,
+                216.12975388185654
+              ]
+            },
+            "additive_change": {
+              "median": 0.7161549991460935,
+              "interval": [
+                -1.9173869626212987,
+                9.207228038778025
+              ],
+              "median_exact": "404855498612248435551625000/565318260844338672177745227",
+              "interval_exact": [
+                "-20424284000000/10652145027667",
+                "3444970400000/374159343669"
+              ]
+            },
+            "order_ranks_one_based": [
+              5,
+              14
+            ],
+            "nominal_coverage": 0.95,
+            "continuous_binomial_reference_coverage": 0.9691162109375,
+            "coverage_exact": "7939/8192",
+            "interval_direction": "includes_null",
+            "magnitude_class": "inconclusive",
+            "at_or_below_lower_margin": 5,
+            "at_or_above_upper_margin": 8,
+            "point_direction_changed": false,
+            "point_direction_reversed": false,
+            "interval_direction_changed": false,
+            "magnitude_class_changed": false
+          },
+          "2006": {
+            "n_people": 18,
+            "subjects": [
+              "2002",
+              "2003",
+              "2004",
+              "2005",
+              "2007",
+              "2009",
+              "2011",
+              "2012",
+              "3005",
+              "3008",
+              "3010",
+              "3012",
+              "3013",
+              "3021",
+              "3024",
+              "3025",
+              "3026",
+              "3029"
+            ],
+            "fold": {
+              "median": 0.9702711161525029,
+              "central_ratios_exact": [
+                "5319789/6078022",
+                "320841489/298288463"
+              ],
+              "interval": [
+                0.6643906378186628,
+                2.826173118246282
+              ],
+              "interval_exact": [
+                "40433029/60857313",
+                "6664266/2358053"
+              ]
+            },
+            "point_direction": "decrease",
+            "signs": {
+              "positive": 9,
+              "negative": 9,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": -0.043540168951363784,
+              "interval": [
+                -0.5898963510087336,
+                1.4988498411799096
+              ]
+            },
+            "percent_change": {
+              "median": -2.9728883847497056,
+              "interval": [
+                -33.56093621813372,
+                182.6173118246282
+              ]
+            },
+            "additive_change": {
+              "median": -0.1354121605199011,
+              "interval": [
+                -3.074308379925991,
+                9.207228038778025
+              ],
+              "median_exact": "-30644020639880408032750000/226301836720024496536270869",
+              "interval_exact": [
+                "-318669768000000/103655758830437",
+                "3444970400000/374159343669"
+              ]
+            },
+            "order_ranks_one_based": [
+              5,
+              14
+            ],
+            "nominal_coverage": 0.95,
+            "continuous_binomial_reference_coverage": 0.9691162109375,
+            "coverage_exact": "7939/8192",
+            "interval_direction": "includes_null",
+            "magnitude_class": "inconclusive",
+            "at_or_below_lower_margin": 6,
+            "at_or_above_upper_margin": 7,
+            "point_direction_changed": true,
+            "point_direction_reversed": true,
+            "interval_direction_changed": false,
+            "magnitude_class_changed": false
+          },
+          "2007": {
+            "n_people": 18,
+            "subjects": [
+              "2002",
+              "2003",
+              "2004",
+              "2005",
+              "2006",
+              "2009",
+              "2011",
+              "2012",
+              "3005",
+              "3008",
+              "3010",
+              "3012",
+              "3013",
+              "3021",
+              "3024",
+              "3025",
+              "3026",
+              "3029"
+            ],
+            "fold": {
+              "median": 0.9702711161525029,
+              "central_ratios_exact": [
+                "5319789/6078022",
+                "320841489/298288463"
+              ],
+              "interval": [
+                0.6643906378186628,
+                3.1612975388185656
+              ],
+              "interval_exact": [
+                "40433029/60857313",
+                "44825590/14179491"
+              ]
+            },
+            "point_direction": "decrease",
+            "signs": {
+              "positive": 9,
+              "negative": 9,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": -0.043540168951363784,
+              "interval": [
+                -0.5898963510087336,
+                1.6605168269465183
+              ]
+            },
+            "percent_change": {
+              "median": -2.9728883847497056,
+              "interval": [
+                -33.56093621813372,
+                216.12975388185654
+              ]
+            },
+            "additive_change": {
+              "median": -0.1354121605199011,
+              "interval": [
+                -3.074308379925991,
+                8.389533116115826
+              ],
+              "median_exact": "-30644020639880408032750000/226301836720024496536270869",
+              "interval_exact": [
+                "-318669768000000/103655758830437",
+                "6129219800000/730579367787"
+              ]
+            },
+            "order_ranks_one_based": [
+              5,
+              14
+            ],
+            "nominal_coverage": 0.95,
+            "continuous_binomial_reference_coverage": 0.9691162109375,
+            "coverage_exact": "7939/8192",
+            "interval_direction": "includes_null",
+            "magnitude_class": "inconclusive",
+            "at_or_below_lower_margin": 6,
+            "at_or_above_upper_margin": 7,
+            "point_direction_changed": true,
+            "point_direction_reversed": true,
+            "interval_direction_changed": false,
+            "magnitude_class_changed": false
+          },
+          "2009": {
+            "n_people": 18,
+            "subjects": [
+              "2002",
+              "2003",
+              "2004",
+              "2005",
+              "2006",
+              "2007",
+              "2011",
+              "2012",
+              "3005",
+              "3008",
+              "3010",
+              "3012",
+              "3013",
+              "3021",
+              "3024",
+              "3025",
+              "3026",
+              "3029"
+            ],
+            "fold": {
+              "median": 0.9702711161525029,
+              "central_ratios_exact": [
+                "5319789/6078022",
+                "320841489/298288463"
+              ],
+              "interval": [
+                0.6643906378186628,
+                3.1612975388185656
+              ],
+              "interval_exact": [
+                "40433029/60857313",
+                "44825590/14179491"
+              ]
+            },
+            "point_direction": "decrease",
+            "signs": {
+              "positive": 9,
+              "negative": 9,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": -0.043540168951363784,
+              "interval": [
+                -0.5898963510087336,
+                1.6605168269465183
+              ]
+            },
+            "percent_change": {
+              "median": -2.9728883847497056,
+              "interval": [
+                -33.56093621813372,
+                216.12975388185654
+              ]
+            },
+            "additive_change": {
+              "median": -0.1354121605199011,
+              "interval": [
+                -3.074308379925991,
+                9.207228038778025
+              ],
+              "median_exact": "-30644020639880408032750000/226301836720024496536270869",
+              "interval_exact": [
+                "-318669768000000/103655758830437",
+                "3444970400000/374159343669"
+              ]
+            },
+            "order_ranks_one_based": [
+              5,
+              14
+            ],
+            "nominal_coverage": 0.95,
+            "continuous_binomial_reference_coverage": 0.9691162109375,
+            "coverage_exact": "7939/8192",
+            "interval_direction": "includes_null",
+            "magnitude_class": "inconclusive",
+            "at_or_below_lower_margin": 6,
+            "at_or_above_upper_margin": 8,
+            "point_direction_changed": true,
+            "point_direction_reversed": true,
+            "interval_direction_changed": false,
+            "magnitude_class_changed": false
+          },
+          "2011": {
+            "n_people": 18,
+            "subjects": [
+              "2002",
+              "2003",
+              "2004",
+              "2005",
+              "2006",
+              "2007",
+              "2009",
+              "2012",
+              "3005",
+              "3008",
+              "3010",
+              "3012",
+              "3013",
+              "3021",
+              "3024",
+              "3025",
+              "3026",
+              "3029"
+            ],
+            "fold": {
+              "median": 1.0801138999740014,
+              "central_ratios_exact": [
+                "320841489/298288463",
+                "2409236191/2221234116"
+              ],
+              "interval": [
+                0.6745022590526959,
+                3.1612975388185656
+              ],
+              "interval_exact": [
+                "73372579/108780331",
+                "44825590/14179491"
+              ]
+            },
+            "point_direction": "increase",
+            "signs": {
+              "positive": 10,
+              "negative": 8,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": 0.11118345522510395,
+              "interval": [
+                -0.5681048198106857,
+                1.6605168269465183
+              ]
+            },
+            "percent_change": {
+              "median": 8.011389997400142,
+              "interval": [
+                -32.54977409473042,
+                216.12975388185654
+              ]
+            },
+            "additive_change": {
+              "median": 0.7161549991460935,
+              "interval": [
+                -1.9173869626212987,
+                9.207228038778025
+              ],
+              "median_exact": "404855498612248435551625000/565318260844338672177745227",
+              "interval_exact": [
+                "-20424284000000/10652145027667",
+                "3444970400000/374159343669"
+              ]
+            },
+            "order_ranks_one_based": [
+              5,
+              14
+            ],
+            "nominal_coverage": 0.95,
+            "continuous_binomial_reference_coverage": 0.9691162109375,
+            "coverage_exact": "7939/8192",
+            "interval_direction": "includes_null",
+            "magnitude_class": "inconclusive",
+            "at_or_below_lower_margin": 5,
+            "at_or_above_upper_margin": 8,
+            "point_direction_changed": false,
+            "point_direction_reversed": false,
+            "interval_direction_changed": false,
+            "magnitude_class_changed": false
+          },
+          "2012": {
+            "n_people": 18,
+            "subjects": [
+              "2002",
+              "2003",
+              "2004",
+              "2005",
+              "2006",
+              "2007",
+              "2009",
+              "2011",
+              "3005",
+              "3008",
+              "3010",
+              "3012",
+              "3013",
+              "3021",
+              "3024",
+              "3025",
+              "3026",
+              "3029"
+            ],
+            "fold": {
+              "median": 1.0801138999740014,
+              "central_ratios_exact": [
+                "320841489/298288463",
+                "2409236191/2221234116"
+              ],
+              "interval": [
+                0.6745022590526959,
+                3.1612975388185656
+              ],
+              "interval_exact": [
+                "73372579/108780331",
+                "44825590/14179491"
+              ]
+            },
+            "point_direction": "increase",
+            "signs": {
+              "positive": 10,
+              "negative": 8,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": 0.11118345522510395,
+              "interval": [
+                -0.5681048198106857,
+                1.6605168269465183
+              ]
+            },
+            "percent_change": {
+              "median": 8.011389997400142,
+              "interval": [
+                -32.54977409473042,
+                216.12975388185654
+              ]
+            },
+            "additive_change": {
+              "median": 0.7161549991460935,
+              "interval": [
+                -1.9173869626212987,
+                9.207228038778025
+              ],
+              "median_exact": "404855498612248435551625000/565318260844338672177745227",
+              "interval_exact": [
+                "-20424284000000/10652145027667",
+                "3444970400000/374159343669"
+              ]
+            },
+            "order_ranks_one_based": [
+              5,
+              14
+            ],
+            "nominal_coverage": 0.95,
+            "continuous_binomial_reference_coverage": 0.9691162109375,
+            "coverage_exact": "7939/8192",
+            "interval_direction": "includes_null",
+            "magnitude_class": "inconclusive",
+            "at_or_below_lower_margin": 5,
+            "at_or_above_upper_margin": 8,
+            "point_direction_changed": false,
+            "point_direction_reversed": false,
+            "interval_direction_changed": false,
+            "magnitude_class_changed": false
+          },
+          "3021": {
+            "n_people": 18,
+            "subjects": [
+              "2002",
+              "2003",
+              "2004",
+              "2005",
+              "2006",
+              "2007",
+              "2009",
+              "2011",
+              "2012",
+              "3005",
+              "3008",
+              "3010",
+              "3012",
+              "3013",
+              "3024",
+              "3025",
+              "3026",
+              "3029"
+            ],
+            "fold": {
+              "median": 0.9702711161525029,
+              "central_ratios_exact": [
+                "5319789/6078022",
+                "320841489/298288463"
+              ],
+              "interval": [
+                0.6643906378186628,
+                3.1612975388185656
+              ],
+              "interval_exact": [
+                "40433029/60857313",
+                "44825590/14179491"
+              ]
+            },
+            "point_direction": "decrease",
+            "signs": {
+              "positive": 9,
+              "negative": 9,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": -0.043540168951363784,
+              "interval": [
+                -0.5898963510087336,
+                1.6605168269465183
+              ]
+            },
+            "percent_change": {
+              "median": -2.9728883847497056,
+              "interval": [
+                -33.56093621813372,
+                216.12975388185654
+              ]
+            },
+            "additive_change": {
+              "median": -0.1354121605199011,
+              "interval": [
+                -3.074308379925991,
+                9.207228038778025
+              ],
+              "median_exact": "-30644020639880408032750000/226301836720024496536270869",
+              "interval_exact": [
+                "-318669768000000/103655758830437",
+                "3444970400000/374159343669"
+              ]
+            },
+            "order_ranks_one_based": [
+              5,
+              14
+            ],
+            "nominal_coverage": 0.95,
+            "continuous_binomial_reference_coverage": 0.9691162109375,
+            "coverage_exact": "7939/8192",
+            "interval_direction": "includes_null",
+            "magnitude_class": "inconclusive",
+            "at_or_below_lower_margin": 6,
+            "at_or_above_upper_margin": 7,
+            "point_direction_changed": true,
+            "point_direction_reversed": true,
+            "interval_direction_changed": false,
+            "magnitude_class_changed": false
+          }
+        },
+        "fold_median_range": [
+          0.9702711161525029,
+          1.0801138999740014
+        ],
+        "absolute_cpm_median_range": [
+          -0.1354121605199011,
+          0.7161549991460935
+        ],
+        "any_point_direction_changed": true,
+        "any_point_direction_reversed": true,
+        "any_interval_direction_changed": false,
+        "any_magnitude_class_changed": false,
+        "interval_scope": "eight unweighted conditional rosters; each rank interval is pointwise"
+      },
+      "acquisition_blocks": {
+        "status": "completed",
+        "by_prefix": {
+          "10876": {
+            "n_people": 9,
+            "subjects": [
+              "2002",
+              "2003",
+              "2004",
+              "2005",
+              "2006",
+              "2007",
+              "2009",
+              "2011",
+              "2012"
+            ],
+            "fold": {
+              "median": 1.0756081069082448,
+              "central_ratios_exact": [
+                "320841489/298288463",
+                "320841489/298288463"
+              ]
+            },
+            "point_direction": "increase",
+            "signs": {
+              "positive": 5,
+              "negative": 4,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": 0.1051525340239123
+            },
+            "percent_change": {
+              "median": 7.560810690824482
+            }
+          },
+          "14406": {
+            "n_people": 10,
+            "subjects": [
+              "3005",
+              "3008",
+              "3010",
+              "3012",
+              "3013",
+              "3021",
+              "3024",
+              "3025",
+              "3026",
+              "3029"
+            ],
+            "fold": {
+              "median": 1.1562989474528742,
+              "central_ratios_exact": [
+                "5319789/6078022",
+                "273685110/179160823"
+              ]
+            },
+            "point_direction": "increase",
+            "signs": {
+              "positive": 5,
+              "negative": 5,
+              "ties": 0
+            },
+            "log2_fold": {
+              "median": 0.20951443784764945
+            },
+            "percent_change": {
+              "median": 15.62989474528742
+            }
+          }
+        },
+        "pooled_median_fold": 1.0756081069082448,
+        "opposite_prefix_median_signs": false,
+        "pooled_sign_specific_to_observed_mix": false,
+        "scope": "technical identifiers; parent trial and treatment membership unverified"
+      },
+      "median_of_ratios": {
+        "status": "completed",
+        "n_people": 19,
+        "subjects": [
+          "2002",
+          "2003",
+          "2004",
+          "2005",
+          "2006",
+          "2007",
+          "2009",
+          "2011",
+          "2012",
+          "3005",
+          "3008",
+          "3010",
+          "3012",
+          "3013",
+          "3021",
+          "3024",
+          "3025",
+          "3026",
+          "3029"
+        ],
+        "fold": {
+          "median": 1.0053923150316675,
+          "central_ratios_exact": [
+            "1360188134429814995/1352892909656836061",
+            "1360188134429814995/1352892909656836061"
+          ],
+          "interval": [
+            0.693034161486821,
+            3.142250996830492
+          ],
+          "interval_exact": [
+            "37713607514035943/54418107518864529",
+            "243686027224765508/77551420134981375"
+          ]
+        },
+        "point_direction": "increase",
+        "signs": {
+          "positive": 10,
+          "negative": 9,
+          "ties": 0
+        },
+        "log2_fold": {
+          "median": 0.00775856658666165,
+          "interval": [
+            -0.5290016265177713,
+            1.6517984248777655
+          ]
+        },
+        "percent_change": {
+          "median": 0.5392315031667483,
+          "interval": [
+            -30.69658385131791,
+            214.2250996830492
+          ]
+        },
+        "additive_change": {
+          "median": 1.1829003293127371,
+          "interval": [
+            -19.469614175896897,
+            143.24123701134062
+          ],
+          "median_exact": "65709543138343876877494442262528/55549518002519276763823727390785",
+          "interval_exact": [
+            "-9507172649775781750546727174144/488308220382996851433569026395",
+            "374101877291447792138827526569984/2611691193799378017621288325375"
+          ]
+        },
+        "order_ranks_one_based": [
+          5,
+          15
+        ],
+        "nominal_coverage": 0.95,
+        "continuous_binomial_reference_coverage": 0.9807891845703125,
+        "coverage_exact": "64277/65536",
+        "interval_direction": "includes_null",
+        "magnitude_class": "inconclusive",
+        "at_or_below_lower_margin": 6,
+        "at_or_above_upper_margin": 7,
+        "point_direction_changed": false,
+        "point_direction_reversed": false,
+        "interval_direction_changed": false,
+        "magnitude_class_changed": false,
+        "people": {
+          "2002": {
+            "normalized_counts": {
+              "pre": 88.38542441852199,
+              "post": 85.18747760552412
+            },
+            "fold": 0.9638181653362325,
+            "fold_exact": "13451882020681401/13956867077711332",
+            "log2_fold": -0.053167102697682114,
+            "additive_change": -3.19794681299788
+          },
+          "2003": {
+            "normalized_counts": {
+              "pre": 61.269720899397235,
+              "post": 127.46116268334728
+            },
+            "fold": 2.0803287629240894,
+            "fold_exact": "82472038516490249/39643752461783191",
+            "log2_fold": 1.056811541424098,
+            "additive_change": 66.19144178395004
+          },
+          "2004": {
+            "normalized_counts": {
+              "pre": 237.87158159572257,
+              "post": 62.26890318954332
+            },
+            "fold": 0.261775293928861,
+            "fold_exact": "129122399794978678/493256631888525205",
+            "log2_fold": -1.933599151188046,
+            "additive_change": -175.60267840617925
+          },
+          "2005": {
+            "normalized_counts": {
+              "pre": 65.5791332401303,
+              "post": 72.23628031299324
+            },
+            "fold": 1.1015131909183147,
+            "fold_exact": "313017359140593823/284170322898844320",
+            "log2_fold": 0.1394867718054682,
+            "additive_change": 6.657147072862942
+          },
+          "2006": {
+            "normalized_counts": {
+              "pre": 71.24351044494615,
+              "post": 241.3716148243509
+            },
+            "fold": 3.3879803692558395,
+            "fold_exact": "219985323650781713/64931109296569180",
+            "log2_fold": 1.7604255153846042,
+            "additive_change": 170.12810437940476
+          },
+          "2007": {
+            "normalized_counts": {
+              "pre": 78.69767557710938,
+              "post": 214.82435919967813
+            },
+            "fold": 2.729742112766589,
+            "fold_exact": "6409378098737775/2347979345287633",
+            "log2_fold": 1.4487646616921306,
+            "additive_change": 136.12668362256875
+          },
+          "2009": {
+            "normalized_counts": {
+              "pre": 219.36780814286774,
+              "post": 220.55070847218047
+            },
+            "fold": 1.0053923150316675,
+            "fold_exact": "1360188134429814995/1352892909656836061",
+            "log2_fold": 0.00775856658666156,
+            "additive_change": 1.1829003293127371
+          },
+          "2011": {
+            "normalized_counts": {
+              "pre": 207.3558948612062,
+              "post": 42.336171366597654
+            },
+            "fold": 0.2041715351036217,
+            "fold_exact": "217930233868118011/1067387938076252638",
+            "log2_fold": -2.29214635025521,
+            "additive_change": -165.01972349460854
+          },
+          "2012": {
+            "normalized_counts": {
+              "pre": 11196.924052503462,
+              "post": 176.47512841804692
+            },
+            "fold": 0.01576103647667323,
+            "fold_exact": "219005457892413435/13895371552280051246",
+            "log2_fold": -5.987493777405067,
+            "additive_change": -11020.448924085415
+          },
+          "3005": {
+            "normalized_counts": {
+              "pre": 106.02263304271642,
+              "post": 46.46754183133286
+            },
+            "fold": 0.43827945503495586,
+            "fold_exact": "32161701623850175/73381723132071192",
+            "log2_fold": -1.1900770427961493,
+            "additive_change": -59.55509121138357
+          },
+          "3008": {
+            "normalized_counts": {
+              "pre": 42.344667245538666,
+              "post": 39.27807568992621
+            },
+            "fold": 0.9275802183582976,
+            "fold_exact": "4892365351645768/5274331270566173",
+            "log2_fold": -0.10845604159242118,
+            "additive_change": -3.0665915556124577
+          },
+          "3010": {
+            "normalized_counts": {
+              "pre": 69.02976871404059,
+              "post": 283.89584168911483
+            },
+            "fold": 4.112658161512436,
+            "fold_exact": "2251481151333246504/547451566094970805",
+            "log2_fold": 2.0400711619948773,
+            "additive_change": 214.86607297507425
+          },
+          "3012": {
+            "normalized_counts": {
+              "pre": 40.88599043422335,
+              "post": 34.774084541701875
+            },
+            "fold": 0.8505134441501617,
+            "fold_exact": "51550289065399977/60610786837013894",
+            "log2_fold": -0.23359405399520908,
+            "additive_change": -6.111905892521481
+          },
+          "3013": {
+            "normalized_counts": {
+              "pre": 79.6789546581955,
+              "post": 60.20934048229859
+            },
+            "fold": 0.7556492268326425,
+            "fold_exact": "13056540693654542/17278573483601595",
+            "log2_fold": -0.40421140560946195,
+            "additive_change": -19.469614175896897
+          },
+          "3021": {
+            "normalized_counts": {
+              "pre": 61.34171065530602,
+              "post": 75.33621794692647
+            },
+            "fold": 1.2281401536103058,
+            "fold_exact": "179948073973875688/146520796869063189",
+            "log2_fold": 0.2964752084123149,
+            "additive_change": 13.994507291620451
+          },
+          "3024": {
+            "normalized_counts": {
+              "pre": 67.76658961486974,
+              "post": 312.96550505739884
+            },
+            "fold": 4.61828619141144,
+            "fold_exact": "64713012150603405/14012343425348836",
+            "log2_fold": 2.2073575785119055,
+            "additive_change": 245.19891544252908
+          },
+          "3025": {
+            "normalized_counts": {
+              "pre": 44.076704423471504,
+              "post": 255.1582028964739
+            },
+            "fold": 5.788958277030312,
+            "fold_exact": "667416340463031866/115291268052705845",
+            "log2_fold": 2.533303758615785,
+            "additive_change": 211.08149847300243
+          },
+          "3026": {
+            "normalized_counts": {
+              "pre": 55.170087535932616,
+              "post": 38.23475535461957
+            },
+            "fold": 0.693034161486821,
+            "fold_exact": "37713607514035943/54418107518864529",
+            "log2_fold": -0.5290016265177713,
+            "additive_change": -16.935332181313047
+          },
+          "3029": {
+            "normalized_counts": {
+              "pre": 66.86482453422555,
+              "post": 210.10606154556615
+            },
+            "fold": 3.142250996830492,
+            "fold_exact": "243686027224765508/77551420134981375",
+            "log2_fold": 1.6517984248777655,
+            "additive_change": 143.24123701134062
+          }
+        },
+        "unit": "JUNB count divided by fitted size factor",
+        "reference_gene_count": 15661,
+        "size_factors_by_hci_id": {
+          "10876X19": 0.4751914727605076,
+          "10876X20": 0.7747617590653972,
+          "10876X21": 0.832385054988911,
+          "10876X22": 0.7767071782166811,
+          "10876X23": 0.6516120965783633,
+          "10876X24": 0.706612735189285,
+          "10876X25": 0.6556963758966962,
+          "10876X26": 0.7337033381336333,
+          "10876X27": 0.8421819703334995,
+          "10876X28": 0.7208801255550366,
+          "10876X29": 0.7115839138746888,
+          "10876X30": 0.7820342191447892,
+          "10876X31": 0.7156929785146532,
+          "10876X32": 0.9566960879956313,
+          "10876X33": 0.8343143565597576,
+          "10876X34": 0.6849934480112292,
+          "10876X35": 1.0346591568967345,
+          "10876X36": 1.3316324068245762,
+          "14406X1": 0.999786526309837,
+          "14406X2": 1.0760199061419948,
+          "14406X3": 1.0863233316550964,
+          "14406X4": 1.1711368032166043,
+          "14406X5": 1.2313528146402595,
+          "14406X6": 1.4301019612840877,
+          "14406X9": 1.2718292854775444,
+          "14406X10": 1.0352537090323106,
+          "14406X7": 1.2424861800043359,
+          "14406X8": 1.0463492789548468,
+          "14406X11": 0.9292209068034776,
+          "14406X12": 1.1415492089155053,
+          "14406X13": 1.2100358077043776,
+          "14406X14": 1.2141913209582214,
+          "14406X15": 1.0436351946381979,
+          "14406X16": 1.1130349593943023,
+          "14406X17": 2.392600880214801,
+          "14406X18": 1.8307950279991136,
+          "14406X19": 2.018998792569906,
+          "14406X20": 1.9133193828052286
+        },
+        "cpm_magnitude_class": "inconclusive",
+        "cpm_point_direction": "increase",
+        "denominator_sensitive": false,
+        "interval_scope": "descriptive rank envelope; the 38 older libraries share fitted size factors"
+      }
+    },
+    "errors": {},
+    "environment": {
+      "provider": "local",
+      "cpu_requested": 1,
+      "affinity": [
+        0
+      ],
+      "gpu": "unused",
+      "cuda": "unused",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "versions": {
+        "PyYAML": "6.0.2",
+        "numpy": "2.4.6",
+        "pandas": "2.3.2",
+        "pydeseq2": "0.5.4"
+      },
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "script_sha256": "0bd9806d1d239baec9da38d45c4a42563d9296718aed9939eee6778b5bf71430"
+    },
+    "design": {
+      "iteration": 140,
+      "experiment": "exp_140_bedrest_junb",
+      "hypothesis": "H140A",
+      "pursuit": "G3AQ",
+      "feature": {
+        "symbol": "JUNB",
+        "ensembl": "ENSG00000171223"
+      },
+      "inputs": {
+        "census": {
+          "path": "experiments/batch_139/results.json",
+          "sha256": "1952afa33de996b275fa7f25aea975cd25b3607df600c99fdeb48c925074c6fa"
+        },
+        "matrix": {
+          "path": "experiments/batch_139/storage/sources/GSE113165_counts.txt.gz",
+          "sha256": "fd40b636d88a9a3571aa1153d0a9b530ea3bfadd6b8f226c730edc976a560015"
+        }
+      },
+      "primary": {
+        "age": "old",
+        "n": 19,
+        "visits": [
+          "pre",
+          "post"
+        ],
+        "floor_cpm": 1,
+        "fold_margins": [
+          0.8,
+          1.25
+        ],
+        "ranks": [
+          5,
+          15
+        ],
+        "nominal_coverage": 0.95,
+        "sign_test": "conservative_two_sided"
+      },
+      "younger": {
+        "age": "young",
+        "n": 9,
+        "ranks": [
+          2,
+          8
+        ],
+        "inference": "descriptive"
+      },
+      "omissions": {
+        "people": [
+          "2002",
+          "2004",
+          "2006",
+          "2007",
+          "2009",
+          "2011",
+          "2012",
+          "3021"
+        ],
+        "n": 18,
+        "ranks": [
+          5,
+          14
+        ],
+        "interval_scope": "pointwise"
+      },
+      "blocks": {
+        "10876": 9,
+        "14406": 10
+      },
+      "normalization": {
+        "method": "PyDESeq2 median of ratios",
+        "libraries": 38,
+        "reference": "positive in all 38 older libraries",
+        "inference": "descriptive"
+      },
+      "compute": {
+        "provider": "local",
+        "cpu": 1,
+        "runs": 1,
+        "seeds": [],
+        "storage": "mounted CIFS"
+      }
+    },
+    "hypothesis": "H140A",
+    "document_sha256": {
+      "brief.md": "559881332335cd9c7d07c7b7a561e35867149039016e1ed9fa5c590f7d9f07ff",
+      "design.yaml": "f2f0a07a50fe801b5a283e45a959c21ad34e99ba575a7e276c30f63dc47dadd3"
+    },
+    "matrix": {
+      "target_row": "ENSG00000171223",
+      "gene_rows": 58051,
+      "library_count": 56
+    },
+    "scope": "Within-person relative RNA abundance during bed rest. Independent, exchangeable people are required for population inference. Age interaction, individual treatment membership and the original older publication roster are unverified.",
+    "finished_utc": "2026-11-21T12:23:51.219060+00:00"
+  }
+}

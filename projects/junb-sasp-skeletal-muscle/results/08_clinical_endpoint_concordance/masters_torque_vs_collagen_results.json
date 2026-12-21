@@ -1,0 +1,2467 @@
+{
+  "exp_156_torque_collagen": {
+    "status": "completed",
+    "hypothesis": "H156A",
+    "pursuit": "G3BB",
+    "assumptions": [
+      "One person per 'd Study ID' row; torque, stain, gait, sex, age and Image ID are joined only within that row.",
+      "Biodex MVIC is maximal isometric knee-extension torque in N·m (parent trial Table 2), despite the 'N/m' label.",
+      "Changes are exact decimal differences of the stored cell values (shortest round-trip repr), so equal recorded differences tie exactly; float subtraction would split such ties by rounding.",
+      "Sex is coded Male = 1, Female = 0 in the covariate; the partial coefficient does not depend on the coding.",
+      "Bootstrap and permutation inference assume independent participants within fixed sex strata and, for the permutation, exchangeability of torque gain within sex under conditional independence.",
+      "Percentile interval coverage is nominal only; strata of 14 to 16 people may under-cover.",
+      "Subset analyses re-rank global midranks within the retained people.",
+      "Site is the Image ID prefix only (UABMAS or UKMET); no site is inferred for a blank Image ID.",
+      "design.yaml registers no separate gait bootstrap seed; the gait resamples use a new PCG64 generator seeded with the registered bootstrap seed 156."
+    ],
+    "methods": {
+      "x": "Biodex MVIC week 16 minus week 4 (N·m)",
+      "y": "x1 %SR base minus % SR_wk16 (percentage points)",
+      "primary": "Pearson of residuals after OLS of global midranks (average ties) of x and y on intercept + Male indicator, among people with all four readings valid",
+      "bootstrap": "9999 sex-stratified paired-participant resamples, reranked and refitted per draw; percentile 2.5/97.5 of valid draws; withheld if valid fraction < 0.95",
+      "permutation": "9999 within-sex permutations of torque gain; p = (1 + #|r_perm| >= |r_obs| - 1e-12) / (9999 + 1)",
+      "rule": "point >= +0.50 meets; lower > +0.50 supports strong alignment; upper < +0.50 excludes it; otherwise unresolved",
+      "operating_margin": 0.5,
+      "alpha": 0.05,
+      "domains": {
+        "y1 Biodex MVIC (N/m)_wk4": "> 0 N·m",
+        "Biodex MVIC (N/m)_wk16": "> 0 N·m",
+        "x1 %SR base": "0 to 100 %",
+        "% SR_wk16": "0 to 100 %",
+        "y1 gait_speed_m_s_base": ">= 0 m/s",
+        "gait_speed_m_s_wk16": ">= 0 m/s"
+      }
+    },
+    "provenance": {
+      "started_utc": "2026-11-26T03:04:25.938604+00:00",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.2",
+        "openpyxl": "3.1.5"
+      },
+      "provider": "local",
+      "cpu_affinity": [
+        0
+      ],
+      "gpu": null,
+      "cuda": null,
+      "network": "not used",
+      "seeds": {
+        "bootstrap": 156,
+        "permutation": 157,
+        "gait_bootstrap": 156
+      },
+      "independent_runs": 1,
+      "file_sha256": {
+        "experiments/batch_156/measure.py": "c3f4ddf0731b7fd7e3517fc9760e0c28edc4b686d7acfb38141ee991eb13824a",
+        "experiments/batch_156/design.yaml": "23d7796b1e72bedc4842776e27588b72956727cb60b36f5388c67d803f89a34d",
+        "experiments/batch_156/brief.md": "b398e18fdb80e6ae1aaf0b7da4a935eb71211af708ac2e15fd1c517ae37b6390",
+        "experiments/batch_156/sources.md": "505431f1aac173dd555ad068bf4aa45d3a789c9dcf5db73a0c6811ec503d3c9f",
+        "experiments/batch_156/registration_ledger.md": "431d315fa3217841e12fad326b9fdb0579b5a6ded79717c789b89e1a6b8f2639"
+      },
+      "finished_utc": "2026-11-26T03:05:05.441917+00:00"
+    },
+    "cohort_qc": {
+      "header_row_position": 1,
+      "rows_read": 95,
+      "rows_before_header": 0,
+      "header_cells": {
+        "id": "   d Study ID",
+        "group": "d Group",
+        "rand": "d Rand Gr",
+        "sex": "d Sex",
+        "age": "d Age",
+        "image": "Image ID",
+        "torque_wk4": "y1 Biodex MVIC (N/m)_wk4",
+        "torque_wk16": "Biodex MVIC (N/m)_wk16",
+        "stain_base": "x1 %SR base",
+        "stain_wk16": "% SR_wk16",
+        "gait_base": "y1 gait_speed_m_s_base",
+        "gait_wk16": "gait_speed_m_s_wk16"
+      },
+      "header_columns": {
+        "id": 1,
+        "group": 3,
+        "rand": 4,
+        "sex": 5,
+        "age": 2,
+        "image": 35,
+        "torque_wk4": 150,
+        "torque_wk16": 21,
+        "stain_base": 104,
+        "stain_wk16": 71,
+        "gait_base": 160,
+        "gait_wk16": 33
+      },
+      "keyed_rows": 48,
+      "distinct_study_ids": 48,
+      "trailing_blank_rows": 46,
+      "trailing_blank_row_span": [
+        50,
+        95
+      ],
+      "sex_counts": {
+        "Female": 29,
+        "Male": 19
+      },
+      "age": {
+        "valid": 48,
+        "min": 64.36,
+        "max": 82.83,
+        "below_65": [
+          "39",
+          "44"
+        ]
+      },
+      "roster_issues": [],
+      "fields": {
+        "y1 Biodex MVIC (N/m)_wk4": {
+          "valid": 47,
+          "missing": 1,
+          "invalid": 0,
+          "formula_cells": 0,
+          "invalid_cells": []
+        },
+        "Biodex MVIC (N/m)_wk16": {
+          "valid": 46,
+          "missing": 2,
+          "invalid": 0,
+          "formula_cells": 0,
+          "invalid_cells": []
+        },
+        "x1 %SR base": {
+          "valid": 31,
+          "missing": 17,
+          "invalid": 0,
+          "formula_cells": 0,
+          "invalid_cells": []
+        },
+        "% SR_wk16": {
+          "valid": 33,
+          "missing": 15,
+          "invalid": 0,
+          "formula_cells": 0,
+          "invalid_cells": []
+        },
+        "y1 gait_speed_m_s_base": {
+          "valid": 48,
+          "missing": 0,
+          "invalid": 0,
+          "formula_cells": 0,
+          "invalid_cells": []
+        },
+        "gait_speed_m_s_wk16": {
+          "valid": 48,
+          "missing": 0,
+          "invalid": 0,
+          "formula_cells": 0,
+          "invalid_cells": []
+        }
+      },
+      "primary_missing_patterns": {
+        "order": [
+          "y1 Biodex MVIC (N/m)_wk4",
+          "Biodex MVIC (N/m)_wk16",
+          "x1 %SR base",
+          "% SR_wk16"
+        ],
+        "counts": {
+          "vvmm": 15,
+          "vvvv": 29,
+          "vmvv": 1,
+          "vvmv": 2,
+          "mmvv": 1
+        }
+      },
+      "primary_complete": {
+        "n": 29,
+        "by_sex": {
+          "Female": 15,
+          "Male": 14
+        },
+        "registered": {
+          "Female": 15,
+          "Male": 14
+        }
+      }
+    },
+    "source": {
+      "path": "experiments/batch_125/storage/sources/MASTERS project muscle features placebo raw data for JAPPL.xlsx",
+      "bytes": 150008,
+      "sha256": "cd4f3c31154d2195c358531676f1dec4d2668b981de09584ad9935c937100b8c",
+      "expected_sha256": "cd4f3c31154d2195c358531676f1dec4d2668b981de09584ad9935c937100b8c",
+      "sheet": "for JMP",
+      "sheets": [
+        "for JMP"
+      ]
+    },
+    "participants": [
+      {
+        "study_id": "1",
+        "row_position": 2,
+        "sex": "Female",
+        "age": 66.14,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 122.4
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 147.3
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.2
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 0.974025974
+          }
+        }
+      },
+      {
+        "study_id": "2",
+        "row_position": 3,
+        "sex": "Female",
+        "age": 73.39,
+        "image_id": "UABMAS042",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 109.7
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 129.2
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 5.69
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 7.522
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.282051282
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.041666667
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 19.5,
+          "stain_reduction_pp": -1.832,
+          "torque_gain_midrank": 14.0,
+          "stain_reduction_midrank": 5.0
+        }
+      },
+      {
+        "study_id": "3",
+        "row_position": 4,
+        "sex": "Female",
+        "age": 66.63,
+        "image_id": "UABMAS057",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 113.4
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 139.8
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.127819549
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.315789474
+          }
+        }
+      },
+      {
+        "study_id": "4",
+        "row_position": 5,
+        "sex": "Female",
+        "age": 69.68,
+        "image_id": "UABMAS080",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 84.6
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 98.9
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 7.957
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 7.811
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.214574899
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.214574899
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 14.3,
+          "stain_reduction_pp": 0.146,
+          "torque_gain_midrank": 12.0,
+          "stain_reduction_midrank": 14.0
+        }
+      },
+      {
+        "study_id": "5",
+        "row_position": 6,
+        "sex": "Female",
+        "age": 67.64,
+        "image_id": "UABMAS081",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 128.4
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 149.4
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 7.834
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 9
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.171875
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.219512195
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 21.0,
+          "stain_reduction_pp": -1.166,
+          "torque_gain_midrank": 18.0,
+          "stain_reduction_midrank": 8.0
+        }
+      },
+      {
+        "study_id": "6",
+        "row_position": 7,
+        "sex": "Female",
+        "age": 68.83,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 76.9
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 78.4
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.806451613
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.041666667
+          }
+        }
+      },
+      {
+        "study_id": "7",
+        "row_position": 8,
+        "sex": "Female",
+        "age": 66.95,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 113.9
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 136.1
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.887573964
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.140684411
+          }
+        }
+      },
+      {
+        "study_id": "8",
+        "row_position": 9,
+        "sex": "Female",
+        "age": 78.04,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 110.2
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 113
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.10701107
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.079136691
+          }
+        }
+      },
+      {
+        "study_id": "9",
+        "row_position": 10,
+        "sex": "Female",
+        "age": 66.41,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 178.9
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 146.3
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.81300813
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 0.9375
+          }
+        }
+      },
+      {
+        "study_id": "10",
+        "row_position": 11,
+        "sex": "Female",
+        "age": 69.14,
+        "image_id": "UABMAS196",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 121
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 134
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 9.101
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 4.965
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.132075472
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.315789474
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 13.0,
+          "stain_reduction_pp": 4.136,
+          "torque_gain_midrank": 9.0,
+          "stain_reduction_midrank": 26.0
+        }
+      },
+      {
+        "study_id": "11",
+        "row_position": 12,
+        "sex": "Female",
+        "age": 69.37,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 89.2
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 86.1
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.185770751
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.428571429
+          }
+        }
+      },
+      {
+        "study_id": "12",
+        "row_position": 13,
+        "sex": "Female",
+        "age": 74.58,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 112.1
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 119.9
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.958466454
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.079136691
+          }
+        }
+      },
+      {
+        "study_id": "13",
+        "row_position": 14,
+        "sex": "Female",
+        "age": 68.56,
+        "image_id": "UABMAS210",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 105
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 101
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 4.521
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 6.102
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.961538462
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1
+          }
+        },
+        "primary": {
+          "torque_gain_nm": -4.0,
+          "stain_reduction_pp": -1.581,
+          "torque_gain_midrank": 4.0,
+          "stain_reduction_midrank": 7.0
+        }
+      },
+      {
+        "study_id": "14",
+        "row_position": 15,
+        "sex": "Female",
+        "age": 68.48,
+        "image_id": "UABMAS269 ",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 40
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 50
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 5.715
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 4.705
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.923076923
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.01010101
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 10.0,
+          "stain_reduction_pp": 1.01,
+          "torque_gain_midrank": 7.0,
+          "stain_reduction_midrank": 19.0
+        }
+      },
+      {
+        "study_id": "15",
+        "row_position": 16,
+        "sex": "Female",
+        "age": 68.6,
+        "image_id": "UABMAS270",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 142.4
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 132
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 8.725
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 6.33
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.132075472
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.369863014
+          }
+        },
+        "primary": {
+          "torque_gain_nm": -10.4,
+          "stain_reduction_pp": 2.395,
+          "torque_gain_midrank": 3.0,
+          "stain_reduction_midrank": 22.0
+        }
+      },
+      {
+        "study_id": "16",
+        "row_position": 17,
+        "sex": "Female",
+        "age": 69.32,
+        "image_id": "UABMAS284",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 89
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 79
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.914634146
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.162790698
+          }
+        }
+      },
+      {
+        "study_id": "17",
+        "row_position": 18,
+        "sex": "Female",
+        "age": 76.93,
+        "image_id": "UABMAS311",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 84.8
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 91
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.940438871
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.304347826
+          }
+        }
+      },
+      {
+        "study_id": "18",
+        "row_position": 19,
+        "sex": "Female",
+        "age": 65.41,
+        "image_id": "UABMAS364",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 158
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 193.9
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 10.425
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 7.078
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.2
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.333333333
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 35.9,
+          "stain_reduction_pp": 3.347,
+          "torque_gain_midrank": 26.0,
+          "stain_reduction_midrank": 24.0
+        }
+      },
+      {
+        "study_id": "19",
+        "row_position": 20,
+        "sex": "Female",
+        "age": 65.15,
+        "image_id": "UABMAS394",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 123
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 146.7
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 7.649
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 11.309
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.052631579
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 0.986842105
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 23.7,
+          "stain_reduction_pp": -3.66,
+          "torque_gain_midrank": 21.0,
+          "stain_reduction_midrank": 2.0
+        }
+      },
+      {
+        "study_id": "20",
+        "row_position": 21,
+        "sex": "Female",
+        "age": 69.87,
+        "image_id": "UABMAS412",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 141
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 166
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 9.317
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 5.286
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.909090909
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.063829787
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 25.0,
+          "stain_reduction_pp": 4.031,
+          "torque_gain_midrank": 22.0,
+          "stain_reduction_midrank": 25.0
+        }
+      },
+      {
+        "study_id": "21",
+        "row_position": 22,
+        "sex": "Female",
+        "age": 66.53,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 107
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 121
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 10.396
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 4.115
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.136363636
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.19047619
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 14.0,
+          "stain_reduction_pp": 6.281,
+          "torque_gain_midrank": 11.0,
+          "stain_reduction_midrank": 29.0
+        }
+      },
+      {
+        "study_id": "22",
+        "row_position": 23,
+        "sex": "Female",
+        "age": 70.76,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 163.9
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 184.6
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 7.545
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 3.333
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.954653937947494
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.1940298507462686
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 20.7,
+          "stain_reduction_pp": 4.212,
+          "torque_gain_midrank": 17.0,
+          "stain_reduction_midrank": 27.0
+        }
+      },
+      {
+        "study_id": "23",
+        "row_position": 24,
+        "sex": "Female",
+        "age": 67.95,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 128.1
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 150
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.282051282051282
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.2698412698412698
+          }
+        }
+      },
+      {
+        "study_id": "24",
+        "row_position": 25,
+        "sex": "Female",
+        "age": 70.82,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 102.2
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 135.1
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 6.085
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 1.6603333333333332
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.1173184357541899
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.1695906432748537
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 32.9,
+          "stain_reduction_pp": 4.424666666666667,
+          "torque_gain_midrank": 24.0,
+          "stain_reduction_midrank": 28.0
+        }
+      },
+      {
+        "study_id": "25",
+        "row_position": 26,
+        "sex": "Female",
+        "age": 68.75,
+        "image_id": "UKMET18",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 136.4
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 159.1
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 2.6485000000000003
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 4.438000000000001
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.1904761904761905
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.58102766798419
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 22.7,
+          "stain_reduction_pp": -1.7895000000000008,
+          "torque_gain_midrank": 19.0,
+          "stain_reduction_midrank": 6.0
+        }
+      },
+      {
+        "study_id": "26",
+        "row_position": 27,
+        "sex": "Female",
+        "age": 71.95,
+        "image_id": "UKMET26",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 114.9
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 128.5
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 3.7424999999999997
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 7.2755
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.0554089709762533
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.1764705882352942
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 13.6,
+          "stain_reduction_pp": -3.5330000000000004,
+          "torque_gain_midrank": 10.0,
+          "stain_reduction_midrank": 3.0
+        }
+      },
+      {
+        "study_id": "27",
+        "row_position": 28,
+        "sex": "Female",
+        "age": 72.84,
+        "image_id": "UKMET27",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 95.1
+          },
+          "torque_wk16": {
+            "status": "missing"
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 5.9885
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 5.407
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.6069802731411229
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 0.3846153846153846
+          }
+        }
+      },
+      {
+        "study_id": "28",
+        "row_position": 29,
+        "sex": "Female",
+        "age": 66.67,
+        "image_id": "UKMET31",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 127.9
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 131.3
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.509433962264151
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.3559322033898304
+          }
+        }
+      },
+      {
+        "study_id": "29",
+        "row_position": 30,
+        "sex": "Female",
+        "age": 72.53,
+        "image_id": "UKMET38",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 122.2
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 144.5
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 54.427
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.0526315789473684
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.0498687664041995
+          }
+        }
+      },
+      {
+        "study_id": "30",
+        "row_position": 31,
+        "sex": "Male",
+        "age": 66.94,
+        "image_id": "UABMAS001",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 192.7
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 177.5
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 6.137
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 6.75
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.298701299
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.224489796
+          }
+        },
+        "primary": {
+          "torque_gain_nm": -15.2,
+          "stain_reduction_pp": -0.613,
+          "torque_gain_midrank": 1.0,
+          "stain_reduction_midrank": 10.0
+        }
+      },
+      {
+        "study_id": "31",
+        "row_position": 32,
+        "sex": "Male",
+        "age": 72.25,
+        "image_id": "UABMAS008",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 137.6
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 155.5
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 5.988
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 6.984
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.030927835
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.003344482
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 17.9,
+          "stain_reduction_pp": -0.996,
+          "torque_gain_midrank": 13.0,
+          "stain_reduction_midrank": 9.0
+        }
+      },
+      {
+        "study_id": "32",
+        "row_position": 33,
+        "sex": "Male",
+        "age": 66.51,
+        "image_id": "UABMAS012",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 120.8
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 181
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 7.124
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 7.075
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.395348837
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.090909091
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 60.2,
+          "stain_reduction_pp": 0.049,
+          "torque_gain_midrank": 29.0,
+          "stain_reduction_midrank": 13.0
+        }
+      },
+      {
+        "study_id": "33",
+        "row_position": 34,
+        "sex": "Male",
+        "age": 71.33,
+        "image_id": "UABMAS013",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 197.2
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 208.1
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 8.723
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 11.384
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 0.869565217
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 10.9,
+          "stain_reduction_pp": -2.661,
+          "torque_gain_midrank": 8.0,
+          "stain_reduction_midrank": 4.0
+        }
+      },
+      {
+        "study_id": "34",
+        "row_position": 35,
+        "sex": "Male",
+        "age": 72.97,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 152.7
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 171.1
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.45631068
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.171875
+          }
+        }
+      },
+      {
+        "study_id": "35",
+        "row_position": 36,
+        "sex": "Male",
+        "age": 77.61,
+        "image_id": "UABMAS066",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 224.1
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 212.8
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 5.884
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 4.652
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.931677019
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.045296167
+          }
+        },
+        "primary": {
+          "torque_gain_nm": -11.3,
+          "stain_reduction_pp": 1.232,
+          "torque_gain_midrank": 2.0,
+          "stain_reduction_midrank": 20.0
+        }
+      },
+      {
+        "study_id": "36",
+        "row_position": 37,
+        "sex": "Male",
+        "age": 76.56,
+        "image_id": "UABMAS068",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 157.4
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 158
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 8.522
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 5.751
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.020408163
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 0.977198697
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 0.6,
+          "stain_reduction_pp": 2.771,
+          "torque_gain_midrank": 5.0,
+          "stain_reduction_midrank": 23.0
+        }
+      },
+      {
+        "study_id": "37",
+        "row_position": 38,
+        "sex": "Male",
+        "age": 76.7,
+        "image_id": "UABMAS086",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 77.4
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 104.5
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 6.541
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 5.537
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.60362173
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 0.852272727
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 27.1,
+          "stain_reduction_pp": 1.004,
+          "torque_gain_midrank": 23.0,
+          "stain_reduction_midrank": 18.0
+        }
+      },
+      {
+        "study_id": "38",
+        "row_position": 39,
+        "sex": "Male",
+        "age": 74,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 203
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 217
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.030927835
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.123595506
+          }
+        }
+      },
+      {
+        "study_id": "39",
+        "row_position": 40,
+        "sex": "Male",
+        "age": 64.64,
+        "image_id": "UABMAS410",
+        "readings": {
+          "torque_wk4": {
+            "status": "missing"
+          },
+          "torque_wk16": {
+            "status": "missing"
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 13.7005
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 5.835
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.185770751
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.369863014
+          }
+        }
+      },
+      {
+        "study_id": "40",
+        "row_position": 41,
+        "sex": "Male",
+        "age": 66.21,
+        "image_id": "UABMAS413",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 146
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 189
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 7.806
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 8.087
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.030927835
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.149425287
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 43.0,
+          "stain_reduction_pp": -0.281,
+          "torque_gain_midrank": 27.0,
+          "stain_reduction_midrank": 11.0
+        }
+      },
+      {
+        "study_id": "41",
+        "row_position": 42,
+        "sex": "Male",
+        "age": 73.13,
+        "image_id": "UABMAS464",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 172
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 192
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 10.335
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 8.235
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 0.977198697
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.321585903
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 20.0,
+          "stain_reduction_pp": 2.1,
+          "torque_gain_midrank": 15.0,
+          "stain_reduction_midrank": 21.0
+        }
+      },
+      {
+        "study_id": "42",
+        "row_position": 43,
+        "sex": "Male",
+        "age": 76.5,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 222.7
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 271.9
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 6.665
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 6.213
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.1940298507462686
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.2012012012012012
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 49.2,
+          "stain_reduction_pp": 0.452,
+          "torque_gain_midrank": 28.0,
+          "stain_reduction_midrank": 15.0
+        }
+      },
+      {
+        "study_id": "43",
+        "row_position": 44,
+        "sex": "Male",
+        "age": 82.83,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 181
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 204.5
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 2.272
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 8.241
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.3029315960912053
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.095890410958904
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 23.5,
+          "stain_reduction_pp": -5.969,
+          "torque_gain_midrank": 20.0,
+          "stain_reduction_midrank": 1.0
+        }
+      },
+      {
+        "study_id": "44",
+        "row_position": 45,
+        "sex": "Male",
+        "age": 64.36,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 200.3
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 235.5
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 3.2399999999999998
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 2.435
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.6666666666666667
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.58102766798419
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 35.2,
+          "stain_reduction_pp": 0.8049999999999998,
+          "torque_gain_midrank": 25.0,
+          "stain_reduction_midrank": 16.0
+        }
+      },
+      {
+        "study_id": "45",
+        "row_position": 46,
+        "sex": "Male",
+        "age": 75.29,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 190.1
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 210.3
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 2.459
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 2.557
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.4234875444839858
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.6129032258064517
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 20.2,
+          "stain_reduction_pp": -0.098,
+          "torque_gain_midrank": 16.0,
+          "stain_reduction_midrank": 12.0
+        }
+      },
+      {
+        "study_id": "46",
+        "row_position": 47,
+        "sex": "Male",
+        "age": 80.82,
+        "image_id": "UKMET29",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 146.3
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 154.4
+          },
+          "stain_base": {
+            "status": "valid",
+            "value": 5.5760000000000005
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 4.766500000000001
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.25
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.0582010582010584
+          }
+        },
+        "primary": {
+          "torque_gain_nm": 8.1,
+          "stain_reduction_pp": 0.8094999999999996,
+          "torque_gain_midrank": 6.0,
+          "stain_reduction_midrank": 17.0
+        }
+      },
+      {
+        "study_id": "47",
+        "row_position": 48,
+        "sex": "Male",
+        "age": 68.11,
+        "image_id": "UKMET36",
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 182
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 189
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "valid",
+            "value": 63.904
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.2121212121212122
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.2422360248447204
+          }
+        }
+      },
+      {
+        "study_id": "48",
+        "row_position": 49,
+        "sex": "Male",
+        "age": 75.48,
+        "image_id": null,
+        "readings": {
+          "torque_wk4": {
+            "status": "valid",
+            "value": 167.2
+          },
+          "torque_wk16": {
+            "status": "valid",
+            "value": 182.5
+          },
+          "stain_base": {
+            "status": "missing"
+          },
+          "stain_wk16": {
+            "status": "missing"
+          },
+          "gait_base": {
+            "status": "valid",
+            "value": 1.2738853503184713
+          },
+          "gait_wk16": {
+            "status": "valid",
+            "value": 1.4925373134328357
+          }
+        }
+      }
+    ],
+    "primary": {
+      "status": "completed",
+      "n": 29,
+      "n_by_sex": {
+        "Female": 15,
+        "Male": 14
+      },
+      "covariates": [
+        "intercept",
+        "Male"
+      ],
+      "coefficient": 0.0005482146271791513,
+      "operating_margin": 0.5,
+      "sample_rule": "misses",
+      "registered_pattern": "NEGATIVE",
+      "bootstrap": {
+        "seed": 156,
+        "generator": "numpy PCG64",
+        "strata": "sex",
+        "resamples": 9999,
+        "valid": 9999,
+        "invalid": 0,
+        "valid_fraction": 1.0,
+        "minimum_valid_fraction": 0.95,
+        "gate_met": true,
+        "percentile_95": [
+          -0.33519303918988813,
+          0.32369310029239867
+        ]
+      },
+      "population_decision": "excludes_strong_alignment",
+      "interval_excludes_zero": false,
+      "permutation": {
+        "permutations": 9999,
+        "seed": 157,
+        "generator": "numpy PCG64",
+        "permuted": "torque gain within sex",
+        "invalid": 0,
+        "exceedances": 9976,
+        "tie_tolerance": 1e-12,
+        "two_sided_p_plus_one": 0.9977,
+        "monte_carlo_se": 0.0004790552675787381,
+        "alpha": 0.05,
+        "p_below_alpha": false,
+        "null": "independence of the sex-residualized ranks (zero), not the +0.50 margin"
+      }
+    },
+    "secondary": {
+      "descriptive": {
+        "status": "completed",
+        "torque_gain_nm": {
+          "n": 29,
+          "mean": 18.665517241379312,
+          "sd": 17.205943239433886,
+          "min": -15.2,
+          "median": 20.0,
+          "max": 60.2,
+          "mean_interval": {
+            "resamples": 9999,
+            "valid": 9999,
+            "invalid": 0,
+            "valid_fraction": 1.0,
+            "minimum_valid_fraction": 0.95,
+            "gate_met": true,
+            "percentile_95": [
+              12.641206896551722,
+              24.74172413793103
+            ]
+          },
+          "tied_value_groups": 0,
+          "observations_in_ties": 0,
+          "groups": []
+        },
+        "stain_reduction_pp": {
+          "n": 29,
+          "mean": 0.518126436781609,
+          "sd": 2.783276367628902,
+          "min": -5.969,
+          "median": 0.452,
+          "max": 6.281,
+          "mean_interval": {
+            "resamples": 9999,
+            "valid": 9999,
+            "invalid": 0,
+            "valid_fraction": 1.0,
+            "minimum_valid_fraction": 0.95,
+            "gate_met": true,
+            "percentile_95": [
+              -0.47706091954022994,
+              1.4605810344827583
+            ]
+          },
+          "tied_value_groups": 0,
+          "observations_in_ties": 0,
+          "groups": []
+        },
+        "visits": {
+          "y1 Biodex MVIC (N/m)_wk4": {
+            "n": 29,
+            "mean": 142.86551724137928,
+            "sd": 43.63214964631723,
+            "min": 40.0,
+            "median": 141.0,
+            "max": 224.1
+          },
+          "Biodex MVIC (N/m)_wk16": {
+            "n": 29,
+            "mean": 161.53103448275863,
+            "sd": 46.46439576591549,
+            "min": 50.0,
+            "median": 158.0,
+            "max": 271.9
+          },
+          "x1 %SR base": {
+            "n": 29,
+            "mean": 6.711137931034482,
+            "sd": 2.355678587009605,
+            "min": 2.272,
+            "median": 6.665,
+            "max": 10.425
+          },
+          "% SR_wk16": {
+            "n": 29,
+            "mean": 6.1930114942528744,
+            "sd": 2.345793245420403,
+            "min": 1.6603333333333332,
+            "median": 6.213,
+            "max": 11.384
+          }
+        },
+        "sign_combinations": {
+          "torque_gain_positive/stain_reduction_positive": 15,
+          "torque_gain_positive/stain_reduction_zero": 0,
+          "torque_gain_positive/stain_reduction_negative": 10,
+          "torque_gain_zero/stain_reduction_positive": 0,
+          "torque_gain_zero/stain_reduction_zero": 0,
+          "torque_gain_zero/stain_reduction_negative": 0,
+          "torque_gain_negative/stain_reduction_positive": 2,
+          "torque_gain_negative/stain_reduction_zero": 0,
+          "torque_gain_negative/stain_reduction_negative": 2
+        },
+        "sign_note": "stain_reduction_positive = lower stained fraction at week 16; direction only",
+        "slope_stain_reduction_pp_per_10_nm": {
+          "model": "OLS stain reduction ~ 1 + Male + torque gain; coefficient x 10",
+          "estimate": 0.03867466933216858,
+          "interval": {
+            "resamples": 9999,
+            "valid": 9999,
+            "invalid": 0,
+            "valid_fraction": 1.0,
+            "minimum_valid_fraction": 0.95,
+            "gate_met": true,
+            "percentile_95": [
+              -0.36370765831543567,
+              0.45258757129410665
+            ]
+          }
+        },
+        "float_subtraction_rank_differences": {
+          "torque_gain": 0,
+          "stain_reduction": 0
+        }
+      },
+      "unadjusted_ranks": {
+        "status": "completed",
+        "coefficient": -0.010344827586206903,
+        "meets_margin": false
+      },
+      "baseline_adjusted_ranks": {
+        "status": "completed",
+        "covariates": [
+          "intercept",
+          "Male",
+          "midrank torque week 4",
+          "midrank stain baseline"
+        ],
+        "coefficient": -0.027676716405163733,
+        "meets_margin": false
+      },
+      "leave_one_out": {
+        "status": "completed",
+        "coefficient_by_omitted_person": {
+          "2": -0.0022492364435424306,
+          "4": 0.005648511826656899,
+          "5": 0.018659980092326844,
+          "10": 0.0320817870618545,
+          "13": -0.0540575382005103,
+          "14": 0.028463059664710185,
+          "15": 0.036969435066160065,
+          "18": -0.05913321715465761,
+          "19": 0.04299200026087494,
+          "20": -0.055000401960060286,
+          "21": 0.029874686232046387,
+          "22": -0.014529462302113341,
+          "24": -0.0689656414800182,
+          "25": 0.026542213062361462,
+          "26": -0.023493667229273273,
+          "30": -0.0363135398595011,
+          "31": -0.0035726350663169404,
+          "32": 0.0035112940477287635,
+          "33": -0.033306450261887895,
+          "35": 0.053174436341211766,
+          "36": 0.04923969315255089,
+          "37": -0.0200105509834509,
+          "40": 0.008505071238785439,
+          "41": 0.0028321572952475795,
+          "42": -0.0053348886015338985,
+          "43": 0.025947678422523265,
+          "44": -0.00600222143821639,
+          "45": -0.0028232223001184386,
+          "46": 0.034591640051062744
+        },
+        "undefined": 0,
+        "range": [
+          -0.0689656414800182,
+          0.053174436341211766
+        ],
+        "below_margin": [
+          "10",
+          "13",
+          "14",
+          "15",
+          "18",
+          "19",
+          "2",
+          "20",
+          "21",
+          "22",
+          "24",
+          "25",
+          "26",
+          "30",
+          "31",
+          "32",
+          "33",
+          "35",
+          "36",
+          "37",
+          "4",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "5"
+        ],
+        "at_or_above_margin": [],
+        "primary_meets_margin": false
+      },
+      "age_exclusion": {
+        "status": "completed",
+        "cohort_below_cutoff": [
+          "39",
+          "44"
+        ],
+        "omitted": [
+          "44"
+        ],
+        "n": 28,
+        "coefficient": -0.00600222143821639,
+        "meets_margin": false,
+        "note": "same estimate as the leave-one-out entry for the omitted person; the primary keeps all 29"
+      },
+      "site_prefix": {
+        "status": "completed",
+        "prefix_by_sex": {
+          "UABMAS": {
+            "Female": 10,
+            "Male": 9
+          },
+          "UKMET": {
+            "Female": 2,
+            "Male": 1
+          },
+          "missing": {
+            "Female": 3,
+            "Male": 4
+          }
+        },
+        "n": 22,
+        "covariates": [
+          "intercept",
+          "Male",
+          "UKMET"
+        ],
+        "coefficient": -0.07809602402342412,
+        "meets_margin": false,
+        "unassigned": [
+          "21",
+          "22",
+          "24",
+          "42",
+          "43",
+          "44",
+          "45"
+        ],
+        "note": "descriptive; no site inference for blank Image IDs; one UKMET man precludes site strata"
+      },
+      "gait": {
+        "status": "completed",
+        "n": 31,
+        "n_by_sex": {
+          "Female": 16,
+          "Male": 15
+        },
+        "x": "week 16 minus baseline gait speed (m/s)",
+        "y": "baseline minus week 16 Sirius Red (pp)",
+        "coefficient": 0.43185677637783043,
+        "meets_margin": false,
+        "bootstrap": {
+          "seed": 156,
+          "generator": "numpy PCG64",
+          "strata": "sex",
+          "resamples": 9999,
+          "valid": 9999,
+          "invalid": 0,
+          "valid_fraction": 1.0,
+          "minimum_valid_fraction": 0.95,
+          "gate_met": true,
+          "percentile_95": [
+            0.09882072476539577,
+            0.6864280590113806
+          ]
+        },
+        "gait_gain_m_s": {
+          "n": 31,
+          "mean": 0.043645402829819976,
+          "sd": 0.17397425704507968,
+          "min": -0.304439746,
+          "median": 0.0522722075206638,
+          "max": 0.3905514775079995,
+          "tied_value_groups": 0,
+          "observations_in_ties": 0,
+          "groups": []
+        },
+        "stain_reduction_pp": {
+          "n": 31,
+          "mean": 0.7571827956989247,
+          "sd": 2.9951176590240745,
+          "min": -5.969,
+          "median": 0.5815,
+          "max": 7.8655,
+          "tied_value_groups": 0,
+          "observations_in_ties": 0,
+          "groups": []
+        },
+        "overlap_with_primary": 29,
+        "participants": [
+          {
+            "study_id": "2",
+            "sex": "Female",
+            "gait_gain_m_s": -0.240384615,
+            "stain_reduction_pp": -1.832
+          },
+          {
+            "study_id": "4",
+            "sex": "Female",
+            "gait_gain_m_s": 0.0,
+            "stain_reduction_pp": 0.146
+          },
+          {
+            "study_id": "5",
+            "sex": "Female",
+            "gait_gain_m_s": 0.047637195,
+            "stain_reduction_pp": -1.166
+          },
+          {
+            "study_id": "10",
+            "sex": "Female",
+            "gait_gain_m_s": 0.183714002,
+            "stain_reduction_pp": 4.136
+          },
+          {
+            "study_id": "13",
+            "sex": "Female",
+            "gait_gain_m_s": 0.038461538,
+            "stain_reduction_pp": -1.581
+          },
+          {
+            "study_id": "14",
+            "sex": "Female",
+            "gait_gain_m_s": 0.087024087,
+            "stain_reduction_pp": 1.01
+          },
+          {
+            "study_id": "15",
+            "sex": "Female",
+            "gait_gain_m_s": 0.237787542,
+            "stain_reduction_pp": 2.395
+          },
+          {
+            "study_id": "18",
+            "sex": "Female",
+            "gait_gain_m_s": 0.133333333,
+            "stain_reduction_pp": 3.347
+          },
+          {
+            "study_id": "19",
+            "sex": "Female",
+            "gait_gain_m_s": -0.065789474,
+            "stain_reduction_pp": -3.66
+          },
+          {
+            "study_id": "20",
+            "sex": "Female",
+            "gait_gain_m_s": 0.154738878,
+            "stain_reduction_pp": 4.031
+          },
+          {
+            "study_id": "21",
+            "sex": "Female",
+            "gait_gain_m_s": 0.054112554,
+            "stain_reduction_pp": 6.281
+          },
+          {
+            "study_id": "22",
+            "sex": "Female",
+            "gait_gain_m_s": 0.2393759127987746,
+            "stain_reduction_pp": 4.212
+          },
+          {
+            "study_id": "24",
+            "sex": "Female",
+            "gait_gain_m_s": 0.0522722075206638,
+            "stain_reduction_pp": 4.424666666666667
+          },
+          {
+            "study_id": "25",
+            "sex": "Female",
+            "gait_gain_m_s": 0.3905514775079995,
+            "stain_reduction_pp": -1.7895000000000008
+          },
+          {
+            "study_id": "26",
+            "sex": "Female",
+            "gait_gain_m_s": 0.1210616172590409,
+            "stain_reduction_pp": -3.5330000000000004
+          },
+          {
+            "study_id": "27",
+            "sex": "Female",
+            "gait_gain_m_s": -0.2223648885257383,
+            "stain_reduction_pp": 0.5815
+          },
+          {
+            "study_id": "30",
+            "sex": "Male",
+            "gait_gain_m_s": -0.074211503,
+            "stain_reduction_pp": -0.613
+          },
+          {
+            "study_id": "31",
+            "sex": "Male",
+            "gait_gain_m_s": -0.027583353,
+            "stain_reduction_pp": -0.996
+          },
+          {
+            "study_id": "32",
+            "sex": "Male",
+            "gait_gain_m_s": -0.304439746,
+            "stain_reduction_pp": 0.049
+          },
+          {
+            "study_id": "33",
+            "sex": "Male",
+            "gait_gain_m_s": -0.130434783,
+            "stain_reduction_pp": -2.661
+          },
+          {
+            "study_id": "35",
+            "sex": "Male",
+            "gait_gain_m_s": 0.113619148,
+            "stain_reduction_pp": 1.232
+          },
+          {
+            "study_id": "36",
+            "sex": "Male",
+            "gait_gain_m_s": -0.043209466,
+            "stain_reduction_pp": 2.771
+          },
+          {
+            "study_id": "37",
+            "sex": "Male",
+            "gait_gain_m_s": 0.248650997,
+            "stain_reduction_pp": 1.004
+          },
+          {
+            "study_id": "39",
+            "sex": "Male",
+            "gait_gain_m_s": 0.184092263,
+            "stain_reduction_pp": 7.8655
+          },
+          {
+            "study_id": "40",
+            "sex": "Male",
+            "gait_gain_m_s": 0.118497452,
+            "stain_reduction_pp": -0.281
+          },
+          {
+            "study_id": "41",
+            "sex": "Male",
+            "gait_gain_m_s": 0.344387206,
+            "stain_reduction_pp": 2.1
+          },
+          {
+            "study_id": "42",
+            "sex": "Male",
+            "gait_gain_m_s": 0.0071713504549326,
+            "stain_reduction_pp": 0.452
+          },
+          {
+            "study_id": "43",
+            "sex": "Male",
+            "gait_gain_m_s": -0.2070411851323013,
+            "stain_reduction_pp": -5.969
+          },
+          {
+            "study_id": "44",
+            "sex": "Male",
+            "gait_gain_m_s": -0.0856389986824767,
+            "stain_reduction_pp": 0.8049999999999998
+          },
+          {
+            "study_id": "45",
+            "sex": "Male",
+            "gait_gain_m_s": 0.1894156813224659,
+            "stain_reduction_pp": -0.098
+          },
+          {
+            "study_id": "46",
+            "sex": "Male",
+            "gait_gain_m_s": -0.1917989417989416,
+            "stain_reduction_pp": 0.8094999999999996
+          }
+        ],
+        "note": "sensitivity only; no hypothesis test"
+      }
+    },
+    "failed_sections": []
+  }
+}

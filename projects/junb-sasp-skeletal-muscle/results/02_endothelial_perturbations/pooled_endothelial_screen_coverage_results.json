@@ -1,0 +1,5793 @@
+{
+  "status": "completed",
+  "provenance": {
+    "script_sha256": "6534ead232cdd7aa253c87b0b33697b1e3195706f5e67eb225fa2a44119e7dc4",
+    "inputs": {
+      "family": {
+        "file": "data/runs/iteration_111/inputs/family.gz",
+        "expected_sha256": "234cb69741288e8b40f85285da864adac949c746a7599cd405ca03259a3dd244",
+        "bytes": 14400,
+        "sha256": "234cb69741288e8b40f85285da864adac949c746a7599cd405ca03259a3dd244",
+        "status": "verified"
+      },
+      "fc": {
+        "file": "data/runs/iteration_111/inputs/log2fcs.gz",
+        "expected_sha256": "503f8aa5350e75df7c1a90068e4ed85c164be1f0340bb8914517e6fff6cfae08",
+        "bytes": 498447962,
+        "sha256": "503f8aa5350e75df7c1a90068e4ed85c164be1f0340bb8914517e6fff6cfae08",
+        "status": "verified"
+      },
+      "p": {
+        "file": "data/runs/iteration_111/inputs/Pvalues.gz",
+        "expected_sha256": "d09c856cf083f630cec73f11472e389622d214bb1b2dfed3e93cb7999c046187",
+        "bytes": 434662601,
+        "sha256": "d09c856cf083f630cec73f11472e389622d214bb1b2dfed3e93cb7999c046187",
+        "status": "verified"
+      },
+      "hgnc": {
+        "file": "data/runs/iteration_110/inputs/hgnc.json",
+        "expected_sha256": "0298783e81a89402a2d8648eca57dc5946505395fa3bec47ef83d44f29a4bcbc",
+        "bytes": 34781,
+        "sha256": "0298783e81a89402a2d8648eca57dc5946505395fa3bec47ef83d44f29a4bcbc",
+        "status": "verified"
+      }
+    },
+    "started_utc": "2026-11-20T05:56:13.887393+00:00",
+    "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "packages": {
+      "PyYAML": "6.0.2"
+    },
+    "cpu_affinity": [
+      0
+    ],
+    "gpu": null,
+    "cuda": null,
+    "seeds": [],
+    "runs": 1,
+    "registration_files": {
+      "brief.md": "96ed4f04d850b47fa7714026f5e44c2a2e2a97d6dc5fb66c1eb17b6957d81126",
+      "design.yaml": "75b1bc2a52fcb3f1da6a4b5091c1baba6b956edc62cbf0ed8f3f6ac42eab4c28",
+      "sources.md": "40f54f8d22bb21e24a53b82ec33580e2e263b9134bac4b90219fb19a6cab0cb2",
+      "inputs.sha256": "e023447defc563f26680a18e60742020aebbd44fb9d7ab803e7a0d423f719ff3"
+    },
+    "finished_utc": "2026-11-20T05:56:33.709356+00:00",
+    "max_rss_kib": 41388
+  },
+  "exp_111_coverage": {
+    "status": "completed",
+    "hypothesis": "H111A",
+    "pursuit": "G1F",
+    "study": "GSE210681",
+    "pattern": "NEGATIVE",
+    "decision": "REFUTED",
+    "reasons": [],
+    "technical_errors": {},
+    "definitions": {
+      "table": "Header field 2 must be 'genes'; target labels start at field 3. Every data line needs the header's field count and a 'symbol:Ensembl' key with both parts nonempty (split at the last colon). Any violation, an empty table or undecodable content invalidates that whole table. Tokens are never trimmed.",
+      "target": "A factor qualifies only as a header label identical to its name; an absent label is ineligible and a repeated label is ambiguous. Enhancer or near-match labels are never substituted.",
+      "row": "Rows are identified by the frozen HGNC Ensembl ID after removing only a terminal '.digits'. One match identifies the row whatever its symbol (discrepancies reported); several matches are ambiguous; with no ID match, a row carrying an approved or previous HGNC symbol makes the gene ambiguous, otherwise absent.",
+      "token": "finite = literal decimal number with a finite value; empty, NA, NaN and +-Inf/Infinity (case-insensitive) are unavailable; any other text is nonnumeric and locally ambiguous. No significance filter and no imputation.",
+      "component": "qualified = uniquely identified row and label with a finite coefficient; missing = absent label, absent row, unavailable token, or every candidate cell unavailable; ambiguous = otherwise.",
+      "bounds": "lower = targets with twelve qualified components; upper = lower plus targets with no missing component (for a repeated label, in at least one of its columns). lower >= 1 supports H111A, upper = 0 refutes it, otherwise inconclusive. P values never enter the bounds.",
+      "p_value": "Paired with a coefficient only when both tables uniquely identify the same literal row key under the same exact label; eligible = finite within [0, 1], otherwise out_of_range. fc_only = qualified coefficient without a paired eligible P; p_only = eligible P without a qualified coefficient.",
+      "summaries": "Signs count qualified components; the mean is the arithmetic mean of all twelve and exists only for a complete target; self_rna is the factor's own row under its own label and is descriptive only.",
+      "unit": "One named promoter contrast of one primary screen in one immortalized aortic endothelial line; lanes, collections, cells and genes are not replicates. No panel P value, donor interval or efficacy ranking."
+    },
+    "denominators": {
+      "targets": 11,
+      "outcomes": 12,
+      "slots": 132
+    },
+    "source_record": {
+      "series": [
+        "GSE210681"
+      ],
+      "pubmed": [
+        "38326615"
+      ],
+      "samples": 40,
+      "family_receipt": {
+        "file": "data/runs/iteration_111/inputs/family_receipt.json",
+        "sha256": "72b66a07fa075cb4daa68b1dca30a835887579f7150cd270f1f6720a4827978e",
+        "record": [
+          [
+            200,
+            "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE210nnn/GSE210681/soft/GSE210681_family.soft.gz"
+          ]
+        ]
+      },
+      "fc": {
+        "authenticated": true,
+        "receipt": {
+          "file": "data/runs/iteration_111/inputs/log2fcs_receipt.json",
+          "sha256": "7883af8a984b7c7b0a75fa5953a1d25dfc59c6976d1744e10d812a8443195a7a",
+          "record": [
+            [
+              200,
+              "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE210nnn/GSE210681/suppl/GSE210681_ALL_log2fcs_dup4_s4n3.99x.txt.gz"
+            ]
+          ]
+        },
+        "http_status": 200,
+        "release_file": "GSE210681_ALL_log2fcs_dup4_s4n3.99x.txt.gz",
+        "listed_in_series": true,
+        "documentation": [
+          "_ALL_log2fcs_dup4_s4n3.99x.txt (tab delimited). Differential expression log2 fold changes for all cells with guides to a given target versus all cells with non-targeting or safe targeting guides (by edgeR, using lane number as a covariate)"
+        ],
+        "samples_documenting": 40,
+        "phrases": {
+          "log2 fold changes": true,
+          "versus all cells with non-targeting or safe targeting guides": true,
+          "edgeR": true,
+          "lane number as a covariate": true
+        }
+      },
+      "p": {
+        "authenticated": true,
+        "receipt": {
+          "file": "data/runs/iteration_111/inputs/Pvalues_receipt.json",
+          "sha256": "ceb851d89c34f75699e9dcdbd349b20eb7d4826f315cc3ff1a330fe51f9d1cad",
+          "record": [
+            [
+              200,
+              "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE210nnn/GSE210681/suppl/GSE210681_ALL_Pvalues_dup4_s4n3.99x.txt.gz"
+            ]
+          ]
+        },
+        "http_status": 200,
+        "release_file": "GSE210681_ALL_Pvalues_dup4_s4n3.99x.txt.gz",
+        "listed_in_series": true,
+        "documentation": [
+          "_ALL_Pvalues_dup4_s4n3.99x.txt (tab delimited). Differential expression raw p.values for all cells with guides to a given target versus all cells with non-targeting or safe targeting guides (by edgeR, using lane number as a covariate)"
+        ],
+        "samples_documenting": 40,
+        "phrases": {
+          "raw p.values": true,
+          "versus all cells with non-targeting or safe targeting guides": true,
+          "edgeR": true,
+          "lane number as a covariate": true
+        }
+      }
+    },
+    "hgnc": {
+      "genes": {
+        "JUNB": {
+          "hgnc_id": "HGNC:6205",
+          "ensembl": "ENSG00000171223",
+          "symbols": [
+            "JUNB"
+          ]
+        },
+        "JUN": {
+          "hgnc_id": "HGNC:6204",
+          "ensembl": "ENSG00000177606",
+          "symbols": [
+            "JUN"
+          ]
+        },
+        "FOS": {
+          "hgnc_id": "HGNC:3796",
+          "ensembl": "ENSG00000170345",
+          "symbols": [
+            "FOS"
+          ]
+        },
+        "FOSL1": {
+          "hgnc_id": "HGNC:13718",
+          "ensembl": "ENSG00000175592",
+          "symbols": [
+            "FOSL1"
+          ]
+        },
+        "FOSL2": {
+          "hgnc_id": "HGNC:3798",
+          "ensembl": "ENSG00000075426",
+          "symbols": [
+            "FOSL2"
+          ]
+        },
+        "CEBPB": {
+          "hgnc_id": "HGNC:1834",
+          "ensembl": "ENSG00000172216",
+          "symbols": [
+            "CEBPB",
+            "TCF5"
+          ]
+        },
+        "EGR1": {
+          "hgnc_id": "HGNC:3238",
+          "ensembl": "ENSG00000120738",
+          "symbols": [
+            "EGR1"
+          ]
+        },
+        "IRF1": {
+          "hgnc_id": "HGNC:6116",
+          "ensembl": "ENSG00000125347",
+          "symbols": [
+            "IRF1"
+          ]
+        },
+        "NFKB1": {
+          "hgnc_id": "HGNC:7794",
+          "ensembl": "ENSG00000109320",
+          "symbols": [
+            "NFKB1"
+          ]
+        },
+        "RELA": {
+          "hgnc_id": "HGNC:9955",
+          "ensembl": "ENSG00000173039",
+          "symbols": [
+            "RELA",
+            "NFKB3"
+          ]
+        },
+        "STAT3": {
+          "hgnc_id": "HGNC:11364",
+          "ensembl": "ENSG00000168610",
+          "symbols": [
+            "STAT3"
+          ]
+        },
+        "CCL2": {
+          "hgnc_id": "HGNC:10618",
+          "ensembl": "ENSG00000108691",
+          "symbols": [
+            "CCL2",
+            "SCYA2"
+          ]
+        },
+        "CXCL1": {
+          "hgnc_id": "HGNC:4602",
+          "ensembl": "ENSG00000163739",
+          "symbols": [
+            "CXCL1",
+            "MGSA",
+            "GRO1",
+            "FSP"
+          ]
+        },
+        "CXCL2": {
+          "hgnc_id": "HGNC:4603",
+          "ensembl": "ENSG00000081041",
+          "symbols": [
+            "CXCL2",
+            "GRO2"
+          ]
+        },
+        "CXCL3": {
+          "hgnc_id": "HGNC:4604",
+          "ensembl": "ENSG00000163734",
+          "symbols": [
+            "CXCL3",
+            "GRO3"
+          ]
+        },
+        "CXCL6": {
+          "hgnc_id": "HGNC:10643",
+          "ensembl": "ENSG00000124875",
+          "symbols": [
+            "CXCL6",
+            "SCYB6"
+          ]
+        },
+        "IL6": {
+          "hgnc_id": "HGNC:6018",
+          "ensembl": "ENSG00000136244",
+          "symbols": [
+            "IL6",
+            "IFNB2"
+          ]
+        },
+        "CXCL8": {
+          "hgnc_id": "HGNC:6025",
+          "ensembl": "ENSG00000169429",
+          "symbols": [
+            "CXCL8",
+            "IL8"
+          ]
+        },
+        "SERPINE1": {
+          "hgnc_id": "HGNC:8583",
+          "ensembl": "ENSG00000106366",
+          "symbols": [
+            "SERPINE1",
+            "PLANH1",
+            "PAI1"
+          ]
+        },
+        "MMP1": {
+          "hgnc_id": "HGNC:7155",
+          "ensembl": "ENSG00000196611",
+          "symbols": [
+            "MMP1",
+            "CLG"
+          ]
+        },
+        "MMP3": {
+          "hgnc_id": "HGNC:7173",
+          "ensembl": "ENSG00000149968",
+          "symbols": [
+            "MMP3",
+            "STMY1",
+            "STMY"
+          ]
+        },
+        "PLAU": {
+          "hgnc_id": "HGNC:9052",
+          "ensembl": "ENSG00000122861",
+          "symbols": [
+            "PLAU"
+          ]
+        },
+        "PLAUR": {
+          "hgnc_id": "HGNC:9053",
+          "ensembl": "ENSG00000011422",
+          "symbols": [
+            "PLAUR"
+          ]
+        }
+      },
+      "problems": []
+    },
+    "fc_table": {
+      "valid": true,
+      "reasons": [],
+      "header_fields": 2347,
+      "target_labels": 2345,
+      "data_rows": 25054,
+      "repeated_labels": 0,
+      "requested_fields": {
+        "JUNB": [],
+        "JUN": [
+          1032
+        ],
+        "FOS": [
+          778
+        ],
+        "FOSL1": [
+          779
+        ],
+        "FOSL2": [
+          780
+        ],
+        "CEBPB": [],
+        "EGR1": [
+          591
+        ],
+        "IRF1": [
+          1008
+        ],
+        "NFKB1": [
+          1325
+        ],
+        "RELA": [
+          1685
+        ],
+        "STAT3": [
+          1965
+        ]
+      },
+      "issues": {
+        "field_count": {
+          "count": 0,
+          "first_lines": []
+        },
+        "row_key": {
+          "count": 0,
+          "first_lines": []
+        }
+      },
+      "repeated_row_keys": {
+        "count": 0,
+        "first": []
+      },
+      "candidate_rows": 22
+    },
+    "p_table": {
+      "valid": true,
+      "reasons": [],
+      "header_fields": 2347,
+      "target_labels": 2345,
+      "data_rows": 25054,
+      "repeated_labels": 0,
+      "requested_fields": {
+        "JUNB": [],
+        "JUN": [
+          1032
+        ],
+        "FOS": [
+          778
+        ],
+        "FOSL1": [
+          779
+        ],
+        "FOSL2": [
+          780
+        ],
+        "CEBPB": [],
+        "EGR1": [
+          591
+        ],
+        "IRF1": [
+          1008
+        ],
+        "NFKB1": [
+          1325
+        ],
+        "RELA": [
+          1685
+        ],
+        "STAT3": [
+          1965
+        ]
+      },
+      "issues": {
+        "field_count": {
+          "count": 0,
+          "first_lines": []
+        },
+        "row_key": {
+          "count": 0,
+          "first_lines": []
+        }
+      },
+      "repeated_row_keys": {
+        "count": 0,
+        "first": []
+      },
+      "candidate_rows": 22
+    },
+    "p_rows": {
+      "JUNB": {
+        "hgnc_id": "HGNC:6205",
+        "ensembl": "ENSG00000171223",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 13878,
+            "row_number": "13877",
+            "key": "JUNB:ENSG00000171223"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "JUN": {
+        "hgnc_id": "HGNC:6204",
+        "ensembl": "ENSG00000177606",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 13877,
+            "row_number": "13876",
+            "key": "JUN:ENSG00000177606"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "FOS": {
+        "hgnc_id": "HGNC:3796",
+        "ensembl": "ENSG00000170345",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 12008,
+            "row_number": "12007",
+            "key": "FOS:ENSG00000170345"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "FOSL1": {
+        "hgnc_id": "HGNC:13718",
+        "ensembl": "ENSG00000175592",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 12010,
+            "row_number": "12009",
+            "key": "FOSL1:ENSG00000175592"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "FOSL2": {
+        "hgnc_id": "HGNC:3798",
+        "ensembl": "ENSG00000075426",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 12011,
+            "row_number": "12010",
+            "key": "FOSL2:ENSG00000075426"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CEBPB": {
+        "hgnc_id": "HGNC:1834",
+        "ensembl": "ENSG00000172216",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 9288,
+            "row_number": "9287",
+            "key": "CEBPB:ENSG00000172216"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "EGR1": {
+        "hgnc_id": "HGNC:3238",
+        "ensembl": "ENSG00000120738",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 11045,
+            "row_number": "11044",
+            "key": "EGR1:ENSG00000120738"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "IRF1": {
+        "hgnc_id": "HGNC:6116",
+        "ensembl": "ENSG00000125347",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 13732,
+            "row_number": "13731",
+            "key": "IRF1:ENSG00000125347"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "NFKB1": {
+        "hgnc_id": "HGNC:7794",
+        "ensembl": "ENSG00000109320",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 17133,
+            "row_number": "17132",
+            "key": "NFKB1:ENSG00000109320"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "RELA": {
+        "hgnc_id": "HGNC:9955",
+        "ensembl": "ENSG00000173039",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 19715,
+            "row_number": "19714",
+            "key": "RELA:ENSG00000173039"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "STAT3": {
+        "hgnc_id": "HGNC:11364",
+        "ensembl": "ENSG00000168610",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 21825,
+            "row_number": "21824",
+            "key": "STAT3:ENSG00000168610"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CCL2": {
+        "hgnc_id": "HGNC:10618",
+        "ensembl": "ENSG00000108691",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 9007,
+            "row_number": "9006",
+            "key": "CCL2:ENSG00000108691"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL1": {
+        "hgnc_id": "HGNC:4602",
+        "ensembl": "ENSG00000163739",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10180,
+            "row_number": "10179",
+            "key": "CXCL1:ENSG00000163739"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL2": {
+        "hgnc_id": "HGNC:4603",
+        "ensembl": "ENSG00000081041",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10186,
+            "row_number": "10185",
+            "key": "CXCL2:ENSG00000081041"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL3": {
+        "hgnc_id": "HGNC:4604",
+        "ensembl": "ENSG00000163734",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10187,
+            "row_number": "10186",
+            "key": "CXCL3:ENSG00000163734"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL6": {
+        "hgnc_id": "HGNC:10643",
+        "ensembl": "ENSG00000124875",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10189,
+            "row_number": "10188",
+            "key": "CXCL6:ENSG00000124875"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "IL6": {
+        "hgnc_id": "HGNC:6018",
+        "ensembl": "ENSG00000136244",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 13588,
+            "row_number": "13587",
+            "key": "IL6:ENSG00000136244"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL8": {
+        "hgnc_id": "HGNC:6025",
+        "ensembl": "ENSG00000169429",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10190,
+            "row_number": "10189",
+            "key": "CXCL8:ENSG00000169429"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "SERPINE1": {
+        "hgnc_id": "HGNC:8583",
+        "ensembl": "ENSG00000106366",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 20615,
+            "row_number": "20614",
+            "key": "SERPINE1:ENSG00000106366"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "MMP1": {
+        "hgnc_id": "HGNC:7155",
+        "ensembl": "ENSG00000196611",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 16355,
+            "row_number": "16354",
+            "key": "MMP1:ENSG00000196611"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "MMP3": {
+        "hgnc_id": "HGNC:7173",
+        "ensembl": "ENSG00000149968",
+        "status": "absent",
+        "reason": "neither the frozen ID nor an approved or previous symbol is present",
+        "rows": [],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "PLAU": {
+        "hgnc_id": "HGNC:9052",
+        "ensembl": "ENSG00000122861",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 18506,
+            "row_number": "18505",
+            "key": "PLAU:ENSG00000122861"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "PLAUR": {
+        "hgnc_id": "HGNC:9053",
+        "ensembl": "ENSG00000011422",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 18507,
+            "row_number": "18506",
+            "key": "PLAUR:ENSG00000011422"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      }
+    },
+    "rows": {
+      "JUNB": {
+        "hgnc_id": "HGNC:6205",
+        "ensembl": "ENSG00000171223",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 13878,
+            "row_number": "13877",
+            "key": "JUNB:ENSG00000171223"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "JUN": {
+        "hgnc_id": "HGNC:6204",
+        "ensembl": "ENSG00000177606",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 13877,
+            "row_number": "13876",
+            "key": "JUN:ENSG00000177606"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "FOS": {
+        "hgnc_id": "HGNC:3796",
+        "ensembl": "ENSG00000170345",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 12008,
+            "row_number": "12007",
+            "key": "FOS:ENSG00000170345"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "FOSL1": {
+        "hgnc_id": "HGNC:13718",
+        "ensembl": "ENSG00000175592",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 12010,
+            "row_number": "12009",
+            "key": "FOSL1:ENSG00000175592"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "FOSL2": {
+        "hgnc_id": "HGNC:3798",
+        "ensembl": "ENSG00000075426",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 12011,
+            "row_number": "12010",
+            "key": "FOSL2:ENSG00000075426"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CEBPB": {
+        "hgnc_id": "HGNC:1834",
+        "ensembl": "ENSG00000172216",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 9288,
+            "row_number": "9287",
+            "key": "CEBPB:ENSG00000172216"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "EGR1": {
+        "hgnc_id": "HGNC:3238",
+        "ensembl": "ENSG00000120738",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 11045,
+            "row_number": "11044",
+            "key": "EGR1:ENSG00000120738"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "IRF1": {
+        "hgnc_id": "HGNC:6116",
+        "ensembl": "ENSG00000125347",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 13732,
+            "row_number": "13731",
+            "key": "IRF1:ENSG00000125347"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "NFKB1": {
+        "hgnc_id": "HGNC:7794",
+        "ensembl": "ENSG00000109320",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 17133,
+            "row_number": "17132",
+            "key": "NFKB1:ENSG00000109320"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "RELA": {
+        "hgnc_id": "HGNC:9955",
+        "ensembl": "ENSG00000173039",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 19715,
+            "row_number": "19714",
+            "key": "RELA:ENSG00000173039"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "STAT3": {
+        "hgnc_id": "HGNC:11364",
+        "ensembl": "ENSG00000168610",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 21825,
+            "row_number": "21824",
+            "key": "STAT3:ENSG00000168610"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CCL2": {
+        "hgnc_id": "HGNC:10618",
+        "ensembl": "ENSG00000108691",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 9007,
+            "row_number": "9006",
+            "key": "CCL2:ENSG00000108691"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL1": {
+        "hgnc_id": "HGNC:4602",
+        "ensembl": "ENSG00000163739",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10180,
+            "row_number": "10179",
+            "key": "CXCL1:ENSG00000163739"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL2": {
+        "hgnc_id": "HGNC:4603",
+        "ensembl": "ENSG00000081041",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10186,
+            "row_number": "10185",
+            "key": "CXCL2:ENSG00000081041"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL3": {
+        "hgnc_id": "HGNC:4604",
+        "ensembl": "ENSG00000163734",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10187,
+            "row_number": "10186",
+            "key": "CXCL3:ENSG00000163734"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL6": {
+        "hgnc_id": "HGNC:10643",
+        "ensembl": "ENSG00000124875",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10189,
+            "row_number": "10188",
+            "key": "CXCL6:ENSG00000124875"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "IL6": {
+        "hgnc_id": "HGNC:6018",
+        "ensembl": "ENSG00000136244",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 13588,
+            "row_number": "13587",
+            "key": "IL6:ENSG00000136244"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "CXCL8": {
+        "hgnc_id": "HGNC:6025",
+        "ensembl": "ENSG00000169429",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 10190,
+            "row_number": "10189",
+            "key": "CXCL8:ENSG00000169429"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "SERPINE1": {
+        "hgnc_id": "HGNC:8583",
+        "ensembl": "ENSG00000106366",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 20615,
+            "row_number": "20614",
+            "key": "SERPINE1:ENSG00000106366"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "MMP1": {
+        "hgnc_id": "HGNC:7155",
+        "ensembl": "ENSG00000196611",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 16355,
+            "row_number": "16354",
+            "key": "MMP1:ENSG00000196611"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "MMP3": {
+        "hgnc_id": "HGNC:7173",
+        "ensembl": "ENSG00000149968",
+        "status": "absent",
+        "reason": "neither the frozen ID nor an approved or previous symbol is present",
+        "rows": [],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "PLAU": {
+        "hgnc_id": "HGNC:9052",
+        "ensembl": "ENSG00000122861",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 18506,
+            "row_number": "18505",
+            "key": "PLAU:ENSG00000122861"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      },
+      "PLAUR": {
+        "hgnc_id": "HGNC:9053",
+        "ensembl": "ENSG00000011422",
+        "status": "identified",
+        "reason": null,
+        "rows": [
+          {
+            "line": 18507,
+            "row_number": "18506",
+            "key": "PLAUR:ENSG00000011422"
+          }
+        ],
+        "symbol_discrepancy": [],
+        "same_symbol_other_ids": []
+      }
+    },
+    "shared_missing_rows": {
+      "absent": [
+        "MMP3"
+      ],
+      "ambiguous": []
+    },
+    "targets": {
+      "JUNB": {
+        "label": "absent",
+        "fc_fields": [],
+        "p_fields": [],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 0,
+          "ambiguous": 0,
+          "missing": 12
+        },
+        "coefficients": {
+          "CCL2": null,
+          "CXCL1": null,
+          "CXCL2": null,
+          "CXCL3": null,
+          "CXCL6": null,
+          "IL6": null,
+          "CXCL8": null,
+          "SERPINE1": null,
+          "MMP1": null,
+          "MMP3": null,
+          "PLAU": null,
+          "PLAUR": null
+        },
+        "p_values": {
+          "CCL2": null,
+          "CXCL1": null,
+          "CXCL2": null,
+          "CXCL3": null,
+          "CXCL6": null,
+          "IL6": null,
+          "CXCL8": null,
+          "SERPINE1": null,
+          "MMP1": null,
+          "MMP3": null,
+          "PLAU": null,
+          "PLAUR": null
+        },
+        "signs": {
+          "of": 0,
+          "above": 0,
+          "below": 0,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "0 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 0,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "missing",
+          "category": "label_absent",
+          "unique": false,
+          "value": null,
+          "cells": [],
+          "p": {
+            "category": "label_absent",
+            "paired": false,
+            "value": null,
+            "unpaired_reason": "coefficient slot not uniquely identified",
+            "cells": []
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL1": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL2": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL3": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL6": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "IL6": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL8": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "SERPINE1": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "MMP1": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAUR": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          }
+        }
+      },
+      "JUN": {
+        "label": "exact",
+        "fc_fields": [
+          1032
+        ],
+        "p_fields": [
+          1032
+        ],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 11,
+          "ambiguous": 0,
+          "missing": 1
+        },
+        "coefficients": {
+          "CCL2": 0.228741516259345,
+          "CXCL1": -0.156524583622562,
+          "CXCL2": 0.450360064245362,
+          "CXCL3": 0.0117772653660375,
+          "CXCL6": -0.0162859930378116,
+          "IL6": 0.0396294525928882,
+          "CXCL8": -0.394471689991762,
+          "SERPINE1": -0.146814730141794,
+          "MMP1": -0.0137185874987951,
+          "MMP3": null,
+          "PLAU": -0.593923590005012,
+          "PLAUR": 0.0022585936631855
+        },
+        "p_values": {
+          "CCL2": 0.24830889534445,
+          "CXCL1": 0.543443748599612,
+          "CXCL2": 0.0147083267546706,
+          "CXCL3": 0.943440597994708,
+          "CXCL6": 0.623326700327675,
+          "IL6": 0.913296825075072,
+          "CXCL8": 0.0795803647046249,
+          "SERPINE1": 0.100088899911497,
+          "MMP1": 0.908412727254671,
+          "MMP3": null,
+          "PLAU": 0.0103273991685774,
+          "PLAUR": 0.990917384040486
+        },
+        "signs": {
+          "of": 11,
+          "above": 5,
+          "below": 6,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "11 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 11,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "qualified",
+          "category": "finite",
+          "unique": true,
+          "value": -0.514665769768412,
+          "cells": [
+            {
+              "key": "JUN:ENSG00000177606",
+              "line": 13877,
+              "field": 1032,
+              "token": "-0.514665769768412",
+              "kind": "finite",
+              "value": -0.514665769768412
+            }
+          ],
+          "p": {
+            "category": "eligible",
+            "paired": true,
+            "value": 0.00451957668323021,
+            "unpaired_reason": null,
+            "cells": [
+              {
+                "key": "JUN:ENSG00000177606",
+                "line": 13877,
+                "field": 1032,
+                "token": "0.00451957668323021",
+                "kind": "finite",
+                "value": 0.00451957668323021
+              }
+            ]
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.228741516259345,
+            "cells": [
+              {
+                "key": "CCL2:ENSG00000108691",
+                "line": 9007,
+                "field": 1032,
+                "token": "0.228741516259345",
+                "kind": "finite",
+                "value": 0.228741516259345
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.24830889534445,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CCL2:ENSG00000108691",
+                  "line": 9007,
+                  "field": 1032,
+                  "token": "0.24830889534445",
+                  "kind": "finite",
+                  "value": 0.24830889534445
+                }
+              ]
+            }
+          },
+          "CXCL1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.156524583622562,
+            "cells": [
+              {
+                "key": "CXCL1:ENSG00000163739",
+                "line": 10180,
+                "field": 1032,
+                "token": "-0.156524583622562",
+                "kind": "finite",
+                "value": -0.156524583622562
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.543443748599612,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL1:ENSG00000163739",
+                  "line": 10180,
+                  "field": 1032,
+                  "token": "0.543443748599612",
+                  "kind": "finite",
+                  "value": 0.543443748599612
+                }
+              ]
+            }
+          },
+          "CXCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.450360064245362,
+            "cells": [
+              {
+                "key": "CXCL2:ENSG00000081041",
+                "line": 10186,
+                "field": 1032,
+                "token": "0.450360064245362",
+                "kind": "finite",
+                "value": 0.450360064245362
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0147083267546706,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL2:ENSG00000081041",
+                  "line": 10186,
+                  "field": 1032,
+                  "token": "0.0147083267546706",
+                  "kind": "finite",
+                  "value": 0.0147083267546706
+                }
+              ]
+            }
+          },
+          "CXCL3": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0117772653660375,
+            "cells": [
+              {
+                "key": "CXCL3:ENSG00000163734",
+                "line": 10187,
+                "field": 1032,
+                "token": "0.0117772653660375",
+                "kind": "finite",
+                "value": 0.0117772653660375
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.943440597994708,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL3:ENSG00000163734",
+                  "line": 10187,
+                  "field": 1032,
+                  "token": "0.943440597994708",
+                  "kind": "finite",
+                  "value": 0.943440597994708
+                }
+              ]
+            }
+          },
+          "CXCL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0162859930378116,
+            "cells": [
+              {
+                "key": "CXCL6:ENSG00000124875",
+                "line": 10189,
+                "field": 1032,
+                "token": "-0.0162859930378116",
+                "kind": "finite",
+                "value": -0.0162859930378116
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.623326700327675,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL6:ENSG00000124875",
+                  "line": 10189,
+                  "field": 1032,
+                  "token": "0.623326700327675",
+                  "kind": "finite",
+                  "value": 0.623326700327675
+                }
+              ]
+            }
+          },
+          "IL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0396294525928882,
+            "cells": [
+              {
+                "key": "IL6:ENSG00000136244",
+                "line": 13588,
+                "field": 1032,
+                "token": "0.0396294525928882",
+                "kind": "finite",
+                "value": 0.0396294525928882
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.913296825075072,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "IL6:ENSG00000136244",
+                  "line": 13588,
+                  "field": 1032,
+                  "token": "0.913296825075072",
+                  "kind": "finite",
+                  "value": 0.913296825075072
+                }
+              ]
+            }
+          },
+          "CXCL8": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.394471689991762,
+            "cells": [
+              {
+                "key": "CXCL8:ENSG00000169429",
+                "line": 10190,
+                "field": 1032,
+                "token": "-0.394471689991762",
+                "kind": "finite",
+                "value": -0.394471689991762
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0795803647046249,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL8:ENSG00000169429",
+                  "line": 10190,
+                  "field": 1032,
+                  "token": "0.0795803647046249",
+                  "kind": "finite",
+                  "value": 0.0795803647046249
+                }
+              ]
+            }
+          },
+          "SERPINE1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.146814730141794,
+            "cells": [
+              {
+                "key": "SERPINE1:ENSG00000106366",
+                "line": 20615,
+                "field": 1032,
+                "token": "-0.146814730141794",
+                "kind": "finite",
+                "value": -0.146814730141794
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.100088899911497,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "SERPINE1:ENSG00000106366",
+                  "line": 20615,
+                  "field": 1032,
+                  "token": "0.100088899911497",
+                  "kind": "finite",
+                  "value": 0.100088899911497
+                }
+              ]
+            }
+          },
+          "MMP1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0137185874987951,
+            "cells": [
+              {
+                "key": "MMP1:ENSG00000196611",
+                "line": 16355,
+                "field": 1032,
+                "token": "-0.0137185874987951",
+                "kind": "finite",
+                "value": -0.0137185874987951
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.908412727254671,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "MMP1:ENSG00000196611",
+                  "line": 16355,
+                  "field": 1032,
+                  "token": "0.908412727254671",
+                  "kind": "finite",
+                  "value": 0.908412727254671
+                }
+              ]
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "row_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "row_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.593923590005012,
+            "cells": [
+              {
+                "key": "PLAU:ENSG00000122861",
+                "line": 18506,
+                "field": 1032,
+                "token": "-0.593923590005012",
+                "kind": "finite",
+                "value": -0.593923590005012
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0103273991685774,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAU:ENSG00000122861",
+                  "line": 18506,
+                  "field": 1032,
+                  "token": "0.0103273991685774",
+                  "kind": "finite",
+                  "value": 0.0103273991685774
+                }
+              ]
+            }
+          },
+          "PLAUR": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0022585936631855,
+            "cells": [
+              {
+                "key": "PLAUR:ENSG00000011422",
+                "line": 18507,
+                "field": 1032,
+                "token": "0.0022585936631855",
+                "kind": "finite",
+                "value": 0.0022585936631855
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.990917384040486,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAUR:ENSG00000011422",
+                  "line": 18507,
+                  "field": 1032,
+                  "token": "0.990917384040486",
+                  "kind": "finite",
+                  "value": 0.990917384040486
+                }
+              ]
+            }
+          }
+        }
+      },
+      "FOS": {
+        "label": "exact",
+        "fc_fields": [
+          778
+        ],
+        "p_fields": [
+          778
+        ],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 11,
+          "ambiguous": 0,
+          "missing": 1
+        },
+        "coefficients": {
+          "CCL2": 0.296426971176615,
+          "CXCL1": 0.429414943849978,
+          "CXCL2": -0.0544122750976343,
+          "CXCL3": 0.0160390546794572,
+          "CXCL6": 0.143197318682652,
+          "IL6": 0.0883371018470894,
+          "CXCL8": -0.00495387049274384,
+          "SERPINE1": -0.0523803397836575,
+          "MMP1": -0.141894966138278,
+          "MMP3": null,
+          "PLAU": -0.883911823349666,
+          "PLAUR": -0.185327008045216
+        },
+        "p_values": {
+          "CCL2": 0.166684907130746,
+          "CXCL1": 0.0608046939176561,
+          "CXCL2": 0.802977876129063,
+          "CXCL3": 0.961260131803606,
+          "CXCL6": 0.0818592551678684,
+          "IL6": 0.70673643234114,
+          "CXCL8": 0.956581148885761,
+          "SERPINE1": 0.589010111997403,
+          "MMP1": 0.181358137417617,
+          "MMP3": null,
+          "PLAU": 0.000777168807906849,
+          "PLAUR": 0.357869891620482
+        },
+        "signs": {
+          "of": 11,
+          "above": 5,
+          "below": 6,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "11 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 11,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "qualified",
+          "category": "finite",
+          "unique": true,
+          "value": -0.421027350866738,
+          "cells": [
+            {
+              "key": "FOS:ENSG00000170345",
+              "line": 12008,
+              "field": 778,
+              "token": "-0.421027350866738",
+              "kind": "finite",
+              "value": -0.421027350866738
+            }
+          ],
+          "p": {
+            "category": "eligible",
+            "paired": true,
+            "value": 0.0888502081777495,
+            "unpaired_reason": null,
+            "cells": [
+              {
+                "key": "FOS:ENSG00000170345",
+                "line": 12008,
+                "field": 778,
+                "token": "0.0888502081777495",
+                "kind": "finite",
+                "value": 0.0888502081777495
+              }
+            ]
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.296426971176615,
+            "cells": [
+              {
+                "key": "CCL2:ENSG00000108691",
+                "line": 9007,
+                "field": 778,
+                "token": "0.296426971176615",
+                "kind": "finite",
+                "value": 0.296426971176615
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.166684907130746,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CCL2:ENSG00000108691",
+                  "line": 9007,
+                  "field": 778,
+                  "token": "0.166684907130746",
+                  "kind": "finite",
+                  "value": 0.166684907130746
+                }
+              ]
+            }
+          },
+          "CXCL1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.429414943849978,
+            "cells": [
+              {
+                "key": "CXCL1:ENSG00000163739",
+                "line": 10180,
+                "field": 778,
+                "token": "0.429414943849978",
+                "kind": "finite",
+                "value": 0.429414943849978
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0608046939176561,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL1:ENSG00000163739",
+                  "line": 10180,
+                  "field": 778,
+                  "token": "0.0608046939176561",
+                  "kind": "finite",
+                  "value": 0.0608046939176561
+                }
+              ]
+            }
+          },
+          "CXCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0544122750976343,
+            "cells": [
+              {
+                "key": "CXCL2:ENSG00000081041",
+                "line": 10186,
+                "field": 778,
+                "token": "-0.0544122750976343",
+                "kind": "finite",
+                "value": -0.0544122750976343
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.802977876129063,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL2:ENSG00000081041",
+                  "line": 10186,
+                  "field": 778,
+                  "token": "0.802977876129063",
+                  "kind": "finite",
+                  "value": 0.802977876129063
+                }
+              ]
+            }
+          },
+          "CXCL3": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0160390546794572,
+            "cells": [
+              {
+                "key": "CXCL3:ENSG00000163734",
+                "line": 10187,
+                "field": 778,
+                "token": "0.0160390546794572",
+                "kind": "finite",
+                "value": 0.0160390546794572
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.961260131803606,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL3:ENSG00000163734",
+                  "line": 10187,
+                  "field": 778,
+                  "token": "0.961260131803606",
+                  "kind": "finite",
+                  "value": 0.961260131803606
+                }
+              ]
+            }
+          },
+          "CXCL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.143197318682652,
+            "cells": [
+              {
+                "key": "CXCL6:ENSG00000124875",
+                "line": 10189,
+                "field": 778,
+                "token": "0.143197318682652",
+                "kind": "finite",
+                "value": 0.143197318682652
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0818592551678684,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL6:ENSG00000124875",
+                  "line": 10189,
+                  "field": 778,
+                  "token": "0.0818592551678684",
+                  "kind": "finite",
+                  "value": 0.0818592551678684
+                }
+              ]
+            }
+          },
+          "IL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0883371018470894,
+            "cells": [
+              {
+                "key": "IL6:ENSG00000136244",
+                "line": 13588,
+                "field": 778,
+                "token": "0.0883371018470894",
+                "kind": "finite",
+                "value": 0.0883371018470894
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.70673643234114,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "IL6:ENSG00000136244",
+                  "line": 13588,
+                  "field": 778,
+                  "token": "0.70673643234114",
+                  "kind": "finite",
+                  "value": 0.70673643234114
+                }
+              ]
+            }
+          },
+          "CXCL8": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.00495387049274384,
+            "cells": [
+              {
+                "key": "CXCL8:ENSG00000169429",
+                "line": 10190,
+                "field": 778,
+                "token": "-0.00495387049274384",
+                "kind": "finite",
+                "value": -0.00495387049274384
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.956581148885761,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL8:ENSG00000169429",
+                  "line": 10190,
+                  "field": 778,
+                  "token": "0.956581148885761",
+                  "kind": "finite",
+                  "value": 0.956581148885761
+                }
+              ]
+            }
+          },
+          "SERPINE1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0523803397836575,
+            "cells": [
+              {
+                "key": "SERPINE1:ENSG00000106366",
+                "line": 20615,
+                "field": 778,
+                "token": "-0.0523803397836575",
+                "kind": "finite",
+                "value": -0.0523803397836575
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.589010111997403,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "SERPINE1:ENSG00000106366",
+                  "line": 20615,
+                  "field": 778,
+                  "token": "0.589010111997403",
+                  "kind": "finite",
+                  "value": 0.589010111997403
+                }
+              ]
+            }
+          },
+          "MMP1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.141894966138278,
+            "cells": [
+              {
+                "key": "MMP1:ENSG00000196611",
+                "line": 16355,
+                "field": 778,
+                "token": "-0.141894966138278",
+                "kind": "finite",
+                "value": -0.141894966138278
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.181358137417617,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "MMP1:ENSG00000196611",
+                  "line": 16355,
+                  "field": 778,
+                  "token": "0.181358137417617",
+                  "kind": "finite",
+                  "value": 0.181358137417617
+                }
+              ]
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "row_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "row_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.883911823349666,
+            "cells": [
+              {
+                "key": "PLAU:ENSG00000122861",
+                "line": 18506,
+                "field": 778,
+                "token": "-0.883911823349666",
+                "kind": "finite",
+                "value": -0.883911823349666
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.000777168807906849,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAU:ENSG00000122861",
+                  "line": 18506,
+                  "field": 778,
+                  "token": "0.000777168807906849",
+                  "kind": "finite",
+                  "value": 0.000777168807906849
+                }
+              ]
+            }
+          },
+          "PLAUR": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.185327008045216,
+            "cells": [
+              {
+                "key": "PLAUR:ENSG00000011422",
+                "line": 18507,
+                "field": 778,
+                "token": "-0.185327008045216",
+                "kind": "finite",
+                "value": -0.185327008045216
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.357869891620482,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAUR:ENSG00000011422",
+                  "line": 18507,
+                  "field": 778,
+                  "token": "0.357869891620482",
+                  "kind": "finite",
+                  "value": 0.357869891620482
+                }
+              ]
+            }
+          }
+        }
+      },
+      "FOSL1": {
+        "label": "exact",
+        "fc_fields": [
+          779
+        ],
+        "p_fields": [
+          779
+        ],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 11,
+          "ambiguous": 0,
+          "missing": 1
+        },
+        "coefficients": {
+          "CCL2": 0.75723490054353,
+          "CXCL1": -0.111216821461227,
+          "CXCL2": 0.681430948990892,
+          "CXCL3": -0.435510744964561,
+          "CXCL6": -0.0183300037344936,
+          "IL6": -0.342912179459006,
+          "CXCL8": 0.170011806930667,
+          "SERPINE1": -0.0706799933645959,
+          "MMP1": 0.484705254511582,
+          "MMP3": null,
+          "PLAU": 0.147151941369345,
+          "PLAUR": -0.318526136342045
+        },
+        "p_values": {
+          "CCL2": 0.00153408506692964,
+          "CXCL1": 0.714852618129382,
+          "CXCL2": 0.00703336171975876,
+          "CXCL3": 0.0407748000161362,
+          "CXCL6": 0.694075258473691,
+          "IL6": 0.247757564208111,
+          "CXCL8": 0.574153601092432,
+          "SERPINE1": 0.548795335048778,
+          "MMP1": 0.0198790120562292,
+          "MMP3": null,
+          "PLAU": 0.593450236931074,
+          "PLAUR": 0.20956808778177
+        },
+        "signs": {
+          "of": 11,
+          "above": 5,
+          "below": 6,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "11 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 11,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "qualified",
+          "category": "finite",
+          "unique": true,
+          "value": -0.4576675297453,
+          "cells": [
+            {
+              "key": "FOSL1:ENSG00000175592",
+              "line": 12010,
+              "field": 779,
+              "token": "-0.4576675297453",
+              "kind": "finite",
+              "value": -0.4576675297453
+            }
+          ],
+          "p": {
+            "category": "eligible",
+            "paired": true,
+            "value": 0.0998827568341464,
+            "unpaired_reason": null,
+            "cells": [
+              {
+                "key": "FOSL1:ENSG00000175592",
+                "line": 12010,
+                "field": 779,
+                "token": "0.0998827568341464",
+                "kind": "finite",
+                "value": 0.0998827568341464
+              }
+            ]
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.75723490054353,
+            "cells": [
+              {
+                "key": "CCL2:ENSG00000108691",
+                "line": 9007,
+                "field": 779,
+                "token": "0.75723490054353",
+                "kind": "finite",
+                "value": 0.75723490054353
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.00153408506692964,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CCL2:ENSG00000108691",
+                  "line": 9007,
+                  "field": 779,
+                  "token": "0.00153408506692964",
+                  "kind": "finite",
+                  "value": 0.00153408506692964
+                }
+              ]
+            }
+          },
+          "CXCL1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.111216821461227,
+            "cells": [
+              {
+                "key": "CXCL1:ENSG00000163739",
+                "line": 10180,
+                "field": 779,
+                "token": "-0.111216821461227",
+                "kind": "finite",
+                "value": -0.111216821461227
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.714852618129382,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL1:ENSG00000163739",
+                  "line": 10180,
+                  "field": 779,
+                  "token": "0.714852618129382",
+                  "kind": "finite",
+                  "value": 0.714852618129382
+                }
+              ]
+            }
+          },
+          "CXCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.681430948990892,
+            "cells": [
+              {
+                "key": "CXCL2:ENSG00000081041",
+                "line": 10186,
+                "field": 779,
+                "token": "0.681430948990892",
+                "kind": "finite",
+                "value": 0.681430948990892
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.00703336171975876,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL2:ENSG00000081041",
+                  "line": 10186,
+                  "field": 779,
+                  "token": "0.00703336171975876",
+                  "kind": "finite",
+                  "value": 0.00703336171975876
+                }
+              ]
+            }
+          },
+          "CXCL3": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.435510744964561,
+            "cells": [
+              {
+                "key": "CXCL3:ENSG00000163734",
+                "line": 10187,
+                "field": 779,
+                "token": "-0.435510744964561",
+                "kind": "finite",
+                "value": -0.435510744964561
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0407748000161362,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL3:ENSG00000163734",
+                  "line": 10187,
+                  "field": 779,
+                  "token": "0.0407748000161362",
+                  "kind": "finite",
+                  "value": 0.0407748000161362
+                }
+              ]
+            }
+          },
+          "CXCL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0183300037344936,
+            "cells": [
+              {
+                "key": "CXCL6:ENSG00000124875",
+                "line": 10189,
+                "field": 779,
+                "token": "-0.0183300037344936",
+                "kind": "finite",
+                "value": -0.0183300037344936
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.694075258473691,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL6:ENSG00000124875",
+                  "line": 10189,
+                  "field": 779,
+                  "token": "0.694075258473691",
+                  "kind": "finite",
+                  "value": 0.694075258473691
+                }
+              ]
+            }
+          },
+          "IL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.342912179459006,
+            "cells": [
+              {
+                "key": "IL6:ENSG00000136244",
+                "line": 13588,
+                "field": 779,
+                "token": "-0.342912179459006",
+                "kind": "finite",
+                "value": -0.342912179459006
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.247757564208111,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "IL6:ENSG00000136244",
+                  "line": 13588,
+                  "field": 779,
+                  "token": "0.247757564208111",
+                  "kind": "finite",
+                  "value": 0.247757564208111
+                }
+              ]
+            }
+          },
+          "CXCL8": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.170011806930667,
+            "cells": [
+              {
+                "key": "CXCL8:ENSG00000169429",
+                "line": 10190,
+                "field": 779,
+                "token": "0.170011806930667",
+                "kind": "finite",
+                "value": 0.170011806930667
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.574153601092432,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL8:ENSG00000169429",
+                  "line": 10190,
+                  "field": 779,
+                  "token": "0.574153601092432",
+                  "kind": "finite",
+                  "value": 0.574153601092432
+                }
+              ]
+            }
+          },
+          "SERPINE1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0706799933645959,
+            "cells": [
+              {
+                "key": "SERPINE1:ENSG00000106366",
+                "line": 20615,
+                "field": 779,
+                "token": "-0.0706799933645959",
+                "kind": "finite",
+                "value": -0.0706799933645959
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.548795335048778,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "SERPINE1:ENSG00000106366",
+                  "line": 20615,
+                  "field": 779,
+                  "token": "0.548795335048778",
+                  "kind": "finite",
+                  "value": 0.548795335048778
+                }
+              ]
+            }
+          },
+          "MMP1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.484705254511582,
+            "cells": [
+              {
+                "key": "MMP1:ENSG00000196611",
+                "line": 16355,
+                "field": 779,
+                "token": "0.484705254511582",
+                "kind": "finite",
+                "value": 0.484705254511582
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0198790120562292,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "MMP1:ENSG00000196611",
+                  "line": 16355,
+                  "field": 779,
+                  "token": "0.0198790120562292",
+                  "kind": "finite",
+                  "value": 0.0198790120562292
+                }
+              ]
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "row_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "row_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.147151941369345,
+            "cells": [
+              {
+                "key": "PLAU:ENSG00000122861",
+                "line": 18506,
+                "field": 779,
+                "token": "0.147151941369345",
+                "kind": "finite",
+                "value": 0.147151941369345
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.593450236931074,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAU:ENSG00000122861",
+                  "line": 18506,
+                  "field": 779,
+                  "token": "0.593450236931074",
+                  "kind": "finite",
+                  "value": 0.593450236931074
+                }
+              ]
+            }
+          },
+          "PLAUR": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.318526136342045,
+            "cells": [
+              {
+                "key": "PLAUR:ENSG00000011422",
+                "line": 18507,
+                "field": 779,
+                "token": "-0.318526136342045",
+                "kind": "finite",
+                "value": -0.318526136342045
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.20956808778177,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAUR:ENSG00000011422",
+                  "line": 18507,
+                  "field": 779,
+                  "token": "0.20956808778177",
+                  "kind": "finite",
+                  "value": 0.20956808778177
+                }
+              ]
+            }
+          }
+        }
+      },
+      "FOSL2": {
+        "label": "exact",
+        "fc_fields": [
+          780
+        ],
+        "p_fields": [
+          780
+        ],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 11,
+          "ambiguous": 0,
+          "missing": 1
+        },
+        "coefficients": {
+          "CCL2": -0.520147569223928,
+          "CXCL1": 0.719112802316952,
+          "CXCL2": 0.116001931068323,
+          "CXCL3": 0.140727344769788,
+          "CXCL6": -0.0157537204737881,
+          "IL6": -0.209752586163473,
+          "CXCL8": 0.158035838144116,
+          "SERPINE1": -0.0468527004494154,
+          "MMP1": -0.137551963113971,
+          "MMP3": null,
+          "PLAU": 0.0668056229141895,
+          "PLAUR": -0.0440200751739544
+        },
+        "p_values": {
+          "CCL2": 0.0406168315906236,
+          "CXCL1": 0.000688492692776548,
+          "CXCL2": 0.578289969260601,
+          "CXCL3": 0.48767940277809,
+          "CXCL6": 0.67745455681875,
+          "IL6": 0.401827782109915,
+          "CXCL8": 0.438593353329886,
+          "SERPINE1": 0.634526742037672,
+          "MMP1": 0.194930393362149,
+          "MMP3": null,
+          "PLAU": 0.792450449035919,
+          "PLAUR": 0.829505355551078
+        },
+        "signs": {
+          "of": 11,
+          "above": 5,
+          "below": 6,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "11 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 11,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "qualified",
+          "category": "finite",
+          "unique": true,
+          "value": -0.378868549843845,
+          "cells": [
+            {
+              "key": "FOSL2:ENSG00000075426",
+              "line": 12011,
+              "field": 780,
+              "token": "-0.378868549843845",
+              "kind": "finite",
+              "value": -0.378868549843845
+            }
+          ],
+          "p": {
+            "category": "eligible",
+            "paired": true,
+            "value": 0.155650968384771,
+            "unpaired_reason": null,
+            "cells": [
+              {
+                "key": "FOSL2:ENSG00000075426",
+                "line": 12011,
+                "field": 780,
+                "token": "0.155650968384771",
+                "kind": "finite",
+                "value": 0.155650968384771
+              }
+            ]
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.520147569223928,
+            "cells": [
+              {
+                "key": "CCL2:ENSG00000108691",
+                "line": 9007,
+                "field": 780,
+                "token": "-0.520147569223928",
+                "kind": "finite",
+                "value": -0.520147569223928
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0406168315906236,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CCL2:ENSG00000108691",
+                  "line": 9007,
+                  "field": 780,
+                  "token": "0.0406168315906236",
+                  "kind": "finite",
+                  "value": 0.0406168315906236
+                }
+              ]
+            }
+          },
+          "CXCL1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.719112802316952,
+            "cells": [
+              {
+                "key": "CXCL1:ENSG00000163739",
+                "line": 10180,
+                "field": 780,
+                "token": "0.719112802316952",
+                "kind": "finite",
+                "value": 0.719112802316952
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.000688492692776548,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL1:ENSG00000163739",
+                  "line": 10180,
+                  "field": 780,
+                  "token": "0.000688492692776548",
+                  "kind": "finite",
+                  "value": 0.000688492692776548
+                }
+              ]
+            }
+          },
+          "CXCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.116001931068323,
+            "cells": [
+              {
+                "key": "CXCL2:ENSG00000081041",
+                "line": 10186,
+                "field": 780,
+                "token": "0.116001931068323",
+                "kind": "finite",
+                "value": 0.116001931068323
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.578289969260601,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL2:ENSG00000081041",
+                  "line": 10186,
+                  "field": 780,
+                  "token": "0.578289969260601",
+                  "kind": "finite",
+                  "value": 0.578289969260601
+                }
+              ]
+            }
+          },
+          "CXCL3": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.140727344769788,
+            "cells": [
+              {
+                "key": "CXCL3:ENSG00000163734",
+                "line": 10187,
+                "field": 780,
+                "token": "0.140727344769788",
+                "kind": "finite",
+                "value": 0.140727344769788
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.48767940277809,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL3:ENSG00000163734",
+                  "line": 10187,
+                  "field": 780,
+                  "token": "0.48767940277809",
+                  "kind": "finite",
+                  "value": 0.48767940277809
+                }
+              ]
+            }
+          },
+          "CXCL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0157537204737881,
+            "cells": [
+              {
+                "key": "CXCL6:ENSG00000124875",
+                "line": 10189,
+                "field": 780,
+                "token": "-0.0157537204737881",
+                "kind": "finite",
+                "value": -0.0157537204737881
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.67745455681875,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL6:ENSG00000124875",
+                  "line": 10189,
+                  "field": 780,
+                  "token": "0.67745455681875",
+                  "kind": "finite",
+                  "value": 0.67745455681875
+                }
+              ]
+            }
+          },
+          "IL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.209752586163473,
+            "cells": [
+              {
+                "key": "IL6:ENSG00000136244",
+                "line": 13588,
+                "field": 780,
+                "token": "-0.209752586163473",
+                "kind": "finite",
+                "value": -0.209752586163473
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.401827782109915,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "IL6:ENSG00000136244",
+                  "line": 13588,
+                  "field": 780,
+                  "token": "0.401827782109915",
+                  "kind": "finite",
+                  "value": 0.401827782109915
+                }
+              ]
+            }
+          },
+          "CXCL8": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.158035838144116,
+            "cells": [
+              {
+                "key": "CXCL8:ENSG00000169429",
+                "line": 10190,
+                "field": 780,
+                "token": "0.158035838144116",
+                "kind": "finite",
+                "value": 0.158035838144116
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.438593353329886,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL8:ENSG00000169429",
+                  "line": 10190,
+                  "field": 780,
+                  "token": "0.438593353329886",
+                  "kind": "finite",
+                  "value": 0.438593353329886
+                }
+              ]
+            }
+          },
+          "SERPINE1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0468527004494154,
+            "cells": [
+              {
+                "key": "SERPINE1:ENSG00000106366",
+                "line": 20615,
+                "field": 780,
+                "token": "-0.0468527004494154",
+                "kind": "finite",
+                "value": -0.0468527004494154
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.634526742037672,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "SERPINE1:ENSG00000106366",
+                  "line": 20615,
+                  "field": 780,
+                  "token": "0.634526742037672",
+                  "kind": "finite",
+                  "value": 0.634526742037672
+                }
+              ]
+            }
+          },
+          "MMP1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.137551963113971,
+            "cells": [
+              {
+                "key": "MMP1:ENSG00000196611",
+                "line": 16355,
+                "field": 780,
+                "token": "-0.137551963113971",
+                "kind": "finite",
+                "value": -0.137551963113971
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.194930393362149,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "MMP1:ENSG00000196611",
+                  "line": 16355,
+                  "field": 780,
+                  "token": "0.194930393362149",
+                  "kind": "finite",
+                  "value": 0.194930393362149
+                }
+              ]
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "row_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "row_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0668056229141895,
+            "cells": [
+              {
+                "key": "PLAU:ENSG00000122861",
+                "line": 18506,
+                "field": 780,
+                "token": "0.0668056229141895",
+                "kind": "finite",
+                "value": 0.0668056229141895
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.792450449035919,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAU:ENSG00000122861",
+                  "line": 18506,
+                  "field": 780,
+                  "token": "0.792450449035919",
+                  "kind": "finite",
+                  "value": 0.792450449035919
+                }
+              ]
+            }
+          },
+          "PLAUR": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0440200751739544,
+            "cells": [
+              {
+                "key": "PLAUR:ENSG00000011422",
+                "line": 18507,
+                "field": 780,
+                "token": "-0.0440200751739544",
+                "kind": "finite",
+                "value": -0.0440200751739544
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.829505355551078,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAUR:ENSG00000011422",
+                  "line": 18507,
+                  "field": 780,
+                  "token": "0.829505355551078",
+                  "kind": "finite",
+                  "value": 0.829505355551078
+                }
+              ]
+            }
+          }
+        }
+      },
+      "CEBPB": {
+        "label": "absent",
+        "fc_fields": [],
+        "p_fields": [],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 0,
+          "ambiguous": 0,
+          "missing": 12
+        },
+        "coefficients": {
+          "CCL2": null,
+          "CXCL1": null,
+          "CXCL2": null,
+          "CXCL3": null,
+          "CXCL6": null,
+          "IL6": null,
+          "CXCL8": null,
+          "SERPINE1": null,
+          "MMP1": null,
+          "MMP3": null,
+          "PLAU": null,
+          "PLAUR": null
+        },
+        "p_values": {
+          "CCL2": null,
+          "CXCL1": null,
+          "CXCL2": null,
+          "CXCL3": null,
+          "CXCL6": null,
+          "IL6": null,
+          "CXCL8": null,
+          "SERPINE1": null,
+          "MMP1": null,
+          "MMP3": null,
+          "PLAU": null,
+          "PLAUR": null
+        },
+        "signs": {
+          "of": 0,
+          "above": 0,
+          "below": 0,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "0 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 0,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "missing",
+          "category": "label_absent",
+          "unique": false,
+          "value": null,
+          "cells": [],
+          "p": {
+            "category": "label_absent",
+            "paired": false,
+            "value": null,
+            "unpaired_reason": "coefficient slot not uniquely identified",
+            "cells": []
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL1": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL2": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL3": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL6": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "IL6": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "CXCL8": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "SERPINE1": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "MMP1": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAUR": {
+            "status": "missing",
+            "category": "label_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "label_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          }
+        }
+      },
+      "EGR1": {
+        "label": "exact",
+        "fc_fields": [
+          591
+        ],
+        "p_fields": [
+          591
+        ],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 11,
+          "ambiguous": 0,
+          "missing": 1
+        },
+        "coefficients": {
+          "CCL2": 0.124045390695483,
+          "CXCL1": 0.446017393185491,
+          "CXCL2": 0.244661951587809,
+          "CXCL3": 0.38460927878257,
+          "CXCL6": -0.0180179884124706,
+          "IL6": 0.0644702766239368,
+          "CXCL8": 0.0387596123468432,
+          "SERPINE1": 0.16489730604072,
+          "MMP1": -0.0476898790899267,
+          "MMP3": null,
+          "PLAU": 0.339741170283873,
+          "PLAUR": -0.0105615860018466
+        },
+        "p_values": {
+          "CCL2": 0.471623438727251,
+          "CXCL1": 0.0153844577113223,
+          "CXCL2": 0.12446267811209,
+          "CXCL3": 0.0255378936770599,
+          "CXCL6": 0.526216711907838,
+          "IL6": 0.700139304540405,
+          "CXCL8": 0.901455056657972,
+          "SERPINE1": 0.0234315181381472,
+          "MMP1": 0.663193067494289,
+          "MMP3": null,
+          "PLAU": 0.0371173915956695,
+          "PLAUR": 0.947685351427183
+        },
+        "signs": {
+          "of": 11,
+          "above": 8,
+          "below": 3,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "11 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 11,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "qualified",
+          "category": "finite",
+          "unique": true,
+          "value": -0.446277692324539,
+          "cells": [
+            {
+              "key": "EGR1:ENSG00000120738",
+              "line": 11045,
+              "field": 591,
+              "token": "-0.446277692324539",
+              "kind": "finite",
+              "value": -0.446277692324539
+            }
+          ],
+          "p": {
+            "category": "eligible",
+            "paired": true,
+            "value": 0.0249184850271114,
+            "unpaired_reason": null,
+            "cells": [
+              {
+                "key": "EGR1:ENSG00000120738",
+                "line": 11045,
+                "field": 591,
+                "token": "0.0249184850271114",
+                "kind": "finite",
+                "value": 0.0249184850271114
+              }
+            ]
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.124045390695483,
+            "cells": [
+              {
+                "key": "CCL2:ENSG00000108691",
+                "line": 9007,
+                "field": 591,
+                "token": "0.124045390695483",
+                "kind": "finite",
+                "value": 0.124045390695483
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.471623438727251,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CCL2:ENSG00000108691",
+                  "line": 9007,
+                  "field": 591,
+                  "token": "0.471623438727251",
+                  "kind": "finite",
+                  "value": 0.471623438727251
+                }
+              ]
+            }
+          },
+          "CXCL1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.446017393185491,
+            "cells": [
+              {
+                "key": "CXCL1:ENSG00000163739",
+                "line": 10180,
+                "field": 591,
+                "token": "0.446017393185491",
+                "kind": "finite",
+                "value": 0.446017393185491
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0153844577113223,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL1:ENSG00000163739",
+                  "line": 10180,
+                  "field": 591,
+                  "token": "0.0153844577113223",
+                  "kind": "finite",
+                  "value": 0.0153844577113223
+                }
+              ]
+            }
+          },
+          "CXCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.244661951587809,
+            "cells": [
+              {
+                "key": "CXCL2:ENSG00000081041",
+                "line": 10186,
+                "field": 591,
+                "token": "0.244661951587809",
+                "kind": "finite",
+                "value": 0.244661951587809
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.12446267811209,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL2:ENSG00000081041",
+                  "line": 10186,
+                  "field": 591,
+                  "token": "0.12446267811209",
+                  "kind": "finite",
+                  "value": 0.12446267811209
+                }
+              ]
+            }
+          },
+          "CXCL3": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.38460927878257,
+            "cells": [
+              {
+                "key": "CXCL3:ENSG00000163734",
+                "line": 10187,
+                "field": 591,
+                "token": "0.38460927878257",
+                "kind": "finite",
+                "value": 0.38460927878257
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0255378936770599,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL3:ENSG00000163734",
+                  "line": 10187,
+                  "field": 591,
+                  "token": "0.0255378936770599",
+                  "kind": "finite",
+                  "value": 0.0255378936770599
+                }
+              ]
+            }
+          },
+          "CXCL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0180179884124706,
+            "cells": [
+              {
+                "key": "CXCL6:ENSG00000124875",
+                "line": 10189,
+                "field": 591,
+                "token": "-0.0180179884124706",
+                "kind": "finite",
+                "value": -0.0180179884124706
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.526216711907838,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL6:ENSG00000124875",
+                  "line": 10189,
+                  "field": 591,
+                  "token": "0.526216711907838",
+                  "kind": "finite",
+                  "value": 0.526216711907838
+                }
+              ]
+            }
+          },
+          "IL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0644702766239368,
+            "cells": [
+              {
+                "key": "IL6:ENSG00000136244",
+                "line": 13588,
+                "field": 591,
+                "token": "0.0644702766239368",
+                "kind": "finite",
+                "value": 0.0644702766239368
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.700139304540405,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "IL6:ENSG00000136244",
+                  "line": 13588,
+                  "field": 591,
+                  "token": "0.700139304540405",
+                  "kind": "finite",
+                  "value": 0.700139304540405
+                }
+              ]
+            }
+          },
+          "CXCL8": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0387596123468432,
+            "cells": [
+              {
+                "key": "CXCL8:ENSG00000169429",
+                "line": 10190,
+                "field": 591,
+                "token": "0.0387596123468432",
+                "kind": "finite",
+                "value": 0.0387596123468432
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.901455056657972,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL8:ENSG00000169429",
+                  "line": 10190,
+                  "field": 591,
+                  "token": "0.901455056657972",
+                  "kind": "finite",
+                  "value": 0.901455056657972
+                }
+              ]
+            }
+          },
+          "SERPINE1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.16489730604072,
+            "cells": [
+              {
+                "key": "SERPINE1:ENSG00000106366",
+                "line": 20615,
+                "field": 591,
+                "token": "0.16489730604072",
+                "kind": "finite",
+                "value": 0.16489730604072
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0234315181381472,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "SERPINE1:ENSG00000106366",
+                  "line": 20615,
+                  "field": 591,
+                  "token": "0.0234315181381472",
+                  "kind": "finite",
+                  "value": 0.0234315181381472
+                }
+              ]
+            }
+          },
+          "MMP1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0476898790899267,
+            "cells": [
+              {
+                "key": "MMP1:ENSG00000196611",
+                "line": 16355,
+                "field": 591,
+                "token": "-0.0476898790899267",
+                "kind": "finite",
+                "value": -0.0476898790899267
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.663193067494289,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "MMP1:ENSG00000196611",
+                  "line": 16355,
+                  "field": 591,
+                  "token": "0.663193067494289",
+                  "kind": "finite",
+                  "value": 0.663193067494289
+                }
+              ]
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "row_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "row_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.339741170283873,
+            "cells": [
+              {
+                "key": "PLAU:ENSG00000122861",
+                "line": 18506,
+                "field": 591,
+                "token": "0.339741170283873",
+                "kind": "finite",
+                "value": 0.339741170283873
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0371173915956695,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAU:ENSG00000122861",
+                  "line": 18506,
+                  "field": 591,
+                  "token": "0.0371173915956695",
+                  "kind": "finite",
+                  "value": 0.0371173915956695
+                }
+              ]
+            }
+          },
+          "PLAUR": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0105615860018466,
+            "cells": [
+              {
+                "key": "PLAUR:ENSG00000011422",
+                "line": 18507,
+                "field": 591,
+                "token": "-0.0105615860018466",
+                "kind": "finite",
+                "value": -0.0105615860018466
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.947685351427183,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAUR:ENSG00000011422",
+                  "line": 18507,
+                  "field": 591,
+                  "token": "0.947685351427183",
+                  "kind": "finite",
+                  "value": 0.947685351427183
+                }
+              ]
+            }
+          }
+        }
+      },
+      "IRF1": {
+        "label": "exact",
+        "fc_fields": [
+          1008
+        ],
+        "p_fields": [
+          1008
+        ],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 11,
+          "ambiguous": 0,
+          "missing": 1
+        },
+        "coefficients": {
+          "CCL2": 0.235265986810085,
+          "CXCL1": -0.164458319194763,
+          "CXCL2": 0.0349639604272119,
+          "CXCL3": -0.116793520111102,
+          "CXCL6": -0.0170926738112111,
+          "IL6": 0.0257588740710658,
+          "CXCL8": 0.27186549837509,
+          "SERPINE1": 0.0453610122543042,
+          "MMP1": -0.0370367673830482,
+          "MMP3": null,
+          "PLAU": 0.383346294694038,
+          "PLAUR": -0.0395888256150064
+        },
+        "p_values": {
+          "CCL2": 0.18171014149943,
+          "CXCL1": 0.478235115203515,
+          "CXCL2": 0.844350257722261,
+          "CXCL3": 0.502078755654791,
+          "CXCL6": 0.58529309449056,
+          "IL6": 0.897547092208592,
+          "CXCL8": 0.107446127215496,
+          "SERPINE1": 0.559982314916487,
+          "MMP1": 0.751249391281815,
+          "MMP3": null,
+          "PLAU": 0.0278455684181031,
+          "PLAUR": 0.806900690815703
+        },
+        "signs": {
+          "of": 11,
+          "above": 6,
+          "below": 5,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "11 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 11,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "qualified",
+          "category": "finite",
+          "unique": true,
+          "value": -0.389959176648861,
+          "cells": [
+            {
+              "key": "IRF1:ENSG00000125347",
+              "line": 13732,
+              "field": 1008,
+              "token": "-0.389959176648861",
+              "kind": "finite",
+              "value": -0.389959176648861
+            }
+          ],
+          "p": {
+            "category": "eligible",
+            "paired": true,
+            "value": 0.064327434085978,
+            "unpaired_reason": null,
+            "cells": [
+              {
+                "key": "IRF1:ENSG00000125347",
+                "line": 13732,
+                "field": 1008,
+                "token": "0.064327434085978",
+                "kind": "finite",
+                "value": 0.064327434085978
+              }
+            ]
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.235265986810085,
+            "cells": [
+              {
+                "key": "CCL2:ENSG00000108691",
+                "line": 9007,
+                "field": 1008,
+                "token": "0.235265986810085",
+                "kind": "finite",
+                "value": 0.235265986810085
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.18171014149943,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CCL2:ENSG00000108691",
+                  "line": 9007,
+                  "field": 1008,
+                  "token": "0.18171014149943",
+                  "kind": "finite",
+                  "value": 0.18171014149943
+                }
+              ]
+            }
+          },
+          "CXCL1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.164458319194763,
+            "cells": [
+              {
+                "key": "CXCL1:ENSG00000163739",
+                "line": 10180,
+                "field": 1008,
+                "token": "-0.164458319194763",
+                "kind": "finite",
+                "value": -0.164458319194763
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.478235115203515,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL1:ENSG00000163739",
+                  "line": 10180,
+                  "field": 1008,
+                  "token": "0.478235115203515",
+                  "kind": "finite",
+                  "value": 0.478235115203515
+                }
+              ]
+            }
+          },
+          "CXCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0349639604272119,
+            "cells": [
+              {
+                "key": "CXCL2:ENSG00000081041",
+                "line": 10186,
+                "field": 1008,
+                "token": "0.0349639604272119",
+                "kind": "finite",
+                "value": 0.0349639604272119
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.844350257722261,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL2:ENSG00000081041",
+                  "line": 10186,
+                  "field": 1008,
+                  "token": "0.844350257722261",
+                  "kind": "finite",
+                  "value": 0.844350257722261
+                }
+              ]
+            }
+          },
+          "CXCL3": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.116793520111102,
+            "cells": [
+              {
+                "key": "CXCL3:ENSG00000163734",
+                "line": 10187,
+                "field": 1008,
+                "token": "-0.116793520111102",
+                "kind": "finite",
+                "value": -0.116793520111102
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.502078755654791,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL3:ENSG00000163734",
+                  "line": 10187,
+                  "field": 1008,
+                  "token": "0.502078755654791",
+                  "kind": "finite",
+                  "value": 0.502078755654791
+                }
+              ]
+            }
+          },
+          "CXCL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0170926738112111,
+            "cells": [
+              {
+                "key": "CXCL6:ENSG00000124875",
+                "line": 10189,
+                "field": 1008,
+                "token": "-0.0170926738112111",
+                "kind": "finite",
+                "value": -0.0170926738112111
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.58529309449056,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL6:ENSG00000124875",
+                  "line": 10189,
+                  "field": 1008,
+                  "token": "0.58529309449056",
+                  "kind": "finite",
+                  "value": 0.58529309449056
+                }
+              ]
+            }
+          },
+          "IL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0257588740710658,
+            "cells": [
+              {
+                "key": "IL6:ENSG00000136244",
+                "line": 13588,
+                "field": 1008,
+                "token": "0.0257588740710658",
+                "kind": "finite",
+                "value": 0.0257588740710658
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.897547092208592,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "IL6:ENSG00000136244",
+                  "line": 13588,
+                  "field": 1008,
+                  "token": "0.897547092208592",
+                  "kind": "finite",
+                  "value": 0.897547092208592
+                }
+              ]
+            }
+          },
+          "CXCL8": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.27186549837509,
+            "cells": [
+              {
+                "key": "CXCL8:ENSG00000169429",
+                "line": 10190,
+                "field": 1008,
+                "token": "0.27186549837509",
+                "kind": "finite",
+                "value": 0.27186549837509
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.107446127215496,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL8:ENSG00000169429",
+                  "line": 10190,
+                  "field": 1008,
+                  "token": "0.107446127215496",
+                  "kind": "finite",
+                  "value": 0.107446127215496
+                }
+              ]
+            }
+          },
+          "SERPINE1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0453610122543042,
+            "cells": [
+              {
+                "key": "SERPINE1:ENSG00000106366",
+                "line": 20615,
+                "field": 1008,
+                "token": "0.0453610122543042",
+                "kind": "finite",
+                "value": 0.0453610122543042
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.559982314916487,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "SERPINE1:ENSG00000106366",
+                  "line": 20615,
+                  "field": 1008,
+                  "token": "0.559982314916487",
+                  "kind": "finite",
+                  "value": 0.559982314916487
+                }
+              ]
+            }
+          },
+          "MMP1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0370367673830482,
+            "cells": [
+              {
+                "key": "MMP1:ENSG00000196611",
+                "line": 16355,
+                "field": 1008,
+                "token": "-0.0370367673830482",
+                "kind": "finite",
+                "value": -0.0370367673830482
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.751249391281815,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "MMP1:ENSG00000196611",
+                  "line": 16355,
+                  "field": 1008,
+                  "token": "0.751249391281815",
+                  "kind": "finite",
+                  "value": 0.751249391281815
+                }
+              ]
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "row_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "row_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.383346294694038,
+            "cells": [
+              {
+                "key": "PLAU:ENSG00000122861",
+                "line": 18506,
+                "field": 1008,
+                "token": "0.383346294694038",
+                "kind": "finite",
+                "value": 0.383346294694038
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0278455684181031,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAU:ENSG00000122861",
+                  "line": 18506,
+                  "field": 1008,
+                  "token": "0.0278455684181031",
+                  "kind": "finite",
+                  "value": 0.0278455684181031
+                }
+              ]
+            }
+          },
+          "PLAUR": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0395888256150064,
+            "cells": [
+              {
+                "key": "PLAUR:ENSG00000011422",
+                "line": 18507,
+                "field": 1008,
+                "token": "-0.0395888256150064",
+                "kind": "finite",
+                "value": -0.0395888256150064
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.806900690815703,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAUR:ENSG00000011422",
+                  "line": 18507,
+                  "field": 1008,
+                  "token": "0.806900690815703",
+                  "kind": "finite",
+                  "value": 0.806900690815703
+                }
+              ]
+            }
+          }
+        }
+      },
+      "NFKB1": {
+        "label": "exact",
+        "fc_fields": [
+          1325
+        ],
+        "p_fields": [
+          1325
+        ],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 11,
+          "ambiguous": 0,
+          "missing": 1
+        },
+        "coefficients": {
+          "CCL2": -0.126337664297403,
+          "CXCL1": 0.289504656635541,
+          "CXCL2": 0.0452663004391888,
+          "CXCL3": -0.0161424005765982,
+          "CXCL6": 0.0589625828499094,
+          "IL6": 0.282936760961198,
+          "CXCL8": 0.19133112069746,
+          "SERPINE1": -0.0246760714333113,
+          "MMP1": -0.0674034941702683,
+          "MMP3": null,
+          "PLAU": 0.196196089249126,
+          "PLAUR": -0.0506239783050707
+        },
+        "p_values": {
+          "CCL2": 0.413861136219371,
+          "CXCL1": 0.0723865573148548,
+          "CXCL2": 0.715578580152216,
+          "CXCL3": 0.912440070802879,
+          "CXCL6": 0.232361097194698,
+          "IL6": 0.0773443566401728,
+          "CXCL8": 0.247310242978946,
+          "SERPINE1": 0.699344534551637,
+          "MMP1": 0.448220003400039,
+          "MMP3": null,
+          "PLAU": 0.178402338304873,
+          "PLAUR": 0.701825806598479
+        },
+        "signs": {
+          "of": 11,
+          "above": 6,
+          "below": 5,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "11 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 11,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "qualified",
+          "category": "finite",
+          "unique": true,
+          "value": -0.881984305254556,
+          "cells": [
+            {
+              "key": "NFKB1:ENSG00000109320",
+              "line": 17133,
+              "field": 1325,
+              "token": "-0.881984305254556",
+              "kind": "finite",
+              "value": -0.881984305254556
+            }
+          ],
+          "p": {
+            "category": "eligible",
+            "paired": true,
+            "value": 1.97474093171685e-07,
+            "unpaired_reason": null,
+            "cells": [
+              {
+                "key": "NFKB1:ENSG00000109320",
+                "line": 17133,
+                "field": 1325,
+                "token": "1.97474093171685e-07",
+                "kind": "finite",
+                "value": 1.97474093171685e-07
+              }
+            ]
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.126337664297403,
+            "cells": [
+              {
+                "key": "CCL2:ENSG00000108691",
+                "line": 9007,
+                "field": 1325,
+                "token": "-0.126337664297403",
+                "kind": "finite",
+                "value": -0.126337664297403
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.413861136219371,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CCL2:ENSG00000108691",
+                  "line": 9007,
+                  "field": 1325,
+                  "token": "0.413861136219371",
+                  "kind": "finite",
+                  "value": 0.413861136219371
+                }
+              ]
+            }
+          },
+          "CXCL1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.289504656635541,
+            "cells": [
+              {
+                "key": "CXCL1:ENSG00000163739",
+                "line": 10180,
+                "field": 1325,
+                "token": "0.289504656635541",
+                "kind": "finite",
+                "value": 0.289504656635541
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0723865573148548,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL1:ENSG00000163739",
+                  "line": 10180,
+                  "field": 1325,
+                  "token": "0.0723865573148548",
+                  "kind": "finite",
+                  "value": 0.0723865573148548
+                }
+              ]
+            }
+          },
+          "CXCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0452663004391888,
+            "cells": [
+              {
+                "key": "CXCL2:ENSG00000081041",
+                "line": 10186,
+                "field": 1325,
+                "token": "0.0452663004391888",
+                "kind": "finite",
+                "value": 0.0452663004391888
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.715578580152216,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL2:ENSG00000081041",
+                  "line": 10186,
+                  "field": 1325,
+                  "token": "0.715578580152216",
+                  "kind": "finite",
+                  "value": 0.715578580152216
+                }
+              ]
+            }
+          },
+          "CXCL3": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0161424005765982,
+            "cells": [
+              {
+                "key": "CXCL3:ENSG00000163734",
+                "line": 10187,
+                "field": 1325,
+                "token": "-0.0161424005765982",
+                "kind": "finite",
+                "value": -0.0161424005765982
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.912440070802879,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL3:ENSG00000163734",
+                  "line": 10187,
+                  "field": 1325,
+                  "token": "0.912440070802879",
+                  "kind": "finite",
+                  "value": 0.912440070802879
+                }
+              ]
+            }
+          },
+          "CXCL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.0589625828499094,
+            "cells": [
+              {
+                "key": "CXCL6:ENSG00000124875",
+                "line": 10189,
+                "field": 1325,
+                "token": "0.0589625828499094",
+                "kind": "finite",
+                "value": 0.0589625828499094
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.232361097194698,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL6:ENSG00000124875",
+                  "line": 10189,
+                  "field": 1325,
+                  "token": "0.232361097194698",
+                  "kind": "finite",
+                  "value": 0.232361097194698
+                }
+              ]
+            }
+          },
+          "IL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.282936760961198,
+            "cells": [
+              {
+                "key": "IL6:ENSG00000136244",
+                "line": 13588,
+                "field": 1325,
+                "token": "0.282936760961198",
+                "kind": "finite",
+                "value": 0.282936760961198
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0773443566401728,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "IL6:ENSG00000136244",
+                  "line": 13588,
+                  "field": 1325,
+                  "token": "0.0773443566401728",
+                  "kind": "finite",
+                  "value": 0.0773443566401728
+                }
+              ]
+            }
+          },
+          "CXCL8": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.19133112069746,
+            "cells": [
+              {
+                "key": "CXCL8:ENSG00000169429",
+                "line": 10190,
+                "field": 1325,
+                "token": "0.19133112069746",
+                "kind": "finite",
+                "value": 0.19133112069746
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.247310242978946,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL8:ENSG00000169429",
+                  "line": 10190,
+                  "field": 1325,
+                  "token": "0.247310242978946",
+                  "kind": "finite",
+                  "value": 0.247310242978946
+                }
+              ]
+            }
+          },
+          "SERPINE1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0246760714333113,
+            "cells": [
+              {
+                "key": "SERPINE1:ENSG00000106366",
+                "line": 20615,
+                "field": 1325,
+                "token": "-0.0246760714333113",
+                "kind": "finite",
+                "value": -0.0246760714333113
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.699344534551637,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "SERPINE1:ENSG00000106366",
+                  "line": 20615,
+                  "field": 1325,
+                  "token": "0.699344534551637",
+                  "kind": "finite",
+                  "value": 0.699344534551637
+                }
+              ]
+            }
+          },
+          "MMP1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0674034941702683,
+            "cells": [
+              {
+                "key": "MMP1:ENSG00000196611",
+                "line": 16355,
+                "field": 1325,
+                "token": "-0.0674034941702683",
+                "kind": "finite",
+                "value": -0.0674034941702683
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.448220003400039,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "MMP1:ENSG00000196611",
+                  "line": 16355,
+                  "field": 1325,
+                  "token": "0.448220003400039",
+                  "kind": "finite",
+                  "value": 0.448220003400039
+                }
+              ]
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "row_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "row_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.196196089249126,
+            "cells": [
+              {
+                "key": "PLAU:ENSG00000122861",
+                "line": 18506,
+                "field": 1325,
+                "token": "0.196196089249126",
+                "kind": "finite",
+                "value": 0.196196089249126
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.178402338304873,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAU:ENSG00000122861",
+                  "line": 18506,
+                  "field": 1325,
+                  "token": "0.178402338304873",
+                  "kind": "finite",
+                  "value": 0.178402338304873
+                }
+              ]
+            }
+          },
+          "PLAUR": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0506239783050707,
+            "cells": [
+              {
+                "key": "PLAUR:ENSG00000011422",
+                "line": 18507,
+                "field": 1325,
+                "token": "-0.0506239783050707",
+                "kind": "finite",
+                "value": -0.0506239783050707
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.701825806598479,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAUR:ENSG00000011422",
+                  "line": 18507,
+                  "field": 1325,
+                  "token": "0.701825806598479",
+                  "kind": "finite",
+                  "value": 0.701825806598479
+                }
+              ]
+            }
+          }
+        }
+      },
+      "RELA": {
+        "label": "exact",
+        "fc_fields": [
+          1685
+        ],
+        "p_fields": [
+          1685
+        ],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 11,
+          "ambiguous": 0,
+          "missing": 1
+        },
+        "coefficients": {
+          "CCL2": -0.334730647780544,
+          "CXCL1": -0.272084738473259,
+          "CXCL2": -0.116342598204516,
+          "CXCL3": -0.165705703447534,
+          "CXCL6": -0.0105221794491335,
+          "IL6": 0.052524325744332,
+          "CXCL8": -0.119392820748372,
+          "SERPINE1": 0.100138698202919,
+          "MMP1": -0.139188432617288,
+          "MMP3": null,
+          "PLAU": 0.179845201275346,
+          "PLAUR": -0.230046163995491
+        },
+        "p_values": {
+          "CCL2": 0.11696195366295,
+          "CXCL1": 0.227291296712516,
+          "CXCL2": 0.510516169420023,
+          "CXCL3": 0.367411335332409,
+          "CXCL6": 0.684505565812215,
+          "IL6": 0.784143552420153,
+          "CXCL8": 0.599184662034093,
+          "SERPINE1": 0.223851761380878,
+          "MMP1": 0.136360857926939,
+          "MMP3": null,
+          "PLAU": 0.360185063359887,
+          "PLAUR": 0.200259413039596
+        },
+        "signs": {
+          "of": 11,
+          "above": 3,
+          "below": 8,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "11 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 11,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "qualified",
+          "category": "finite",
+          "unique": true,
+          "value": -0.546139788540429,
+          "cells": [
+            {
+              "key": "RELA:ENSG00000173039",
+              "line": 19715,
+              "field": 1685,
+              "token": "-0.546139788540429",
+              "kind": "finite",
+              "value": -0.546139788540429
+            }
+          ],
+          "p": {
+            "category": "eligible",
+            "paired": true,
+            "value": 0.0143616368035,
+            "unpaired_reason": null,
+            "cells": [
+              {
+                "key": "RELA:ENSG00000173039",
+                "line": 19715,
+                "field": 1685,
+                "token": "0.0143616368035",
+                "kind": "finite",
+                "value": 0.0143616368035
+              }
+            ]
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.334730647780544,
+            "cells": [
+              {
+                "key": "CCL2:ENSG00000108691",
+                "line": 9007,
+                "field": 1685,
+                "token": "-0.334730647780544",
+                "kind": "finite",
+                "value": -0.334730647780544
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.11696195366295,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CCL2:ENSG00000108691",
+                  "line": 9007,
+                  "field": 1685,
+                  "token": "0.11696195366295",
+                  "kind": "finite",
+                  "value": 0.11696195366295
+                }
+              ]
+            }
+          },
+          "CXCL1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.272084738473259,
+            "cells": [
+              {
+                "key": "CXCL1:ENSG00000163739",
+                "line": 10180,
+                "field": 1685,
+                "token": "-0.272084738473259",
+                "kind": "finite",
+                "value": -0.272084738473259
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.227291296712516,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL1:ENSG00000163739",
+                  "line": 10180,
+                  "field": 1685,
+                  "token": "0.227291296712516",
+                  "kind": "finite",
+                  "value": 0.227291296712516
+                }
+              ]
+            }
+          },
+          "CXCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.116342598204516,
+            "cells": [
+              {
+                "key": "CXCL2:ENSG00000081041",
+                "line": 10186,
+                "field": 1685,
+                "token": "-0.116342598204516",
+                "kind": "finite",
+                "value": -0.116342598204516
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.510516169420023,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL2:ENSG00000081041",
+                  "line": 10186,
+                  "field": 1685,
+                  "token": "0.510516169420023",
+                  "kind": "finite",
+                  "value": 0.510516169420023
+                }
+              ]
+            }
+          },
+          "CXCL3": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.165705703447534,
+            "cells": [
+              {
+                "key": "CXCL3:ENSG00000163734",
+                "line": 10187,
+                "field": 1685,
+                "token": "-0.165705703447534",
+                "kind": "finite",
+                "value": -0.165705703447534
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.367411335332409,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL3:ENSG00000163734",
+                  "line": 10187,
+                  "field": 1685,
+                  "token": "0.367411335332409",
+                  "kind": "finite",
+                  "value": 0.367411335332409
+                }
+              ]
+            }
+          },
+          "CXCL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0105221794491335,
+            "cells": [
+              {
+                "key": "CXCL6:ENSG00000124875",
+                "line": 10189,
+                "field": 1685,
+                "token": "-0.0105221794491335",
+                "kind": "finite",
+                "value": -0.0105221794491335
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.684505565812215,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL6:ENSG00000124875",
+                  "line": 10189,
+                  "field": 1685,
+                  "token": "0.684505565812215",
+                  "kind": "finite",
+                  "value": 0.684505565812215
+                }
+              ]
+            }
+          },
+          "IL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.052524325744332,
+            "cells": [
+              {
+                "key": "IL6:ENSG00000136244",
+                "line": 13588,
+                "field": 1685,
+                "token": "0.052524325744332",
+                "kind": "finite",
+                "value": 0.052524325744332
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.784143552420153,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "IL6:ENSG00000136244",
+                  "line": 13588,
+                  "field": 1685,
+                  "token": "0.784143552420153",
+                  "kind": "finite",
+                  "value": 0.784143552420153
+                }
+              ]
+            }
+          },
+          "CXCL8": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.119392820748372,
+            "cells": [
+              {
+                "key": "CXCL8:ENSG00000169429",
+                "line": 10190,
+                "field": 1685,
+                "token": "-0.119392820748372",
+                "kind": "finite",
+                "value": -0.119392820748372
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.599184662034093,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL8:ENSG00000169429",
+                  "line": 10190,
+                  "field": 1685,
+                  "token": "0.599184662034093",
+                  "kind": "finite",
+                  "value": 0.599184662034093
+                }
+              ]
+            }
+          },
+          "SERPINE1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.100138698202919,
+            "cells": [
+              {
+                "key": "SERPINE1:ENSG00000106366",
+                "line": 20615,
+                "field": 1685,
+                "token": "0.100138698202919",
+                "kind": "finite",
+                "value": 0.100138698202919
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.223851761380878,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "SERPINE1:ENSG00000106366",
+                  "line": 20615,
+                  "field": 1685,
+                  "token": "0.223851761380878",
+                  "kind": "finite",
+                  "value": 0.223851761380878
+                }
+              ]
+            }
+          },
+          "MMP1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.139188432617288,
+            "cells": [
+              {
+                "key": "MMP1:ENSG00000196611",
+                "line": 16355,
+                "field": 1685,
+                "token": "-0.139188432617288",
+                "kind": "finite",
+                "value": -0.139188432617288
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.136360857926939,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "MMP1:ENSG00000196611",
+                  "line": 16355,
+                  "field": 1685,
+                  "token": "0.136360857926939",
+                  "kind": "finite",
+                  "value": 0.136360857926939
+                }
+              ]
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "row_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "row_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.179845201275346,
+            "cells": [
+              {
+                "key": "PLAU:ENSG00000122861",
+                "line": 18506,
+                "field": 1685,
+                "token": "0.179845201275346",
+                "kind": "finite",
+                "value": 0.179845201275346
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.360185063359887,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAU:ENSG00000122861",
+                  "line": 18506,
+                  "field": 1685,
+                  "token": "0.360185063359887",
+                  "kind": "finite",
+                  "value": 0.360185063359887
+                }
+              ]
+            }
+          },
+          "PLAUR": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.230046163995491,
+            "cells": [
+              {
+                "key": "PLAUR:ENSG00000011422",
+                "line": 18507,
+                "field": 1685,
+                "token": "-0.230046163995491",
+                "kind": "finite",
+                "value": -0.230046163995491
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.200259413039596,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAUR:ENSG00000011422",
+                  "line": 18507,
+                  "field": 1685,
+                  "token": "0.200259413039596",
+                  "kind": "finite",
+                  "value": 0.200259413039596
+                }
+              ]
+            }
+          }
+        }
+      },
+      "STAT3": {
+        "label": "exact",
+        "fc_fields": [
+          1965
+        ],
+        "p_fields": [
+          1965
+        ],
+        "complete": false,
+        "possible": false,
+        "denominators": {
+          "outcomes": 12,
+          "qualified": 11,
+          "ambiguous": 0,
+          "missing": 1
+        },
+        "coefficients": {
+          "CCL2": -0.165392346473751,
+          "CXCL1": 0.379306682423838,
+          "CXCL2": -0.179678489827122,
+          "CXCL3": -0.0283109642663283,
+          "CXCL6": -0.0140600711826226,
+          "IL6": -0.795501603040036,
+          "CXCL8": 0.908460655736985,
+          "SERPINE1": 0.1429171033021,
+          "MMP1": -0.00282961199426059,
+          "MMP3": null,
+          "PLAU": 0.238323538001909,
+          "PLAUR": -0.197097926391139
+        },
+        "p_values": {
+          "CCL2": 0.458352551507986,
+          "CXCL1": 0.0876036912807675,
+          "CXCL2": 0.293263815719342,
+          "CXCL3": 0.87928961050765,
+          "CXCL6": 0.702988655614261,
+          "IL6": 0.000146647931505269,
+          "CXCL8": 1.44204477233649e-05,
+          "SERPINE1": 0.097984784351482,
+          "MMP1": 0.972737601896624,
+          "MMP3": null,
+          "PLAU": 0.252728458506871,
+          "PLAUR": 0.306889500292441
+        },
+        "signs": {
+          "of": 11,
+          "above": 4,
+          "below": 7,
+          "equal": 0
+        },
+        "mean": null,
+        "mean_unavailable": "11 of 12 coefficients qualify",
+        "p_coverage": {
+          "eligible": 11,
+          "of": 12,
+          "complete": false
+        },
+        "self_rna": {
+          "status": "qualified",
+          "category": "finite",
+          "unique": true,
+          "value": -0.702694859420607,
+          "cells": [
+            {
+              "key": "STAT3:ENSG00000168610",
+              "line": 21825,
+              "field": 1965,
+              "token": "-0.702694859420607",
+              "kind": "finite",
+              "value": -0.702694859420607
+            }
+          ],
+          "p": {
+            "category": "eligible",
+            "paired": true,
+            "value": 0.000475170790486795,
+            "unpaired_reason": null,
+            "cells": [
+              {
+                "key": "STAT3:ENSG00000168610",
+                "line": 21825,
+                "field": 1965,
+                "token": "0.000475170790486795",
+                "kind": "finite",
+                "value": 0.000475170790486795
+              }
+            ]
+          }
+        },
+        "components": {
+          "CCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.165392346473751,
+            "cells": [
+              {
+                "key": "CCL2:ENSG00000108691",
+                "line": 9007,
+                "field": 1965,
+                "token": "-0.165392346473751",
+                "kind": "finite",
+                "value": -0.165392346473751
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.458352551507986,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CCL2:ENSG00000108691",
+                  "line": 9007,
+                  "field": 1965,
+                  "token": "0.458352551507986",
+                  "kind": "finite",
+                  "value": 0.458352551507986
+                }
+              ]
+            }
+          },
+          "CXCL1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.379306682423838,
+            "cells": [
+              {
+                "key": "CXCL1:ENSG00000163739",
+                "line": 10180,
+                "field": 1965,
+                "token": "0.379306682423838",
+                "kind": "finite",
+                "value": 0.379306682423838
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.0876036912807675,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL1:ENSG00000163739",
+                  "line": 10180,
+                  "field": 1965,
+                  "token": "0.0876036912807675",
+                  "kind": "finite",
+                  "value": 0.0876036912807675
+                }
+              ]
+            }
+          },
+          "CXCL2": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.179678489827122,
+            "cells": [
+              {
+                "key": "CXCL2:ENSG00000081041",
+                "line": 10186,
+                "field": 1965,
+                "token": "-0.179678489827122",
+                "kind": "finite",
+                "value": -0.179678489827122
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.293263815719342,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL2:ENSG00000081041",
+                  "line": 10186,
+                  "field": 1965,
+                  "token": "0.293263815719342",
+                  "kind": "finite",
+                  "value": 0.293263815719342
+                }
+              ]
+            }
+          },
+          "CXCL3": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0283109642663283,
+            "cells": [
+              {
+                "key": "CXCL3:ENSG00000163734",
+                "line": 10187,
+                "field": 1965,
+                "token": "-0.0283109642663283",
+                "kind": "finite",
+                "value": -0.0283109642663283
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.87928961050765,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL3:ENSG00000163734",
+                  "line": 10187,
+                  "field": 1965,
+                  "token": "0.87928961050765",
+                  "kind": "finite",
+                  "value": 0.87928961050765
+                }
+              ]
+            }
+          },
+          "CXCL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.0140600711826226,
+            "cells": [
+              {
+                "key": "CXCL6:ENSG00000124875",
+                "line": 10189,
+                "field": 1965,
+                "token": "-0.0140600711826226",
+                "kind": "finite",
+                "value": -0.0140600711826226
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.702988655614261,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL6:ENSG00000124875",
+                  "line": 10189,
+                  "field": 1965,
+                  "token": "0.702988655614261",
+                  "kind": "finite",
+                  "value": 0.702988655614261
+                }
+              ]
+            }
+          },
+          "IL6": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.795501603040036,
+            "cells": [
+              {
+                "key": "IL6:ENSG00000136244",
+                "line": 13588,
+                "field": 1965,
+                "token": "-0.795501603040036",
+                "kind": "finite",
+                "value": -0.795501603040036
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.000146647931505269,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "IL6:ENSG00000136244",
+                  "line": 13588,
+                  "field": 1965,
+                  "token": "0.000146647931505269",
+                  "kind": "finite",
+                  "value": 0.000146647931505269
+                }
+              ]
+            }
+          },
+          "CXCL8": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.908460655736985,
+            "cells": [
+              {
+                "key": "CXCL8:ENSG00000169429",
+                "line": 10190,
+                "field": 1965,
+                "token": "0.908460655736985",
+                "kind": "finite",
+                "value": 0.908460655736985
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 1.44204477233649e-05,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "CXCL8:ENSG00000169429",
+                  "line": 10190,
+                  "field": 1965,
+                  "token": "1.44204477233649e-05",
+                  "kind": "finite",
+                  "value": 1.44204477233649e-05
+                }
+              ]
+            }
+          },
+          "SERPINE1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.1429171033021,
+            "cells": [
+              {
+                "key": "SERPINE1:ENSG00000106366",
+                "line": 20615,
+                "field": 1965,
+                "token": "0.1429171033021",
+                "kind": "finite",
+                "value": 0.1429171033021
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.097984784351482,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "SERPINE1:ENSG00000106366",
+                  "line": 20615,
+                  "field": 1965,
+                  "token": "0.097984784351482",
+                  "kind": "finite",
+                  "value": 0.097984784351482
+                }
+              ]
+            }
+          },
+          "MMP1": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.00282961199426059,
+            "cells": [
+              {
+                "key": "MMP1:ENSG00000196611",
+                "line": 16355,
+                "field": 1965,
+                "token": "-0.00282961199426059",
+                "kind": "finite",
+                "value": -0.00282961199426059
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.972737601896624,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "MMP1:ENSG00000196611",
+                  "line": 16355,
+                  "field": 1965,
+                  "token": "0.972737601896624",
+                  "kind": "finite",
+                  "value": 0.972737601896624
+                }
+              ]
+            }
+          },
+          "MMP3": {
+            "status": "missing",
+            "category": "row_absent",
+            "unique": false,
+            "value": null,
+            "cells": [],
+            "p": {
+              "category": "row_absent",
+              "paired": false,
+              "value": null,
+              "unpaired_reason": "coefficient slot not uniquely identified",
+              "cells": []
+            }
+          },
+          "PLAU": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": 0.238323538001909,
+            "cells": [
+              {
+                "key": "PLAU:ENSG00000122861",
+                "line": 18506,
+                "field": 1965,
+                "token": "0.238323538001909",
+                "kind": "finite",
+                "value": 0.238323538001909
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.252728458506871,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAU:ENSG00000122861",
+                  "line": 18506,
+                  "field": 1965,
+                  "token": "0.252728458506871",
+                  "kind": "finite",
+                  "value": 0.252728458506871
+                }
+              ]
+            }
+          },
+          "PLAUR": {
+            "status": "qualified",
+            "category": "finite",
+            "unique": true,
+            "value": -0.197097926391139,
+            "cells": [
+              {
+                "key": "PLAUR:ENSG00000011422",
+                "line": 18507,
+                "field": 1965,
+                "token": "-0.197097926391139",
+                "kind": "finite",
+                "value": -0.197097926391139
+              }
+            ],
+            "p": {
+              "category": "eligible",
+              "paired": true,
+              "value": 0.306889500292441,
+              "unpaired_reason": null,
+              "cells": [
+                {
+                  "key": "PLAUR:ENSG00000011422",
+                  "line": 18507,
+                  "field": 1965,
+                  "token": "0.306889500292441",
+                  "kind": "finite",
+                  "value": 0.306889500292441
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "bounds": {
+      "lower": 0,
+      "upper": 0,
+      "of": 11,
+      "complete": [],
+      "unresolved": [],
+      "incomplete": [
+        "JUN",
+        "FOS",
+        "FOSL1",
+        "FOSL2",
+        "EGR1",
+        "IRF1",
+        "NFKB1",
+        "RELA",
+        "STAT3"
+      ],
+      "ineligible_absent_label": [
+        "JUNB",
+        "CEBPB"
+      ],
+      "repeated_label": []
+    },
+    "slot_categories": {
+      "coefficient": {
+        "label_absent": 24,
+        "finite": 99,
+        "row_absent": 9
+      },
+      "p": {
+        "label_absent": 24,
+        "eligible": 99,
+        "row_absent": 9
+      }
+    },
+    "p_coverage": {
+      "valid": true,
+      "reasons": [],
+      "cross_file": {
+        "labels_identical": true,
+        "row_keys_identical": true,
+        "row_numbers_identical": true,
+        "rows": {
+          "fc": 25054,
+          "p": 25054
+        },
+        "keys_only_fc": {
+          "count": 0,
+          "first": []
+        },
+        "keys_only_p": {
+          "count": 0,
+          "first": []
+        }
+      },
+      "paired_eligible": 99,
+      "complete_targets": [],
+      "out_of_range": [],
+      "fc_only": [],
+      "p_only": []
+    }
+  }
+}

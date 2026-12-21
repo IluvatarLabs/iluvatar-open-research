@@ -1,0 +1,1589 @@
+{
+  "iteration": 79,
+  "batch": "batch_079",
+  "status": "completed",
+  "seeds": [],
+  "runs": 1,
+  "inputs": {
+    "targets": {
+      "path": "data/runs/iteration_079/sources/intended_titles.json",
+      "bytes": 7591,
+      "sha256": "631005a2af35855618c1b1942ab72cbb63840908efd0f0b1f535c4752be7427e",
+      "expected_sha256": "631005a2af35855618c1b1942ab72cbb63840908efd0f0b1f535c4752be7427e"
+    },
+    "title_decisions": {
+      "path": "data/runs/iteration_079/sources/title_adjudication.tsv",
+      "bytes": 5299,
+      "sha256": "377299d34f7c2dd702711e3632cfb9c4f0c42095a145d112d710d6f378c128d1",
+      "expected_sha256": "377299d34f7c2dd702711e3632cfb9c4f0c42095a145d112d710d6f378c128d1"
+    },
+    "doi_registry": {
+      "path": "data/runs/iteration_079/sources/manuscript_doi_records.json",
+      "bytes": 286328,
+      "sha256": "0836434d09007897ce872f4b606df34b50cd7d7bc9ddf3aead4daf281f1e8b09",
+      "expected_sha256": "0836434d09007897ce872f4b606df34b50cd7d7bc9ddf3aead4daf281f1e8b09"
+    },
+    "pmid_registry": {
+      "path": "data/runs/iteration_079/sources/manuscript_pmid_records.json",
+      "bytes": 327568,
+      "sha256": "e75f2a8e59a816bced8f7274d0ed3caef87573e19871ab2f911f2eee4688432b",
+      "expected_sha256": "e75f2a8e59a816bced8f7274d0ed3caef87573e19871ab2f911f2eee4688432b"
+    },
+    "original": {
+      "path": "data/runs/iteration_079/sources/manuscript_before.md",
+      "bytes": 73949,
+      "sha256": "848ad9e4d18ddb6682b6f473ad7563253bbcfa56b315995b87f5185671b4fd56",
+      "expected_sha256": "848ad9e4d18ddb6682b6f473ad7563253bbcfa56b315995b87f5185671b4fd56"
+    },
+    "proposed": {
+      "path": "data/runs/iteration_079/sources/verified_bibliography.md",
+      "bytes": 5778,
+      "sha256": "08a68bf29bbaa10de41e1989c17eee40ee29393c6e343f7d33c2fd353a02daba",
+      "expected_sha256": "08a68bf29bbaa10de41e1989c17eee40ee29393c6e343f7d33c2fd353a02daba"
+    },
+    "gtex_request": {
+      "path": "data/runs/iteration_079/sources/gtex_junb_query.json",
+      "bytes": 209,
+      "sha256": "5f6d8c97f8a917d6f4065a249f9f229afdd41abeebd0111eeafa01b4ca019b30",
+      "expected_sha256": "5f6d8c97f8a917d6f4065a249f9f229afdd41abeebd0111eeafa01b4ca019b30"
+    },
+    "gtex_contract": {
+      "path": "data/runs/iteration_079/sources/gtex_endpoint_contract.json",
+      "bytes": 3084,
+      "sha256": "ff75cf71b1b6b5401c4d8f9c90d6ecad1d65c6145e7ed1bd124df53645b04e03",
+      "expected_sha256": "ff75cf71b1b6b5401c4d8f9c90d6ecad1d65c6145e7ed1bd124df53645b04e03"
+    },
+    "gtex_response": {
+      "path": "data/runs/iteration_079/sources/gtex_junb_muscle_v8.json",
+      "bytes": 3382,
+      "sha256": "cd8ff86d51eec6c960745147bdb0a7fed3c226158af1ff5426f3b8d92795bc5c",
+      "expected_sha256": "cd8ff86d51eec6c960745147bdb0a7fed3c226158af1ff5426f3b8d92795bc5c"
+    }
+  },
+  "exp_079_reference_identity": {
+    "status": "completed",
+    "decision": {
+      "original": "correction need verified",
+      "proposed": "identifier readiness supported",
+      "two_field_correction_difference": {
+        "correct_fields": {
+          "original": 46,
+          "proposed": 54,
+          "difference": 8
+        },
+        "rows_both_correct": {
+          "original": 21,
+          "proposed": 27,
+          "difference": 6
+        },
+        "slots_changed": [
+          9,
+          13,
+          14,
+          16,
+          21,
+          22
+        ]
+      }
+    },
+    "slots": 27,
+    "registry": {
+      "doi_return_records": 27,
+      "pmid_return_records": 32,
+      "distinct_med_records": 34,
+      "ambiguous_dois": [],
+      "intended_slots_without_matching_record": []
+    },
+    "editions": {
+      "original": {
+        "status": "valid",
+        "invalid": [],
+        "summary": {
+          "references": 27,
+          "rows_classified": 27,
+          "fields_possible": 54,
+          "populated": {
+            "doi": 27,
+            "pmid": 26
+          },
+          "correct": {
+            "doi": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              14,
+              15,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "pmid": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              10,
+              11,
+              12,
+              15,
+              17,
+              18,
+              19,
+              20,
+              23,
+              24,
+              25,
+              26,
+              27
+            ]
+          },
+          "wrong": {
+            "doi": [
+              13,
+              16
+            ],
+            "pmid": [
+              9,
+              13,
+              16,
+              21,
+              22
+            ]
+          },
+          "absent": {
+            "doi": [],
+            "pmid": [
+              14
+            ]
+          },
+          "unresolved": {
+            "doi": [],
+            "pmid": []
+          },
+          "rows_with_any_wrong_supplied": [
+            9,
+            13,
+            16,
+            21,
+            22
+          ],
+          "rows_both_correct": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            15,
+            17,
+            18,
+            19,
+            20,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "correct_fields": 46
+        },
+        "rows": [
+          {
+            "slot": 1,
+            "intended_pmid": "30312372",
+            "intended_doi": "10.1093/ageing/afy169",
+            "doi": {
+              "printed": "10.1093/ageing/afy169",
+              "resolved_pmid": "30312372",
+              "resolved_doi": "10.1093/ageing/afy169",
+              "resolved_title": "Sarcopenia: revised European consensus on definition and diagnosis.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "30312372",
+              "resolved_pmid": "30312372",
+              "resolved_doi": "10.1093/ageing/afy169",
+              "resolved_title": "Sarcopenia: revised European consensus on definition and diagnosis.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 2,
+            "intended_pmid": "31091443",
+            "intended_doi": "10.1016/j.celrep.2019.04.074",
+            "doi": {
+              "printed": "10.1016/j.celrep.2019.04.074",
+              "resolved_pmid": "31091443",
+              "resolved_doi": "10.1016/j.celrep.2019.04.074",
+              "resolved_title": "Mesenchymal Stromal Cells Are Required for Regeneration and Homeostatic Maintenance of Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "31091443",
+              "resolved_pmid": "31091443",
+              "resolved_doi": "10.1016/j.celrep.2019.04.074",
+              "resolved_title": "Mesenchymal Stromal Cells Are Required for Regeneration and Homeostatic Maintenance of Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 3,
+            "intended_pmid": "26248268",
+            "intended_doi": "10.1038/nm.3918",
+            "doi": {
+              "printed": "10.1038/nm.3918",
+              "resolved_pmid": "26248268",
+              "resolved_doi": "10.1038/nm.3918",
+              "resolved_title": "The central role of muscle stem cells in regenerative failure with aging.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "26248268",
+              "resolved_pmid": "26248268",
+              "resolved_doi": "10.1038/nm.3918",
+              "resolved_title": "The central role of muscle stem cells in regenerative failure with aging.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 4,
+            "intended_pmid": "36544018",
+            "intended_doi": "10.1038/s41586-022-05535-x",
+            "doi": {
+              "printed": "10.1038/s41586-022-05535-x",
+              "resolved_pmid": "36544018",
+              "resolved_doi": "10.1038/s41586-022-05535-x",
+              "resolved_title": "Senescence atlas reveals an aged-like inflamed niche that blunts muscle regeneration.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "36544018",
+              "resolved_pmid": "36544018",
+              "resolved_doi": "10.1038/s41586-022-05535-x",
+              "resolved_title": "Senescence atlas reveals an aged-like inflamed niche that blunts muscle regeneration.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 5,
+            "intended_pmid": "38649488",
+            "intended_doi": "10.1038/s41586-024-07348-6",
+            "doi": {
+              "printed": "10.1038/s41586-024-07348-6",
+              "resolved_pmid": "38649488",
+              "resolved_doi": "10.1038/s41586-024-07348-6",
+              "resolved_title": "Multimodal cell atlas of the ageing human skeletal muscle.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "38649488",
+              "resolved_pmid": "38649488",
+              "resolved_doi": "10.1038/s41586-024-07348-6",
+              "resolved_title": "Multimodal cell atlas of the ageing human skeletal muscle.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 6,
+            "intended_pmid": "38622407",
+            "intended_doi": "10.1038/s43587-024-00613-3",
+            "doi": {
+              "printed": "10.1038/s43587-024-00613-3",
+              "resolved_pmid": "38622407",
+              "resolved_doi": "10.1038/s43587-024-00613-3",
+              "resolved_title": "Human skeletal muscle aging atlas.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "38622407",
+              "resolved_pmid": "38622407",
+              "resolved_doi": "10.1038/s43587-024-00613-3",
+              "resolved_title": "Human skeletal muscle aging atlas.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 7,
+            "intended_pmid": "26053624",
+            "intended_doi": "10.1038/nm.3869",
+            "doi": {
+              "printed": "10.1038/nm.3869",
+              "resolved_pmid": "26053624",
+              "resolved_doi": "10.1038/nm.3869",
+              "resolved_title": "Nilotinib reduces muscle fibrosis in chronic muscle injury by promoting TNF-mediated apoptosis of fibro/adipogenic progenitors.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "26053624",
+              "resolved_pmid": "26053624",
+              "resolved_doi": "10.1038/nm.3869",
+              "resolved_title": "Nilotinib reduces muscle fibrosis in chronic muscle injury by promoting TNF-mediated apoptosis of fibro/adipogenic progenitors.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 8,
+            "intended_pmid": "14668816",
+            "intended_doi": "10.1038/nrc1209",
+            "doi": {
+              "printed": "10.1038/nrc1209",
+              "resolved_pmid": "14668816",
+              "resolved_doi": "10.1038/nrc1209",
+              "resolved_title": "AP-1: a double-edged sword in tumorigenesis.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "14668816",
+              "resolved_pmid": "14668816",
+              "resolved_doi": "10.1038/nrc1209",
+              "resolved_title": "AP-1: a double-edged sword in tumorigenesis.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 9,
+            "intended_pmid": "28475885",
+            "intended_doi": "10.1016/j.stem.2017.04.011",
+            "doi": {
+              "printed": "10.1016/j.stem.2017.04.011",
+              "resolved_pmid": "28475885",
+              "resolved_doi": "10.1016/j.stem.2017.04.011",
+              "resolved_title": "Proteostatic and Metabolic Control of Stemness.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "28475883",
+              "resolved_pmid": "28475883",
+              "resolved_doi": "10.1016/j.stem.2017.04.010",
+              "resolved_title": "Are Perivascular Adipocyte Progenitors Mural Cells or Adventitial Fibroblasts?",
+              "disposition": "wrong"
+            },
+            "any_wrong_supplied": true,
+            "both_correct": false
+          },
+          {
+            "slot": 10,
+            "intended_pmid": "32514071",
+            "intended_doi": "10.1038/s41556-020-0529-5",
+            "doi": {
+              "printed": "10.1038/s41556-020-0529-5",
+              "resolved_pmid": "32514071",
+              "resolved_doi": "10.1038/s41556-020-0529-5",
+              "resolved_title": "AP-1 imprints a reversible transcriptional programme of senescent cells.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "32514071",
+              "resolved_pmid": "32514071",
+              "resolved_doi": "10.1038/s41556-020-0529-5",
+              "resolved_title": "AP-1 imprints a reversible transcriptional programme of senescent cells.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 11,
+            "intended_pmid": "39919738",
+            "intended_doi": "10.1016/j.cmet.2024.12.011",
+            "doi": {
+              "printed": "10.1016/j.cmet.2024.12.011",
+              "resolved_pmid": "39919738",
+              "resolved_doi": "10.1016/j.cmet.2024.12.011",
+              "resolved_title": "Cellular deconstruction of the human skeletal muscle microenvironment identifies an exercise-induced histaminergic crosstalk.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "39919738",
+              "resolved_pmid": "39919738",
+              "resolved_doi": "10.1016/j.cmet.2024.12.011",
+              "resolved_title": "Cellular deconstruction of the human skeletal muscle microenvironment identifies an exercise-induced histaminergic crosstalk.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 12,
+            "intended_pmid": "38484130",
+            "intended_doi": "10.1164/rccm.202310-1907oc",
+            "doi": {
+              "printed": "10.1164/rccm.202310-1907oc",
+              "resolved_pmid": "38484130",
+              "resolved_doi": "10.1164/rccm.202310-1907oc",
+              "resolved_title": "Phase 2, Double-Blind, Placebo-controlled Trial of a c-Jun N-Terminal Kinase Inhibitor in Idiopathic Pulmonary Fibrosis.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "38484130",
+              "resolved_pmid": "38484130",
+              "resolved_doi": "10.1164/rccm.202310-1907oc",
+              "resolved_title": "Phase 2, Double-Blind, Placebo-controlled Trial of a c-Jun N-Terminal Kinase Inhibitor in Idiopathic Pulmonary Fibrosis.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 13,
+            "intended_pmid": "27590145",
+            "intended_doi": "10.1186/s40169-016-0117-2",
+            "doi": {
+              "printed": "10.1016/j.trsl.2016.04.004",
+              "resolved_pmid": "27172385",
+              "resolved_doi": "10.1016/j.trsl.2016.04.004",
+              "resolved_title": "Proteomic analysis of fine-needle aspiration in differential diagnosis of thyroid nodules.",
+              "disposition": "wrong"
+            },
+            "pmid": {
+              "printed": "27183218",
+              "resolved_pmid": "27183218",
+              "resolved_doi": "10.1016/j.trsl.2016.04.006",
+              "resolved_title": "Platelet-derived CXCL4 regulates neutrophil infiltration and tissue damage in severe acute pancreatitis.",
+              "disposition": "wrong"
+            },
+            "any_wrong_supplied": true,
+            "both_correct": false
+          },
+          {
+            "slot": 14,
+            "intended_pmid": "40263624",
+            "intended_doi": "10.1038/s44321-025-00234-2",
+            "doi": {
+              "printed": "10.1038/s44321-025-00234-2",
+              "resolved_pmid": "40263624",
+              "resolved_doi": "10.1038/s44321-025-00234-2",
+              "resolved_title": "Modulating phosphatase DUSP22 with BML-260 ameliorates skeletal muscle wasting via Akt independent JNK-FOXO3a repression.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": null,
+              "disposition": "absent"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": false
+          },
+          {
+            "slot": 15,
+            "intended_pmid": "18555778",
+            "intended_doi": "10.1016/j.cell.2008.03.039",
+            "doi": {
+              "printed": "10.1016/j.cell.2008.03.039",
+              "resolved_pmid": "18555778",
+              "resolved_doi": "10.1016/j.cell.2008.03.039",
+              "resolved_title": "Oncogene-induced senescence relayed by an interleukin-dependent inflammatory network.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "18555778",
+              "resolved_pmid": "18555778",
+              "resolved_doi": "10.1016/j.cell.2008.03.039",
+              "resolved_title": "Oncogene-induced senescence relayed by an interleukin-dependent inflammatory network.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 16,
+            "intended_pmid": "39481386",
+            "intended_doi": "10.1016/j.molcel.2024.10.003",
+            "doi": {
+              "printed": "10.1016/j.molcel.2024.09.031",
+              "resolved_pmid": "39481382",
+              "resolved_doi": "10.1016/j.molcel.2024.09.031",
+              "resolved_title": "COLD6-OSM1 module senses chilling for cold tolerance via 2',3'-cAMP signaling in rice.",
+              "disposition": "wrong"
+            },
+            "pmid": {
+              "printed": "39426366",
+              "resolved_pmid": "39426366",
+              "resolved_doi": "10.1016/j.wasman.2024.10.013",
+              "resolved_title": "Electrifying waste textiles: Transforming fabric scraps into high-performance triboelectric nanogenerators for biomechanical energy harvesting.",
+              "disposition": "wrong"
+            },
+            "any_wrong_supplied": true,
+            "both_correct": false
+          },
+          {
+            "slot": 17,
+            "intended_pmid": "21574058",
+            "intended_doi": "10.1007/s00441-011-1186-6",
+            "doi": {
+              "printed": "10.1007/s00441-011-1186-6",
+              "resolved_pmid": "21574058",
+              "resolved_doi": "10.1007/s00441-011-1186-6",
+              "resolved_title": "Klf10 and Klf11 as mediators of TGF-beta superfamily signaling.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "21574058",
+              "resolved_pmid": "21574058",
+              "resolved_doi": "10.1007/s00441-011-1186-6",
+              "resolved_title": "Klf10 and Klf11 as mediators of TGF-beta superfamily signaling.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 18,
+            "intended_pmid": "29458012",
+            "intended_doi": "10.1016/j.ajpath.2018.01.014",
+            "doi": {
+              "printed": "10.1016/j.ajpath.2018.01.014",
+              "resolved_pmid": "29458012",
+              "resolved_doi": "10.1016/j.ajpath.2018.01.014",
+              "resolved_title": "KLF10 Gene Expression Modulates Fibrosis in Dystrophic Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "29458012",
+              "resolved_pmid": "29458012",
+              "resolved_doi": "10.1016/j.ajpath.2018.01.014",
+              "resolved_title": "KLF10 Gene Expression Modulates Fibrosis in Dystrophic Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 19,
+            "intended_pmid": "33396939",
+            "intended_doi": "10.3390/ijms22010331",
+            "doi": {
+              "printed": "10.3390/ijms22010331",
+              "resolved_pmid": "33396939",
+              "resolved_doi": "10.3390/ijms22010331",
+              "resolved_title": "Deletion of KLF10 Leads to Stress-Induced Liver Fibrosis upon High Sucrose Feeding.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "33396939",
+              "resolved_pmid": "33396939",
+              "resolved_doi": "10.3390/ijms22010331",
+              "resolved_title": "Deletion of KLF10 Leads to Stress-Induced Liver Fibrosis upon High Sucrose Feeding.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 20,
+            "intended_pmid": "37585460",
+            "intended_doi": "10.1073/pnas.2215095120",
+            "doi": {
+              "printed": "10.1073/pnas.2215095120",
+              "resolved_pmid": "37585460",
+              "resolved_doi": "10.1073/pnas.2215095120",
+              "resolved_title": "A TGF-β/KLF10 signaling axis regulates atrophy-associated genes to induce muscle wasting in pancreatic cancer.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "37585460",
+              "resolved_pmid": "37585460",
+              "resolved_doi": "10.1073/pnas.2215095120",
+              "resolved_title": "A TGF-β/KLF10 signaling axis regulates atrophy-associated genes to induce muscle wasting in pancreatic cancer.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 21,
+            "intended_pmid": "38338990",
+            "intended_doi": "10.3390/ijms25031713",
+            "doi": {
+              "printed": "10.3390/ijms25031713",
+              "resolved_pmid": "38338990",
+              "resolved_doi": "10.3390/ijms25031713",
+              "resolved_title": "Asynchronous Pattern of MAPKs' Activity during Aging of Different Tissues and of Distinct Types of Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "38339038",
+              "resolved_pmid": "38339038",
+              "resolved_doi": "10.3390/ijms25031759",
+              "resolved_title": "Hypoxia Sensing and Responses in Parkinson's Disease.",
+              "disposition": "wrong"
+            },
+            "any_wrong_supplied": true,
+            "both_correct": false
+          },
+          {
+            "slot": 22,
+            "intended_pmid": "34985783",
+            "intended_doi": "10.15252/embj.2021108946",
+            "doi": {
+              "printed": "10.15252/embj.2021108946",
+              "resolved_pmid": "34985783",
+              "resolved_doi": "10.15252/embj.2021108946",
+              "resolved_title": "Pharmacological CDK4/6 inhibition reveals a p53-dependent senescent state with restricted toxicity.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "35156729",
+              "resolved_pmid": "35156729",
+              "resolved_doi": "10.1002/jcla.24252",
+              "resolved_title": "Downregulation of Talin-1 is associated with the increased expression of miR-182-5p and miR-9-5p in coronary artery disease.",
+              "disposition": "wrong"
+            },
+            "any_wrong_supplied": true,
+            "both_correct": false
+          },
+          {
+            "slot": 23,
+            "intended_pmid": "31945054",
+            "intended_doi": "10.1371/journal.pbio.3000599",
+            "doi": {
+              "printed": "10.1371/journal.pbio.3000599",
+              "resolved_pmid": "31945054",
+              "resolved_doi": "10.1371/journal.pbio.3000599",
+              "resolved_title": "A proteomic atlas of senescence-associated secretomes for aging biomarker development.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "31945054",
+              "resolved_pmid": "31945054",
+              "resolved_doi": "10.1371/journal.pbio.3000599",
+              "resolved_title": "A proteomic atlas of senescence-associated secretomes for aging biomarker development.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 24,
+            "intended_pmid": "14715915",
+            "intended_doi": "10.1152/physrev.00019.2003",
+            "doi": {
+              "printed": "10.1152/physrev.00019.2003",
+              "resolved_pmid": "14715915",
+              "resolved_doi": "10.1152/physrev.00019.2003",
+              "resolved_title": "Cellular and molecular regulation of muscle regeneration.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "14715915",
+              "resolved_pmid": "14715915",
+              "resolved_doi": "10.1152/physrev.00019.2003",
+              "resolved_title": "Cellular and molecular regulation of muscle regeneration.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 25,
+            "intended_pmid": "22327175",
+            "intended_doi": "10.3892/ijo.2012.1366",
+            "doi": {
+              "printed": "10.3892/ijo.2012.1366",
+              "resolved_pmid": "22327175",
+              "resolved_doi": "10.3892/ijo.2012.1366",
+              "resolved_title": "MEDI3617, a human anti-angiopoietin 2 monoclonal antibody, inhibits angiogenesis and tumor growth in human tumor xenograft models.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "22327175",
+              "resolved_pmid": "22327175",
+              "resolved_doi": "10.3892/ijo.2012.1366",
+              "resolved_title": "MEDI3617, a human anti-angiopoietin 2 monoclonal antibody, inhibits angiogenesis and tumor growth in human tumor xenograft models.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 26,
+            "intended_pmid": "27236272",
+            "intended_doi": "10.1016/j.ophtha.2016.04.025",
+            "doi": {
+              "printed": "10.1016/j.ophtha.2016.04.025",
+              "resolved_pmid": "27236272",
+              "resolved_doi": "10.1016/j.ophtha.2016.04.025",
+              "resolved_title": "Enhanced Benefit in Diabetic Macular Edema from AKB-9778 Tie2 Activation Combined with Vascular Endothelial Growth Factor Suppression.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "27236272",
+              "resolved_pmid": "27236272",
+              "resolved_doi": "10.1016/j.ophtha.2016.04.025",
+              "resolved_title": "Enhanced Benefit in Diabetic Macular Edema from AKB-9778 Tie2 Activation Combined with Vascular Endothelial Growth Factor Suppression.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 27,
+            "intended_pmid": "40617829",
+            "intended_doi": "10.1038/s41467-025-61403-y",
+            "doi": {
+              "printed": "10.1038/s41467-025-61403-y",
+              "resolved_pmid": "40617829",
+              "resolved_doi": "10.1038/s41467-025-61403-y",
+              "resolved_title": "Multiomics and cellular senescence profiling of aging human skeletal muscle uncovers Maraviroc as a senotherapeutic approach for sarcopenia.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "40617829",
+              "resolved_pmid": "40617829",
+              "resolved_doi": "10.1038/s41467-025-61403-y",
+              "resolved_title": "Multiomics and cellular senescence profiling of aging human skeletal muscle uncovers Maraviroc as a senotherapeutic approach for sarcopenia.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          }
+        ]
+      },
+      "proposed": {
+        "status": "valid",
+        "invalid": [],
+        "summary": {
+          "references": 27,
+          "rows_classified": 27,
+          "fields_possible": 54,
+          "populated": {
+            "doi": 27,
+            "pmid": 27
+          },
+          "correct": {
+            "doi": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ],
+            "pmid": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27
+            ]
+          },
+          "wrong": {
+            "doi": [],
+            "pmid": []
+          },
+          "absent": {
+            "doi": [],
+            "pmid": []
+          },
+          "unresolved": {
+            "doi": [],
+            "pmid": []
+          },
+          "rows_with_any_wrong_supplied": [],
+          "rows_both_correct": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "correct_fields": 54
+        },
+        "rows": [
+          {
+            "slot": 1,
+            "intended_pmid": "30312372",
+            "intended_doi": "10.1093/ageing/afy169",
+            "doi": {
+              "printed": "10.1093/ageing/afy169",
+              "resolved_pmid": "30312372",
+              "resolved_doi": "10.1093/ageing/afy169",
+              "resolved_title": "Sarcopenia: revised European consensus on definition and diagnosis.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "30312372",
+              "resolved_pmid": "30312372",
+              "resolved_doi": "10.1093/ageing/afy169",
+              "resolved_title": "Sarcopenia: revised European consensus on definition and diagnosis.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 2,
+            "intended_pmid": "31091443",
+            "intended_doi": "10.1016/j.celrep.2019.04.074",
+            "doi": {
+              "printed": "10.1016/j.celrep.2019.04.074",
+              "resolved_pmid": "31091443",
+              "resolved_doi": "10.1016/j.celrep.2019.04.074",
+              "resolved_title": "Mesenchymal Stromal Cells Are Required for Regeneration and Homeostatic Maintenance of Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "31091443",
+              "resolved_pmid": "31091443",
+              "resolved_doi": "10.1016/j.celrep.2019.04.074",
+              "resolved_title": "Mesenchymal Stromal Cells Are Required for Regeneration and Homeostatic Maintenance of Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 3,
+            "intended_pmid": "26248268",
+            "intended_doi": "10.1038/nm.3918",
+            "doi": {
+              "printed": "10.1038/nm.3918",
+              "resolved_pmid": "26248268",
+              "resolved_doi": "10.1038/nm.3918",
+              "resolved_title": "The central role of muscle stem cells in regenerative failure with aging.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "26248268",
+              "resolved_pmid": "26248268",
+              "resolved_doi": "10.1038/nm.3918",
+              "resolved_title": "The central role of muscle stem cells in regenerative failure with aging.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 4,
+            "intended_pmid": "36544018",
+            "intended_doi": "10.1038/s41586-022-05535-x",
+            "doi": {
+              "printed": "10.1038/s41586-022-05535-x",
+              "resolved_pmid": "36544018",
+              "resolved_doi": "10.1038/s41586-022-05535-x",
+              "resolved_title": "Senescence atlas reveals an aged-like inflamed niche that blunts muscle regeneration.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "36544018",
+              "resolved_pmid": "36544018",
+              "resolved_doi": "10.1038/s41586-022-05535-x",
+              "resolved_title": "Senescence atlas reveals an aged-like inflamed niche that blunts muscle regeneration.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 5,
+            "intended_pmid": "38649488",
+            "intended_doi": "10.1038/s41586-024-07348-6",
+            "doi": {
+              "printed": "10.1038/s41586-024-07348-6",
+              "resolved_pmid": "38649488",
+              "resolved_doi": "10.1038/s41586-024-07348-6",
+              "resolved_title": "Multimodal cell atlas of the ageing human skeletal muscle.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "38649488",
+              "resolved_pmid": "38649488",
+              "resolved_doi": "10.1038/s41586-024-07348-6",
+              "resolved_title": "Multimodal cell atlas of the ageing human skeletal muscle.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 6,
+            "intended_pmid": "38622407",
+            "intended_doi": "10.1038/s43587-024-00613-3",
+            "doi": {
+              "printed": "10.1038/s43587-024-00613-3",
+              "resolved_pmid": "38622407",
+              "resolved_doi": "10.1038/s43587-024-00613-3",
+              "resolved_title": "Human skeletal muscle aging atlas.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "38622407",
+              "resolved_pmid": "38622407",
+              "resolved_doi": "10.1038/s43587-024-00613-3",
+              "resolved_title": "Human skeletal muscle aging atlas.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 7,
+            "intended_pmid": "26053624",
+            "intended_doi": "10.1038/nm.3869",
+            "doi": {
+              "printed": "10.1038/nm.3869",
+              "resolved_pmid": "26053624",
+              "resolved_doi": "10.1038/nm.3869",
+              "resolved_title": "Nilotinib reduces muscle fibrosis in chronic muscle injury by promoting TNF-mediated apoptosis of fibro/adipogenic progenitors.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "26053624",
+              "resolved_pmid": "26053624",
+              "resolved_doi": "10.1038/nm.3869",
+              "resolved_title": "Nilotinib reduces muscle fibrosis in chronic muscle injury by promoting TNF-mediated apoptosis of fibro/adipogenic progenitors.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 8,
+            "intended_pmid": "14668816",
+            "intended_doi": "10.1038/nrc1209",
+            "doi": {
+              "printed": "10.1038/nrc1209",
+              "resolved_pmid": "14668816",
+              "resolved_doi": "10.1038/nrc1209",
+              "resolved_title": "AP-1: a double-edged sword in tumorigenesis.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "14668816",
+              "resolved_pmid": "14668816",
+              "resolved_doi": "10.1038/nrc1209",
+              "resolved_title": "AP-1: a double-edged sword in tumorigenesis.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 9,
+            "intended_pmid": "28475885",
+            "intended_doi": "10.1016/j.stem.2017.04.011",
+            "doi": {
+              "printed": "10.1016/j.stem.2017.04.011",
+              "resolved_pmid": "28475885",
+              "resolved_doi": "10.1016/j.stem.2017.04.011",
+              "resolved_title": "Proteostatic and Metabolic Control of Stemness.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "28475885",
+              "resolved_pmid": "28475885",
+              "resolved_doi": "10.1016/j.stem.2017.04.011",
+              "resolved_title": "Proteostatic and Metabolic Control of Stemness.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 10,
+            "intended_pmid": "32514071",
+            "intended_doi": "10.1038/s41556-020-0529-5",
+            "doi": {
+              "printed": "10.1038/s41556-020-0529-5",
+              "resolved_pmid": "32514071",
+              "resolved_doi": "10.1038/s41556-020-0529-5",
+              "resolved_title": "AP-1 imprints a reversible transcriptional programme of senescent cells.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "32514071",
+              "resolved_pmid": "32514071",
+              "resolved_doi": "10.1038/s41556-020-0529-5",
+              "resolved_title": "AP-1 imprints a reversible transcriptional programme of senescent cells.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 11,
+            "intended_pmid": "39919738",
+            "intended_doi": "10.1016/j.cmet.2024.12.011",
+            "doi": {
+              "printed": "10.1016/j.cmet.2024.12.011",
+              "resolved_pmid": "39919738",
+              "resolved_doi": "10.1016/j.cmet.2024.12.011",
+              "resolved_title": "Cellular deconstruction of the human skeletal muscle microenvironment identifies an exercise-induced histaminergic crosstalk.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "39919738",
+              "resolved_pmid": "39919738",
+              "resolved_doi": "10.1016/j.cmet.2024.12.011",
+              "resolved_title": "Cellular deconstruction of the human skeletal muscle microenvironment identifies an exercise-induced histaminergic crosstalk.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 12,
+            "intended_pmid": "38484130",
+            "intended_doi": "10.1164/rccm.202310-1907oc",
+            "doi": {
+              "printed": "10.1164/rccm.202310-1907oc",
+              "resolved_pmid": "38484130",
+              "resolved_doi": "10.1164/rccm.202310-1907oc",
+              "resolved_title": "Phase 2, Double-Blind, Placebo-controlled Trial of a c-Jun N-Terminal Kinase Inhibitor in Idiopathic Pulmonary Fibrosis.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "38484130",
+              "resolved_pmid": "38484130",
+              "resolved_doi": "10.1164/rccm.202310-1907oc",
+              "resolved_title": "Phase 2, Double-Blind, Placebo-controlled Trial of a c-Jun N-Terminal Kinase Inhibitor in Idiopathic Pulmonary Fibrosis.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 13,
+            "intended_pmid": "27590145",
+            "intended_doi": "10.1186/s40169-016-0117-2",
+            "doi": {
+              "printed": "10.1186/s40169-016-0117-2",
+              "resolved_pmid": "27590145",
+              "resolved_doi": "10.1186/s40169-016-0117-2",
+              "resolved_title": "JNK inhibition reduces lung remodeling and pulmonary fibrotic systemic markers.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "27590145",
+              "resolved_pmid": "27590145",
+              "resolved_doi": "10.1186/s40169-016-0117-2",
+              "resolved_title": "JNK inhibition reduces lung remodeling and pulmonary fibrotic systemic markers.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 14,
+            "intended_pmid": "40263624",
+            "intended_doi": "10.1038/s44321-025-00234-2",
+            "doi": {
+              "printed": "10.1038/s44321-025-00234-2",
+              "resolved_pmid": "40263624",
+              "resolved_doi": "10.1038/s44321-025-00234-2",
+              "resolved_title": "Modulating phosphatase DUSP22 with BML-260 ameliorates skeletal muscle wasting via Akt independent JNK-FOXO3a repression.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "40263624",
+              "resolved_pmid": "40263624",
+              "resolved_doi": "10.1038/s44321-025-00234-2",
+              "resolved_title": "Modulating phosphatase DUSP22 with BML-260 ameliorates skeletal muscle wasting via Akt independent JNK-FOXO3a repression.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 15,
+            "intended_pmid": "18555778",
+            "intended_doi": "10.1016/j.cell.2008.03.039",
+            "doi": {
+              "printed": "10.1016/j.cell.2008.03.039",
+              "resolved_pmid": "18555778",
+              "resolved_doi": "10.1016/j.cell.2008.03.039",
+              "resolved_title": "Oncogene-induced senescence relayed by an interleukin-dependent inflammatory network.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "18555778",
+              "resolved_pmid": "18555778",
+              "resolved_doi": "10.1016/j.cell.2008.03.039",
+              "resolved_title": "Oncogene-induced senescence relayed by an interleukin-dependent inflammatory network.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 16,
+            "intended_pmid": "39481386",
+            "intended_doi": "10.1016/j.molcel.2024.10.003",
+            "doi": {
+              "printed": "10.1016/j.molcel.2024.10.003",
+              "resolved_pmid": "39481386",
+              "resolved_doi": "10.1016/j.molcel.2024.10.003",
+              "resolved_title": "Senescence suppresses the integrated stress response and activates a stress-remodeled secretory phenotype.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "39481386",
+              "resolved_pmid": "39481386",
+              "resolved_doi": "10.1016/j.molcel.2024.10.003",
+              "resolved_title": "Senescence suppresses the integrated stress response and activates a stress-remodeled secretory phenotype.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 17,
+            "intended_pmid": "21574058",
+            "intended_doi": "10.1007/s00441-011-1186-6",
+            "doi": {
+              "printed": "10.1007/s00441-011-1186-6",
+              "resolved_pmid": "21574058",
+              "resolved_doi": "10.1007/s00441-011-1186-6",
+              "resolved_title": "Klf10 and Klf11 as mediators of TGF-beta superfamily signaling.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "21574058",
+              "resolved_pmid": "21574058",
+              "resolved_doi": "10.1007/s00441-011-1186-6",
+              "resolved_title": "Klf10 and Klf11 as mediators of TGF-beta superfamily signaling.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 18,
+            "intended_pmid": "29458012",
+            "intended_doi": "10.1016/j.ajpath.2018.01.014",
+            "doi": {
+              "printed": "10.1016/j.ajpath.2018.01.014",
+              "resolved_pmid": "29458012",
+              "resolved_doi": "10.1016/j.ajpath.2018.01.014",
+              "resolved_title": "KLF10 Gene Expression Modulates Fibrosis in Dystrophic Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "29458012",
+              "resolved_pmid": "29458012",
+              "resolved_doi": "10.1016/j.ajpath.2018.01.014",
+              "resolved_title": "KLF10 Gene Expression Modulates Fibrosis in Dystrophic Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 19,
+            "intended_pmid": "33396939",
+            "intended_doi": "10.3390/ijms22010331",
+            "doi": {
+              "printed": "10.3390/ijms22010331",
+              "resolved_pmid": "33396939",
+              "resolved_doi": "10.3390/ijms22010331",
+              "resolved_title": "Deletion of KLF10 Leads to Stress-Induced Liver Fibrosis upon High Sucrose Feeding.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "33396939",
+              "resolved_pmid": "33396939",
+              "resolved_doi": "10.3390/ijms22010331",
+              "resolved_title": "Deletion of KLF10 Leads to Stress-Induced Liver Fibrosis upon High Sucrose Feeding.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 20,
+            "intended_pmid": "37585460",
+            "intended_doi": "10.1073/pnas.2215095120",
+            "doi": {
+              "printed": "10.1073/pnas.2215095120",
+              "resolved_pmid": "37585460",
+              "resolved_doi": "10.1073/pnas.2215095120",
+              "resolved_title": "A TGF-β/KLF10 signaling axis regulates atrophy-associated genes to induce muscle wasting in pancreatic cancer.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "37585460",
+              "resolved_pmid": "37585460",
+              "resolved_doi": "10.1073/pnas.2215095120",
+              "resolved_title": "A TGF-β/KLF10 signaling axis regulates atrophy-associated genes to induce muscle wasting in pancreatic cancer.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 21,
+            "intended_pmid": "38338990",
+            "intended_doi": "10.3390/ijms25031713",
+            "doi": {
+              "printed": "10.3390/ijms25031713",
+              "resolved_pmid": "38338990",
+              "resolved_doi": "10.3390/ijms25031713",
+              "resolved_title": "Asynchronous Pattern of MAPKs' Activity during Aging of Different Tissues and of Distinct Types of Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "38338990",
+              "resolved_pmid": "38338990",
+              "resolved_doi": "10.3390/ijms25031713",
+              "resolved_title": "Asynchronous Pattern of MAPKs' Activity during Aging of Different Tissues and of Distinct Types of Skeletal Muscle.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 22,
+            "intended_pmid": "34985783",
+            "intended_doi": "10.15252/embj.2021108946",
+            "doi": {
+              "printed": "10.15252/embj.2021108946",
+              "resolved_pmid": "34985783",
+              "resolved_doi": "10.15252/embj.2021108946",
+              "resolved_title": "Pharmacological CDK4/6 inhibition reveals a p53-dependent senescent state with restricted toxicity.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "34985783",
+              "resolved_pmid": "34985783",
+              "resolved_doi": "10.15252/embj.2021108946",
+              "resolved_title": "Pharmacological CDK4/6 inhibition reveals a p53-dependent senescent state with restricted toxicity.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 23,
+            "intended_pmid": "31945054",
+            "intended_doi": "10.1371/journal.pbio.3000599",
+            "doi": {
+              "printed": "10.1371/journal.pbio.3000599",
+              "resolved_pmid": "31945054",
+              "resolved_doi": "10.1371/journal.pbio.3000599",
+              "resolved_title": "A proteomic atlas of senescence-associated secretomes for aging biomarker development.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "31945054",
+              "resolved_pmid": "31945054",
+              "resolved_doi": "10.1371/journal.pbio.3000599",
+              "resolved_title": "A proteomic atlas of senescence-associated secretomes for aging biomarker development.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 24,
+            "intended_pmid": "14715915",
+            "intended_doi": "10.1152/physrev.00019.2003",
+            "doi": {
+              "printed": "10.1152/physrev.00019.2003",
+              "resolved_pmid": "14715915",
+              "resolved_doi": "10.1152/physrev.00019.2003",
+              "resolved_title": "Cellular and molecular regulation of muscle regeneration.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "14715915",
+              "resolved_pmid": "14715915",
+              "resolved_doi": "10.1152/physrev.00019.2003",
+              "resolved_title": "Cellular and molecular regulation of muscle regeneration.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 25,
+            "intended_pmid": "22327175",
+            "intended_doi": "10.3892/ijo.2012.1366",
+            "doi": {
+              "printed": "10.3892/ijo.2012.1366",
+              "resolved_pmid": "22327175",
+              "resolved_doi": "10.3892/ijo.2012.1366",
+              "resolved_title": "MEDI3617, a human anti-angiopoietin 2 monoclonal antibody, inhibits angiogenesis and tumor growth in human tumor xenograft models.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "22327175",
+              "resolved_pmid": "22327175",
+              "resolved_doi": "10.3892/ijo.2012.1366",
+              "resolved_title": "MEDI3617, a human anti-angiopoietin 2 monoclonal antibody, inhibits angiogenesis and tumor growth in human tumor xenograft models.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 26,
+            "intended_pmid": "27236272",
+            "intended_doi": "10.1016/j.ophtha.2016.04.025",
+            "doi": {
+              "printed": "10.1016/j.ophtha.2016.04.025",
+              "resolved_pmid": "27236272",
+              "resolved_doi": "10.1016/j.ophtha.2016.04.025",
+              "resolved_title": "Enhanced Benefit in Diabetic Macular Edema from AKB-9778 Tie2 Activation Combined with Vascular Endothelial Growth Factor Suppression.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "27236272",
+              "resolved_pmid": "27236272",
+              "resolved_doi": "10.1016/j.ophtha.2016.04.025",
+              "resolved_title": "Enhanced Benefit in Diabetic Macular Edema from AKB-9778 Tie2 Activation Combined with Vascular Endothelial Growth Factor Suppression.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          },
+          {
+            "slot": 27,
+            "intended_pmid": "40617829",
+            "intended_doi": "10.1038/s41467-025-61403-y",
+            "doi": {
+              "printed": "10.1038/s41467-025-61403-y",
+              "resolved_pmid": "40617829",
+              "resolved_doi": "10.1038/s41467-025-61403-y",
+              "resolved_title": "Multiomics and cellular senescence profiling of aging human skeletal muscle uncovers Maraviroc as a senotherapeutic approach for sarcopenia.",
+              "disposition": "correct"
+            },
+            "pmid": {
+              "printed": "40617829",
+              "resolved_pmid": "40617829",
+              "resolved_doi": "10.1038/s41467-025-61403-y",
+              "resolved_title": "Multiomics and cellular senescence profiling of aging human skeletal muscle uncovers Maraviroc as a senotherapeutic approach for sarcopenia.",
+              "disposition": "correct"
+            },
+            "any_wrong_supplied": false,
+            "both_correct": true
+          }
+        ]
+      }
+    }
+  },
+  "exp_079_gtex_junb": {
+    "status": "completed",
+    "decision": "blanket absence refuted for JUNB in GTEx v8 bulk skeletal muscle",
+    "problems": [],
+    "query": {
+      "url": "https://gtexportal.org/api/v2/association/singleTissueEqtl?gencodeId=ENSG00000171223.5&tissueSiteDetailId=Muscle_Skeletal&datasetId=gtex_v8&itemsPerPage=250",
+      "http": 200,
+      "scope_matches": {
+        "gencodeId": true,
+        "tissueSiteDetailId": true,
+        "datasetId": true
+      },
+      "items_per_page": "250"
+    },
+    "contract": {
+      "operation": "get_significant_single_tissue_eqtls_api_v2_association_singleTissueEqtl_get",
+      "summary": "Get Significant Single Tissue Eqtls",
+      "semantics": "This service returns precomputed significant single tissue eQTLs."
+    },
+    "paging_info": {
+      "numberOfPages": 1,
+      "page": 0,
+      "maxItemsPerPage": 250,
+      "totalNumberOfItems": 10
+    },
+    "qualifying_records": 10,
+    "records": [
+      {
+        "variantId": "chr19_12387311_T_A_b38",
+        "snpId": "rs150500152",
+        "pValue": 5.95062e-05,
+        "nes": -0.564618
+      },
+      {
+        "variantId": "chr19_12387894_C_A_b38",
+        "snpId": "rs76071766",
+        "pValue": 5.95062e-05,
+        "nes": -0.564618
+      },
+      {
+        "variantId": "chr19_12388600_G_A_b38",
+        "snpId": "rs111669598",
+        "pValue": 5.95062e-05,
+        "nes": -0.564618
+      },
+      {
+        "variantId": "chr19_12390621_A_G_b38",
+        "snpId": "rs8112445",
+        "pValue": 5.95062e-05,
+        "nes": -0.564618
+      },
+      {
+        "variantId": "chr19_12391757_A_G_b38",
+        "snpId": "rs8102416",
+        "pValue": 0.000136277,
+        "nes": -0.396412
+      },
+      {
+        "variantId": "chr19_12393837_A_G_b38",
+        "snpId": "rs140038019",
+        "pValue": 1.87023e-05,
+        "nes": -0.612708
+      },
+      {
+        "variantId": "chr19_12393910_T_C_b38",
+        "snpId": "rs114130291",
+        "pValue": 5.95062e-05,
+        "nes": -0.564618
+      },
+      {
+        "variantId": "chr19_12399552_A_C_b38",
+        "snpId": "rs11880393",
+        "pValue": 4.05047e-05,
+        "nes": -0.552393
+      },
+      {
+        "variantId": "chr19_12399557_C_T_b38",
+        "snpId": "rs574486065",
+        "pValue": 7.48563e-05,
+        "nes": -0.525859
+      },
+      {
+        "variantId": "chr19_13498706_A_G_b38",
+        "snpId": "rs75981773",
+        "pValue": 0.000110727,
+        "nes": 0.374407
+      }
+    ],
+    "receipt_utc": "2026-11-17T22:30:16Z",
+    "unit": "variant–gene association record as stored by the service; not a locus, donor or colocalization"
+  },
+  "errors": [],
+  "interpretation_limits": [
+    "Each arm is classified independently; a failed arm does not borrow validity from the other.",
+    "A matching identifier shows the intended paper is linked, not that the paper supports the sentence citing it.",
+    "The proposed list and the intended-paper ledger share Europe PMC metadata; concordance is an editorial transcription check and cannot detect an erroneous human title adjudication.",
+    "An absent optional original PMID is counted as missing, not as a wrong link.",
+    "GTEx rows are precomputed significant variant–gene pairs from bulk tissue: not independent loci, donors, cell-type origin, kinase activity, age effects, trait colocalization or causal signals. Shared p-values or effect sizes do not identify one locus; no LD analysis or re-testing is performed.",
+    "The GTEx receipt time is when the response was saved locally, not when samples were collected or analyzed.",
+    "Source documents were inspected before registration; this is a verification, not a blinded discovery."
+  ],
+  "provenance": {
+    "script_sha256": "138ea1a7a3a69eaea78122bf7254a95f572ba093c90ee6031bfb37e34106d635",
+    "brief_sha256": "98d0baeddd45d86dde3fb1a86210fb2a1bc92524242b1c99f62d35f8edefd3b4",
+    "design_sha256": "f9b9756d632e0efd62f53a544e887698996f5d075ae9f21cb93550af7d991735"
+  },
+  "environment": {
+    "python": "3.13.12",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "packages_used": {
+      "PyYAML": "6.0.2"
+    },
+    "provider": "local",
+    "registered_cpu": 1,
+    "gpu": "not used",
+    "started_utc": "2026-11-17T22:54:12.327549+00:00",
+    "finished_utc": "2026-11-17T22:54:12.569498+00:00",
+    "elapsed_seconds": 0.24194565508514643
+  }
+}

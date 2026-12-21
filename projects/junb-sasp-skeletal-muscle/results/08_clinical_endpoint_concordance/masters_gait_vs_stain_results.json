@@ -1,0 +1,605 @@
+{
+  "exp_161_gait_stain": {
+    "status": "completed",
+    "methods": [
+      "Change = week 16 minus baseline within one 'd Study ID' row, in source units (m/s; percentage points of area).",
+      "Gait passes when change >= gait_min; stain passes when change <= stain_max; exact threshold ties pass.",
+      "A missing visit takes its whole domain (gait [0, inf) m/s, stain [0, 100] %); a component is pass or fail only if every admissible value agrees, otherwise unresolved. No imputation, MAR or exchangeability assumption.",
+      "Joint: pass if both components must pass, fail if either must fail, else unresolved. L = passes, U = L + unresolved.",
+      "Released (48): NEGATIVE if U < 25, POSITIVE if L >= 25, else PARTIALLY_IDENTIFIED. Started (55): [L, U + 7] vs 28; the 7 unreleased randomized people (incl. adverse-event withdrawals) are unknown, never recoded as failures.",
+      "Population interval, primary cell only, illustrative: Clopper-Pearson one-sided 97.5% lower bound for L/48 and upper bound for U/48; the union bound gives >= 95% joint coverage. Requires representative, independent sampling of completers (unverified); separate from the exact finite bounds.",
+      "Grid cells other than the primary are secondary; stain_max 0.5 is an analyst tolerance, not repeatability.",
+      "No hypothesis tests, p-values, seeds or data-driven cutpoints. Classes describe recorded changes and cannot separate individual adaptation from measurement error."
+    ],
+    "provenance": {
+      "started_utc": "2026-11-26T11:04:01.801063+00:00",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.2",
+        "openpyxl": "3.1.5",
+        "PyYAML": "6.0.2"
+      },
+      "provider": "local",
+      "cpu_affinity": [
+        0
+      ],
+      "gpu": null,
+      "seeds": [],
+      "independent_runs": 1,
+      "file_sha256": {
+        "experiments/batch_161/measure.py": "9ce46339ba885bd47823b1ee3a77bd6f89a720c16f78835d0fe8e906beb24c91",
+        "experiments/batch_156/measure.py": "c3f4ddf0731b7fd7e3517fc9760e0c28edc4b686d7acfb38141ee991eb13824a",
+        "experiments/batch_161/design.yaml": "01e10c56c0a1ac8987789c615ae06a041acfd971dd31fe6a4be4bf8d14a16444",
+        "experiments/batch_161/brief.md": "da8ccd2db516319f8ee05a5b81267f08b31ccb98d50428a0619469f71ef340b8",
+        "experiments/batch_161/sources.md": "83908e216fc864770a651a855030983baf0fd46a13d6281d357e7291ebffcfd3"
+      },
+      "finished_utc": "2026-11-26T11:04:03.768583+00:00"
+    },
+    "hypothesis": "H161A",
+    "pursuit": "G3BE",
+    "source": {
+      "path": "experiments/batch_125/storage/sources/MASTERS project muscle features placebo raw data for JAPPL.xlsx",
+      "bytes": 150008,
+      "sha256": "cd4f3c31154d2195c358531676f1dec4d2668b981de09584ad9935c937100b8c",
+      "expected_sha256": "cd4f3c31154d2195c358531676f1dec4d2668b981de09584ad9935c937100b8c",
+      "sheets": [
+        "for JMP"
+      ]
+    },
+    "registry": {
+      "path": "experiments/batch_161/storage/sources/MASTERS-registry.json",
+      "sha256": "5ce9b433e02fdefff271e4ba63018ad37abd6fb36b2e019aa7a508c13a08ba9b",
+      "expected_sha256": "5ce9b433e02fdefff271e4ba63018ad37abd6fb36b2e019aa7a508c13a08ba9b",
+      "nct_id": "NCT02308228",
+      "group": "Placebo, Sugar Pill",
+      "milestones": {
+        "STARTED": 55,
+        "COMPLETED": 48,
+        "NOT COMPLETED": 7
+      },
+      "withdrawals": {
+        "Adverse Event": 4,
+        "Withdrawal by Subject": 3
+      }
+    },
+    "cohort_qc": {
+      "header_row_position": 1,
+      "rows_read": 95,
+      "header_columns": {
+        "id": 1,
+        "group": 3,
+        "rand": 4,
+        "sex": 5,
+        "age": 2,
+        "image": 35,
+        "torque_wk4": 150,
+        "torque_wk16": 21,
+        "stain_base": 104,
+        "stain_wk16": 71,
+        "gait_base": 160,
+        "gait_wk16": 33
+      },
+      "keyed_rows": 48,
+      "distinct_study_ids": 48,
+      "trailing_blank_rows": 46,
+      "sex_counts": {
+        "Female": 29,
+        "Male": 19
+      },
+      "age": {
+        "valid": 48,
+        "min": 64.36,
+        "max": 82.83
+      },
+      "roster_issues": []
+    },
+    "fields": {
+      "y1 gait_speed_m_s_base": {
+        "valid": 48,
+        "missing": 0,
+        "invalid": 0,
+        "formula_cells": 0,
+        "domain": ">= 0 m/s",
+        "min": 0.60362173,
+        "max": 1.6666666666666667,
+        "invalid_cells": []
+      },
+      "gait_speed_m_s_wk16": {
+        "valid": 48,
+        "missing": 0,
+        "invalid": 0,
+        "formula_cells": 0,
+        "domain": ">= 0 m/s",
+        "min": 0.3846153846153846,
+        "max": 1.6129032258064517,
+        "invalid_cells": []
+      },
+      "x1 %SR base": {
+        "valid": 31,
+        "missing": 17,
+        "invalid": 0,
+        "formula_cells": 0,
+        "domain": "0 to 100 %",
+        "min": 2.272,
+        "max": 13.7005,
+        "invalid_cells": []
+      },
+      "% SR_wk16": {
+        "valid": 33,
+        "missing": 15,
+        "invalid": 0,
+        "formula_cells": 0,
+        "domain": "0 to 100 %",
+        "min": 1.6603333333333332,
+        "max": 63.904,
+        "invalid_cells": []
+      }
+    },
+    "availability": {
+      "gait": {
+        "both": 48,
+        "baseline_only": 0,
+        "week16_only": 0,
+        "neither": 0
+      },
+      "stain": {
+        "both": 31,
+        "baseline_only": 0,
+        "week16_only": 2,
+        "neither": 15
+      },
+      "all_four": 31
+    },
+    "observed_median_change": {
+      "gait": {
+        "n": 48,
+        "median_exact_decimal": "0.0705683205",
+        "units": "m/s"
+      },
+      "stain": {
+        "n": 31,
+        "median_exact_decimal": "-0.5815",
+        "units": "percentage points"
+      }
+    },
+    "grid": {
+      "gait_min_0.05_stain_max_0": {
+        "primary": false,
+        "gait_min_m_s": "0.05",
+        "stain_max_pp": "0",
+        "gait": {
+          "pass": 26,
+          "fail": 22,
+          "unresolved": 0,
+          "percent": {
+            "pass": 54.17,
+            "fail": 45.83,
+            "unresolved": 0.0
+          }
+        },
+        "stain": {
+          "pass": 19,
+          "fail": 12,
+          "unresolved": 17,
+          "percent": {
+            "pass": 39.58,
+            "fail": 25.0,
+            "unresolved": 35.42
+          }
+        },
+        "joint": {
+          "pass": 12,
+          "fail": 26,
+          "unresolved": 10,
+          "percent": {
+            "pass": 25.0,
+            "fail": 54.17,
+            "unresolved": 20.83
+          }
+        },
+        "crosstab_gait_by_stain": {
+          "gait_pass": {
+            "stain_pass": 12,
+            "stain_fail": 4,
+            "stain_unresolved": 10
+          },
+          "gait_fail": {
+            "stain_pass": 7,
+            "stain_fail": 8,
+            "stain_unresolved": 7
+          },
+          "gait_unresolved": {
+            "stain_pass": 0,
+            "stain_fail": 0,
+            "stain_unresolved": 0
+          }
+        },
+        "released": {
+          "n": 48,
+          "majority": 25,
+          "proven_pass_L": 12,
+          "possible_pass_U": 22,
+          "known_fail": 26,
+          "unresolved": 10,
+          "percent": {
+            "proven_pass_L": 25.0,
+            "possible_pass_U": 45.83,
+            "known_fail": 54.17,
+            "unresolved": 20.83
+          },
+          "unresolved_passes_needed_for_majority": 13,
+          "pattern": "NEGATIVE"
+        },
+        "started": {
+          "n": 55,
+          "majority": 28,
+          "unreleased_unknown": 7,
+          "proven_pass_L": 12,
+          "possible_pass_U": 29,
+          "known_fail": 26,
+          "unresolved": 17,
+          "percent": {
+            "proven_pass_L": 21.82,
+            "possible_pass_U": 52.73,
+            "known_fail": 47.27,
+            "unresolved": 30.91
+          },
+          "unresolved_passes_needed_for_majority": 16,
+          "pattern": "PARTIALLY_IDENTIFIED"
+        },
+        "complete_case": {
+          "n": 31,
+          "pass": 12,
+          "fail": 19,
+          "percent": {
+            "pass": 38.71,
+            "fail": 61.29
+          }
+        },
+        "gait_possible_passes": 26,
+        "gait_alone_excludes_majority": false,
+        "additional_exclusions_due_to_stain": 4,
+        "rows_with_change_bound_at_threshold": {
+          "gait": 0,
+          "stain": 0
+        },
+        "float_subtraction_classification_differences": {
+          "gait": 0,
+          "stain": 0
+        }
+      },
+      "gait_min_0.05_stain_max_0.5": {
+        "primary": false,
+        "gait_min_m_s": "0.05",
+        "stain_max_pp": "0.5",
+        "gait": {
+          "pass": 26,
+          "fail": 22,
+          "unresolved": 0,
+          "percent": {
+            "pass": 54.17,
+            "fail": 45.83,
+            "unresolved": 0.0
+          }
+        },
+        "stain": {
+          "pass": 21,
+          "fail": 10,
+          "unresolved": 17,
+          "percent": {
+            "pass": 43.75,
+            "fail": 20.83,
+            "unresolved": 35.42
+          }
+        },
+        "joint": {
+          "pass": 14,
+          "fail": 24,
+          "unresolved": 10,
+          "percent": {
+            "pass": 29.17,
+            "fail": 50.0,
+            "unresolved": 20.83
+          }
+        },
+        "crosstab_gait_by_stain": {
+          "gait_pass": {
+            "stain_pass": 14,
+            "stain_fail": 2,
+            "stain_unresolved": 10
+          },
+          "gait_fail": {
+            "stain_pass": 7,
+            "stain_fail": 8,
+            "stain_unresolved": 7
+          },
+          "gait_unresolved": {
+            "stain_pass": 0,
+            "stain_fail": 0,
+            "stain_unresolved": 0
+          }
+        },
+        "released": {
+          "n": 48,
+          "majority": 25,
+          "proven_pass_L": 14,
+          "possible_pass_U": 24,
+          "known_fail": 24,
+          "unresolved": 10,
+          "percent": {
+            "proven_pass_L": 29.17,
+            "possible_pass_U": 50.0,
+            "known_fail": 50.0,
+            "unresolved": 20.83
+          },
+          "unresolved_passes_needed_for_majority": 11,
+          "pattern": "NEGATIVE"
+        },
+        "started": {
+          "n": 55,
+          "majority": 28,
+          "unreleased_unknown": 7,
+          "proven_pass_L": 14,
+          "possible_pass_U": 31,
+          "known_fail": 24,
+          "unresolved": 17,
+          "percent": {
+            "proven_pass_L": 25.45,
+            "possible_pass_U": 56.36,
+            "known_fail": 43.64,
+            "unresolved": 30.91
+          },
+          "unresolved_passes_needed_for_majority": 14,
+          "pattern": "PARTIALLY_IDENTIFIED"
+        },
+        "complete_case": {
+          "n": 31,
+          "pass": 14,
+          "fail": 17,
+          "percent": {
+            "pass": 45.16,
+            "fail": 54.84
+          }
+        },
+        "gait_possible_passes": 26,
+        "gait_alone_excludes_majority": false,
+        "additional_exclusions_due_to_stain": 2,
+        "rows_with_change_bound_at_threshold": {
+          "gait": 0,
+          "stain": 0
+        },
+        "float_subtraction_classification_differences": {
+          "gait": 0,
+          "stain": 0
+        }
+      },
+      "gait_min_0.10_stain_max_0": {
+        "primary": true,
+        "gait_min_m_s": "0.10",
+        "stain_max_pp": "0",
+        "gait": {
+          "pass": 22,
+          "fail": 26,
+          "unresolved": 0,
+          "percent": {
+            "pass": 45.83,
+            "fail": 54.17,
+            "unresolved": 0.0
+          }
+        },
+        "stain": {
+          "pass": 19,
+          "fail": 12,
+          "unresolved": 17,
+          "percent": {
+            "pass": 39.58,
+            "fail": 25.0,
+            "unresolved": 35.42
+          }
+        },
+        "joint": {
+          "pass": 9,
+          "fail": 30,
+          "unresolved": 9,
+          "percent": {
+            "pass": 18.75,
+            "fail": 62.5,
+            "unresolved": 18.75
+          }
+        },
+        "crosstab_gait_by_stain": {
+          "gait_pass": {
+            "stain_pass": 9,
+            "stain_fail": 4,
+            "stain_unresolved": 9
+          },
+          "gait_fail": {
+            "stain_pass": 10,
+            "stain_fail": 8,
+            "stain_unresolved": 8
+          },
+          "gait_unresolved": {
+            "stain_pass": 0,
+            "stain_fail": 0,
+            "stain_unresolved": 0
+          }
+        },
+        "released": {
+          "n": 48,
+          "majority": 25,
+          "proven_pass_L": 9,
+          "possible_pass_U": 18,
+          "known_fail": 30,
+          "unresolved": 9,
+          "percent": {
+            "proven_pass_L": 18.75,
+            "possible_pass_U": 37.5,
+            "known_fail": 62.5,
+            "unresolved": 18.75
+          },
+          "unresolved_passes_needed_for_majority": 16,
+          "pattern": "NEGATIVE"
+        },
+        "started": {
+          "n": 55,
+          "majority": 28,
+          "unreleased_unknown": 7,
+          "proven_pass_L": 9,
+          "possible_pass_U": 25,
+          "known_fail": 30,
+          "unresolved": 16,
+          "percent": {
+            "proven_pass_L": 16.36,
+            "possible_pass_U": 45.45,
+            "known_fail": 54.55,
+            "unresolved": 29.09
+          },
+          "unresolved_passes_needed_for_majority": 19,
+          "pattern": "NEGATIVE"
+        },
+        "complete_case": {
+          "n": 31,
+          "pass": 9,
+          "fail": 22,
+          "percent": {
+            "pass": 29.03,
+            "fail": 70.97
+          }
+        },
+        "gait_possible_passes": 22,
+        "gait_alone_excludes_majority": true,
+        "additional_exclusions_due_to_stain": 4,
+        "rows_with_change_bound_at_threshold": {
+          "gait": 0,
+          "stain": 0
+        },
+        "float_subtraction_classification_differences": {
+          "gait": 0,
+          "stain": 0
+        }
+      },
+      "gait_min_0.10_stain_max_0.5": {
+        "primary": false,
+        "gait_min_m_s": "0.10",
+        "stain_max_pp": "0.5",
+        "gait": {
+          "pass": 22,
+          "fail": 26,
+          "unresolved": 0,
+          "percent": {
+            "pass": 45.83,
+            "fail": 54.17,
+            "unresolved": 0.0
+          }
+        },
+        "stain": {
+          "pass": 21,
+          "fail": 10,
+          "unresolved": 17,
+          "percent": {
+            "pass": 43.75,
+            "fail": 20.83,
+            "unresolved": 35.42
+          }
+        },
+        "joint": {
+          "pass": 11,
+          "fail": 28,
+          "unresolved": 9,
+          "percent": {
+            "pass": 22.92,
+            "fail": 58.33,
+            "unresolved": 18.75
+          }
+        },
+        "crosstab_gait_by_stain": {
+          "gait_pass": {
+            "stain_pass": 11,
+            "stain_fail": 2,
+            "stain_unresolved": 9
+          },
+          "gait_fail": {
+            "stain_pass": 10,
+            "stain_fail": 8,
+            "stain_unresolved": 8
+          },
+          "gait_unresolved": {
+            "stain_pass": 0,
+            "stain_fail": 0,
+            "stain_unresolved": 0
+          }
+        },
+        "released": {
+          "n": 48,
+          "majority": 25,
+          "proven_pass_L": 11,
+          "possible_pass_U": 20,
+          "known_fail": 28,
+          "unresolved": 9,
+          "percent": {
+            "proven_pass_L": 22.92,
+            "possible_pass_U": 41.67,
+            "known_fail": 58.33,
+            "unresolved": 18.75
+          },
+          "unresolved_passes_needed_for_majority": 14,
+          "pattern": "NEGATIVE"
+        },
+        "started": {
+          "n": 55,
+          "majority": 28,
+          "unreleased_unknown": 7,
+          "proven_pass_L": 11,
+          "possible_pass_U": 27,
+          "known_fail": 28,
+          "unresolved": 16,
+          "percent": {
+            "proven_pass_L": 20.0,
+            "possible_pass_U": 49.09,
+            "known_fail": 50.91,
+            "unresolved": 29.09
+          },
+          "unresolved_passes_needed_for_majority": 17,
+          "pattern": "NEGATIVE"
+        },
+        "complete_case": {
+          "n": 31,
+          "pass": 11,
+          "fail": 20,
+          "percent": {
+            "pass": 35.48,
+            "fail": 64.52
+          }
+        },
+        "gait_possible_passes": 22,
+        "gait_alone_excludes_majority": true,
+        "additional_exclusions_due_to_stain": 2,
+        "rows_with_change_bound_at_threshold": {
+          "gait": 0,
+          "stain": 0
+        },
+        "float_subtraction_classification_differences": {
+          "gait": 0,
+          "stain": 0
+        }
+      }
+    },
+    "primary": {
+      "cell": "gait_min_0.10_stain_max_0",
+      "registered_pattern": "NEGATIVE",
+      "started_pattern": "NEGATIVE",
+      "population_interval": {
+        "n": 48,
+        "from_L": 9,
+        "from_U": 18,
+        "lower_one_sided_97_5": 0.08949838184937282,
+        "upper_one_sided_97_5": 0.526494239353224,
+        "joint_coverage_at_least": 0.95,
+        "upper_at_or_below_one_half": false,
+        "requires": "representative, independent sampling of completers (unverified)"
+      }
+    }
+  }
+}

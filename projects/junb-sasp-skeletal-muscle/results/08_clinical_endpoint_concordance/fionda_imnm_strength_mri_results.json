@@ -1,0 +1,2853 @@
+{
+  "exp_186_fionda": {
+    "version": "1.0.0",
+    "experiment_id": "exp_186_fionda",
+    "hypothesis": "H186A",
+    "status": "completed",
+    "summary": "4/10 additional repeaters had higher MRC, lower STIR and higher T1. The registered two-patient threshold was met. Among all repeaters the count was 6/14. The compatible count across all 22 is 6 to 14.",
+    "interpretable": "The count is exact for these released records. The interval assumes independent, equal-probability sampling. The ten additional patients belong to the same retrospective cohort. Reader repeatability and clinically important score changes are unknown.",
+    "units": {
+      "mrc": "MRC-60 points",
+      "stir": "lower-body percentage points",
+      "t1": "lower-body ordinal score points",
+      "change": "last minus first"
+    },
+    "primary": {
+      "count": 4,
+      "denominator": 10,
+      "fraction": 0.4,
+      "hypothetical_iid_95pct_clopper_pearson": [
+        0.12155225811982719,
+        0.7376219233930549
+      ],
+      "registered_threshold_met": true,
+      "finite_prediction": "supported",
+      "patient_ids": [
+        "P1",
+        "P2",
+        "P4",
+        "P6",
+        "P13",
+        "P17",
+        "P18",
+        "P19",
+        "P20",
+        "P21"
+      ]
+    },
+    "all_repeaters": {
+      "count": 6,
+      "denominator": 14,
+      "fraction": 0.42857142857142855
+    },
+    "previously_examined": {
+      "count": 2,
+      "denominator": 4,
+      "fraction": 0.5
+    },
+    "all_22_at_clinical_followup": {
+      "lower": {
+        "count": 6,
+        "denominator": 22,
+        "fraction": 0.2727272727272727
+      },
+      "upper": {
+        "count": 14,
+        "denominator": 22,
+        "fraction": 0.6363636363636364
+      },
+      "without_repeat_mri": {
+        "count": 8,
+        "denominator": 22,
+        "fraction": 0.36363636363636365
+      },
+      "without_repeat_mri_ids": [
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P14",
+        "P15",
+        "P22"
+      ],
+      "possible_among_without_repeat_mri": {
+        "count": 8,
+        "denominator": 8,
+        "fraction": 1.0
+      },
+      "possible_additional_cases": [
+        "P7",
+        "P8",
+        "P9",
+        "P10",
+        "P11",
+        "P14",
+        "P15",
+        "P22"
+      ],
+      "ruled_out_without_repeat_mri": [],
+      "basis": "Missing MRI follow-ups may attain either direction if a baseline permits it. A recorded MRC non-gain, baseline STIR of 0 or baseline T1 of 312 rules out the triple. A missing MRI baseline can take a compatible value."
+    },
+    "diagnostics": {
+      "all_repeaters": {
+        "joint_directions": [
+          {
+            "mrc": "rise",
+            "stir": "fall",
+            "t1": "rise",
+            "count": 6,
+            "denominator": 14,
+            "fraction": 0.42857142857142855
+          },
+          {
+            "mrc": "rise",
+            "stir": "fall",
+            "t1": "tie",
+            "count": 3,
+            "denominator": 14,
+            "fraction": 0.21428571428571427
+          },
+          {
+            "mrc": "rise",
+            "stir": "rise",
+            "t1": "tie",
+            "count": 1,
+            "denominator": 14,
+            "fraction": 0.07142857142857142
+          },
+          {
+            "mrc": "tie",
+            "stir": "rise",
+            "t1": "rise",
+            "count": 1,
+            "denominator": 14,
+            "fraction": 0.07142857142857142
+          },
+          {
+            "mrc": "tie",
+            "stir": "tie",
+            "t1": "rise",
+            "count": 1,
+            "denominator": 14,
+            "fraction": 0.07142857142857142
+          },
+          {
+            "mrc": "tie",
+            "stir": "tie",
+            "t1": "tie",
+            "count": 2,
+            "denominator": 14,
+            "fraction": 0.14285714285714285
+          }
+        ],
+        "component_directions": {
+          "mrc": {
+            "rise": {
+              "count": 10,
+              "denominator": 14,
+              "fraction": 0.7142857142857143
+            },
+            "tie": {
+              "count": 4,
+              "denominator": 14,
+              "fraction": 0.2857142857142857
+            },
+            "fall": {
+              "count": 0,
+              "denominator": 14,
+              "fraction": 0.0
+            }
+          },
+          "stir": {
+            "rise": {
+              "count": 2,
+              "denominator": 14,
+              "fraction": 0.14285714285714285
+            },
+            "tie": {
+              "count": 3,
+              "denominator": 14,
+              "fraction": 0.21428571428571427
+            },
+            "fall": {
+              "count": 9,
+              "denominator": 14,
+              "fraction": 0.6428571428571429
+            }
+          },
+          "t1": {
+            "rise": {
+              "count": 8,
+              "denominator": 14,
+              "fraction": 0.5714285714285714
+            },
+            "tie": {
+              "count": 6,
+              "denominator": 14,
+              "fraction": 0.42857142857142855
+            },
+            "fall": {
+              "count": 0,
+              "denominator": 14,
+              "fraction": 0.0
+            }
+          }
+        },
+        "by_first_scan_stage": {
+          "Early-BT": {
+            "count": 4,
+            "denominator": 6,
+            "fraction": 0.6666666666666666
+          },
+          "Early-WT": {
+            "count": 1,
+            "denominator": 2,
+            "fraction": 0.5
+          },
+          "Late": {
+            "count": 1,
+            "denominator": 6,
+            "fraction": 0.16666666666666666
+          }
+        },
+        "by_printed_antibody": {
+          "HMGCR": {
+            "count": 3,
+            "denominator": 6,
+            "fraction": 0.5
+          },
+          "SRP": {
+            "count": 2,
+            "denominator": 6,
+            "fraction": 0.3333333333333333
+          },
+          "–": {
+            "count": 1,
+            "denominator": 2,
+            "fraction": 0.5
+          }
+        },
+        "by_listed_age": {
+          "<65": {
+            "count": 4,
+            "denominator": 10,
+            "fraction": 0.4
+          },
+          "65+": {
+            "count": 2,
+            "denominator": 4,
+            "fraction": 0.5
+          }
+        },
+        "by_baseline_stir": {
+          "floor": {
+            "count": 0,
+            "denominator": 2,
+            "fraction": 0.0
+          },
+          "above_floor": {
+            "count": 6,
+            "denominator": 12,
+            "fraction": 0.5
+          }
+        },
+        "by_baseline_mrc": {
+          "<60": {
+            "count": 6,
+            "denominator": 14,
+            "fraction": 0.42857142857142855
+          },
+          "60": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        },
+        "by_final_mrc": {
+          "<60": {
+            "count": 3,
+            "denominator": 9,
+            "fraction": 0.3333333333333333
+          },
+          "60": {
+            "count": 3,
+            "denominator": 5,
+            "fraction": 0.6
+          }
+        }
+      },
+      "additional_repeaters": {
+        "joint_directions": [
+          {
+            "mrc": "rise",
+            "stir": "fall",
+            "t1": "rise",
+            "count": 4,
+            "denominator": 10,
+            "fraction": 0.4
+          },
+          {
+            "mrc": "rise",
+            "stir": "fall",
+            "t1": "tie",
+            "count": 1,
+            "denominator": 10,
+            "fraction": 0.1
+          },
+          {
+            "mrc": "rise",
+            "stir": "rise",
+            "t1": "tie",
+            "count": 1,
+            "denominator": 10,
+            "fraction": 0.1
+          },
+          {
+            "mrc": "tie",
+            "stir": "rise",
+            "t1": "rise",
+            "count": 1,
+            "denominator": 10,
+            "fraction": 0.1
+          },
+          {
+            "mrc": "tie",
+            "stir": "tie",
+            "t1": "rise",
+            "count": 1,
+            "denominator": 10,
+            "fraction": 0.1
+          },
+          {
+            "mrc": "tie",
+            "stir": "tie",
+            "t1": "tie",
+            "count": 2,
+            "denominator": 10,
+            "fraction": 0.2
+          }
+        ],
+        "component_directions": {
+          "mrc": {
+            "rise": {
+              "count": 6,
+              "denominator": 10,
+              "fraction": 0.6
+            },
+            "tie": {
+              "count": 4,
+              "denominator": 10,
+              "fraction": 0.4
+            },
+            "fall": {
+              "count": 0,
+              "denominator": 10,
+              "fraction": 0.0
+            }
+          },
+          "stir": {
+            "rise": {
+              "count": 2,
+              "denominator": 10,
+              "fraction": 0.2
+            },
+            "tie": {
+              "count": 3,
+              "denominator": 10,
+              "fraction": 0.3
+            },
+            "fall": {
+              "count": 5,
+              "denominator": 10,
+              "fraction": 0.5
+            }
+          },
+          "t1": {
+            "rise": {
+              "count": 6,
+              "denominator": 10,
+              "fraction": 0.6
+            },
+            "tie": {
+              "count": 4,
+              "denominator": 10,
+              "fraction": 0.4
+            },
+            "fall": {
+              "count": 0,
+              "denominator": 10,
+              "fraction": 0.0
+            }
+          }
+        },
+        "by_first_scan_stage": {
+          "Early-BT": {
+            "count": 3,
+            "denominator": 4,
+            "fraction": 0.75
+          },
+          "Early-WT": {
+            "count": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          },
+          "Late": {
+            "count": 0,
+            "denominator": 5,
+            "fraction": 0.0
+          }
+        },
+        "by_printed_antibody": {
+          "HMGCR": {
+            "count": 1,
+            "denominator": 3,
+            "fraction": 0.3333333333333333
+          },
+          "SRP": {
+            "count": 2,
+            "denominator": 5,
+            "fraction": 0.4
+          },
+          "–": {
+            "count": 1,
+            "denominator": 2,
+            "fraction": 0.5
+          }
+        },
+        "by_listed_age": {
+          "<65": {
+            "count": 4,
+            "denominator": 10,
+            "fraction": 0.4
+          },
+          "65+": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        },
+        "by_baseline_stir": {
+          "floor": {
+            "count": 0,
+            "denominator": 2,
+            "fraction": 0.0
+          },
+          "above_floor": {
+            "count": 4,
+            "denominator": 8,
+            "fraction": 0.5
+          }
+        },
+        "by_baseline_mrc": {
+          "<60": {
+            "count": 4,
+            "denominator": 10,
+            "fraction": 0.4
+          },
+          "60": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        },
+        "by_final_mrc": {
+          "<60": {
+            "count": 1,
+            "denominator": 6,
+            "fraction": 0.16666666666666666
+          },
+          "60": {
+            "count": 3,
+            "denominator": 4,
+            "fraction": 0.75
+          }
+        }
+      },
+      "previously_examined": {
+        "joint_directions": [
+          {
+            "mrc": "rise",
+            "stir": "fall",
+            "t1": "rise",
+            "count": 2,
+            "denominator": 4,
+            "fraction": 0.5
+          },
+          {
+            "mrc": "rise",
+            "stir": "fall",
+            "t1": "tie",
+            "count": 2,
+            "denominator": 4,
+            "fraction": 0.5
+          }
+        ],
+        "component_directions": {
+          "mrc": {
+            "rise": {
+              "count": 4,
+              "denominator": 4,
+              "fraction": 1.0
+            },
+            "tie": {
+              "count": 0,
+              "denominator": 4,
+              "fraction": 0.0
+            },
+            "fall": {
+              "count": 0,
+              "denominator": 4,
+              "fraction": 0.0
+            }
+          },
+          "stir": {
+            "rise": {
+              "count": 0,
+              "denominator": 4,
+              "fraction": 0.0
+            },
+            "tie": {
+              "count": 0,
+              "denominator": 4,
+              "fraction": 0.0
+            },
+            "fall": {
+              "count": 4,
+              "denominator": 4,
+              "fraction": 1.0
+            }
+          },
+          "t1": {
+            "rise": {
+              "count": 2,
+              "denominator": 4,
+              "fraction": 0.5
+            },
+            "tie": {
+              "count": 2,
+              "denominator": 4,
+              "fraction": 0.5
+            },
+            "fall": {
+              "count": 0,
+              "denominator": 4,
+              "fraction": 0.0
+            }
+          }
+        },
+        "by_first_scan_stage": {
+          "Early-BT": {
+            "count": 1,
+            "denominator": 2,
+            "fraction": 0.5
+          },
+          "Early-WT": {
+            "count": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          },
+          "Late": {
+            "count": 1,
+            "denominator": 1,
+            "fraction": 1.0
+          }
+        },
+        "by_printed_antibody": {
+          "HMGCR": {
+            "count": 2,
+            "denominator": 3,
+            "fraction": 0.6666666666666666
+          },
+          "SRP": {
+            "count": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          },
+          "–": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        },
+        "by_listed_age": {
+          "<65": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "65+": {
+            "count": 2,
+            "denominator": 4,
+            "fraction": 0.5
+          }
+        },
+        "by_baseline_stir": {
+          "floor": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null
+          },
+          "above_floor": {
+            "count": 2,
+            "denominator": 4,
+            "fraction": 0.5
+          }
+        },
+        "by_baseline_mrc": {
+          "<60": {
+            "count": 2,
+            "denominator": 4,
+            "fraction": 0.5
+          },
+          "60": {
+            "count": 0,
+            "denominator": 0,
+            "fraction": null
+          }
+        },
+        "by_final_mrc": {
+          "<60": {
+            "count": 2,
+            "denominator": 3,
+            "fraction": 0.6666666666666666
+          },
+          "60": {
+            "count": 0,
+            "denominator": 1,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    "agreement_with_recorded_mrc_gain": {
+      "stir_fall": {
+        "correct": {
+          "count": 13,
+          "denominator": 14,
+          "fraction": 0.9285714285714286
+        },
+        "true_positive": 9,
+        "true_negative": 4,
+        "false_positive": 0,
+        "false_negative": 1,
+        "accuracy_difference_percentage_points": {
+          "vs_always_gain": 21.428571428571427,
+          "vs_always_no_gain": 64.28571428571429,
+          "vs_better_constant": 21.428571428571427
+        }
+      },
+      "no_t1_increase": {
+        "correct": {
+          "count": 6,
+          "denominator": 14,
+          "fraction": 0.42857142857142855
+        },
+        "true_positive": 4,
+        "true_negative": 2,
+        "false_positive": 2,
+        "false_negative": 6,
+        "accuracy_difference_percentage_points": {
+          "vs_always_gain": -28.571428571428573,
+          "vs_always_no_gain": 14.285714285714286,
+          "vs_better_constant": -28.571428571428573
+        }
+      },
+      "always_gain": {
+        "correct": {
+          "count": 10,
+          "denominator": 14,
+          "fraction": 0.7142857142857143
+        },
+        "true_positive": 10,
+        "true_negative": 0,
+        "false_positive": 4,
+        "false_negative": 0
+      },
+      "always_no_gain": {
+        "correct": {
+          "count": 4,
+          "denominator": 14,
+          "fraction": 0.2857142857142857
+        },
+        "true_positive": 0,
+        "true_negative": 4,
+        "false_positive": 0,
+        "false_negative": 10
+      }
+    },
+    "leave_one_repeater_out": {
+      "P1": {
+        "all_repeaters": {
+          "count": 6,
+          "denominator": 13,
+          "fraction": 0.46153846153846156
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 9,
+          "fraction": 0.4444444444444444
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 8,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 23.076923076923077,
+              "vs_always_no_gain": 61.53846153846154,
+              "vs_better_constant": 23.076923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 5,
+              "denominator": 13,
+              "fraction": 0.38461538461538464
+            },
+            "true_positive": 3,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 6,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -30.76923076923077,
+              "vs_always_no_gain": 7.6923076923076925,
+              "vs_better_constant": -30.76923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P2": {
+        "all_repeaters": {
+          "count": 5,
+          "denominator": 13,
+          "fraction": 0.38461538461538464
+        },
+        "additional_repeaters": {
+          "count": 3,
+          "denominator": 9,
+          "fraction": 0.3333333333333333
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 8,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 23.076923076923077,
+              "vs_always_no_gain": 61.53846153846154,
+              "vs_better_constant": 23.076923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 6,
+              "denominator": 13,
+              "fraction": 0.46153846153846156
+            },
+            "true_positive": 4,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 5,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -23.076923076923077,
+              "vs_always_no_gain": 15.384615384615385,
+              "vs_better_constant": -23.076923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P3": {
+        "all_repeaters": {
+          "count": 5,
+          "denominator": 13,
+          "fraction": 0.38461538461538464
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 10,
+          "fraction": 0.4
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 8,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 23.076923076923077,
+              "vs_always_no_gain": 61.53846153846154,
+              "vs_better_constant": 23.076923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 6,
+              "denominator": 13,
+              "fraction": 0.46153846153846156
+            },
+            "true_positive": 4,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 5,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -23.076923076923077,
+              "vs_always_no_gain": 15.384615384615385,
+              "vs_better_constant": -23.076923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P4": {
+        "all_repeaters": {
+          "count": 5,
+          "denominator": 13,
+          "fraction": 0.38461538461538464
+        },
+        "additional_repeaters": {
+          "count": 3,
+          "denominator": 9,
+          "fraction": 0.3333333333333333
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 8,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 23.076923076923077,
+              "vs_always_no_gain": 61.53846153846154,
+              "vs_better_constant": 23.076923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 6,
+              "denominator": 13,
+              "fraction": 0.46153846153846156
+            },
+            "true_positive": 4,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 5,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -23.076923076923077,
+              "vs_always_no_gain": 15.384615384615385,
+              "vs_better_constant": -23.076923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P5": {
+        "all_repeaters": {
+          "count": 6,
+          "denominator": 13,
+          "fraction": 0.46153846153846156
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 10,
+          "fraction": 0.4
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 8,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 23.076923076923077,
+              "vs_always_no_gain": 61.53846153846154,
+              "vs_better_constant": 23.076923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 5,
+              "denominator": 13,
+              "fraction": 0.38461538461538464
+            },
+            "true_positive": 3,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 6,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -30.76923076923077,
+              "vs_always_no_gain": 7.6923076923076925,
+              "vs_better_constant": -30.76923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P6": {
+        "all_repeaters": {
+          "count": 5,
+          "denominator": 13,
+          "fraction": 0.38461538461538464
+        },
+        "additional_repeaters": {
+          "count": 3,
+          "denominator": 9,
+          "fraction": 0.3333333333333333
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 8,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 23.076923076923077,
+              "vs_always_no_gain": 61.53846153846154,
+              "vs_better_constant": 23.076923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 6,
+              "denominator": 13,
+              "fraction": 0.46153846153846156
+            },
+            "true_positive": 4,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 5,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -23.076923076923077,
+              "vs_always_no_gain": 15.384615384615385,
+              "vs_better_constant": -23.076923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P12": {
+        "all_repeaters": {
+          "count": 6,
+          "denominator": 13,
+          "fraction": 0.46153846153846156
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 10,
+          "fraction": 0.4
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 8,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 23.076923076923077,
+              "vs_always_no_gain": 61.53846153846154,
+              "vs_better_constant": 23.076923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 5,
+              "denominator": 13,
+              "fraction": 0.38461538461538464
+            },
+            "true_positive": 3,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 6,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -30.76923076923077,
+              "vs_always_no_gain": 7.6923076923076925,
+              "vs_better_constant": -30.76923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P13": {
+        "all_repeaters": {
+          "count": 5,
+          "denominator": 13,
+          "fraction": 0.38461538461538464
+        },
+        "additional_repeaters": {
+          "count": 3,
+          "denominator": 9,
+          "fraction": 0.3333333333333333
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 8,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 23.076923076923077,
+              "vs_always_no_gain": 61.53846153846154,
+              "vs_better_constant": 23.076923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 6,
+              "denominator": 13,
+              "fraction": 0.46153846153846156
+            },
+            "true_positive": 4,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 5,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -23.076923076923077,
+              "vs_always_no_gain": 15.384615384615385,
+              "vs_better_constant": -23.076923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P16": {
+        "all_repeaters": {
+          "count": 5,
+          "denominator": 13,
+          "fraction": 0.38461538461538464
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 10,
+          "fraction": 0.4
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 8,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 23.076923076923077,
+              "vs_always_no_gain": 61.53846153846154,
+              "vs_better_constant": 23.076923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 6,
+              "denominator": 13,
+              "fraction": 0.46153846153846156
+            },
+            "true_positive": 4,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 5,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -23.076923076923077,
+              "vs_always_no_gain": 15.384615384615385,
+              "vs_better_constant": -23.076923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P17": {
+        "all_repeaters": {
+          "count": 6,
+          "denominator": 13,
+          "fraction": 0.46153846153846156
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 9,
+          "fraction": 0.4444444444444444
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 9,
+            "true_negative": 3,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 15.384615384615385,
+              "vs_always_no_gain": 69.23076923076923,
+              "vs_better_constant": 15.384615384615385
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 6,
+              "denominator": 13,
+              "fraction": 0.46153846153846156
+            },
+            "true_positive": 4,
+            "true_negative": 2,
+            "false_positive": 1,
+            "false_negative": 6,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -30.76923076923077,
+              "vs_always_no_gain": 23.076923076923077,
+              "vs_better_constant": -30.76923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 10,
+              "denominator": 13,
+              "fraction": 0.7692307692307693
+            },
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 3,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 3,
+              "denominator": 13,
+              "fraction": 0.23076923076923078
+            },
+            "true_positive": 0,
+            "true_negative": 3,
+            "false_positive": 0,
+            "false_negative": 10
+          }
+        }
+      },
+      "P18": {
+        "all_repeaters": {
+          "count": 6,
+          "denominator": 13,
+          "fraction": 0.46153846153846156
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 9,
+          "fraction": 0.4444444444444444
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 13,
+              "denominator": 13,
+              "fraction": 1.0
+            },
+            "true_positive": 9,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 0,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 30.76923076923077,
+              "vs_always_no_gain": 69.23076923076923,
+              "vs_better_constant": 30.76923076923077
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 5,
+              "denominator": 13,
+              "fraction": 0.38461538461538464
+            },
+            "true_positive": 3,
+            "true_negative": 2,
+            "false_positive": 2,
+            "false_negative": 6,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -30.76923076923077,
+              "vs_always_no_gain": 7.6923076923076925,
+              "vs_better_constant": -30.76923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 9,
+              "denominator": 13,
+              "fraction": 0.6923076923076923
+            },
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 4,
+              "denominator": 13,
+              "fraction": 0.3076923076923077
+            },
+            "true_positive": 0,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 9
+          }
+        }
+      },
+      "P19": {
+        "all_repeaters": {
+          "count": 6,
+          "denominator": 13,
+          "fraction": 0.46153846153846156
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 9,
+          "fraction": 0.4444444444444444
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 9,
+            "true_negative": 3,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 15.384615384615385,
+              "vs_always_no_gain": 69.23076923076923,
+              "vs_better_constant": 15.384615384615385
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 5,
+              "denominator": 13,
+              "fraction": 0.38461538461538464
+            },
+            "true_positive": 4,
+            "true_negative": 1,
+            "false_positive": 2,
+            "false_negative": 6,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -38.46153846153846,
+              "vs_always_no_gain": 15.384615384615385,
+              "vs_better_constant": -38.46153846153846
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 10,
+              "denominator": 13,
+              "fraction": 0.7692307692307693
+            },
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 3,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 3,
+              "denominator": 13,
+              "fraction": 0.23076923076923078
+            },
+            "true_positive": 0,
+            "true_negative": 3,
+            "false_positive": 0,
+            "false_negative": 10
+          }
+        }
+      },
+      "P20": {
+        "all_repeaters": {
+          "count": 6,
+          "denominator": 13,
+          "fraction": 0.46153846153846156
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 9,
+          "fraction": 0.4444444444444444
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 9,
+            "true_negative": 3,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 15.384615384615385,
+              "vs_always_no_gain": 69.23076923076923,
+              "vs_better_constant": 15.384615384615385
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 5,
+              "denominator": 13,
+              "fraction": 0.38461538461538464
+            },
+            "true_positive": 4,
+            "true_negative": 1,
+            "false_positive": 2,
+            "false_negative": 6,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -38.46153846153846,
+              "vs_always_no_gain": 15.384615384615385,
+              "vs_better_constant": -38.46153846153846
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 10,
+              "denominator": 13,
+              "fraction": 0.7692307692307693
+            },
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 3,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 3,
+              "denominator": 13,
+              "fraction": 0.23076923076923078
+            },
+            "true_positive": 0,
+            "true_negative": 3,
+            "false_positive": 0,
+            "false_negative": 10
+          }
+        }
+      },
+      "P21": {
+        "all_repeaters": {
+          "count": 6,
+          "denominator": 13,
+          "fraction": 0.46153846153846156
+        },
+        "additional_repeaters": {
+          "count": 4,
+          "denominator": 9,
+          "fraction": 0.4444444444444444
+        },
+        "mrc_gain_agreement": {
+          "stir_fall": {
+            "correct": {
+              "count": 12,
+              "denominator": 13,
+              "fraction": 0.9230769230769231
+            },
+            "true_positive": 9,
+            "true_negative": 3,
+            "false_positive": 0,
+            "false_negative": 1,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": 15.384615384615385,
+              "vs_always_no_gain": 69.23076923076923,
+              "vs_better_constant": 15.384615384615385
+            }
+          },
+          "no_t1_increase": {
+            "correct": {
+              "count": 6,
+              "denominator": 13,
+              "fraction": 0.46153846153846156
+            },
+            "true_positive": 4,
+            "true_negative": 2,
+            "false_positive": 1,
+            "false_negative": 6,
+            "accuracy_difference_percentage_points": {
+              "vs_always_gain": -30.76923076923077,
+              "vs_always_no_gain": 23.076923076923077,
+              "vs_better_constant": -30.76923076923077
+            }
+          },
+          "always_gain": {
+            "correct": {
+              "count": 10,
+              "denominator": 13,
+              "fraction": 0.7692307692307693
+            },
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 3,
+            "false_negative": 0
+          },
+          "always_no_gain": {
+            "correct": {
+              "count": 3,
+              "denominator": 13,
+              "fraction": 0.23076923076923078
+            },
+            "true_positive": 0,
+            "true_negative": 3,
+            "false_positive": 0,
+            "false_negative": 10
+          }
+        }
+      }
+    },
+    "timing": {
+      "article_interval_range_months": [
+        4,
+        30
+      ],
+      "P20_printed_interval_months": 210,
+      "P20_omission": "See leave_one_repeater_out.P20. No changes are annualized."
+    },
+    "patients": [
+      {
+        "patient": "P1",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "Yes",
+          "Pt": "P1",
+          "Sex": "F",
+          "MSA": "HMGCR",
+          "Age (ys)": "39",
+          "Timing MRI from DO/btw MRIs (mo)": "2/7",
+          "STIR%LB first/second": "26/0",
+          "ΔSTIR": " − 100%",
+          "T1-LB first/second": "4/4",
+          "ΔT1": "0%",
+          "MRC BS/FU": "52/60",
+          "CK onset/first MRI/FU end (UI/L)": "7400/7400/78",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "Y/6",
+          "Disease outcome": "R",
+          "Clinical outcome": "A"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 39,
+        "antibody_label": "HMGCR",
+        "months_from_onset": 2,
+        "printed_interscan_months": 7,
+        "source_flags": [],
+        "mrc": {
+          "first": 52,
+          "last": 60,
+          "change": 8,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 26,
+          "last": 0,
+          "change": -26,
+          "direction": "fall"
+        },
+        "t1": {
+          "first": 4,
+          "last": 4,
+          "change": 0,
+          "direction": "tie"
+        },
+        "triple": false,
+        "all_22_lower": 0,
+        "all_22_upper": 0,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P2",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P2",
+          "Sex": "F",
+          "MSA": "HMGCR",
+          "Age (ys)": "34",
+          "Timing MRI from DO/btw MRIs (mo)": "1/10",
+          "STIR%LB first/second": "46/4",
+          "ΔSTIR": " − 92%",
+          "T1-LB first/second": "0/2",
+          "ΔT1": " + 0.6%",
+          "MRC BS/FU": "54/60",
+          "CK onset/first MRI/FU end (UI/L)": "8800/8800/79",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "Y/5",
+          "Disease outcome": "R",
+          "Clinical outcome": "A"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 34,
+        "antibody_label": "HMGCR",
+        "months_from_onset": 1,
+        "printed_interscan_months": 10,
+        "source_flags": [],
+        "mrc": {
+          "first": 54,
+          "last": 60,
+          "change": 6,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 46,
+          "last": 4,
+          "change": -42,
+          "direction": "fall"
+        },
+        "t1": {
+          "first": 0,
+          "last": 2,
+          "change": 2,
+          "direction": "rise"
+        },
+        "triple": true,
+        "all_22_lower": 1,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P3",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P3",
+          "Sex": "F",
+          "MSA": "HMGCR",
+          "Age (ys)": "74",
+          "Timing MRI from DO/btw MRIs (mo)": "6/9",
+          "STIR%LB first/second": "49/0",
+          "ΔSTIR": " − 100%",
+          "T1-LB first/second": "40/46",
+          "ΔT1": " + 1.9%",
+          "MRC BS/FU": "44/53",
+          "CK onset/first MRI/FU end (UI/L)": "10,500/10,500/800",
+          "No. of treatments": "1",
+          "IVIG/delay (mo)": "Y/6",
+          "Disease outcome": "R",
+          "Clinical outcome": "Mild prox weakness"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": true,
+        "previously_examined": true,
+        "listed_age_years": 74,
+        "antibody_label": "HMGCR",
+        "months_from_onset": 6,
+        "printed_interscan_months": 9,
+        "source_flags": [],
+        "mrc": {
+          "first": 44,
+          "last": 53,
+          "change": 9,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 49,
+          "last": 0,
+          "change": -49,
+          "direction": "fall"
+        },
+        "t1": {
+          "first": 40,
+          "last": 46,
+          "change": 6,
+          "direction": "rise"
+        },
+        "triple": true,
+        "all_22_lower": 1,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P4",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P4",
+          "Sex": "F",
+          "MSA": "SRP",
+          "Age (ys)": "57",
+          "Timing MRI from DO/btw MRIs (mo)": "4/16",
+          "STIR%LB first/second": "51/21",
+          "ΔSTIR": " − 60%",
+          "T1-LB first/second": "15/110",
+          "ΔT1": " + 30.4%",
+          "MRC BS/FU": "40/56",
+          "CK onset/first MRI/FU end (UI/L)": "6000/6000/250",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "Y/15",
+          "Disease outcome": "I",
+          "Clinical outcome": "Mild prox weakness"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 57,
+        "antibody_label": "SRP",
+        "months_from_onset": 4,
+        "printed_interscan_months": 16,
+        "source_flags": [],
+        "mrc": {
+          "first": 40,
+          "last": 56,
+          "change": 16,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 51,
+          "last": 21,
+          "change": -30,
+          "direction": "fall"
+        },
+        "t1": {
+          "first": 15,
+          "last": 110,
+          "change": 95,
+          "direction": "rise"
+        },
+        "triple": true,
+        "all_22_lower": 1,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P5",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P5",
+          "Sex": "F",
+          "MSA": "SRP",
+          "Age (ys)": "78",
+          "Timing MRI from DO/btw MRIs (mo)": "1/4",
+          "STIR%LB first/second": "37/0",
+          "ΔSTIR": " − 100%",
+          "T1-LB first/second": "18/18",
+          "ΔT1": "0%",
+          "MRC BS/FU": "43/57",
+          "CK onset/first MRI/FU end (UI/L)": "8000/8000/80",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "Y/5",
+          "Disease outcome": "R",
+          "Clinical outcome": "Very mild prox weakness"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": true,
+        "previously_examined": true,
+        "listed_age_years": 78,
+        "antibody_label": "SRP",
+        "months_from_onset": 1,
+        "printed_interscan_months": 4,
+        "source_flags": [],
+        "mrc": {
+          "first": 43,
+          "last": 57,
+          "change": 14,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 37,
+          "last": 0,
+          "change": -37,
+          "direction": "fall"
+        },
+        "t1": {
+          "first": 18,
+          "last": 18,
+          "change": 0,
+          "direction": "tie"
+        },
+        "triple": false,
+        "all_22_lower": 0,
+        "all_22_upper": 0,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P6",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P6",
+          "Sex": "F",
+          "MSA": "–",
+          "Age (ys)": "45",
+          "Timing MRI from DO/btw MRIs (mo)": "5/17",
+          "STIR%LB first/second": "32/3",
+          "ΔSTIR": " − 92%",
+          "T1-LB first/second": "11/15",
+          "ΔT1": " + 1.3%",
+          "MRC BS/FU": "50/60",
+          "CK onset/first MRI/FU end (UI/L)": "3250/3250/150",
+          "No. of treatments": "2",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "R",
+          "Clinical outcome": "A"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 45,
+        "antibody_label": "–",
+        "months_from_onset": 5,
+        "printed_interscan_months": 17,
+        "source_flags": [],
+        "mrc": {
+          "first": 50,
+          "last": 60,
+          "change": 10,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 32,
+          "last": 3,
+          "change": -29,
+          "direction": "fall"
+        },
+        "t1": {
+          "first": 11,
+          "last": 15,
+          "change": 4,
+          "direction": "rise"
+        },
+        "triple": true,
+        "all_22_lower": 1,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P7",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "No",
+          "Pt": "P7",
+          "Sex": "M",
+          "MSA": "HMGCR",
+          "Age (ys)": "61",
+          "Timing MRI from DO/btw MRIs (mo)": "3",
+          "STIR%LB first/second": "52",
+          "ΔSTIR": "",
+          "T1-LB first/second": "31",
+          "ΔT1": "",
+          "MRC BS/FU": "42/50",
+          "CK onset/first MRI/FU end (UI/L)": "25,000/25,000/2000",
+          "No. of treatments": "1",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "I",
+          "Clinical outcome": "Mild prox weakness"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": false,
+        "previously_examined": false,
+        "listed_age_years": 61,
+        "antibody_label": "HMGCR",
+        "months_from_onset": 3,
+        "printed_interscan_months": null,
+        "source_flags": [],
+        "mrc": {
+          "first": 42,
+          "last": 50,
+          "change": 8,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 52,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "t1": {
+          "first": 31,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "triple": null,
+        "all_22_lower": 0,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": []
+      },
+      {
+        "patient": "P8",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P8",
+          "Sex": "F",
+          "MSA": "SRP",
+          "Age (ys)": "83",
+          "Timing MRI from DO/btw MRIs (mo)": "2",
+          "STIR%LB first/second": "n.a",
+          "ΔSTIR": "",
+          "T1-LB first/second": "30",
+          "ΔT1": "",
+          "MRC BS/FU": "48/58",
+          "CK onset/first MRI/FU end (UI/L)": "3000/3000/95",
+          "No. of treatments": "2",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "R",
+          "Clinical outcome": "Very mild prox weakness"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": false,
+        "previously_examined": false,
+        "listed_age_years": 83,
+        "antibody_label": "SRP",
+        "months_from_onset": 2,
+        "printed_interscan_months": null,
+        "source_flags": [
+          "STIR baseline unavailable; retained as unknown in the bounds."
+        ],
+        "mrc": {
+          "first": 48,
+          "last": 58,
+          "change": 10,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": null,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "t1": {
+          "first": 30,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "triple": null,
+        "all_22_lower": 0,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": []
+      },
+      {
+        "patient": "P9",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P9",
+          "Sex": "M",
+          "MSA": "–",
+          "Age (ys)": "65",
+          "Timing MRI from DO/btw MRIs (mo)": "0",
+          "STIR%LB first/second": "27",
+          "ΔSTIR": "",
+          "T1-LB first/second": "29",
+          "ΔT1": "",
+          "MRC BS/FU": "54/60",
+          "CK onset/first MRI/FU end (UI/L)": "n.a./n.a./290",
+          "No. of treatments": "1",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "R",
+          "Clinical outcome": "A"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": false,
+        "previously_examined": false,
+        "listed_age_years": 65,
+        "antibody_label": "–",
+        "months_from_onset": 0,
+        "printed_interscan_months": null,
+        "source_flags": [],
+        "mrc": {
+          "first": 54,
+          "last": 60,
+          "change": 6,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 27,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "t1": {
+          "first": 29,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "triple": null,
+        "all_22_lower": 0,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": []
+      },
+      {
+        "patient": "P10",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P10",
+          "Sex": "F",
+          "MSA": "–",
+          "Age (ys)": "84",
+          "Timing MRI from DO/btw MRIs (mo)": "4",
+          "STIR%LB first/second": "58",
+          "ΔSTIR": "",
+          "T1-LB first/second": "102",
+          "ΔT1": "",
+          "MRC BS/FU": "26/34",
+          "CK onset/first MRI/FU end (UI/L)": "3000/3000/96",
+          "No. of treatments": "2",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "I",
+          "Clinical outcome": "Mod prox-dist-ax weakness"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": false,
+        "previously_examined": false,
+        "listed_age_years": 84,
+        "antibody_label": "–",
+        "months_from_onset": 4,
+        "printed_interscan_months": null,
+        "source_flags": [],
+        "mrc": {
+          "first": 26,
+          "last": 34,
+          "change": 8,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 58,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "t1": {
+          "first": 102,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "triple": null,
+        "all_22_lower": 0,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": []
+      },
+      {
+        "patient": "P11",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P11",
+          "Sex": "F",
+          "MSA": "–",
+          "Age (ys)": "22",
+          "Timing MRI from DO/btw MRIs (mo)": "0",
+          "STIR%LB first/second": "8",
+          "ΔSTIR": "",
+          "T1-LB first/second": "0",
+          "ΔT1": "",
+          "MRC BS/FU": "48/60",
+          "CK onset/first MRI/FU end (UI/L)": "30,000/30,000/450",
+          "No. of treatments": "1",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "R",
+          "Clinical outcome": "A"
+        },
+        "treatment": "Untreated",
+        "group": "Early-BT",
+        "repeat_mri": false,
+        "previously_examined": false,
+        "listed_age_years": 22,
+        "antibody_label": "–",
+        "months_from_onset": 0,
+        "printed_interscan_months": null,
+        "source_flags": [],
+        "mrc": {
+          "first": 48,
+          "last": 60,
+          "change": 12,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 8,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "t1": {
+          "first": 0,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "triple": null,
+        "all_22_lower": 0,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": []
+      },
+      {
+        "patient": "P12",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "Yes",
+          "Pt": "P12",
+          "Sex": "M",
+          "MSA": "HMGCR",
+          "Age (ys)": "69",
+          "Timing MRI from DO/btw MRIs (mo)": "3/23",
+          "STIR%LB first/second": "15/0",
+          "ΔSTIR": " − 100%",
+          "T1-LB first/second": "50/50",
+          "ΔT1": "0%",
+          "MRC BS/FU": "54/60",
+          "CK onset/first MRI/FU end (UI/L)": "8200/8200/62",
+          "No. of treatments": "2",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "R",
+          "Clinical outcome": "A"
+        },
+        "treatment": "Treated",
+        "group": "Early-WT",
+        "repeat_mri": true,
+        "previously_examined": true,
+        "listed_age_years": 69,
+        "antibody_label": "HMGCR",
+        "months_from_onset": 3,
+        "printed_interscan_months": 23,
+        "source_flags": [],
+        "mrc": {
+          "first": 54,
+          "last": 60,
+          "change": 6,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 15,
+          "last": 0,
+          "change": -15,
+          "direction": "fall"
+        },
+        "t1": {
+          "first": 50,
+          "last": 50,
+          "change": 0,
+          "direction": "tie"
+        },
+        "triple": false,
+        "all_22_lower": 0,
+        "all_22_upper": 0,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P13",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P13",
+          "Sex": "M",
+          "MSA": "SRP",
+          "Age (ys)": "62",
+          "Timing MRI from DO/btw MRIs (mo)": "4/22",
+          "STIR%LB first/second": "40/27",
+          "ΔSTIR": " − 32%",
+          "T1-LB first/second": "31/54",
+          "ΔT1": " + 7.4%",
+          "MRC BS/FU": "49/60",
+          "CK onset/first MRI/FU end (UI/L)": "7700/7700/250",
+          "No. of treatments": "2",
+          "IVIG/delay (mo)": "Y/5–9",
+          "Disease outcome": "R",
+          "Clinical outcome": "Axial weakness"
+        },
+        "treatment": "Treated",
+        "group": "Early-WT",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 62,
+        "antibody_label": "SRP",
+        "months_from_onset": 4,
+        "printed_interscan_months": 22,
+        "source_flags": [],
+        "mrc": {
+          "first": 49,
+          "last": 60,
+          "change": 11,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 40,
+          "last": 27,
+          "change": -13,
+          "direction": "fall"
+        },
+        "t1": {
+          "first": 31,
+          "last": 54,
+          "change": 23,
+          "direction": "rise"
+        },
+        "triple": true,
+        "all_22_lower": 1,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P14",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "No",
+          "Pt": "P14",
+          "Sex": "F",
+          "MSA": "SRP",
+          "Age (ys)": "66",
+          "Timing MRI from DO/btw MRIs (mo)": "5",
+          "STIR%LB first/second": "21",
+          "ΔSTIR": "",
+          "T1-LB first/second": "36",
+          "ΔT1": "",
+          "MRC BS/FU": "43/60",
+          "CK onset/first MRI/FU end (UI/L)": "4000/400/150",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "Y/5",
+          "Disease outcome": "R",
+          "Clinical outcome": "A"
+        },
+        "treatment": "Treated",
+        "group": "Early-WT",
+        "repeat_mri": false,
+        "previously_examined": false,
+        "listed_age_years": 66,
+        "antibody_label": "SRP",
+        "months_from_onset": 5,
+        "printed_interscan_months": null,
+        "source_flags": [],
+        "mrc": {
+          "first": 43,
+          "last": 60,
+          "change": 17,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 21,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "t1": {
+          "first": 36,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "triple": null,
+        "all_22_lower": 0,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": []
+      },
+      {
+        "patient": "P15",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P15",
+          "Sex": "F",
+          "MSA": "–",
+          "Age (ys)": "83",
+          "Timing MRI from DO/btw MRIs (mo)": "3",
+          "STIR%LB first/second": "14",
+          "ΔSTIR": "",
+          "T1-LB first/second": "62",
+          "ΔT1": "",
+          "MRC BS/FU": "48/52",
+          "CK onset/first MRI/FU end (UI/L)": "2100/2100/25",
+          "No. of treatments": "1",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "I",
+          "Clinical outcome": "Mild prox weakness"
+        },
+        "treatment": "Treated",
+        "group": "Early-WT",
+        "repeat_mri": false,
+        "previously_examined": false,
+        "listed_age_years": 83,
+        "antibody_label": "–",
+        "months_from_onset": 3,
+        "printed_interscan_months": null,
+        "source_flags": [],
+        "mrc": {
+          "first": 48,
+          "last": 52,
+          "change": 4,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 14,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "t1": {
+          "first": 62,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "triple": null,
+        "all_22_lower": 0,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": []
+      },
+      {
+        "patient": "P16",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "Yes",
+          "Pt": "P16",
+          "Sex": "M",
+          "MSA": "HMGCR",
+          "Age (ys)": "76",
+          "Timing MRI from DO/btw MRIs (mo)": "53/30",
+          "STIR%LB first/second": "4/1",
+          "ΔSTIR": " − 66%",
+          "T1-LB first/second": "54/56",
+          "ΔT1": " + 0.6%",
+          "MRC BS/FU": "49/58",
+          "CK onset/first MRI/FU end (UI/L)": "5300/410/270",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "Y/7",
+          "Disease outcome": "R",
+          "Clinical outcome": "Mild prox weakness"
+        },
+        "treatment": "Treated",
+        "group": "Late",
+        "repeat_mri": true,
+        "previously_examined": true,
+        "listed_age_years": 76,
+        "antibody_label": "HMGCR",
+        "months_from_onset": 53,
+        "printed_interscan_months": 30,
+        "source_flags": [],
+        "mrc": {
+          "first": 49,
+          "last": 58,
+          "change": 9,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 4,
+          "last": 1,
+          "change": -3,
+          "direction": "fall"
+        },
+        "t1": {
+          "first": 54,
+          "last": 56,
+          "change": 2,
+          "direction": "rise"
+        },
+        "triple": true,
+        "all_22_lower": 1,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P17",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P17",
+          "Sex": "F",
+          "MSA": "HMGCR",
+          "Age (ys)": "30",
+          "Timing MRI from DO/btw MRIs (mo)": "330/15",
+          "STIR%LB first/second": "0/0",
+          "ΔSTIR": "–",
+          "T1-LB first/second": "162/162",
+          "ΔT1": "0%",
+          "MRC BS/FU": "46/46",
+          "CK onset/first MRI/FU end (UI/L)": "n.a./205/80",
+          "No. of treatments": "2",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "R",
+          "Clinical outcome": "Mild prox weakness"
+        },
+        "treatment": "Treated",
+        "group": "Late",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 30,
+        "antibody_label": "HMGCR",
+        "months_from_onset": 330,
+        "printed_interscan_months": 15,
+        "source_flags": [],
+        "mrc": {
+          "first": 46,
+          "last": 46,
+          "change": 0,
+          "direction": "tie"
+        },
+        "stir": {
+          "first": 0,
+          "last": 0,
+          "change": 0,
+          "direction": "tie"
+        },
+        "t1": {
+          "first": 162,
+          "last": 162,
+          "change": 0,
+          "direction": "tie"
+        },
+        "triple": false,
+        "all_22_lower": 0,
+        "all_22_upper": 0,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P18",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P18",
+          "Sex": "F",
+          "MSA": "SRP",
+          "Age (ys)": "62",
+          "Timing MRI from DO/btw MRIs (mo)": "66/27",
+          "STIR%LB first/second": "2/4",
+          "ΔSTIR": " + 100%",
+          "T1-LB first/second": "62/62",
+          "ΔT1": "0%",
+          "MRC BS/FU": "50/57",
+          "CK onset/first MRI/FU end (UI/L)": "3600/170/150",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "R",
+          "Clinical outcome": "Mild prox weakness"
+        },
+        "treatment": "Treated",
+        "group": "Late",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 62,
+        "antibody_label": "SRP",
+        "months_from_onset": 66,
+        "printed_interscan_months": 27,
+        "source_flags": [],
+        "mrc": {
+          "first": 50,
+          "last": 57,
+          "change": 7,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 2,
+          "last": 4,
+          "change": 2,
+          "direction": "rise"
+        },
+        "t1": {
+          "first": 62,
+          "last": 62,
+          "change": 0,
+          "direction": "tie"
+        },
+        "triple": false,
+        "all_22_lower": 0,
+        "all_22_upper": 0,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P19",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P19",
+          "Sex": "F",
+          "MSA": "SRP",
+          "Age (ys)": "49",
+          "Timing MRI from DO/btw MRIs (mo)": "15/6",
+          "STIR%LB first/second": "40/42",
+          "ΔSTIR": " + 6.5%",
+          "T1-LB first/second": "45/62",
+          "ΔT1": " + 5.4%",
+          "MRC BS/FU": "54/54",
+          "CK onset/first MRI/FU end (UI/L)": "7300/5000/300",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "S",
+          "Clinical outcome": "Mild prox weakness"
+        },
+        "treatment": "Treated",
+        "group": "Late",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 49,
+        "antibody_label": "SRP",
+        "months_from_onset": 15,
+        "printed_interscan_months": 6,
+        "source_flags": [],
+        "mrc": {
+          "first": 54,
+          "last": 54,
+          "change": 0,
+          "direction": "tie"
+        },
+        "stir": {
+          "first": 40,
+          "last": 42,
+          "change": 2,
+          "direction": "rise"
+        },
+        "t1": {
+          "first": 45,
+          "last": 62,
+          "change": 17,
+          "direction": "rise"
+        },
+        "triple": false,
+        "all_22_lower": 0,
+        "all_22_upper": 0,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P20",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P20",
+          "Sex": "F",
+          "MSA": "SRP",
+          "Age (ys)": "53",
+          "Timing MRI from DO/btw MRIs (mo)": "181/210",
+          "STIR%LB first/second": "0/0",
+          "ΔSTIR": "0%",
+          "T1-LB first/second": "178/180",
+          "ΔT1": "0%",
+          "MRC BS/FU": "48/48",
+          "CK onset/first MRI/FU end (UI/L)": "3500/n.a./37",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "Y/96",
+          "Disease outcome": "R",
+          "Clinical outcome": "Mild-mod prox weakness"
+        },
+        "treatment": "Treated",
+        "group": "Late",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 53,
+        "antibody_label": "SRP",
+        "months_from_onset": 181,
+        "printed_interscan_months": 210,
+        "source_flags": [
+          "Printed interval outside the article's 4–30 month range; true interval uncertain."
+        ],
+        "mrc": {
+          "first": 48,
+          "last": 48,
+          "change": 0,
+          "direction": "tie"
+        },
+        "stir": {
+          "first": 0,
+          "last": 0,
+          "change": 0,
+          "direction": "tie"
+        },
+        "t1": {
+          "first": 178,
+          "last": 180,
+          "change": 2,
+          "direction": "rise"
+        },
+        "triple": false,
+        "all_22_lower": 0,
+        "all_22_upper": 0,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P21",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "",
+          "Pt": "P21",
+          "Sex": "F",
+          "MSA": "–",
+          "Age (ys)": "39",
+          "Timing MRI from DO/btw MRIs (mo)": "164/17",
+          "STIR%LB first/second": "23/23",
+          "ΔSTIR": "0%",
+          "T1-LB first/second": "116/116",
+          "ΔT1": "0%",
+          "MRC BS/FU": "48/48",
+          "CK onset/first MRI/FU end (UI/L)": "n.a./n.a./n.a",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "N",
+          "Disease outcome": "S",
+          "Clinical outcome": "Mild-mod prox-ax weakness"
+        },
+        "treatment": "Treated",
+        "group": "Late",
+        "repeat_mri": true,
+        "previously_examined": false,
+        "listed_age_years": 39,
+        "antibody_label": "–",
+        "months_from_onset": 164,
+        "printed_interscan_months": 17,
+        "source_flags": [],
+        "mrc": {
+          "first": 48,
+          "last": 48,
+          "change": 0,
+          "direction": "tie"
+        },
+        "stir": {
+          "first": 23,
+          "last": 23,
+          "change": 0,
+          "direction": "tie"
+        },
+        "t1": {
+          "first": 116,
+          "last": 116,
+          "change": 0,
+          "direction": "tie"
+        },
+        "triple": false,
+        "all_22_lower": 0,
+        "all_22_upper": 0,
+        "nonrepeater_exclusion_reasons": null
+      },
+      {
+        "patient": "P22",
+        "raw_table_1": {
+          "Treatment": "",
+          "Group": "",
+          "FU MRI": "No",
+          "Pt": "P22",
+          "Sex": "M",
+          "MSA": "M",
+          "Age (ys)": "–",
+          "Timing MRI from DO/btw MRIs (mo)": "58",
+          "STIR%LB first/second": "9",
+          "ΔSTIR": "",
+          "T1-LB first/second": "14",
+          "ΔT1": "",
+          "MRC BS/FU": "52/60",
+          "CK onset/first MRI/FU end (UI/L)": "1200/n.a./700",
+          "No. of treatments": "3",
+          "IVIG/delay (mo)": "Y/9",
+          "Disease outcome": "R",
+          "Clinical outcome": "A"
+        },
+        "treatment": "Treated",
+        "group": "Late",
+        "repeat_mri": false,
+        "previously_examined": false,
+        "listed_age_years": null,
+        "antibody_label": null,
+        "months_from_onset": 58,
+        "printed_interscan_months": null,
+        "source_flags": [
+          "Ambiguous source cells: MSA prints M and age prints a dash. Both unclassified."
+        ],
+        "mrc": {
+          "first": 52,
+          "last": 60,
+          "change": 8,
+          "direction": "rise"
+        },
+        "stir": {
+          "first": 9,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "t1": {
+          "first": 14,
+          "last": null,
+          "change": null,
+          "direction": null
+        },
+        "triple": null,
+        "all_22_lower": 0,
+        "all_22_upper": 1,
+        "nonrepeater_exclusion_reasons": []
+      }
+    ],
+    "source": {
+      "article": "PMC9886642.1, Table 1",
+      "doi": "10.1007/s00415-022-11447-7",
+      "sha256": "2af34862a6d3b1fd9cc35a0dfe17ceedba493edd91da355ea6f5095fdf1e043f"
+    },
+    "environment": {
+      "python": "3.13.12",
+      "scipy": "1.16.2",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "compute": "local CPU",
+      "gpu": "unused",
+      "cuda": "unused",
+      "seeds": [],
+      "execution": "deterministic finite enumeration"
+    }
+  }
+}

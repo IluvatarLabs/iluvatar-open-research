@@ -1,0 +1,3352 @@
+{
+  "exp_175_retraining": {
+    "status": "completed",
+    "hypothesis": "H175A",
+    "decision": "NEGATIVE",
+    "exercise_biopsy_n": 6,
+    "primary_event_lower": 0,
+    "primary_event_upper": 0,
+    "primary_recovery_lower": 1,
+    "primary_recovery_upper": 2,
+    "primary_event_fraction_lower": 0.0,
+    "primary_event_fraction_upper": 0.0,
+    "reference_ci95_lower": 0.0,
+    "reference_ci95_upper": 0.4592581264399005,
+    "provenance": {
+      "registration_sha256": {
+        "brief.md": "7ae21ca010e1d0de7e70507c1795c3bdd731aa4dad67ecc0a2325265a9ce881e",
+        "design.yaml": "ba2a08a69139468dc3e705ab0d2f6a8389fe9715a4b15cff767ab307dc623a00"
+      },
+      "job_id": "1a9923ec0603",
+      "provider": "local",
+      "submitted_at_epoch": 1796273208.8523333,
+      "started_utc": "2026-12-03T04:47:12.499931+00:00",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "openpyxl": "3.1.5",
+        "numpy": "2.4.6",
+        "scipy": "1.16.2"
+      },
+      "stochastic": false,
+      "seeds": [],
+      "gpu": "unused",
+      "cuda": "unused",
+      "smoke_missing_input": false,
+      "cpu_affinity": [
+        0
+      ],
+      "address_space_limit_bytes": 70000000000,
+      "scorer_sha256": "67e38b553fd5b7fa6b3bdba975c682873853233b14bbbf8a3b2986494e28fee2",
+      "input": {
+        "expected_sha256": "eccbfe7340cb410a7849dfa5595596b36164354c888c4084492a10e1736bc1d9",
+        "sha256": "eccbfe7340cb410a7849dfa5595596b36164354c888c4084492a10e1736bc1d9",
+        "size_bytes": 51225
+      },
+      "finished_utc": "2026-12-03T04:47:25.491621+00:00",
+      "elapsed_seconds": 18.565017662011087
+    },
+    "error": null,
+    "structural_issues": [],
+    "source_qa": {
+      "All subjects": {
+        "header_row": 7,
+        "columns": {
+          "ID": "A",
+          "GROUP": "B",
+          "SPT_T": "D",
+          "SPT_D": "E",
+          "SPT_R": "F"
+        },
+        "unit_legend": "Static peak torque (Nm) at baseline (B), after training (T), after detraining (D) and after retraining (R)",
+        "groups": {
+          "EXE": {
+            "n": 30,
+            "ids": [
+              "A",
+              "AA",
+              "AB",
+              "AC",
+              "AD",
+              "AE",
+              "AF",
+              "AG",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F",
+              "J",
+              "K",
+              "L",
+              "M",
+              "N",
+              "O",
+              "P",
+              "Q",
+              "R",
+              "S",
+              "T",
+              "U",
+              "V",
+              "W",
+              "X",
+              "Y",
+              "Z"
+            ],
+            "fields": {
+              "SPT_T": {
+                "n": 30,
+                "valid": 30,
+                "missing": 0,
+                "invalid": 0,
+                "min": 136.49400000000003,
+                "max": 273.894
+              },
+              "SPT_D": {
+                "n": 30,
+                "valid": 30,
+                "missing": 0,
+                "invalid": 0,
+                "min": 129.65600000000003,
+                "max": 268.07000000000005
+              },
+              "SPT_R": {
+                "n": 30,
+                "valid": 23,
+                "missing": 7,
+                "invalid": 0,
+                "min": 136.33999999999995,
+                "max": 281.332
+              }
+            }
+          },
+          "CTR": {
+            "n": 10,
+            "ids": [
+              "AH",
+              "AI",
+              "AJ",
+              "AK",
+              "AL",
+              "AM",
+              "AN",
+              "G",
+              "H",
+              "I"
+            ],
+            "fields": {
+              "SPT_T": {
+                "n": 10,
+                "valid": 10,
+                "missing": 0,
+                "invalid": 0,
+                "min": 146.85399999999998,
+                "max": 256.99799999999993
+              },
+              "SPT_D": {
+                "n": 10,
+                "valid": 9,
+                "missing": 1,
+                "invalid": 0,
+                "min": 155.06000000000006,
+                "max": 269.32399999999996
+              },
+              "SPT_R": {
+                "n": 10,
+                "valid": 10,
+                "missing": 0,
+                "invalid": 0,
+                "min": 146.02200000000005,
+                "max": 268.752
+              }
+            }
+          }
+        },
+        "cells": {
+          "A": {
+            "SPT_T": {
+              "cell": "All subjects!D8",
+              "source": "216.59800000000004",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E8",
+              "source": "198.25199999999992",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F8",
+              "source": "225.84800000000007",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "B": {
+            "SPT_T": {
+              "cell": "All subjects!D9",
+              "source": "189.142",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E9",
+              "source": "160.126",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F9",
+              "source": "205.54199999999997",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "C": {
+            "SPT_T": {
+              "cell": "All subjects!D10",
+              "source": "202.90599999999995",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E10",
+              "source": "170.53",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F10",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            }
+          },
+          "D": {
+            "SPT_T": {
+              "cell": "All subjects!D11",
+              "source": "209.97199999999992",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E11",
+              "source": "213.01399999999998",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F11",
+              "source": "237.72599999999991",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "E": {
+            "SPT_T": {
+              "cell": "All subjects!D12",
+              "source": "254.57799999999989",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E12",
+              "source": "249.47999999999996",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F12",
+              "source": "258.23599999999993",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "F": {
+            "SPT_T": {
+              "cell": "All subjects!D13",
+              "source": "165.46799999999999",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E13",
+              "source": "156.77800000000005",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F13",
+              "source": "158.26399999999995",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "G": {
+            "SPT_T": {
+              "cell": "All subjects!D14",
+              "source": "193.20599999999996",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E14",
+              "source": "170.67999999999992",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F14",
+              "source": "162.81999999999996",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "H": {
+            "SPT_T": {
+              "cell": "All subjects!D15",
+              "source": "256.99799999999993",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E15",
+              "source": "269.32399999999996",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F15",
+              "source": "245.16000000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "I": {
+            "SPT_T": {
+              "cell": "All subjects!D16",
+              "source": "252.274",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E16",
+              "source": "251.27799999999999",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F16",
+              "source": "268.75200000000001",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "J": {
+            "SPT_T": {
+              "cell": "All subjects!D17",
+              "source": "271.44200000000001",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E17",
+              "source": "254.45199999999997",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F17",
+              "source": "281.33199999999999",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "K": {
+            "SPT_T": {
+              "cell": "All subjects!D18",
+              "source": "218.12400000000005",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E18",
+              "source": "203.98199999999997",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F18",
+              "source": "241.32599999999999",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "L": {
+            "SPT_T": {
+              "cell": "All subjects!D19",
+              "source": "248.42199999999994",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E19",
+              "source": "252.43399999999997",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F19",
+              "source": "243.18199999999993",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "M": {
+            "SPT_T": {
+              "cell": "All subjects!D20",
+              "source": "262.49",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E20",
+              "source": "227.14799999999997",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F20",
+              "source": "244.12599999999998",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "N": {
+            "SPT_T": {
+              "cell": "All subjects!D21",
+              "source": "273.89400000000001",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E21",
+              "source": "268.07000000000005",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F21",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            }
+          },
+          "O": {
+            "SPT_T": {
+              "cell": "All subjects!D22",
+              "source": "184.828",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E22",
+              "source": "189.97200000000004",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F22",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            }
+          },
+          "P": {
+            "SPT_T": {
+              "cell": "All subjects!D23",
+              "source": "152.91200000000012",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E23",
+              "source": "161.07200000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F23",
+              "source": "142.76999999999995",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "Q": {
+            "SPT_T": {
+              "cell": "All subjects!D24",
+              "source": "263.68800000000005",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E24",
+              "source": "242.42399999999998",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F24",
+              "source": "253.26199999999994",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "R": {
+            "SPT_T": {
+              "cell": "All subjects!D25",
+              "source": "168.68000000000004",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E25",
+              "source": "155.82000000000008",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F25",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            }
+          },
+          "S": {
+            "SPT_T": {
+              "cell": "All subjects!D26",
+              "source": "246.38000000000002",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E26",
+              "source": "220.65199999999993",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F26",
+              "source": "246.37000000000023",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "T": {
+            "SPT_T": {
+              "cell": "All subjects!D27",
+              "source": "136.80000000000001",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E27",
+              "source": "139.44799999999998",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F27",
+              "source": "149.80000000000001",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "U": {
+            "SPT_T": {
+              "cell": "All subjects!D28",
+              "source": "246.36999999999998",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E28",
+              "source": "238.88199999999998",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F28",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            }
+          },
+          "V": {
+            "SPT_T": {
+              "cell": "All subjects!D29",
+              "source": "207.46800000000007",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E29",
+              "source": "200.54400000000012",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F29",
+              "source": "213.96199999999996",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "W": {
+            "SPT_T": {
+              "cell": "All subjects!D30",
+              "source": "230.89400000000001",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E30",
+              "source": "210.30799999999996",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F30",
+              "source": "235.12000000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "X": {
+            "SPT_T": {
+              "cell": "All subjects!D31",
+              "source": "155.78199999999993",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E31",
+              "source": "141.07800000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F31",
+              "source": "140.26599999999993",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "Y": {
+            "SPT_T": {
+              "cell": "All subjects!D32",
+              "source": "258.798",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E32",
+              "source": "227.822",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F32",
+              "source": "242.322",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "Z": {
+            "SPT_T": {
+              "cell": "All subjects!D33",
+              "source": "159.13999999999999",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E33",
+              "source": "166.24800000000002",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F33",
+              "source": "158.45799999999991",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AA": {
+            "SPT_T": {
+              "cell": "All subjects!D34",
+              "source": "136.49400000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E34",
+              "source": "129.65600000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F34",
+              "source": "136.33999999999995",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AB": {
+            "SPT_T": {
+              "cell": "All subjects!D35",
+              "source": "211.12600000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E35",
+              "source": "218.43799999999999",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F35",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            }
+          },
+          "AC": {
+            "SPT_T": {
+              "cell": "All subjects!D36",
+              "source": "228.02000000000007",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E36",
+              "source": "215.33400000000006",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F36",
+              "source": "272.24600000000004",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AD": {
+            "SPT_T": {
+              "cell": "All subjects!D37",
+              "source": "185.80200000000002",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E37",
+              "source": "194.19999999999996",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F37",
+              "source": "205.4499999999999",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AE": {
+            "SPT_T": {
+              "cell": "All subjects!D38",
+              "source": "253.36199999999999",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E38",
+              "source": "244.202",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F38",
+              "source": "242.88400000000001",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AF": {
+            "SPT_T": {
+              "cell": "All subjects!D39",
+              "source": "204.67199999999994",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E39",
+              "source": "195.53200000000001",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F39",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            }
+          },
+          "AG": {
+            "SPT_T": {
+              "cell": "All subjects!D40",
+              "source": "224.90000000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E40",
+              "source": "204.19600000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F40",
+              "source": "247.71800000000002",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AH": {
+            "SPT_T": {
+              "cell": "All subjects!D41",
+              "source": "208.76599999999996",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E41",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F41",
+              "source": "199.94400000000005",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AI": {
+            "SPT_T": {
+              "cell": "All subjects!D42",
+              "source": "204.66399999999993",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E42",
+              "source": "201.16800000000003",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F42",
+              "source": "194.38",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AJ": {
+            "SPT_T": {
+              "cell": "All subjects!D43",
+              "source": "228.37799999999996",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E43",
+              "source": "230.07800000000015",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F43",
+              "source": "227.39000000000004",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AK": {
+            "SPT_T": {
+              "cell": "All subjects!D44",
+              "source": "240.36399999999995",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E44",
+              "source": "236.24599999999998",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F44",
+              "source": "238.14399999999998",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AL": {
+            "SPT_T": {
+              "cell": "All subjects!D45",
+              "source": "146.85399999999998",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E45",
+              "source": "155.06000000000006",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F45",
+              "source": "146.02200000000005",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AM": {
+            "SPT_T": {
+              "cell": "All subjects!D46",
+              "source": "237.87999999999997",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E46",
+              "source": "241.33800000000002",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F46",
+              "source": "241.33800000000002",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "AN": {
+            "SPT_T": {
+              "cell": "All subjects!D47",
+              "source": "237.73800000000006",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_D": {
+              "cell": "All subjects!E47",
+              "source": "238.364",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "SPT_R": {
+              "cell": "All subjects!F47",
+              "source": "244.28399999999993",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          }
+        }
+      },
+      "Biopsy subjects": {
+        "header_row": 9,
+        "columns": {
+          "SubjectID": "A",
+          "GROUP": "B",
+          "CSA_T2_D": "AK",
+          "CSA_T2_R": "AL"
+        },
+        "unit_legend": "Fibre size as cross-sectional area (µm²)",
+        "groups": {
+          "EXE": {
+            "n": 6,
+            "ids": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ],
+            "fields": {
+              "CSA_T2_D": {
+                "n": 6,
+                "valid": 6,
+                "missing": 0,
+                "invalid": 0,
+                "min": 3211.5695193481015,
+                "max": 4902.235461866667
+              },
+              "CSA_T2_R": {
+                "n": 6,
+                "valid": 6,
+                "missing": 0,
+                "invalid": 0,
+                "min": 3623.7941013333343,
+                "max": 5974.521768842106
+              }
+            }
+          },
+          "CTR": {
+            "n": 3,
+            "ids": [
+              "G",
+              "H",
+              "I"
+            ],
+            "fields": {
+              "CSA_T2_D": {
+                "n": 3,
+                "valid": 3,
+                "missing": 0,
+                "invalid": 0,
+                "min": 4543.257947238097,
+                "max": 4910.846678064516
+              },
+              "CSA_T2_R": {
+                "n": 3,
+                "valid": 1,
+                "missing": 2,
+                "invalid": 0,
+                "min": 4897.9001553333355,
+                "max": 4897.9001553333355
+              }
+            }
+          }
+        },
+        "cells": {
+          "A": {
+            "CSA_T2_D": {
+              "cell": "Biopsy subjects!AK10",
+              "source": "4169.5878952266658",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "CSA_T2_R": {
+              "cell": "Biopsy subjects!AL10",
+              "source": "5039.1591903544322",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "B": {
+            "CSA_T2_D": {
+              "cell": "Biopsy subjects!AK11",
+              "source": "4467.5316479603962",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "CSA_T2_R": {
+              "cell": "Biopsy subjects!AL11",
+              "source": "5346.6102657029705",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "C": {
+            "CSA_T2_D": {
+              "cell": "Biopsy subjects!AK12",
+              "source": "3764.826788254547",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "CSA_T2_R": {
+              "cell": "Biopsy subjects!AL12",
+              "source": "5832.5414623736242",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "D": {
+            "CSA_T2_D": {
+              "cell": "Biopsy subjects!AK13",
+              "source": "3334.2098220087337",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "CSA_T2_R": {
+              "cell": "Biopsy subjects!AL13",
+              "source": "4850.7115096054413",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "E": {
+            "CSA_T2_D": {
+              "cell": "Biopsy subjects!AK14",
+              "source": "3211.5695193481015",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "CSA_T2_R": {
+              "cell": "Biopsy subjects!AL14",
+              "source": "3623.7941013333343",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "F": {
+            "CSA_T2_D": {
+              "cell": "Biopsy subjects!AK15",
+              "source": "4902.2354618666668",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "CSA_T2_R": {
+              "cell": "Biopsy subjects!AL15",
+              "source": "5974.5217688421062",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "G": {
+            "CSA_T2_D": {
+              "cell": "Biopsy subjects!AK16",
+              "source": "4700.5954649739115",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "CSA_T2_R": {
+              "cell": "Biopsy subjects!AL16",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            }
+          },
+          "H": {
+            "CSA_T2_D": {
+              "cell": "Biopsy subjects!AK17",
+              "source": "4543.2579472380967",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "CSA_T2_R": {
+              "cell": "Biopsy subjects!AL17",
+              "source": "4897.9001553333355",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            }
+          },
+          "I": {
+            "CSA_T2_D": {
+              "cell": "Biopsy subjects!AK18",
+              "source": "4910.8466780645158",
+              "formula": false,
+              "type": "n",
+              "status": "valid"
+            },
+            "CSA_T2_R": {
+              "cell": "Biopsy subjects!AL18",
+              "source": null,
+              "formula": false,
+              "type": "n",
+              "status": "missing",
+              "reason": "blank"
+            }
+          }
+        }
+      }
+    },
+    "people": {
+      "A": {
+        "group": "EXE",
+        "biopsied": true,
+        "rows": {
+          "All subjects": 8,
+          "Biopsy subjects": 10
+        },
+        "values": {
+          "SPT_T": 216.59800000000004,
+          "SPT_D": 198.25199999999992,
+          "SPT_R": 225.84800000000007,
+          "CSA_T2_D": 4169.587895226666,
+          "CSA_T2_R": 5039.159190354432
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -18.34600000000012,
+            "relative_fraction": -0.084700689757062
+          },
+          "torque_R_minus_D": {
+            "absolute": 27.59600000000015,
+            "relative_fraction": 0.13919657809252953
+          },
+          "area_R_minus_D": {
+            "absolute": 869.5712951277663,
+            "relative_fraction": 0.20855089686998793
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": true,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true,
+            "area_growth": true,
+            "event": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          }
+        }
+      },
+      "AA": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 34
+        },
+        "values": {
+          "SPT_T": 136.49400000000003,
+          "SPT_D": 129.65600000000003,
+          "SPT_R": 136.33999999999995
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -6.838,
+            "relative_fraction": -0.050097440180520744
+          },
+          "torque_R_minus_D": {
+            "absolute": 6.68399999999992,
+            "relative_fraction": 0.05155179860554018
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AB": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 35
+        },
+        "values": {
+          "SPT_T": 211.12600000000003,
+          "SPT_D": 218.438,
+          "SPT_R": null
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 7.31199999999996,
+            "relative_fraction": 0.0346333469113229
+          },
+          "torque_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          }
+        },
+        "reached_actual_T": null,
+        "torque_complete": false,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AC": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 36
+        },
+        "values": {
+          "SPT_T": 228.02000000000007,
+          "SPT_D": 215.33400000000006,
+          "SPT_R": 272.24600000000004
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -12.68600000000001,
+            "relative_fraction": -0.0556354705727568
+          },
+          "torque_R_minus_D": {
+            "absolute": 56.91199999999998,
+            "relative_fraction": 0.26429639536719685
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AD": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 37
+        },
+        "values": {
+          "SPT_T": 185.80200000000002,
+          "SPT_D": 194.19999999999996,
+          "SPT_R": 205.4499999999999
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 8.39799999999994,
+            "relative_fraction": 0.04519865232882283
+          },
+          "torque_R_minus_D": {
+            "absolute": 11.24999999999994,
+            "relative_fraction": 0.05792996910401618
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AE": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 38
+        },
+        "values": {
+          "SPT_T": 253.362,
+          "SPT_D": 244.202,
+          "SPT_R": 242.88400000000001
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -9.15999999999999,
+            "relative_fraction": -0.03615380364853447
+          },
+          "torque_R_minus_D": {
+            "absolute": -1.31799999999999,
+            "relative_fraction": -0.005397171194339072
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AF": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 39
+        },
+        "values": {
+          "SPT_T": 204.67199999999994,
+          "SPT_D": 195.532,
+          "SPT_R": null
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -9.13999999999993,
+            "relative_fraction": -0.04465681676047497
+          },
+          "torque_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          }
+        },
+        "reached_actual_T": null,
+        "torque_complete": false,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AG": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 40
+        },
+        "values": {
+          "SPT_T": 224.90000000000003,
+          "SPT_D": 204.19600000000003,
+          "SPT_R": 247.71800000000002
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -20.704,
+            "relative_fraction": -0.09205869275233436
+          },
+          "torque_R_minus_D": {
+            "absolute": 43.52199999999999,
+            "relative_fraction": 0.21313835726458885
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AH": {
+        "group": "CTR",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 41
+        },
+        "values": {
+          "SPT_T": 208.76599999999996,
+          "SPT_D": null,
+          "SPT_R": 199.94400000000005
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": null,
+            "relative_fraction": null
+          },
+          "torque_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": false,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": null,
+            "recovery": null
+          },
+          "5": {
+            "deficit": null,
+            "recovery": null
+          },
+          "15": {
+            "deficit": null,
+            "recovery": null
+          }
+        }
+      },
+      "AI": {
+        "group": "CTR",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 42
+        },
+        "values": {
+          "SPT_T": 204.66399999999993,
+          "SPT_D": 201.16800000000003,
+          "SPT_R": 194.38
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -3.4959999999999,
+            "relative_fraction": -0.017081655787045603
+          },
+          "torque_R_minus_D": {
+            "absolute": -6.78800000000003,
+            "relative_fraction": -0.03374294122325633
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AJ": {
+        "group": "CTR",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 43
+        },
+        "values": {
+          "SPT_T": 228.37799999999996,
+          "SPT_D": 230.07800000000015,
+          "SPT_R": 227.39000000000004
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 1.70000000000019,
+            "relative_fraction": 0.007443799315171296
+          },
+          "torque_R_minus_D": {
+            "absolute": -2.68800000000011,
+            "relative_fraction": -0.011682994462747887
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AK": {
+        "group": "CTR",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 44
+        },
+        "values": {
+          "SPT_T": 240.36399999999995,
+          "SPT_D": 236.24599999999998,
+          "SPT_R": 238.14399999999998
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -4.11799999999997,
+            "relative_fraction": -0.0171323492702733
+          },
+          "torque_R_minus_D": {
+            "absolute": 1.898,
+            "relative_fraction": 0.008033998459233173
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AL": {
+        "group": "CTR",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 45
+        },
+        "values": {
+          "SPT_T": 146.85399999999998,
+          "SPT_D": 155.06000000000006,
+          "SPT_R": 146.02200000000005
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 8.20600000000008,
+            "relative_fraction": 0.05587862775273456
+          },
+          "torque_R_minus_D": {
+            "absolute": -9.03800000000001,
+            "relative_fraction": -0.0582871146652909
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AM": {
+        "group": "CTR",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 46
+        },
+        "values": {
+          "SPT_T": 237.87999999999997,
+          "SPT_D": 241.33800000000002,
+          "SPT_R": 241.33800000000002
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 3.45800000000005,
+            "relative_fraction": 0.01453674121405772
+          },
+          "torque_R_minus_D": {
+            "absolute": 0.0,
+            "relative_fraction": 0.0
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "AN": {
+        "group": "CTR",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 47
+        },
+        "values": {
+          "SPT_T": 237.73800000000006,
+          "SPT_D": 238.364,
+          "SPT_R": 244.28399999999993
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 0.62599999999994,
+            "relative_fraction": 0.002633150779429203
+          },
+          "torque_R_minus_D": {
+            "absolute": 5.91999999999993,
+            "relative_fraction": 0.02483596516252425
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "B": {
+        "group": "EXE",
+        "biopsied": true,
+        "rows": {
+          "All subjects": 9,
+          "Biopsy subjects": 11
+        },
+        "values": {
+          "SPT_T": 189.142,
+          "SPT_D": 160.126,
+          "SPT_R": 205.54199999999997,
+          "CSA_T2_D": 4467.531647960396,
+          "CSA_T2_R": 5346.6102657029705
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -29.016,
+            "relative_fraction": -0.15340855018980448
+          },
+          "torque_R_minus_D": {
+            "absolute": 45.41599999999997,
+            "relative_fraction": 0.28362664401783577
+          },
+          "area_R_minus_D": {
+            "absolute": 879.0786177425744,
+            "relative_fraction": 0.19677054065054206
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": true,
+        "by_margin_pct": {
+          "10": {
+            "deficit": true,
+            "recovery": true,
+            "area_growth": true,
+            "event": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true,
+            "area_growth": true,
+            "event": false
+          },
+          "15": {
+            "deficit": true,
+            "recovery": true,
+            "area_growth": true,
+            "event": false
+          }
+        }
+      },
+      "C": {
+        "group": "EXE",
+        "biopsied": true,
+        "rows": {
+          "All subjects": 10,
+          "Biopsy subjects": 12
+        },
+        "values": {
+          "SPT_T": 202.90599999999995,
+          "SPT_D": 170.53,
+          "SPT_R": null,
+          "CSA_T2_D": 3764.826788254547,
+          "CSA_T2_R": 5832.541462373624
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -32.37599999999995,
+            "relative_fraction": -0.15956157038234434
+          },
+          "torque_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          },
+          "area_R_minus_D": {
+            "absolute": 2067.7146741190772,
+            "relative_fraction": 0.5492190717963185
+          }
+        },
+        "reached_actual_T": null,
+        "torque_complete": false,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": true,
+            "recovery": null,
+            "area_growth": true,
+            "event": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": null,
+            "area_growth": true,
+            "event": false
+          },
+          "15": {
+            "deficit": true,
+            "recovery": null,
+            "area_growth": true,
+            "event": false
+          }
+        }
+      },
+      "D": {
+        "group": "EXE",
+        "biopsied": true,
+        "rows": {
+          "All subjects": 11,
+          "Biopsy subjects": 13
+        },
+        "values": {
+          "SPT_T": 209.97199999999992,
+          "SPT_D": 213.01399999999998,
+          "SPT_R": 237.7259999999999,
+          "CSA_T2_D": 3334.2098220087337,
+          "CSA_T2_R": 4850.711509605441
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 3.04200000000006,
+            "relative_fraction": 0.014487645971844156
+          },
+          "torque_R_minus_D": {
+            "absolute": 24.71199999999993,
+            "relative_fraction": 0.11601115419643747
+          },
+          "area_R_minus_D": {
+            "absolute": 1516.5016875967076,
+            "relative_fraction": 0.4548309100364516
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": true,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          }
+        }
+      },
+      "E": {
+        "group": "EXE",
+        "biopsied": true,
+        "rows": {
+          "All subjects": 12,
+          "Biopsy subjects": 14
+        },
+        "values": {
+          "SPT_T": 254.5779999999999,
+          "SPT_D": 249.47999999999996,
+          "SPT_R": 258.23599999999993,
+          "CSA_T2_D": 3211.5695193481015,
+          "CSA_T2_R": 3623.7941013333343
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -5.09799999999993,
+            "relative_fraction": -0.020025296765627556
+          },
+          "torque_R_minus_D": {
+            "absolute": 8.75599999999997,
+            "relative_fraction": 0.03509700176366832
+          },
+          "area_R_minus_D": {
+            "absolute": 412.2245819852328,
+            "relative_fraction": 0.12835611357679966
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": true,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": false,
+            "event": false
+          }
+        }
+      },
+      "F": {
+        "group": "EXE",
+        "biopsied": true,
+        "rows": {
+          "All subjects": 13,
+          "Biopsy subjects": 15
+        },
+        "values": {
+          "SPT_T": 165.468,
+          "SPT_D": 156.77800000000005,
+          "SPT_R": 158.26399999999995,
+          "CSA_T2_D": 4902.235461866667,
+          "CSA_T2_R": 5974.521768842106
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -8.68999999999994,
+            "relative_fraction": -0.052517707351269975
+          },
+          "torque_R_minus_D": {
+            "absolute": 1.4859999999999,
+            "relative_fraction": 0.009478370689764504
+          },
+          "area_R_minus_D": {
+            "absolute": 1072.2863069754394,
+            "relative_fraction": 0.21873415002533061
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": true,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true,
+            "area_growth": true,
+            "event": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          }
+        }
+      },
+      "G": {
+        "group": "CTR",
+        "biopsied": true,
+        "rows": {
+          "All subjects": 14,
+          "Biopsy subjects": 16
+        },
+        "values": {
+          "SPT_T": 193.20599999999996,
+          "SPT_D": 170.67999999999992,
+          "SPT_R": 162.81999999999996,
+          "CSA_T2_D": 4700.5954649739115,
+          "CSA_T2_R": null
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -22.52600000000004,
+            "relative_fraction": -0.11659058207302074
+          },
+          "torque_R_minus_D": {
+            "absolute": -7.85999999999996,
+            "relative_fraction": -0.0460510897586124
+          },
+          "area_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": true,
+            "recovery": false,
+            "area_growth": null,
+            "event": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": false,
+            "area_growth": null,
+            "event": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": null,
+            "event": false
+          }
+        }
+      },
+      "H": {
+        "group": "CTR",
+        "biopsied": true,
+        "rows": {
+          "All subjects": 15,
+          "Biopsy subjects": 17
+        },
+        "values": {
+          "SPT_T": 256.99799999999993,
+          "SPT_D": 269.32399999999996,
+          "SPT_R": 245.16000000000003,
+          "CSA_T2_D": 4543.257947238097,
+          "CSA_T2_R": 4897.9001553333355
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 12.32600000000003,
+            "relative_fraction": 0.04796146273511869
+          },
+          "torque_R_minus_D": {
+            "absolute": -24.16399999999993,
+            "relative_fraction": -0.08972093092334858
+          },
+          "area_R_minus_D": {
+            "absolute": 354.6422080952388,
+            "relative_fraction": 0.07805900792201997
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": true,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": false,
+            "event": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": true,
+            "event": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": false,
+            "event": false
+          }
+        }
+      },
+      "I": {
+        "group": "CTR",
+        "biopsied": true,
+        "rows": {
+          "All subjects": 16,
+          "Biopsy subjects": 18
+        },
+        "values": {
+          "SPT_T": 252.274,
+          "SPT_D": 251.278,
+          "SPT_R": 268.752,
+          "CSA_T2_D": 4910.846678064516,
+          "CSA_T2_R": null
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -0.99600000000001,
+            "relative_fraction": -0.003948088189825389
+          },
+          "torque_R_minus_D": {
+            "absolute": 17.47400000000002,
+            "relative_fraction": 0.06954050891840917
+          },
+          "area_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": null,
+            "event": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": null,
+            "event": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false,
+            "area_growth": null,
+            "event": false
+          }
+        }
+      },
+      "J": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 17
+        },
+        "values": {
+          "SPT_T": 271.442,
+          "SPT_D": 254.45199999999997,
+          "SPT_R": 281.332
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -16.99000000000004,
+            "relative_fraction": -0.06259164020306378
+          },
+          "torque_R_minus_D": {
+            "absolute": 26.88000000000002,
+            "relative_fraction": 0.10563878452517576
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "K": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 18
+        },
+        "values": {
+          "SPT_T": 218.12400000000005,
+          "SPT_D": 203.98199999999997,
+          "SPT_R": 241.326
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -14.14200000000008,
+            "relative_fraction": -0.06483468119051584
+          },
+          "torque_R_minus_D": {
+            "absolute": 37.34400000000002,
+            "relative_fraction": 0.18307497720387106
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "L": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 19
+        },
+        "values": {
+          "SPT_T": 248.42199999999994,
+          "SPT_D": 252.43399999999997,
+          "SPT_R": 243.18199999999993
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 4.01200000000003,
+            "relative_fraction": 0.016149938411251945
+          },
+          "torque_R_minus_D": {
+            "absolute": -9.25200000000004,
+            "relative_fraction": -0.036651164264718865
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "M": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 20
+        },
+        "values": {
+          "SPT_T": 262.49,
+          "SPT_D": 227.14799999999997,
+          "SPT_R": 244.12599999999998
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -35.34200000000003,
+            "relative_fraction": -0.13464131966932086
+          },
+          "torque_R_minus_D": {
+            "absolute": 16.97800000000001,
+            "relative_fraction": 0.07474421962773176
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": true,
+            "recovery": true
+          },
+          "5": {
+            "deficit": true,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "N": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 21
+        },
+        "values": {
+          "SPT_T": 273.894,
+          "SPT_D": 268.07000000000005,
+          "SPT_R": null
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -5.82399999999996,
+            "relative_fraction": -0.02126370055568928
+          },
+          "torque_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          }
+        },
+        "reached_actual_T": null,
+        "torque_complete": false,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "O": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 22
+        },
+        "values": {
+          "SPT_T": 184.828,
+          "SPT_D": 189.97200000000004,
+          "SPT_R": null
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 5.14400000000004,
+            "relative_fraction": 0.027831280974744303
+          },
+          "torque_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          }
+        },
+        "reached_actual_T": null,
+        "torque_complete": false,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "P": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 23
+        },
+        "values": {
+          "SPT_T": 152.91200000000012,
+          "SPT_D": 161.07200000000003,
+          "SPT_R": 142.76999999999995
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 8.15999999999991,
+            "relative_fraction": 0.05336402636810652
+          },
+          "torque_R_minus_D": {
+            "absolute": -18.30200000000008,
+            "relative_fraction": -0.11362620443031735
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "Q": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 24
+        },
+        "values": {
+          "SPT_T": 263.68800000000005,
+          "SPT_D": 242.42399999999998,
+          "SPT_R": 253.26199999999994
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -21.26400000000007,
+            "relative_fraction": -0.08064075725857857
+          },
+          "torque_R_minus_D": {
+            "absolute": 10.83799999999996,
+            "relative_fraction": 0.04470679470679455
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "R": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 25
+        },
+        "values": {
+          "SPT_T": 168.68000000000004,
+          "SPT_D": 155.82000000000008,
+          "SPT_R": null
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -12.85999999999996,
+            "relative_fraction": -0.07623903248755014
+          },
+          "torque_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          }
+        },
+        "reached_actual_T": null,
+        "torque_complete": false,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": null
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "S": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 26
+        },
+        "values": {
+          "SPT_T": 246.38000000000002,
+          "SPT_D": 220.65199999999993,
+          "SPT_R": 246.37000000000023
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -25.72800000000009,
+            "relative_fraction": -0.1044240603945129
+          },
+          "torque_R_minus_D": {
+            "absolute": 25.7180000000003,
+            "relative_fraction": 0.11655457462429666
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": true,
+            "recovery": true
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "T": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 27
+        },
+        "values": {
+          "SPT_T": 136.8,
+          "SPT_D": 139.44799999999998,
+          "SPT_R": 149.8
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 2.64799999999997,
+            "relative_fraction": 0.01935672514619861
+          },
+          "torque_R_minus_D": {
+            "absolute": 10.35200000000003,
+            "relative_fraction": 0.07423555734037084
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "U": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 28
+        },
+        "values": {
+          "SPT_T": 246.36999999999998,
+          "SPT_D": 238.88199999999998,
+          "SPT_R": null
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -7.488,
+            "relative_fraction": -0.030393310873888867
+          },
+          "torque_R_minus_D": {
+            "absolute": null,
+            "relative_fraction": null
+          }
+        },
+        "reached_actual_T": null,
+        "torque_complete": false,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "V": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 29
+        },
+        "values": {
+          "SPT_T": 207.46800000000007,
+          "SPT_D": 200.54400000000012,
+          "SPT_R": 213.96199999999996
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -6.92399999999995,
+            "relative_fraction": -0.033373821505002926
+          },
+          "torque_R_minus_D": {
+            "absolute": 13.41799999999984,
+            "relative_fraction": 0.06690801021222191
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "W": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 30
+        },
+        "values": {
+          "SPT_T": 230.894,
+          "SPT_D": 210.30799999999996,
+          "SPT_R": 235.12000000000003
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -20.58600000000005,
+            "relative_fraction": -0.08915779535197992
+          },
+          "torque_R_minus_D": {
+            "absolute": 24.81200000000007,
+            "relative_fraction": 0.11797934458033016
+          }
+        },
+        "reached_actual_T": true,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": true
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "X": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 31
+        },
+        "values": {
+          "SPT_T": 155.78199999999993,
+          "SPT_D": 141.07800000000003,
+          "SPT_R": 140.26599999999993
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -14.7039999999999,
+            "relative_fraction": -0.09438831187171758
+          },
+          "torque_R_minus_D": {
+            "absolute": -0.8120000000001,
+            "relative_fraction": -0.005755681254342278
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": true,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "Y": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 32
+        },
+        "values": {
+          "SPT_T": 258.798,
+          "SPT_D": 227.822,
+          "SPT_R": 242.322
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": -30.976,
+            "relative_fraction": -0.11969180596449741
+          },
+          "torque_R_minus_D": {
+            "absolute": 14.5,
+            "relative_fraction": 0.06364617991238775
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": true,
+            "recovery": true
+          },
+          "5": {
+            "deficit": true,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      },
+      "Z": {
+        "group": "EXE",
+        "biopsied": false,
+        "rows": {
+          "All subjects": 33
+        },
+        "values": {
+          "SPT_T": 159.14,
+          "SPT_D": 166.24800000000002,
+          "SPT_R": 158.4579999999999
+        },
+        "changes": {
+          "torque_D_minus_T": {
+            "absolute": 7.10800000000003,
+            "relative_fraction": 0.04466507477692617
+          },
+          "torque_R_minus_D": {
+            "absolute": -7.79000000000011,
+            "relative_fraction": -0.046857706558876555
+          }
+        },
+        "reached_actual_T": false,
+        "torque_complete": true,
+        "five_fields_complete": false,
+        "by_margin_pct": {
+          "10": {
+            "deficit": false,
+            "recovery": false
+          },
+          "5": {
+            "deficit": false,
+            "recovery": false
+          },
+          "15": {
+            "deficit": false,
+            "recovery": false
+          }
+        }
+      }
+    },
+    "units": {
+      "SPT": "N·m",
+      "CSA_T2": "µm²",
+      "T_D_R_weeks": [
+        12,
+        24,
+        36
+      ],
+      "relative_fraction": "(after - before) / before",
+      "source_precision": "Exact numeric tokens in source_qa; rational comparisons before display."
+    },
+    "by_margin_pct": {
+      "10": {
+        "exercise_biopsy": {
+          "deficit": {
+            "n": 6,
+            "definite_yes": 2,
+            "definite_no": 4,
+            "classified": 6,
+            "unknown": 0,
+            "lower": 2,
+            "upper": 2
+          },
+          "recovery": {
+            "n": 6,
+            "definite_yes": 1,
+            "definite_no": 4,
+            "classified": 5,
+            "unknown": 1,
+            "lower": 1,
+            "upper": 2
+          },
+          "event": {
+            "n": 6,
+            "definite_yes": 0,
+            "definite_no": 6,
+            "classified": 6,
+            "unknown": 0,
+            "lower": 0,
+            "upper": 0
+          }
+        },
+        "full_workbook_torque": {
+          "EXE": {
+            "deficit": {
+              "n": 30,
+              "definite_yes": 5,
+              "definite_no": 25,
+              "classified": 30,
+              "unknown": 0,
+              "lower": 5,
+              "upper": 5
+            },
+            "recovery": {
+              "n": 30,
+              "definite_yes": 4,
+              "definite_no": 25,
+              "classified": 29,
+              "unknown": 1,
+              "lower": 4,
+              "upper": 5
+            },
+            "observed_TD_pairs": 30,
+            "observed_TDR_triples": 23,
+            "recovery_among_definite_deficits": {
+              "n": 5,
+              "definite_yes": 4,
+              "definite_no": 0,
+              "classified": 4,
+              "unknown": 1,
+              "lower": 4,
+              "upper": 5
+            }
+          },
+          "CTR": {
+            "deficit": {
+              "n": 10,
+              "definite_yes": 1,
+              "definite_no": 8,
+              "classified": 9,
+              "unknown": 1,
+              "lower": 1,
+              "upper": 2
+            },
+            "recovery": {
+              "n": 10,
+              "definite_yes": 0,
+              "definite_no": 9,
+              "classified": 9,
+              "unknown": 1,
+              "lower": 0,
+              "upper": 1
+            },
+            "observed_TD_pairs": 9,
+            "observed_TDR_triples": 9,
+            "recovery_among_definite_deficits": {
+              "n": 1,
+              "definite_yes": 0,
+              "definite_no": 1,
+              "classified": 1,
+              "unknown": 0,
+              "lower": 0,
+              "upper": 0
+            }
+          }
+        }
+      },
+      "5": {
+        "exercise_biopsy": {
+          "deficit": {
+            "n": 6,
+            "definite_yes": 4,
+            "definite_no": 2,
+            "classified": 6,
+            "unknown": 0,
+            "lower": 4,
+            "upper": 4
+          },
+          "recovery": {
+            "n": 6,
+            "definite_yes": 3,
+            "definite_no": 2,
+            "classified": 5,
+            "unknown": 1,
+            "lower": 3,
+            "upper": 4
+          },
+          "event": {
+            "n": 6,
+            "definite_yes": 0,
+            "definite_no": 6,
+            "classified": 6,
+            "unknown": 0,
+            "lower": 0,
+            "upper": 0
+          }
+        },
+        "full_workbook_torque": {
+          "EXE": {
+            "deficit": {
+              "n": 30,
+              "definite_yes": 16,
+              "definite_no": 14,
+              "classified": 30,
+              "unknown": 0,
+              "lower": 16,
+              "upper": 16
+            },
+            "recovery": {
+              "n": 30,
+              "definite_yes": 11,
+              "definite_no": 17,
+              "classified": 28,
+              "unknown": 2,
+              "lower": 11,
+              "upper": 13
+            },
+            "observed_TD_pairs": 30,
+            "observed_TDR_triples": 23,
+            "recovery_among_definite_deficits": {
+              "n": 16,
+              "definite_yes": 11,
+              "definite_no": 3,
+              "classified": 14,
+              "unknown": 2,
+              "lower": 11,
+              "upper": 13
+            }
+          },
+          "CTR": {
+            "deficit": {
+              "n": 10,
+              "definite_yes": 1,
+              "definite_no": 8,
+              "classified": 9,
+              "unknown": 1,
+              "lower": 1,
+              "upper": 2
+            },
+            "recovery": {
+              "n": 10,
+              "definite_yes": 0,
+              "definite_no": 9,
+              "classified": 9,
+              "unknown": 1,
+              "lower": 0,
+              "upper": 1
+            },
+            "observed_TD_pairs": 9,
+            "observed_TDR_triples": 9,
+            "recovery_among_definite_deficits": {
+              "n": 1,
+              "definite_yes": 0,
+              "definite_no": 1,
+              "classified": 1,
+              "unknown": 0,
+              "lower": 0,
+              "upper": 0
+            }
+          }
+        }
+      },
+      "15": {
+        "exercise_biopsy": {
+          "deficit": {
+            "n": 6,
+            "definite_yes": 2,
+            "definite_no": 4,
+            "classified": 6,
+            "unknown": 0,
+            "lower": 2,
+            "upper": 2
+          },
+          "recovery": {
+            "n": 6,
+            "definite_yes": 1,
+            "definite_no": 4,
+            "classified": 5,
+            "unknown": 1,
+            "lower": 1,
+            "upper": 2
+          },
+          "event": {
+            "n": 6,
+            "definite_yes": 0,
+            "definite_no": 6,
+            "classified": 6,
+            "unknown": 0,
+            "lower": 0,
+            "upper": 0
+          }
+        },
+        "full_workbook_torque": {
+          "EXE": {
+            "deficit": {
+              "n": 30,
+              "definite_yes": 2,
+              "definite_no": 28,
+              "classified": 30,
+              "unknown": 0,
+              "lower": 2,
+              "upper": 2
+            },
+            "recovery": {
+              "n": 30,
+              "definite_yes": 1,
+              "definite_no": 28,
+              "classified": 29,
+              "unknown": 1,
+              "lower": 1,
+              "upper": 2
+            },
+            "observed_TD_pairs": 30,
+            "observed_TDR_triples": 23,
+            "recovery_among_definite_deficits": {
+              "n": 2,
+              "definite_yes": 1,
+              "definite_no": 0,
+              "classified": 1,
+              "unknown": 1,
+              "lower": 1,
+              "upper": 2
+            }
+          },
+          "CTR": {
+            "deficit": {
+              "n": 10,
+              "definite_yes": 0,
+              "definite_no": 9,
+              "classified": 9,
+              "unknown": 1,
+              "lower": 0,
+              "upper": 1
+            },
+            "recovery": {
+              "n": 10,
+              "definite_yes": 0,
+              "definite_no": 9,
+              "classified": 9,
+              "unknown": 1,
+              "lower": 0,
+              "upper": 1
+            },
+            "observed_TD_pairs": 9,
+            "observed_TDR_triples": 9,
+            "recovery_among_definite_deficits": {
+              "n": 0,
+              "definite_yes": 0,
+              "definite_no": 0,
+              "classified": 0,
+              "unknown": 0,
+              "lower": 0,
+              "upper": 0
+            }
+          }
+        }
+      }
+    },
+    "primary_details": {
+      "definite_event_ids": [],
+      "possible_event_ids_including_definite": [],
+      "definite_recovery_ids": [
+        "B"
+      ],
+      "event_area_declined_or_unchanged": {
+        "n": 0,
+        "ids": []
+      },
+      "event_area_increased_below_threshold": {
+        "n": 0,
+        "ids": []
+      },
+      "reached_actual_T_among_definite_recoverers": {
+        "n": 1,
+        "definite_yes": 1,
+        "definite_no": 0,
+        "classified": 1,
+        "unknown": 0,
+        "lower": 1,
+        "upper": 1
+      },
+      "area_growth_among_definite_recoverers": {
+        "n": 1,
+        "definite_yes": 1,
+        "definite_no": 0,
+        "classified": 1,
+        "unknown": 0,
+        "lower": 1,
+        "upper": 1
+      },
+      "conditional_concordance": "Descriptive among definite recoverers with a valid area pair.",
+      "complete_five_field_ids": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "complete_torque_ids": [
+        "A",
+        "B",
+        "D",
+        "E",
+        "F"
+      ],
+      "complete_case_deficits": {
+        "n": 5,
+        "definite_yes": 1,
+        "definite_no": 4,
+        "classified": 5,
+        "unknown": 0,
+        "lower": 1,
+        "upper": 1
+      },
+      "all_complete_men_fail_deficit": false,
+      "all_torque_complete_men_fail_deficit": false,
+      "reference_interval": "Two-sided 95% Clopper–Pearson envelope conditional on independent binomial sampling. Volunteer selection prevents population prevalence inference.",
+      "scope": "Finite exercise biopsy roster. Controls are descriptive. Individual physiological uncertainty and representativeness are unmeasured. No stochastic runs or secondary tests."
+    }
+  }
+}

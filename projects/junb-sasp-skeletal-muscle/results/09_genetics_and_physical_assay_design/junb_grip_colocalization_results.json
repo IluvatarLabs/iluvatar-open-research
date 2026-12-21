@@ -1,0 +1,509 @@
+{
+  "iteration": 80,
+  "batch": "batch_080",
+  "status": "completed",
+  "seeds": [],
+  "runs": 1,
+  "inputs": {
+    "eqtl": {
+      "path": "data/runs/iteration_080/sources/QTD000281.chr19.11790000-13795000.tsv.gz",
+      "bytes": 8220021,
+      "sha256": "58da00d6a027b4da2f0dad6dccdf5acc0c3ac9b02bb615e4e76133ac26055b3d",
+      "expected_sha256": "58da00d6a027b4da2f0dad6dccdf5acc0c3ac9b02bb615e4e76133ac26055b3d"
+    },
+    "gwas": {
+      "path": "data/runs/iteration_080/sources/GCST90014019.chr19.11790000-13795000.tsv.gz",
+      "bytes": 209682,
+      "sha256": "858d600f84b113986906d5c12cea96f7ad8a0f88d46d305fb11b43fb193b27bb",
+      "expected_sha256": "858d600f84b113986906d5c12cea96f7ad8a0f88d46d305fb11b43fb193b27bb"
+    },
+    "wheel": {
+      "path": "data/runs/iteration_080/sources/qtl-0.1.10-py3-none-any.whl",
+      "bytes": 64046,
+      "sha256": "04b387c89600ff9d3680969169e8a84549b5a1116972f06acfc80f672b4ef6f7",
+      "expected_sha256": "04b387c89600ff9d3680969169e8a84549b5a1116972f06acfc80f672b4ef6f7"
+    },
+    "eqtl_index": {
+      "path": "data/runs/iteration_080/sources/eqtl.tbi",
+      "bytes": 2112717,
+      "sha256": "d4a12c8964a1eb56eeb1135d214dd406e26a59315472b625e5dc7618c3810a3d",
+      "expected_sha256": "d4a12c8964a1eb56eeb1135d214dd406e26a59315472b625e5dc7618c3810a3d"
+    },
+    "gwas_index": {
+      "path": "data/runs/iteration_080/sources/GCST90014019.h.tsv.gz.tbi",
+      "bytes": 1516693,
+      "sha256": "2eabbecbf6da0bc5cba44adf5ca1733a21925ead926ba12f588f4ec94642f819",
+      "expected_sha256": "2eabbecbf6da0bc5cba44adf5ca1733a21925ead926ba12f588f4ec94642f819"
+    },
+    "eqtl_metadata": {
+      "path": "data/runs/iteration_080/sources/r7.tsv",
+      "bytes": 75969,
+      "sha256": "70b0b6eac8a607568d11b3f2d8ad6cf6e9bb430ffafa4883627797d8967785ea",
+      "expected_sha256": "70b0b6eac8a607568d11b3f2d8ad6cf6e9bb430ffafa4883627797d8967785ea"
+    },
+    "gwas_metadata": {
+      "path": "data/runs/iteration_080/sources/GCST90014019.h.tsv.gz-meta.yaml",
+      "bytes": 677,
+      "sha256": "9e85d5a72c379d23dacca67f15628b931856e12a7bd0f2bbeef8ecb6f9b0ca31",
+      "expected_sha256": "9e85d5a72c379d23dacca67f15628b931856e12a7bd0f2bbeef8ecb6f9b0ca31"
+    },
+    "gene_anchor": {
+      "path": "data/runs/iteration_080/sources/gene",
+      "bytes": 462,
+      "sha256": "d7c3f0a373a28de1a9221ee613e3a9dfd2cb736cee7bfa06d220007472f8e025",
+      "expected_sha256": "d7c3f0a373a28de1a9221ee613e3a9dfd2cb736cee7bfa06d220007472f8e025"
+    },
+    "grip_scale": {
+      "path": "data/runs/iteration_080/sources/regenie_preprint_excerpt.txt",
+      "bytes": 2526,
+      "sha256": "38b4ef7fc83098e76a674c14d1bcb61987c3dba80450c69b10b53e0971842b97",
+      "expected_sha256": "38b4ef7fc83098e76a674c14d1bcb61987c3dba80450c69b10b53e0971842b97"
+    }
+  },
+  "exp_080_junb_grip": {
+    "status": "completed",
+    "method": "qtl.coloc.approx_bf_estimates (quant, sdy=1) + combine_abf",
+    "qtl_version": "0.1.10",
+    "metadata": {
+      "ensembl_anchor": {
+        "id": "ENSG00000171223",
+        "seq_region_name": "19",
+        "start": 12791486,
+        "end": 12793315,
+        "strand": 1,
+        "assembly_name": "GRCh38",
+        "version": 6
+      },
+      "eqtl_release7_row": {
+        "study_id": "QTS000015",
+        "dataset_id": "QTD000281",
+        "study_label": "GTEx",
+        "sample_group": "muscle",
+        "tissue_id": "UBERON_0001134",
+        "tissue_label": "muscle",
+        "condition_label": "naive",
+        "sample_size": "702",
+        "quant_method": "ge",
+        "pmid": "32913098",
+        "study_type": "bulk"
+      },
+      "gwas_metadata": {
+        "gwas_id": "GCST90014019",
+        "trait": [
+          "Hand grip strength left (UKB data field 46)"
+        ],
+        "samples": [
+          {
+            "sample_ancestry": [
+              "British"
+            ],
+            "sample_ancestry_category": [
+              "European"
+            ],
+            "sample_size": 406552
+          }
+        ],
+        "genome_assembly": "GRCh38",
+        "coordinate_system": "1-based",
+        "is_harmonised": true,
+        "harmonisation_reference": "ftp://ftp.ensembl.org/pub/release-95/fasta/homo_sapiens/dna/"
+      },
+      "grip_scale_evidence": "L82: We used REGENIE to perform GWA analyses on up to approximately 11 million imputed variants for 50 quantitative traits and 54 binary traits of up to 407,746 white British participants in the UK Biobank. Quantitative phenotypes were converted to z-scores using rank-inverse based normal transformation (RINT). In the statistical models used, covariates included age, age 2 , sex, age× sex and the "
+    },
+    "harmonization": {
+      "eqtl": {
+        "source_rows": 399332,
+        "raw_position_range": [
+          11790319,
+          13794656
+        ],
+        "excluded_other_chromosome": 0,
+        "excluded_invalid_position": 0,
+        "rows_in_full_window": 6745,
+        "unique_position_allele_keys_in_full_window": 6532,
+        "gene_id_labels": [
+          "ENSG00000171223"
+        ],
+        "molecular_trait_id_labels": [
+          "ENSG00000171223"
+        ],
+        "gene_rows_on_chromosome": 6745,
+        "multiallelic_positions_flagged": 0,
+        "excluded_indel_or_multibase": 650,
+        "excluded_non_acgt_or_identical": 0,
+        "excluded_palindromic": 833,
+        "excluded_invalid_beta_se_p": 0,
+        "excluded_multiallelic_position": 1,
+        "duplicate_keys_collapsed": 0,
+        "duplicate_rows_removed": 0,
+        "conflicting_duplicate_keys_excluded": 0,
+        "conflicting_duplicate_records": [],
+        "eligible_unique_keys_full_window": 5261
+      },
+      "gwas": {
+        "source_rows": 7699,
+        "raw_position_range": [
+          11790078,
+          13794656
+        ],
+        "excluded_other_chromosome": 0,
+        "excluded_invalid_position": 0,
+        "rows_in_full_window": 7688,
+        "unique_position_allele_keys_in_full_window": 7688,
+        "multiallelic_positions_flagged": 15,
+        "excluded_hm_code_not_10_11_12": 996,
+        "excluded_indel_or_multibase": 598,
+        "excluded_non_acgt_or_identical": 0,
+        "excluded_palindromic": 0,
+        "excluded_invalid_beta_se_p": 0,
+        "excluded_multiallelic_position": 12,
+        "duplicate_keys_collapsed": 0,
+        "duplicate_rows_removed": 0,
+        "conflicting_duplicate_keys_excluded": 0,
+        "conflicting_duplicate_records": [],
+        "eligible_unique_keys_full_window": 6082
+      },
+      "multiallelic_positions_union": 15
+    },
+    "joined_table": {
+      "sha256": "e914da7e16374d1a713c559b622a6fe2c433724dbd23c872f97ebe5d3486e3d5",
+      "rows": 4426
+    },
+    "windows": {
+      "1000000": {
+        "bounds_inclusive": [
+          11791486,
+          13791486
+        ],
+        "eligible_expr": 5261,
+        "eligible_grip": 6082,
+        "joined": 4426,
+        "retention_expr": 0.8412849268199962,
+        "retention_grip": 0.7277211443604078,
+        "floors": {
+          "min_common_variants": true,
+          "expr_fraction": true,
+          "grip_fraction": true
+        },
+        "quality_floors_pass": true,
+        "grip_alleles_flipped": 0,
+        "eqtl_an_half_joined": {
+          "n_reported": 4426,
+          "n_missing": 0,
+          "min": 675.0,
+          "median": 702.0,
+          "max": 702.0
+        },
+        "source_leads": {
+          "expr": {
+            "min_p": 0.00117026,
+            "tied_leads": [
+              {
+                "key": "13404289:C:T",
+                "coded_allele": "T",
+                "other_allele": "C",
+                "beta_source_coded": -0.680174,
+                "se": 0.208661,
+                "p": 0.00117026,
+                "represented_in_joined": false
+              }
+            ],
+            "material": false,
+            "material_lead_missing": false
+          },
+          "grip": {
+            "min_p": 2.0698077083173e-06,
+            "tied_leads": [
+              {
+                "key": "12812907:A:T",
+                "coded_allele": "T",
+                "other_allele": "A",
+                "beta_source_coded": 0.0197064,
+                "se": 0.00415179,
+                "p": 2.0698077083173e-06,
+                "represented_in_joined": false
+              }
+            ],
+            "material": true,
+            "material_lead_missing": true
+          }
+        },
+        "posteriors": {
+          "1e-06": {
+            "H0": 0.39679179114781554,
+            "H1": 0.13537559137172178,
+            "H2": 0.3474162483688846,
+            "H3": 0.11851081611641551,
+            "H4": 0.0019055529951623712,
+            "H3_plus_H4": 0.12041636911157788,
+            "sum": 0.9999999999999998
+          },
+          "5e-06": {
+            "H0": 0.39379023847425426,
+            "H1": 0.13435153548830417,
+            "H2": 0.3447881996229321,
+            "H3": 0.11761433472517716,
+            "H4": 0.009455691689332099,
+            "H3_plus_H4": 0.12707002641450926,
+            "sum": 0.9999999999999998
+          },
+          "1e-05": {
+            "H0": 0.39010155841039756,
+            "H1": 0.13309304865423643,
+            "H2": 0.3415585274930951,
+            "H3": 0.1165126272440434,
+            "H4": 0.018734238198227244,
+            "H3_plus_H4": 0.13524686544227066,
+            "sum": 0.9999999999999999
+          }
+        },
+        "shared_leads": {
+          "expr": {
+            "min_p": 0.00155498,
+            "tied_leads": [
+              {
+                "key": "13409537:G:T",
+                "coded_allele": "T",
+                "expr_beta": -0.178452,
+                "expr_se": 0.0561708,
+                "expr_p": 0.00155498,
+                "grip_beta": -0.00145413,
+                "grip_se": 0.00224675,
+                "grip_p": 0.517493620124661,
+                "expr_ci95": [
+                  -0.288546768,
+                  -0.068357232
+                ],
+                "grip_ci95": [
+                  -0.00585776,
+                  0.0029495000000000003
+                ],
+                "grip_flipped": false
+              }
+            ]
+          },
+          "grip": {
+            "min_p": 2.9042232641714e-06,
+            "tied_leads": [
+              {
+                "key": "12885926:A:G",
+                "coded_allele": "G",
+                "expr_beta": 0.0252033,
+                "expr_se": 0.0470171,
+                "expr_p": 0.592101,
+                "grip_beta": -0.00761302,
+                "grip_se": 0.00162759,
+                "grip_p": 2.9042232641714e-06,
+                "expr_ci95": [
+                  -0.06695021599999999,
+                  0.11735681599999999
+                ],
+                "grip_ci95": [
+                  -0.0108030964,
+                  -0.0044229436
+                ],
+                "grip_flipped": false
+              }
+            ]
+          }
+        }
+      },
+      "500000": {
+        "bounds_inclusive": [
+          12291486,
+          13291486
+        ],
+        "eligible_expr": 2404,
+        "eligible_grip": 2915,
+        "joined": 1972,
+        "retention_expr": 0.8202995008319468,
+        "retention_grip": 0.6765008576329331,
+        "floors": {
+          "min_common_variants": true,
+          "expr_fraction": true,
+          "grip_fraction": true
+        },
+        "quality_floors_pass": true,
+        "grip_alleles_flipped": 0,
+        "eqtl_an_half_joined": {
+          "n_reported": 1972,
+          "n_missing": 0,
+          "min": 680.0,
+          "median": 702.0,
+          "max": 702.0
+        },
+        "source_leads": {
+          "expr": {
+            "min_p": 0.00175322,
+            "tied_leads": [
+              {
+                "key": "12393837:A:G",
+                "coded_allele": "G",
+                "other_allele": "A",
+                "beta_source_coded": -0.64966,
+                "se": 0.206801,
+                "p": 0.00175322,
+                "represented_in_joined": false
+              }
+            ],
+            "material": false,
+            "material_lead_missing": false
+          },
+          "grip": {
+            "min_p": 2.0698077083173e-06,
+            "tied_leads": [
+              {
+                "key": "12812907:A:T",
+                "coded_allele": "T",
+                "other_allele": "A",
+                "beta_source_coded": 0.0197064,
+                "se": 0.00415179,
+                "p": 2.0698077083173e-06,
+                "represented_in_joined": false
+              }
+            ],
+            "material": true,
+            "material_lead_missing": true
+          }
+        },
+        "posteriors": {
+          "1e-06": {
+            "H0": 0.49468916486136644,
+            "H1": 0.0629021673886606,
+            "H2": 0.3906339038645171,
+            "H3": 0.04964977783515686,
+            "H4": 0.0021249860502989553,
+            "H3_plus_H4": 0.051774763885455814,
+            "sum": 0.9999999999999999
+          },
+          "5e-06": {
+            "H0": 0.49051977415149556,
+            "H1": 0.06237200879419347,
+            "H2": 0.38734152253615356,
+            "H3": 0.0492313144097227,
+            "H4": 0.010535380108434687,
+            "H3_plus_H4": 0.05976669451815739,
+            "sum": 1.0
+          },
+          "1e-05": {
+            "H0": 0.48540583912941354,
+            "H1": 0.06172174673142142,
+            "H2": 0.3833032768180667,
+            "H3": 0.048718051221957194,
+            "H4": 0.020851086099141228,
+            "H3_plus_H4": 0.06956913732109843,
+            "sum": 1.0000000000000002
+          }
+        },
+        "shared_leads": {
+          "expr": {
+            "min_p": 0.0049819,
+            "tied_leads": [
+              {
+                "key": "13008718:C:T",
+                "coded_allele": "T",
+                "expr_beta": 0.256484,
+                "expr_se": 0.0910385,
+                "expr_p": 0.0049819,
+                "grip_beta": -0.00579079,
+                "grip_se": 0.00351922,
+                "grip_p": 0.099871138332834,
+                "expr_ci95": [
+                  0.07804854,
+                  0.43491946
+                ],
+                "grip_ci95": [
+                  -0.0126884612,
+                  0.0011068812000000006
+                ],
+                "grip_flipped": false
+              }
+            ]
+          },
+          "grip": {
+            "min_p": 2.9042232641714e-06,
+            "tied_leads": [
+              {
+                "key": "12885926:A:G",
+                "coded_allele": "G",
+                "expr_beta": 0.0252033,
+                "expr_se": 0.0470171,
+                "expr_p": 0.592101,
+                "grip_beta": -0.00761302,
+                "grip_se": 0.00162759,
+                "grip_p": 2.9042232641714e-06,
+                "expr_ci95": [
+                  -0.06695021599999999,
+                  0.11735681599999999
+                ],
+                "grip_ci95": [
+                  -0.0108030964,
+                  -0.0044229436
+                ],
+                "grip_flipped": false
+              }
+            ]
+          }
+        }
+      }
+    },
+    "evidence_class": "adequate_fit_insufficient_evidence",
+    "branch": "insufficient_joint_information",
+    "h080a_strong_shared_support_met": false,
+    "decision": "H3+H4 < 0.50 at all six specifications: low joint information, no claim of biological absence. A material source lead (p<1e-5) is missing from the harmonized set.",
+    "primary_p12": 5e-06,
+    "participants": {
+      "expression": {
+        "source": "eQTL Catalogue r7 QTD000281 (GTEx v8 muscle, ge)",
+        "metadata_samples": 702,
+        "per_variant_an_half": "see windows.*.eqtl_an_half_joined"
+      },
+      "grip": {
+        "source": "GCST90014019 harmonised (UKB field 46)",
+        "metadata_participants": 406552,
+        "per_variant_n_columns": null,
+        "effective_n_after_adjustment": "[UNMEASURED] not reported"
+      },
+      "note": "One gene and one trait; rows, priors and windows do not add participants."
+    },
+    "gating_rules": {
+      "shared": "H4 >= 0.80 at all 3 priors in both windows",
+      "distinct": "H3 >= 0.80 throughout",
+      "insufficient": "H3+H4 < 0.50 at all six",
+      "otherwise": "ambiguous/prior- or window-sensitive",
+      "floors": ">= 100 joined unique keys and joined >= 50% of each source eligible keys, each window",
+      "material_lead": "withhold shared/distinct if any tied source minimum p < 1e-5 is not in the joined set",
+      "posterior_validity": "five finite values in [0,1] summing to 1 within 1e-9, else technical failure"
+    }
+  },
+  "errors": [],
+  "interpretation_limits": [
+    "Posteriors are conditional on the single-causal-variant-per-trait model; LD, untyped variants or multiple causal effects can change the comparison.",
+    "Bulk skeletal muscle cannot identify the responsible cell type; no result predicts the effect of changing JUNB.",
+    "The expression and grip studies differ in processing and population; muscle-subset ancestry is unmeasured.",
+    "Lead estimates and 95% intervals are marginal, unadjusted, selected-marker descriptions, not post-selection coverage or independent discoveries. No H4/(H3+H4) ratio is a decision quantity.",
+    "H0 dominance is not a claim of biological absence. Coverage floors do not guarantee the causal allele was measured.",
+    "Unblinded secondary analysis: eQTL minima were inspected before registration."
+  ],
+  "provenance": {
+    "script_sha256": "fc176f927e9aa71b7d28828070cece1d4fb2e9f13abfa447ed46a5ff8a93de42",
+    "brief_sha256": "69ce8962e45f3748f87eb606bed33a36bfbcf80afa1b088ccc14d2c59a8cd365",
+    "design_sha256": "f427b66e926c36b217564ad79d6a906c64975e005b3fc966774f8b89839a39ca"
+  },
+  "environment": {
+    "python": "3.13.12",
+    "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+    "packages_used": {
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "statsmodels": "0.14.6",
+      "PyYAML": "6.0.2",
+      "qtl": "0.1.10"
+    },
+    "gpu": "not used",
+    "started_utc": "2026-11-18T00:10:51.400242+00:00",
+    "finished_utc": "2026-11-18T00:10:53.703913+00:00",
+    "elapsed_seconds": 2.3036716040223837
+  }
+}

@@ -1,0 +1,3488 @@
+{
+  "exp_184_myobundle": {
+    "hypothesis": "H184A",
+    "code_sha256": "174637d35d9b156322c9072d82e9d23ee91fd069711d8f747b984a876fbd0478",
+    "source": {
+      "expected_sha256": "1059b049e0f3cf74a2964d0bc8da593ba1ce5335915bbd47d66ed9b0c07932dc",
+      "sha256": "1059b049e0f3cf74a2964d0bc8da593ba1ce5335915bbd47d66ed9b0c07932dc",
+      "member": "Supplementary Data/Supplementary Data 2.xlsx",
+      "sheets": {
+        "specific_and_absolute_tetanus": "Fig 6A 6B 6C 6D",
+        "MYH": "Fig 7b 7C 7E",
+        "transcripts": "Fig 8A 8B 8C 8D"
+      },
+      "bytes": 693734
+    },
+    "donors": {
+      "RA107": {
+        "specific_tetanus": {
+          "unit": "mN/mm²",
+          "arms": {
+            "U": {
+              "value": 1.566764480949217,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "AQ5",
+                  "row_id": 1,
+                  "row_id_cell": "AO5",
+                  "value": 1.7835737027323366,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AQ6",
+                  "row_id": 2,
+                  "row_id_cell": "AO6",
+                  "value": 1.6301541913681998,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AQ7",
+                  "row_id": 3,
+                  "row_id_cell": "AO7",
+                  "value": 1.6875476138865797,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AQ8",
+                  "row_id": 4,
+                  "row_id_cell": "AO8",
+                  "value": 1.1657824158097516,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "AE2",
+              "condition_cell": "AE3",
+              "unit_cell": "AQ4",
+              "mean_label_cell": "AO9",
+              "reconstructed_mean": 1.566764480949217,
+              "sheet_mean": {
+                "cell": "AQ9",
+                "value": 1.566764480949217,
+                "missing_reason": null
+              },
+              "agrees_with_sheet": true
+            },
+            "I": {
+              "value": 0.8079138005552932,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "AQ16",
+                  "row_id": 1,
+                  "row_id_cell": "AO16",
+                  "value": 0.9495064542945683,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AQ17",
+                  "row_id": 2,
+                  "row_id_cell": "AO17",
+                  "value": 0.8263118886115902,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AQ18",
+                  "row_id": 3,
+                  "row_id_cell": "AO18",
+                  "value": 0.9670660463330276,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AQ19",
+                  "row_id": 4,
+                  "row_id_cell": "AO19",
+                  "value": 0.4887708129819865,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "AE2",
+              "condition_cell": "AE15",
+              "unit_cell": "AQ4",
+              "mean_label_cell": "AO20",
+              "reconstructed_mean": 0.8079138005552932,
+              "sheet_mean": {
+                "cell": "AQ20",
+                "value": 0.807913800555293,
+                "missing_reason": null
+              },
+              "agrees_with_sheet": true
+            },
+            "T": {
+              "value": 1.2749233484408347,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "AQ49",
+                  "row_id": 1,
+                  "row_id_cell": "AO49",
+                  "value": 1.2118759000669173,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AQ50",
+                  "row_id": 2,
+                  "row_id_cell": "AO50",
+                  "value": 1.3420334922460708,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AQ51",
+                  "row_id": 3,
+                  "row_id_cell": "AO51",
+                  "value": 1.3027137254447687,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AQ52",
+                  "row_id": 4,
+                  "row_id_cell": "AO52",
+                  "value": 1.2430702760055818,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "AE2",
+              "condition_cell": "AE48",
+              "unit_cell": "AQ4",
+              "mean_label_cell": "AO53",
+              "reconstructed_mean": 1.2749233484408347,
+              "sheet_mean": {
+                "cell": "AQ53",
+                "value": 1.2749233484408347,
+                "missing_reason": null
+              },
+              "agrees_with_sheet": true
+            }
+          },
+          "T_minus_I": 0.4670095478855415,
+          "T_minus_U": -0.2918411325083823,
+          "T_over_U": 0.8137300557569624,
+          "T_over_I": 1.578043780864441,
+          "I_below_U": true,
+          "T_above_I": true,
+          "at_reference": false,
+          "full_return_after_loss": false,
+          "shortfall_fraction_of_U": 0.18626994424303756
+        },
+        "absolute_tetanus": {
+          "unit": "mN",
+          "arms": {
+            "U": {
+              "value": 1.2601125000000002,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "AP5",
+                  "row_id": 1,
+                  "row_id_cell": "AO5",
+                  "value": 1.2937500000000006,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AP6",
+                  "row_id": 2,
+                  "row_id_cell": "AO6",
+                  "value": 1.1982,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AP7",
+                  "row_id": 3,
+                  "row_id_cell": "AO7",
+                  "value": 1.4506,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AP8",
+                  "row_id": 4,
+                  "row_id_cell": "AO8",
+                  "value": 1.0979,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "AE2",
+              "condition_cell": "AE3",
+              "unit_cell": "AP4",
+              "mean_label_cell": "AO9"
+            },
+            "I": {
+              "value": 0.6417249999999999,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "AP16",
+                  "row_id": 1,
+                  "row_id_cell": "AO16",
+                  "value": 0.7310500000000002,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AP17",
+                  "row_id": 2,
+                  "row_id_cell": "AO17",
+                  "value": 0.6980999999999997,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AP18",
+                  "row_id": 3,
+                  "row_id_cell": "AO18",
+                  "value": 0.7159999999999997,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AP19",
+                  "row_id": 4,
+                  "row_id_cell": "AO19",
+                  "value": 0.42175000000000007,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "AE2",
+              "condition_cell": "AE15",
+              "unit_cell": "AP4",
+              "mean_label_cell": "AO20"
+            },
+            "T": {
+              "value": 1.02335,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "AP49",
+                  "row_id": 1,
+                  "row_id_cell": "AO49",
+                  "value": 1.2177999999999998,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AP50",
+                  "row_id": 2,
+                  "row_id_cell": "AO50",
+                  "value": 0.9846999999999999,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AP51",
+                  "row_id": 3,
+                  "row_id_cell": "AO51",
+                  "value": 0.9479500000000003,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AP52",
+                  "row_id": 4,
+                  "row_id_cell": "AO52",
+                  "value": 0.9429500000000002,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "AE2",
+              "condition_cell": "AE48",
+              "unit_cell": "AP4",
+              "mean_label_cell": "AO53"
+            }
+          },
+          "T_minus_I": 0.3816250000000001,
+          "T_minus_U": -0.2367625000000002,
+          "T_over_U": 0.812110029858445,
+          "T_over_I": 1.594686197358682,
+          "I_below_U": true,
+          "T_above_I": true,
+          "at_reference": false,
+          "full_return_after_loss": false,
+          "shortfall_fraction_of_U": 0.18788997014155495,
+          "T_minus_I_direction_matches_specific": true,
+          "T_minus_U_direction_matches_specific": true
+        },
+        "final_MYH": {
+          "unit": "β-actin-normalized arbitrary units",
+          "arms": {
+            "U": {
+              "value": 0.9443148571703154,
+              "n": 1,
+              "source_cells": [
+                {
+                  "cell": "J34",
+                  "value": 0.9443148571703154,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "J33",
+              "label_cell": "I34",
+              "workbook_value": 0.9443148571703154,
+              "combined_times_multiplier": 0.9443148571703154,
+              "scale_agrees": true
+            },
+            "I": {
+              "value": 0.7303166192353977,
+              "n": 1,
+              "source_cells": [
+                {
+                  "cell": "J35",
+                  "value": 0.7303166192353977,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "J33",
+              "label_cell": "I35",
+              "workbook_value": 0.7303166192353977,
+              "combined_times_multiplier": 0.7303166192353977,
+              "scale_agrees": true
+            },
+            "T": {
+              "value": 1.0438879946012978,
+              "n": 1,
+              "source_cells": [
+                {
+                  "cell": "J36",
+                  "value": 1.0438879946012978,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "J33",
+              "label_cell": "I36",
+              "workbook_value": 1.0438879946012978,
+              "combined_times_multiplier": 1.0438879946012978,
+              "scale_agrees": true
+            }
+          },
+          "T_minus_I": 0.3135713753659001,
+          "T_minus_U": 0.0995731374309824,
+          "T_over_U": 1.1054448489027886,
+          "T_over_I": 1.429363603547996,
+          "I_below_U": true,
+          "T_above_I": true,
+          "scale_checks": {
+            "T_U": {
+              "final_ratio": 1.1054448489027886,
+              "combined_ratio": 1.1054448489027888,
+              "ratio_agrees": true,
+              "final_direction": 1,
+              "combined_direction": 1,
+              "direction_agrees": true
+            },
+            "T_I": {
+              "final_ratio": 1.429363603547996,
+              "combined_ratio": 1.429363603547996,
+              "ratio_agrees": true,
+              "final_direction": 1,
+              "combined_direction": 1,
+              "direction_agrees": true
+            },
+            "I_U": {
+              "final_ratio": 0.7733825362271927,
+              "combined_ratio": 0.7733825362271928,
+              "ratio_agrees": true,
+              "final_direction": -1,
+              "combined_direction": -1,
+              "direction_agrees": true
+            }
+          },
+          "donor_multiplier": {
+            "value": 1.0804192048641483,
+            "n": 1,
+            "source_cells": [
+              {
+                "cell": "J32",
+                "value": 1.0804192048641483,
+                "missing_reason": null
+              }
+            ],
+            "missing_cells": [],
+            "donor_cell": "J29",
+            "label_cell": "I32"
+          },
+          "independent_pools_per_available_arm": 1,
+          "bundles_per_pool": 4,
+          "at_reference": true,
+          "full_return_after_loss": true,
+          "shortfall_fraction_of_U": 0.0
+        },
+        "MYH_assay_reads": {
+          "initial": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.988213570012365,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K3",
+                    "value": 0.988213570012365,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I3",
+                "label_cell": "J3"
+              },
+              "I": {
+                "value": 0.7009250050672697,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K4",
+                    "value": 0.7009250050672697,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I3",
+                "label_cell": "J4"
+              },
+              "T": {
+                "value": 0.7805558821820506,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K5",
+                    "value": 0.7805558821820506,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I3",
+                "label_cell": "J5"
+              }
+            },
+            "T_minus_I": 0.0796308771147809,
+            "T_minus_U": -0.20765768783031435,
+            "T_over_U": 0.7898655775110273,
+            "T_over_I": 1.113608269842133,
+            "I_below_U": true,
+            "T_above_I": true
+          },
+          "5.05.2023": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.41434074994562464,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K17",
+                    "value": 0.41434074994562464,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I17",
+                "label_cell": "J17"
+              },
+              "I": {
+                "value": 0.3737860637630914,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K18",
+                    "value": 0.3737860637630914,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I17",
+                "label_cell": "J18"
+              },
+              "T": {
+                "value": 0.4803191866046101,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K19",
+                    "value": 0.4803191866046101,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I17",
+                "label_cell": "J19"
+              }
+            },
+            "T_minus_I": 0.10653312284151867,
+            "T_minus_U": 0.06597843665898545,
+            "T_over_U": 1.1592371415740403,
+            "T_over_I": 1.2850109545791955,
+            "I_below_U": true,
+            "T_above_I": true
+          },
+          "5.10.2023": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 1.05998611,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "L17",
+                    "value": 1.05998611,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I17",
+                "label_cell": "J17"
+              },
+              "I": {
+                "value": 0.91010418,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "L18",
+                    "value": 0.91010418,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I17",
+                "label_cell": "J18"
+              },
+              "T": {
+                "value": 1.85682323,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "L19",
+                    "value": 1.85682323,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I17",
+                "label_cell": "J19"
+              }
+            },
+            "T_minus_I": 0.94671905,
+            "T_minus_U": 0.79683712,
+            "T_over_U": 1.7517429827453115,
+            "T_over_I": 2.040231515033806,
+            "I_below_U": true,
+            "T_above_I": true
+          },
+          "combined": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.8740263528442678,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "N17",
+                    "value": 0.8740263528442678,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I17",
+                "label_cell": "J17"
+              },
+              "I": {
+                "value": 0.6759567174921031,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "N18",
+                    "value": 0.6759567174921031,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I17",
+                "label_cell": "J18"
+              },
+              "T": {
+                "value": 0.9661879295569872,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "N19",
+                    "value": 0.9661879295569872,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I17",
+                "label_cell": "J19"
+              }
+            },
+            "T_minus_I": 0.2902312120648841,
+            "T_minus_U": 0.0921615767127194,
+            "T_over_U": 1.1054448489027888,
+            "T_over_I": 1.429363603547996,
+            "I_below_U": true,
+            "T_above_I": true
+          }
+        },
+        "transcripts": {
+          "IFN": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.0092647688395908,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "C7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "C6",
+                    "condition_cell": "B7",
+                    "value": 1.0014627058576895,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "C15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "C14",
+                    "condition_cell": "B15",
+                    "value": 1.0084449090273389,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "C23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "C22",
+                    "condition_cell": "B23",
+                    "value": 1.0178866916337441,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 2.013769784947647,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "C8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "C6",
+                    "condition_cell": "B8",
+                    "value": 2.8250144699285165,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "C16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "C14",
+                    "condition_cell": "B16",
+                    "value": 2.6647465519743743,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "C24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "C22",
+                    "condition_cell": "B24",
+                    "value": 0.5515483329400498,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 1.0494452930623517,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "C11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "C6",
+                    "condition_cell": "B11",
+                    "value": 0.7535115724146135,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "C19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "C14",
+                    "condition_cell": "B19",
+                    "value": 1.0549879746200015,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "C27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "C22",
+                    "condition_cell": "B27",
+                    "value": 1.3398363321524398,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -0.9643244918852951,
+            "T_minus_U": 0.04018052422276086,
+            "T_over_U": 1.0398116782268727,
+            "T_over_I": 0.5211346902246002,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "IL-1beta": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.0177551969199865,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "D7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "D6",
+                    "condition_cell": "B7",
+                    "value": 1.0098434063814865,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "D15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "D14",
+                    "condition_cell": "B15",
+                    "value": 1.0102306733763269,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "D23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "D22",
+                    "condition_cell": "B23",
+                    "value": 1.033191511002146,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 2.3202348710138,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "D8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "D6",
+                    "condition_cell": "B8",
+                    "value": 2.6216510975887544,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "D16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "D14",
+                    "condition_cell": "B16",
+                    "value": 3.7747549613533202,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "D24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "D22",
+                    "condition_cell": "B24",
+                    "value": 0.564298554099325,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 1.13421006029364,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "D11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "D6",
+                    "condition_cell": "B11",
+                    "value": 0.6593397120468548,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "D19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "D14",
+                    "condition_cell": "B19",
+                    "value": 1.3169950076666426,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "D27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "D22",
+                    "condition_cell": "B27",
+                    "value": 1.4262954611674223,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -1.1860248107201599,
+            "T_minus_U": 0.11645486337365352,
+            "T_over_U": 1.1144232559323486,
+            "T_over_I": 0.4888341583272818,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "IL-6": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.1891305929182128,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "E7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "E6",
+                    "condition_cell": "B7",
+                    "value": 1.1619001160890787,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "E15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "E14",
+                    "condition_cell": "B15",
+                    "value": 1.3557455843127535,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "E23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "E22",
+                    "condition_cell": "B23",
+                    "value": 1.049746078352806,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 6.244270882732539,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "E8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "E6",
+                    "condition_cell": "B8",
+                    "value": 7.560393509563844,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "E16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "E14",
+                    "condition_cell": "B16",
+                    "value": 7.231797470820418,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "E24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "E22",
+                    "condition_cell": "B24",
+                    "value": 3.940621667813353,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 1.3850484942751047,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "E11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "E6",
+                    "condition_cell": "B11",
+                    "value": 1.599880365355997,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "E19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "E14",
+                    "condition_cell": "B19",
+                    "value": 1.4198508725418453,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "E27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "E22",
+                    "condition_cell": "B27",
+                    "value": 1.135414244927472,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -4.859222388457434,
+            "T_minus_U": 0.1959179013568919,
+            "T_over_U": 1.1647572625947626,
+            "T_over_I": 0.22181108415799497,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "TNF": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.1771411592629413,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "F7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "F6",
+                    "condition_cell": "B7",
+                    "value": 1.0297646103161406,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "F15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "F14",
+                    "condition_cell": "B15",
+                    "value": 1.4874760088252152,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "F23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "F22",
+                    "condition_cell": "B23",
+                    "value": 1.014182858647468,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 3.406087434618603,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "F8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "F6",
+                    "condition_cell": "B8",
+                    "value": 2.6732348002068176,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "F16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "F14",
+                    "condition_cell": "B16",
+                    "value": 7.102499493853365,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "F24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "F22",
+                    "condition_cell": "B24",
+                    "value": 0.4425280097956259,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 1.4054531088281872,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "F11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "B5",
+                    "gene_cell": "F6",
+                    "condition_cell": "B11",
+                    "value": 0.46244532064364363,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "F19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "B13",
+                    "gene_cell": "F14",
+                    "condition_cell": "B19",
+                    "value": 1.9958865784574495,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "F27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "B21",
+                    "gene_cell": "F22",
+                    "condition_cell": "B27",
+                    "value": 1.7580274273834684,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -2.000634325790416,
+            "T_minus_U": 0.22831194956524592,
+            "T_over_U": 1.193954605842006,
+            "T_over_I": 0.41262978000609163,
+            "I_below_U": false,
+            "T_above_I": false
+          }
+        },
+        "joint": {
+          "category": "MYH_only",
+          "limiting_ratio": 0.8137300557569624,
+          "at_reference": false,
+          "at_90_percent": false,
+          "both_increased_from_IFN": true
+        }
+      },
+      "RA108": {
+        "specific_tetanus": {
+          "unit": "mN/mm²",
+          "arms": {
+            "U": {
+              "value": 1.4675197063242447,
+              "n": 7,
+              "source_cells": [
+                {
+                  "cell": "M5",
+                  "row_id": 1,
+                  "row_id_cell": "K5",
+                  "value": 1.5111203719146011,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M6",
+                  "row_id": 4,
+                  "row_id_cell": "K6",
+                  "value": 1.4198407611834685,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M7",
+                  "row_id": 5,
+                  "row_id_cell": "K7",
+                  "value": 1.2296038192248102,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M8",
+                  "row_id": null,
+                  "row_id_cell": "K8",
+                  "value": null,
+                  "missing_reason": "blank or unavailable cached value"
+                },
+                {
+                  "cell": "M9",
+                  "row_id": 1,
+                  "row_id_cell": "K9",
+                  "value": 1.6955192921613025,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M10",
+                  "row_id": 2,
+                  "row_id_cell": "K10",
+                  "value": 1.6053105153625782,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M11",
+                  "row_id": 3,
+                  "row_id_cell": "K11",
+                  "value": 1.3707392653987949,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M12",
+                  "row_id": 4,
+                  "row_id_cell": "K12",
+                  "value": 1.4405039190241566,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [
+                "M8"
+              ],
+              "donor_cell": "A2",
+              "condition_cell": "A3",
+              "unit_cell": "M4",
+              "mean_label_cell": "K13",
+              "reconstructed_mean": 1.4675197063242447,
+              "sheet_mean": {
+                "cell": "M13",
+                "value": 1.4675197063242444,
+                "missing_reason": null
+              },
+              "agrees_with_sheet": true
+            },
+            "I": {
+              "value": 0.6302584886755067,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "M20",
+                  "row_id": 1,
+                  "row_id_cell": "K20",
+                  "value": 0.7170692207319702,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M21",
+                  "row_id": 2,
+                  "row_id_cell": "K21",
+                  "value": 0.5740946064966547,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M22",
+                  "row_id": 3,
+                  "row_id_cell": "K22",
+                  "value": 0.49839069246281525,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M23",
+                  "row_id": 4,
+                  "row_id_cell": "K23",
+                  "value": 0.7314794350105865,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "A2",
+              "condition_cell": "A19",
+              "unit_cell": "M4",
+              "mean_label_cell": "K24",
+              "reconstructed_mean": 0.6302584886755067,
+              "sheet_mean": {
+                "cell": "M24",
+                "value": 0.6302584886755066,
+                "missing_reason": null
+              },
+              "agrees_with_sheet": true
+            },
+            "T": {
+              "value": 1.1802066284559904,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "M53",
+                  "row_id": 1,
+                  "row_id_cell": "K53",
+                  "value": 1.2386316126273351,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M54",
+                  "row_id": 2,
+                  "row_id_cell": "K54",
+                  "value": 1.2886075340960232,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M55",
+                  "row_id": 3,
+                  "row_id_cell": "K55",
+                  "value": 1.216844714658254,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "M56",
+                  "row_id": "4 t1",
+                  "row_id_cell": "K56",
+                  "value": 0.9767426524423493,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "A2",
+              "condition_cell": "A52",
+              "unit_cell": "M4",
+              "mean_label_cell": "K57",
+              "reconstructed_mean": 1.1802066284559904,
+              "sheet_mean": {
+                "cell": "M57",
+                "value": 1.1802066284559904,
+                "missing_reason": null
+              },
+              "agrees_with_sheet": true
+            }
+          },
+          "T_minus_I": 0.5499481397804837,
+          "T_minus_U": -0.2873130778682542,
+          "T_over_U": 0.8042185896175127,
+          "T_over_I": 1.8725755379133475,
+          "I_below_U": true,
+          "T_above_I": true,
+          "at_reference": false,
+          "full_return_after_loss": false,
+          "shortfall_fraction_of_U": 0.1957814103824873
+        },
+        "absolute_tetanus": {
+          "unit": "mN",
+          "arms": {
+            "U": {
+              "value": 1.2578714285714285,
+              "n": 7,
+              "source_cells": [
+                {
+                  "cell": "L5",
+                  "row_id": 1,
+                  "row_id_cell": "K5",
+                  "value": 1.1636000000000004,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L6",
+                  "row_id": 4,
+                  "row_id_cell": "K6",
+                  "value": 1.3058,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L7",
+                  "row_id": 5,
+                  "row_id_cell": "K7",
+                  "value": 1.4693999999999998,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L8",
+                  "row_id": null,
+                  "row_id_cell": "K8",
+                  "value": null,
+                  "missing_reason": "blank or unavailable cached value"
+                },
+                {
+                  "cell": "L9",
+                  "row_id": 1,
+                  "row_id_cell": "K9",
+                  "value": 1.6100999999999996,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L10",
+                  "row_id": 2,
+                  "row_id_cell": "K10",
+                  "value": 1.0747999999999998,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L11",
+                  "row_id": 3,
+                  "row_id_cell": "K11",
+                  "value": 1.2947,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L12",
+                  "row_id": 4,
+                  "row_id_cell": "K12",
+                  "value": 0.8867000000000003,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [
+                "L8"
+              ],
+              "donor_cell": "A2",
+              "condition_cell": "A3",
+              "unit_cell": "L4",
+              "mean_label_cell": "K13"
+            },
+            "I": {
+              "value": 0.5499125,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "L20",
+                  "row_id": 1,
+                  "row_id_cell": "K20",
+                  "value": 0.5021499999999999,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L21",
+                  "row_id": 2,
+                  "row_id_cell": "K21",
+                  "value": 0.46610000000000007,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L22",
+                  "row_id": 3,
+                  "row_id_cell": "K22",
+                  "value": 0.5425500000000001,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L23",
+                  "row_id": 4,
+                  "row_id_cell": "K23",
+                  "value": 0.68885,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "A2",
+              "condition_cell": "A19",
+              "unit_cell": "L4",
+              "mean_label_cell": "K24"
+            },
+            "T": {
+              "value": 1.10325,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "L53",
+                  "row_id": 1,
+                  "row_id_cell": "K53",
+                  "value": 1.2578999999999996,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L54",
+                  "row_id": 2,
+                  "row_id_cell": "K54",
+                  "value": 1.1285000000000003,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L55",
+                  "row_id": 3,
+                  "row_id_cell": "K55",
+                  "value": 1.0946500000000001,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "L56",
+                  "row_id": "4 t1",
+                  "row_id_cell": "K56",
+                  "value": 0.9319500000000003,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "A2",
+              "condition_cell": "A52",
+              "unit_cell": "L4",
+              "mean_label_cell": "K57"
+            }
+          },
+          "T_minus_I": 0.5533375,
+          "T_minus_U": -0.15462142857142847,
+          "T_over_U": 0.8770769213296841,
+          "T_over_I": 2.006228263587389,
+          "I_below_U": true,
+          "T_above_I": true,
+          "at_reference": false,
+          "full_return_after_loss": false,
+          "shortfall_fraction_of_U": 0.12292307867031593,
+          "T_minus_I_direction_matches_specific": true,
+          "T_minus_U_direction_matches_specific": true
+        },
+        "final_MYH": {
+          "unit": "β-actin-normalized arbitrary units",
+          "arms": {
+            "U": {
+              "value": 0.9047157919777763,
+              "n": 1,
+              "source_cells": [
+                {
+                  "cell": "K34",
+                  "value": 0.9047157919777763,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "K33",
+              "label_cell": "I34",
+              "workbook_value": 0.9047157919777763,
+              "combined_times_multiplier": 0.9047157919777763,
+              "scale_agrees": true
+            },
+            "I": {
+              "value": 0.8972674812648463,
+              "n": 1,
+              "source_cells": [
+                {
+                  "cell": "K35",
+                  "value": 0.8972674812648463,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "K33",
+              "label_cell": "I35",
+              "workbook_value": 0.8972674812648463,
+              "combined_times_multiplier": 0.8972674812648463,
+              "scale_agrees": true
+            },
+            "T": {
+              "value": 0.916536197764389,
+              "n": 1,
+              "source_cells": [
+                {
+                  "cell": "K36",
+                  "value": 0.916536197764389,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "K33",
+              "label_cell": "I36",
+              "workbook_value": 0.916536197764389,
+              "combined_times_multiplier": 0.916536197764389,
+              "scale_agrees": true
+            }
+          },
+          "T_minus_I": 0.01926871649954265,
+          "T_minus_U": 0.011820405786612698,
+          "T_over_U": 1.0130653249246069,
+          "T_over_I": 1.0214748855852662,
+          "I_below_U": true,
+          "T_above_I": true,
+          "scale_checks": {
+            "T_U": {
+              "final_ratio": 1.0130653249246069,
+              "combined_ratio": 1.0130653249246069,
+              "ratio_agrees": true,
+              "final_direction": 1,
+              "combined_direction": 1,
+              "direction_agrees": true
+            },
+            "T_I": {
+              "final_ratio": 1.0214748855852662,
+              "combined_ratio": 1.0214748855852662,
+              "ratio_agrees": true,
+              "final_direction": 1,
+              "combined_direction": 1,
+              "direction_agrees": true
+            },
+            "I_U": {
+              "final_ratio": 0.9917672369831775,
+              "combined_ratio": 0.9917672369831774,
+              "ratio_agrees": true,
+              "final_direction": -1,
+              "combined_direction": -1,
+              "direction_agrees": true
+            }
+          },
+          "donor_multiplier": {
+            "value": 1.3804624328377784,
+            "n": 1,
+            "source_cells": [
+              {
+                "cell": "K32",
+                "value": 1.3804624328377784,
+                "missing_reason": null
+              }
+            ],
+            "missing_cells": [],
+            "donor_cell": "K29",
+            "label_cell": "I32"
+          },
+          "independent_pools_per_available_arm": 1,
+          "bundles_per_pool": 4,
+          "at_reference": true,
+          "full_return_after_loss": true,
+          "shortfall_fraction_of_U": 0.0
+        },
+        "MYH_assay_reads": {
+          "initial": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.6920275658694556,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K6",
+                    "value": 0.6920275658694556,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I6",
+                "label_cell": "J6"
+              },
+              "I": {
+                "value": 0.5098637966884667,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K7",
+                    "value": 0.5098637966884667,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I6",
+                "label_cell": "J7"
+              },
+              "T": {
+                "value": 0.6352681949760227,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K8",
+                    "value": 0.6352681949760227,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I6",
+                "label_cell": "J8"
+              }
+            },
+            "T_minus_I": 0.125404398287556,
+            "T_minus_U": -0.05675937089343286,
+            "T_over_U": 0.9179810549567906,
+            "T_over_I": 1.2459566635286712,
+            "I_below_U": true,
+            "T_above_I": true
+          },
+          "5.05.2023": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.40488974591719584,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K20",
+                    "value": 0.40488974591719584,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I20",
+                "label_cell": "J20"
+              },
+              "I": {
+                "value": 0.4077439068066625,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K21",
+                    "value": 0.4077439068066625,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I20",
+                "label_cell": "J21"
+              },
+              "T": {
+                "value": 0.38283959991757627,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K22",
+                    "value": 0.38283959991757627,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I20",
+                "label_cell": "J22"
+              }
+            },
+            "T_minus_I": -0.024904306889086236,
+            "T_minus_U": -0.022050145999619575,
+            "T_over_U": 0.9455403693919948,
+            "T_over_I": 0.9389216945407477,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "5.10.2023": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.81166708,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "L20",
+                    "value": 0.81166708,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I20",
+                "label_cell": "J20"
+              },
+              "I": {
+                "value": 1.19905581,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "L21",
+                    "value": 1.19905581,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I20",
+                "label_cell": "J21"
+              },
+              "T": {
+                "value": 0.9988606,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "L22",
+                    "value": 0.9988606,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I20",
+                "label_cell": "J22"
+              }
+            },
+            "T_minus_I": -0.20019520999999996,
+            "T_minus_U": 0.18719352,
+            "T_over_U": 1.2306284492898245,
+            "T_over_I": 0.8330392894722723,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "combined": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.6553715410552514,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "N20",
+                    "value": 0.6553715410552514,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I20",
+                "label_cell": "J20"
+              },
+              "I": {
+                "value": 0.6499760224697737,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "N21",
+                    "value": 0.6499760224697737,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I20",
+                "label_cell": "J21"
+              },
+              "T": {
+                "value": 0.6639341831854786,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "N22",
+                    "value": 0.6639341831854786,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I20",
+                "label_cell": "J22"
+              }
+            },
+            "T_minus_I": 0.013958160715704881,
+            "T_minus_U": 0.008562642130227172,
+            "T_over_U": 1.0130653249246069,
+            "T_over_I": 1.0214748855852662,
+            "I_below_U": true,
+            "T_above_I": true
+          }
+        },
+        "transcripts": {
+          "IFN": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.0022864386917358,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "M7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "M6",
+                    "condition_cell": "L7",
+                    "value": 1.0011380477132639,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "M15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "M14",
+                    "condition_cell": "L15",
+                    "value": 1.00533490389443,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "M23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "M22",
+                    "condition_cell": "L23",
+                    "value": 1.0003863644675137,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 1.3456484037704441,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "M8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "M6",
+                    "condition_cell": "L8",
+                    "value": 2.484120808946054,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "M16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "M14",
+                    "condition_cell": "L16",
+                    "value": 0.79690359108021,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "M24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "M22",
+                    "condition_cell": "L24",
+                    "value": 0.7559208112850678,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 0.38275095401184084,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "M11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "M6",
+                    "condition_cell": "L11",
+                    "value": 0.350285712818337,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "M19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "M14",
+                    "condition_cell": "L19",
+                    "value": 0.49845474861328354,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "M27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "M22",
+                    "condition_cell": "L27",
+                    "value": 0.2995124006039021,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -0.9628974497586034,
+            "T_minus_U": -0.619535484679895,
+            "T_over_U": 0.3818778138028465,
+            "T_over_I": 0.2844360777595325,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "IL-1beta": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.0207650688014103,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "N7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "N6",
+                    "condition_cell": "L7",
+                    "value": 1.0164622361834115,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "N15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "N14",
+                    "condition_cell": "L15",
+                    "value": 1.019374046627214,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "N23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "N22",
+                    "condition_cell": "L23",
+                    "value": 1.0264589235936052,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 1.2104493335669133,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "N8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "N6",
+                    "condition_cell": "L8",
+                    "value": 2.23016626629231,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "N16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "N14",
+                    "condition_cell": "L16",
+                    "value": 0.6722479152228882,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "N24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "N22",
+                    "condition_cell": "L24",
+                    "value": 0.7289338191855418,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 0.2938468745501628,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "N11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "N6",
+                    "condition_cell": "L11",
+                    "value": 0.3010720836708406,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "N19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "N14",
+                    "condition_cell": "L19",
+                    "value": 0.3221436506762618,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "N27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "N22",
+                    "condition_cell": "L27",
+                    "value": 0.25832488930338604,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -0.9166024590167505,
+            "T_minus_U": -0.7269181942512475,
+            "T_over_U": 0.2878692497728198,
+            "T_over_I": 0.24275850826755732,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "IL-6": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.1417945269603098,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "O7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "O6",
+                    "condition_cell": "L7",
+                    "value": 1.2098878931736692,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "O15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "O14",
+                    "condition_cell": "L15",
+                    "value": 1.1031575651395593,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "O23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "O22",
+                    "condition_cell": "L23",
+                    "value": 1.1123381225677005,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 4.598480235976374,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "O8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "O6",
+                    "condition_cell": "L8",
+                    "value": 7.813002496121411,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "O16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "O14",
+                    "condition_cell": "L16",
+                    "value": 4.106477849408036,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "O24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "O22",
+                    "condition_cell": "L24",
+                    "value": 1.8759603623996755,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 1.0606000631134023,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "O11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "O6",
+                    "condition_cell": "L11",
+                    "value": 1.773289687384813,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "O19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "O14",
+                    "condition_cell": "L19",
+                    "value": 0.6366536551321357,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "O27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "O22",
+                    "condition_cell": "L27",
+                    "value": 0.7718568468232582,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -3.5378801728629714,
+            "T_minus_U": -0.08119446384690754,
+            "T_over_U": 0.9288887256597176,
+            "T_over_I": 0.23064143123107497,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "TNF": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.057090749939564,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "P7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "P6",
+                    "condition_cell": "L7",
+                    "value": 1.0724718132477404,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "P15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "P14",
+                    "condition_cell": "L15",
+                    "value": 1.0834943434835662,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "P23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "P22",
+                    "condition_cell": "L23",
+                    "value": 1.0153060930873858,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 1.4357073811385408,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "P8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "P6",
+                    "condition_cell": "L8",
+                    "value": 2.9191008145875124,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "P16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "P14",
+                    "condition_cell": "L16",
+                    "value": 0.4758272018969378,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "P24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "P22",
+                    "condition_cell": "L24",
+                    "value": 0.9121941269311716,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 0.4488257889844842,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "P11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "L5",
+                    "gene_cell": "P6",
+                    "condition_cell": "L11",
+                    "value": 0.5692159458397855,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "P19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "L13",
+                    "gene_cell": "P14",
+                    "condition_cell": "L19",
+                    "value": 0.3911471106141569,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "P27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "L21",
+                    "gene_cell": "P22",
+                    "condition_cell": "L27",
+                    "value": 0.38611431049951034,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -0.9868815921540566,
+            "T_minus_U": -0.6082649609550799,
+            "T_over_U": 0.4245858636168602,
+            "T_over_I": 0.31261648082393895,
+            "I_below_U": false,
+            "T_above_I": false
+          }
+        },
+        "joint": {
+          "category": "MYH_only",
+          "limiting_ratio": 0.8042185896175127,
+          "at_reference": false,
+          "at_90_percent": false,
+          "both_increased_from_IFN": true
+        }
+      },
+      "RA109": {
+        "specific_tetanus": {
+          "unit": "mN/mm²",
+          "arms": {
+            "U": {
+              "value": 1.3098664717761375,
+              "n": 6,
+              "source_cells": [
+                {
+                  "cell": "AB5",
+                  "row_id": 1,
+                  "row_id_cell": "Z5",
+                  "value": 1.09798103745416,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB6",
+                  "row_id": 2,
+                  "row_id_cell": "Z6",
+                  "value": 1.3920177308330275,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB7",
+                  "row_id": 3,
+                  "row_id_cell": "Z7",
+                  "value": 1.3445766768873155,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB8",
+                  "row_id": 4,
+                  "row_id_cell": "Z8",
+                  "value": 1.0236444384179606,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB9",
+                  "row_id": 5,
+                  "row_id_cell": "Z9",
+                  "value": 1.4477218696009433,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB10",
+                  "row_id": 6,
+                  "row_id_cell": "Z10",
+                  "value": 1.553257077463418,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "P2",
+              "condition_cell": "P3",
+              "unit_cell": "AB4",
+              "mean_label_cell": "Z11",
+              "reconstructed_mean": 1.3098664717761375,
+              "sheet_mean": {
+                "cell": "AB11",
+                "value": 1.3098664717761375,
+                "missing_reason": null
+              },
+              "agrees_with_sheet": true
+            },
+            "I": {
+              "value": 0.23209794460223476,
+              "n": 3,
+              "source_cells": [
+                {
+                  "cell": "AB18",
+                  "row_id": 1,
+                  "row_id_cell": "Z18",
+                  "value": 0.20286838970686855,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB19",
+                  "row_id": 2,
+                  "row_id_cell": "Z19",
+                  "value": 0.2554702345615411,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB20",
+                  "row_id": 3,
+                  "row_id_cell": "Z20",
+                  "value": 0.23795520953829466,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "P2",
+              "condition_cell": "P17",
+              "unit_cell": "AB4",
+              "mean_label_cell": "Z21",
+              "reconstructed_mean": 0.23209794460223476,
+              "sheet_mean": {
+                "cell": "AB21",
+                "value": 0.23209794460223476,
+                "missing_reason": null
+              },
+              "agrees_with_sheet": true
+            },
+            "T": {
+              "value": 0.9814563325953066,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "AB52",
+                  "row_id": 1,
+                  "row_id_cell": "Z52",
+                  "value": 0.9138781125922278,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB53",
+                  "row_id": 2,
+                  "row_id_cell": "Z53",
+                  "value": 0.8140581860926812,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB54",
+                  "row_id": 3,
+                  "row_id_cell": "Z54",
+                  "value": 1.1864031216723587,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AB55",
+                  "row_id": 4,
+                  "row_id_cell": "Z55",
+                  "value": 1.0114859100239588,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "P2",
+              "condition_cell": "P51",
+              "unit_cell": "AB4",
+              "mean_label_cell": "Z56",
+              "reconstructed_mean": 0.9814563325953066,
+              "sheet_mean": {
+                "cell": "AB56",
+                "value": 0.9814563325953066,
+                "missing_reason": null
+              },
+              "agrees_with_sheet": true
+            }
+          },
+          "T_minus_I": 0.7493583879930719,
+          "T_minus_U": -0.32841013918083084,
+          "T_over_U": 0.7492796813590342,
+          "T_over_I": 4.228630004790903,
+          "I_below_U": true,
+          "T_above_I": true,
+          "at_reference": false,
+          "full_return_after_loss": false,
+          "shortfall_fraction_of_U": 0.2507203186409658
+        },
+        "absolute_tetanus": {
+          "unit": "mN",
+          "arms": {
+            "U": {
+              "value": 1.0657249999999998,
+              "n": 6,
+              "source_cells": [
+                {
+                  "cell": "AA5",
+                  "row_id": 1,
+                  "row_id_cell": "Z5",
+                  "value": 0.8619499999999998,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA6",
+                  "row_id": 2,
+                  "row_id_cell": "Z6",
+                  "value": 1.1147999999999998,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA7",
+                  "row_id": 3,
+                  "row_id_cell": "Z7",
+                  "value": 1.1184499999999997,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA8",
+                  "row_id": 4,
+                  "row_id_cell": "Z8",
+                  "value": 0.8036500000000004,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA9",
+                  "row_id": 5,
+                  "row_id_cell": "Z9",
+                  "value": 1.2158999999999995,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA10",
+                  "row_id": 6,
+                  "row_id_cell": "Z10",
+                  "value": 1.2796,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "P2",
+              "condition_cell": "P3",
+              "unit_cell": "AA4",
+              "mean_label_cell": "Z11"
+            },
+            "I": {
+              "value": 0.1989333333333334,
+              "n": 3,
+              "source_cells": [
+                {
+                  "cell": "AA18",
+                  "row_id": 1,
+                  "row_id_cell": "Z18",
+                  "value": 0.19879999999999987,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA19",
+                  "row_id": 2,
+                  "row_id_cell": "Z19",
+                  "value": 0.20730000000000004,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA20",
+                  "row_id": 3,
+                  "row_id_cell": "Z20",
+                  "value": 0.1907000000000003,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "P2",
+              "condition_cell": "P17",
+              "unit_cell": "AA4",
+              "mean_label_cell": "Z21"
+            },
+            "T": {
+              "value": 0.8573875,
+              "n": 4,
+              "source_cells": [
+                {
+                  "cell": "AA52",
+                  "row_id": 1,
+                  "row_id_cell": "Z52",
+                  "value": 0.8644499999999997,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA53",
+                  "row_id": 2,
+                  "row_id_cell": "Z53",
+                  "value": 0.6576000000000002,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA54",
+                  "row_id": 3,
+                  "row_id_cell": "Z54",
+                  "value": 0.96495,
+                  "missing_reason": null
+                },
+                {
+                  "cell": "AA55",
+                  "row_id": 4,
+                  "row_id_cell": "Z55",
+                  "value": 0.9425499999999998,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "P2",
+              "condition_cell": "P51",
+              "unit_cell": "AA4",
+              "mean_label_cell": "Z56"
+            }
+          },
+          "T_minus_I": 0.6584541666666666,
+          "T_minus_U": -0.20833749999999984,
+          "T_over_U": 0.8045110136292196,
+          "T_over_I": 4.309923760053618,
+          "I_below_U": true,
+          "T_above_I": true,
+          "at_reference": false,
+          "full_return_after_loss": false,
+          "shortfall_fraction_of_U": 0.19548898637078038,
+          "T_minus_I_direction_matches_specific": true,
+          "T_minus_U_direction_matches_specific": true
+        },
+        "final_MYH": {
+          "unit": "β-actin-normalized arbitrary units",
+          "arms": {
+            "U": {
+              "value": 0.9578476058877073,
+              "n": 1,
+              "source_cells": [
+                {
+                  "cell": "L34",
+                  "value": 0.9578476058877073,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "L33",
+              "label_cell": "I34",
+              "workbook_value": 0.9578476058877073,
+              "combined_times_multiplier": 0.9578476058877073,
+              "scale_agrees": true
+            },
+            "I": {
+              "value": 0.7662931776579546,
+              "n": 1,
+              "source_cells": [
+                {
+                  "cell": "L35",
+                  "value": 0.7662931776579546,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "L33",
+              "label_cell": "I35",
+              "workbook_value": 0.7662931776579546,
+              "combined_times_multiplier": 0.7662931776579546,
+              "scale_agrees": true
+            },
+            "T": {
+              "value": 0.9943786874613495,
+              "n": 1,
+              "source_cells": [
+                {
+                  "cell": "L36",
+                  "value": 0.9943786874613495,
+                  "missing_reason": null
+                }
+              ],
+              "missing_cells": [],
+              "donor_cell": "L33",
+              "label_cell": "I36",
+              "workbook_value": 0.9943786874613495,
+              "combined_times_multiplier": 0.9943786874613495,
+              "scale_agrees": true
+            }
+          },
+          "T_minus_I": 0.22808550980339493,
+          "T_minus_U": 0.036531081573642155,
+          "T_over_U": 1.038138719926941,
+          "T_over_I": 1.297647840870122,
+          "I_below_U": true,
+          "T_above_I": true,
+          "scale_checks": {
+            "T_U": {
+              "final_ratio": 1.038138719926941,
+              "combined_ratio": 1.0381387199269407,
+              "ratio_agrees": true,
+              "final_direction": 1,
+              "combined_direction": 1,
+              "direction_agrees": true
+            },
+            "T_I": {
+              "final_ratio": 1.297647840870122,
+              "combined_ratio": 1.297647840870122,
+              "ratio_agrees": true,
+              "final_direction": 1,
+              "combined_direction": 1,
+              "direction_agrees": true
+            },
+            "I_U": {
+              "final_ratio": 0.8000157571493586,
+              "combined_ratio": 0.8000157571493585,
+              "ratio_agrees": true,
+              "final_direction": -1,
+              "combined_direction": -1,
+              "direction_agrees": true
+            }
+          },
+          "donor_multiplier": {
+            "value": 0.9984681799863977,
+            "n": 1,
+            "source_cells": [
+              {
+                "cell": "L32",
+                "value": 0.9984681799863977,
+                "missing_reason": null
+              }
+            ],
+            "missing_cells": [],
+            "donor_cell": "L29",
+            "label_cell": "I32"
+          },
+          "independent_pools_per_available_arm": 1,
+          "bundles_per_pool": 4,
+          "at_reference": true,
+          "full_return_after_loss": true,
+          "shortfall_fraction_of_U": 0.0
+        },
+        "MYH_assay_reads": {
+          "initial": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.8401054195525558,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K9",
+                    "value": 0.8401054195525558,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I9",
+                "label_cell": "J9"
+              },
+              "I": {
+                "value": 0.6636395289714943,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K10",
+                    "value": 0.6636395289714943,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I9",
+                "label_cell": "J10"
+              },
+              "T": {
+                "value": 0.9446318529737802,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K11",
+                    "value": 0.9446318529737802,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I9",
+                "label_cell": "J11"
+              }
+            },
+            "T_minus_I": 0.2809923240022859,
+            "T_minus_U": 0.10452643342122436,
+            "T_over_U": 1.124420615542387,
+            "T_over_I": 1.4234110714257282,
+            "I_below_U": true,
+            "T_above_I": true
+          },
+          "5.05.2023": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 1.1752448996925655,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K14",
+                    "value": 1.1752448996925655,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I14",
+                "label_cell": "J14"
+              },
+              "I": {
+                "value": 0.9211509790598539,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K15",
+                    "value": 0.9211509790598539,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I14",
+                "label_cell": "J15"
+              },
+              "T": {
+                "value": 1.2685868111523826,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "K16",
+                    "value": 1.2685868111523826,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I14",
+                "label_cell": "J16"
+              }
+            },
+            "T_minus_I": 0.3474358320925287,
+            "T_minus_U": 0.09334191145981707,
+            "T_over_U": 1.0794233708091263,
+            "T_over_I": 1.377175772474485,
+            "I_below_U": true,
+            "T_above_I": true
+          },
+          "5.10.2023": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.99761802,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "L14",
+                    "value": 0.99761802,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I14",
+                "label_cell": "J14"
+              },
+              "I": {
+                "value": 0.836358,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "L15",
+                    "value": 0.836358,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I14",
+                "label_cell": "J15"
+              },
+              "T": {
+                "value": 0.82273495,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "L16",
+                    "value": 0.82273495,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I14",
+                "label_cell": "J16"
+              }
+            },
+            "T_minus_I": -0.013623050000000081,
+            "T_minus_U": -0.17488307000000003,
+            "T_over_U": 0.8246993673991574,
+            "T_over_I": 0.9837114608815841,
+            "I_below_U": true,
+            "T_above_I": false
+          },
+          "combined": {
+            "unit": "β-actin-normalized arbitrary units",
+            "arms": {
+              "U": {
+                "value": 0.9593171070316495,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "N14",
+                    "value": 0.9593171070316495,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I14",
+                "label_cell": "J14"
+              },
+              "I": {
+                "value": 0.7674688017282573,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "N15",
+                    "value": 0.7674688017282573,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I14",
+                "label_cell": "J15"
+              },
+              "T": {
+                "value": 0.9959042334978527,
+                "n": 1,
+                "source_cells": [
+                  {
+                    "cell": "N16",
+                    "value": 0.9959042334978527,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": [],
+                "donor_cell": "I14",
+                "label_cell": "J16"
+              }
+            },
+            "T_minus_I": 0.22843543176959547,
+            "T_minus_U": 0.03658712646620321,
+            "T_over_U": 1.0381387199269407,
+            "T_over_I": 1.297647840870122,
+            "I_below_U": true,
+            "T_above_I": true
+          }
+        },
+        "transcripts": {
+          "IFN": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.0076967396594523,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "W7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "W6",
+                    "condition_cell": "V7",
+                    "value": 1.0106126782311575,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "W15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "W14",
+                    "condition_cell": "V15",
+                    "value": 1.0111811065689469,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "W23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "W22",
+                    "condition_cell": "V23",
+                    "value": 1.0012964341782524,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 1.4367649327243905,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "W8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "W6",
+                    "condition_cell": "V8",
+                    "value": 0.9043440616335591,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "W16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "W14",
+                    "condition_cell": "V16",
+                    "value": 1.7991543576214075,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "W24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "W22",
+                    "condition_cell": "V24",
+                    "value": 1.6067963789182054,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 1.1953636993775678,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "W11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "W6",
+                    "condition_cell": "V11",
+                    "value": 0.7494982359699867,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "W19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "W14",
+                    "condition_cell": "V19",
+                    "value": 1.361269988640565,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "W27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "W22",
+                    "condition_cell": "V27",
+                    "value": 1.4753228735221517,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -0.24140123334682273,
+            "T_minus_U": 0.18766695971811553,
+            "T_over_U": 1.1862335684260892,
+            "T_over_I": 0.8319827914444723,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "IL-1beta": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.0221334738117998,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "X7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "X6",
+                    "condition_cell": "V7",
+                    "value": 1.0145403988811712,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "X15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "X14",
+                    "condition_cell": "V15",
+                    "value": 1.031489766860869,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "X23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "X22",
+                    "condition_cell": "V23",
+                    "value": 1.0203702556933592,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 1.4809228440661772,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "X8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "X6",
+                    "condition_cell": "V8",
+                    "value": 1.07893009219121,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "X16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "X14",
+                    "condition_cell": "V16",
+                    "value": 1.8421195993412784,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "X24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "X22",
+                    "condition_cell": "V24",
+                    "value": 1.5217188406660433,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 1.049012920430121,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "X11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "X6",
+                    "condition_cell": "V11",
+                    "value": 0.715263187031725,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "X19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "X14",
+                    "condition_cell": "V19",
+                    "value": 1.4014140202674243,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "X27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "X22",
+                    "condition_cell": "V27",
+                    "value": 1.0303615539912137,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -0.4319099236360562,
+            "T_minus_U": 0.026879446618321312,
+            "T_over_U": 1.02629739393827,
+            "T_over_I": 0.7083508264008144,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "IL-6": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.1111115290566989,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "Y7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "Y6",
+                    "condition_cell": "V7",
+                    "value": 1.129177657975978,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Y15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "Y14",
+                    "condition_cell": "V15",
+                    "value": 1.1594353169500755,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Y23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "Y22",
+                    "condition_cell": "V23",
+                    "value": 1.044721612244043,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 7.196824312742099,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "Y8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "Y6",
+                    "condition_cell": "V8",
+                    "value": 5.704215546858876,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Y16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "Y14",
+                    "condition_cell": "V16",
+                    "value": 12.417770544387546,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Y24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "Y22",
+                    "condition_cell": "V24",
+                    "value": 3.468486846979875,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 1.702398264267585,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "Y11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "Y6",
+                    "condition_cell": "V11",
+                    "value": 1.1286778036516558,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Y19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "Y14",
+                    "condition_cell": "V19",
+                    "value": 2.856864145353573,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Y27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "Y22",
+                    "condition_cell": "V27",
+                    "value": 1.121652843797526,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -5.494426048474514,
+            "T_minus_U": 0.5912867352108861,
+            "T_over_U": 1.5321578615180704,
+            "T_over_I": 0.23654853728379335,
+            "I_below_U": false,
+            "T_above_I": false
+          },
+          "TNF": {
+            "unit": "2^-ddCq",
+            "arms": {
+              "U": {
+                "value": 1.0592568311026287,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "Z7",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "Z6",
+                    "condition_cell": "V7",
+                    "value": 1.050473190288487,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Z15",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "Z14",
+                    "condition_cell": "V15",
+                    "value": 1.096105992398139,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Z23",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "Z22",
+                    "condition_cell": "V23",
+                    "value": 1.0311913106212598,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "I": {
+                "value": 1.5811572089058636,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "Z8",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "Z6",
+                    "condition_cell": "V8",
+                    "value": 1.4196427227091728,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Z16",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "Z14",
+                    "condition_cell": "V16",
+                    "value": 1.8378688442812816,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Z24",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "Z22",
+                    "condition_cell": "V24",
+                    "value": 1.4859600597271372,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              },
+              "T": {
+                "value": 1.0383075191026199,
+                "n": 3,
+                "source_cells": [
+                  {
+                    "cell": "Z11",
+                    "bundle": "bundle 1",
+                    "donor_cell": "V5",
+                    "gene_cell": "Z6",
+                    "condition_cell": "V11",
+                    "value": 0.8500699353599037,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Z19",
+                    "bundle": "bundle 2",
+                    "donor_cell": "V13",
+                    "gene_cell": "Z14",
+                    "condition_cell": "V19",
+                    "value": 1.224038754292822,
+                    "missing_reason": null
+                  },
+                  {
+                    "cell": "Z27",
+                    "bundle": "bundle 3",
+                    "donor_cell": "V21",
+                    "gene_cell": "Z22",
+                    "condition_cell": "V27",
+                    "value": 1.0408138676551337,
+                    "missing_reason": null
+                  }
+                ],
+                "missing_cells": []
+              }
+            },
+            "T_minus_I": -0.5428496898032438,
+            "T_minus_U": -0.020949312000008824,
+            "T_over_U": 0.9802226321465383,
+            "T_over_I": 0.656675701349844,
+            "I_below_U": false,
+            "T_above_I": false
+          }
+        },
+        "joint": {
+          "category": "MYH_only",
+          "limiting_ratio": 0.7492796813590342,
+          "at_reference": false,
+          "at_90_percent": false,
+          "both_increased_from_IFN": true
+        }
+      }
+    },
+    "errors": {},
+    "design": {
+      "day": 14,
+      "donor_order": [
+        "RA107",
+        "RA108",
+        "RA109"
+      ],
+      "unit": "donor",
+      "arms": {
+        "U": "No treatment",
+        "I": "5 ng/mL IFN-γ",
+        "T": "5 ng/mL IFN-γ + 1 μM TOF"
+      },
+      "primary_ratio_cutoff": 1.0,
+      "sensitivity_ratio_cutoff": 0.9,
+      "reconstruction_rel_and_abs_tol": 1e-08,
+      "confidence_level": 0.95,
+      "parameter_source": "batch_184/brief.md and design.yaml at 7454bf5"
+    },
+    "environment": {
+      "python": "3.13.12",
+      "openpyxl": "3.1.5",
+      "scipy": "1.16.2",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "compute": "local CPU",
+      "gpu": null,
+      "cuda": null,
+      "deterministic": true,
+      "seeds": []
+    },
+    "primary": {
+      "scenario": "NEGATIVE",
+      "universal_proposition": "falsified",
+      "evaluable": true,
+      "registered_n": 3,
+      "n_evaluable": 3,
+      "n_joint_at_reference": 0,
+      "n_joint_at_90_percent": 0,
+      "unadjusted_95pct_Clopper_Pearson": [
+        0.0,
+        0.7075982261787133
+      ],
+      "interval_scope": "Reference only, conditional on hypothetical independent, exchangeable donors",
+      "verified_counterexamples": [
+        {
+          "donor": "RA107",
+          "endpoint": "specific_tetanus",
+          "T_over_U": 0.8137300557569624
+        },
+        {
+          "donor": "RA108",
+          "endpoint": "specific_tetanus",
+          "T_over_U": 0.8042185896175127
+        },
+        {
+          "donor": "RA109",
+          "endpoint": "specific_tetanus",
+          "T_over_U": 0.7492796813590342
+        }
+      ],
+      "classified_donors": {
+        "both": [],
+        "force_only": [],
+        "MYH_only": [
+          "RA107",
+          "RA108",
+          "RA109"
+        ],
+        "neither": []
+      },
+      "category_counts": {
+        "both": 0,
+        "force_only": 0,
+        "MYH_only": 3,
+        "neither": 0
+      },
+      "unevaluable_donors": []
+    },
+    "observed_change_ranges": {
+      "specific_tetanus": {
+        "T_minus_I": {
+          "donors": [
+            "RA107",
+            "RA108",
+            "RA109"
+          ],
+          "n_observed": 3,
+          "range": [
+            0.4670095478855415,
+            0.7493583879930719
+          ]
+        },
+        "T_minus_U": {
+          "donors": [
+            "RA107",
+            "RA108",
+            "RA109"
+          ],
+          "n_observed": 3,
+          "range": [
+            -0.32841013918083084,
+            -0.2873130778682542
+          ]
+        }
+      },
+      "final_MYH": {
+        "T_minus_I": {
+          "donors": [
+            "RA107",
+            "RA108",
+            "RA109"
+          ],
+          "n_observed": 3,
+          "range": [
+            0.01926871649954265,
+            0.3135713753659001
+          ]
+        },
+        "T_minus_U": {
+          "donors": [
+            "RA107",
+            "RA108",
+            "RA109"
+          ],
+          "n_observed": 3,
+          "range": [
+            0.011820405786612698,
+            0.0995731374309824
+          ]
+        }
+      },
+      "absolute_tetanus": {
+        "T_minus_I": {
+          "donors": [
+            "RA107",
+            "RA108",
+            "RA109"
+          ],
+          "n_observed": 3,
+          "range": [
+            0.3816250000000001,
+            0.6584541666666666
+          ]
+        },
+        "T_minus_U": {
+          "donors": [
+            "RA107",
+            "RA108",
+            "RA109"
+          ],
+          "n_observed": 3,
+          "range": [
+            -0.2367625000000002,
+            -0.15462142857142847
+          ]
+        }
+      }
+    },
+    "measurement_issues": {
+      "RA108/specific_tetanus/U": {
+        "error": null,
+        "missing": [
+          {
+            "cell": "M8",
+            "row_id": null,
+            "row_id_cell": "K8",
+            "value": null,
+            "missing_reason": "blank or unavailable cached value"
+          }
+        ],
+        "n_used": 7
+      },
+      "RA108/absolute_tetanus/U": {
+        "error": null,
+        "missing": [
+          {
+            "cell": "L8",
+            "row_id": null,
+            "row_id_cell": "K8",
+            "value": null,
+            "missing_reason": "blank or unavailable cached value"
+          }
+        ],
+        "n_used": 7
+      }
+    },
+    "status": "completed"
+  }
+}

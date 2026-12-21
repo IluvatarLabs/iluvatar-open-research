@@ -1,0 +1,980 @@
+{
+  "exp_197_riparini": {
+    "experiment": "exp_197_riparini",
+    "hypothesis": "H197A",
+    "status": "completed",
+    "files": {
+      "experiments/batch_197/brief.md": {
+        "expected_sha256": "5a3de852c25a8a5b25b88bc076e7ad34a4958ebd0af55066fbc21e62078d67f8",
+        "sha256": "5a3de852c25a8a5b25b88bc076e7ad34a4958ebd0af55066fbc21e62078d67f8"
+      },
+      "experiments/batch_197/design.yaml": {
+        "expected_sha256": "accc13247542db74226c21425febb2ed25e1f5d13111fc11fa9894e57ade9d29",
+        "sha256": "accc13247542db74226c21425febb2ed25e1f5d13111fc11fa9894e57ade9d29"
+      },
+      "experiments/batch_197/source.md": {
+        "expected_sha256": "31daa816cb0b82dfc3c3aeafc6ffdfd49d30fc8a72d084054782f5b186679920",
+        "sha256": "31daa816cb0b82dfc3c3aeafc6ffdfd49d30fc8a72d084054782f5b186679920"
+      },
+      "data/runs/iteration_196/input/Riparini_Fig8.xlsx": {
+        "expected_sha256": "1bd786c77779ab6f5b22885a5db461eb28c78c92a24e65100e028cd033d016b1",
+        "sha256": "1bd786c77779ab6f5b22885a5db461eb28c78c92a24e65100e028cd033d016b1"
+      }
+    },
+    "script_sha256": "24882c30e52a5f59c3c93688ab06668e92a01f8055f31a881e20aa0132b60369",
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "openpyxl": "3.1.5",
+      "scipy": "1.16.2",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "device": "local CPU",
+      "gpu_used": null,
+      "cuda_used": null,
+      "seeds": [],
+      "deterministic_runs": 1,
+      "job_id": "00565c0f728b"
+    },
+    "contrast": "Combined anti-SPP1 and anti-IL-6R minus PBS, day 14 in aged injured muscle.",
+    "scope": "Shares and midpoint indices cover recorded bins. Exact fiber sizes, overflow, sampled tissue area, fiber density and growth trajectories are unavailable.",
+    "joint": {
+      "status": "UNINTERPRETABLE",
+      "reason": "No cross-panel mouse identifiers; within-mouse association is unidentifiable"
+    },
+    "fixed_n_precision": {
+      "status": "completed",
+      "n_per_arm": 4,
+      "df": 6,
+      "alpha_two_sided": 0.05,
+      "target_power": 0.8,
+      "t_critical": 2.4469118511449697,
+      "half_width_in_common_sds": 1.730227962910336,
+      "detectable_difference_in_common_sds": 2.3807542132711963,
+      "power_at_solution": 0.8,
+      "common_sd_pp_for_10pp_at_target_power": 4.200349596886707,
+      "assumptions": "Independent Gaussian mice, equal common SD, two-sided test against zero. For a nonzero margin use distance beyond the margin. Population SD is unknown."
+    },
+    "qc": {
+      "fiber": {
+        "status": "completed",
+        "cells": "Fig. 8d!B4:Q18",
+        "raw_arm_headers": [
+          "Aged + PBS",
+          "Aged + aSpp1 + aIL6R"
+        ],
+        "bins_um2": [
+          "0-200",
+          "200-400",
+          "400-600",
+          "600-800",
+          "800-1000",
+          "1000-1200",
+          "1200-1400",
+          "1400-1600",
+          "1600-1800",
+          "1800-2000",
+          "2000-2200",
+          "2200-2400",
+          "2400-2600",
+          "2600-2800",
+          "2800-3000"
+        ],
+        "muscles": {
+          "PBS": {
+            "#1a": {
+              "column": "B",
+              "counts": [
+                195,
+                98,
+                40,
+                46,
+                45,
+                39,
+                30,
+                22,
+                24,
+                15,
+                11,
+                13,
+                4,
+                5,
+                3
+              ],
+              "first_bin_count": 195,
+              "recorded_total": 590,
+              "above_first_bin_total": 395
+            },
+            "#1b": {
+              "column": "C",
+              "counts": [
+                268,
+                116,
+                58,
+                49,
+                36,
+                34,
+                28,
+                18,
+                21,
+                10,
+                18,
+                14,
+                15,
+                2,
+                12
+              ],
+              "first_bin_count": 268,
+              "recorded_total": 699,
+              "above_first_bin_total": 431
+            },
+            "#2a": {
+              "column": "D",
+              "counts": [
+                117,
+                52,
+                41,
+                60,
+                66,
+                57,
+                42,
+                29,
+                41,
+                23,
+                25,
+                13,
+                9,
+                7,
+                4
+              ],
+              "first_bin_count": 117,
+              "recorded_total": 586,
+              "above_first_bin_total": 469
+            },
+            "#2b": {
+              "column": "E",
+              "counts": [
+                159,
+                88,
+                38,
+                67,
+                48,
+                45,
+                45,
+                38,
+                24,
+                19,
+                15,
+                8,
+                13,
+                7,
+                5
+              ],
+              "first_bin_count": 159,
+              "recorded_total": 619,
+              "above_first_bin_total": 460
+            },
+            "#3a": {
+              "column": "F",
+              "counts": [
+                270,
+                192,
+                110,
+                92,
+                62,
+                56,
+                57,
+                33,
+                29,
+                7,
+                16,
+                7,
+                6,
+                4,
+                2
+              ],
+              "first_bin_count": 270,
+              "recorded_total": 943,
+              "above_first_bin_total": 673
+            },
+            "#3b": {
+              "column": "G",
+              "counts": [
+                296,
+                159,
+                116,
+                79,
+                73,
+                55,
+                48,
+                32,
+                23,
+                21,
+                10,
+                9,
+                5,
+                3,
+                2
+              ],
+              "first_bin_count": 296,
+              "recorded_total": 931,
+              "above_first_bin_total": 635
+            },
+            "#4a": {
+              "column": "H",
+              "counts": [
+                197,
+                117,
+                88,
+                86,
+                67,
+                41,
+                44,
+                32,
+                26,
+                23,
+                15,
+                10,
+                9,
+                5,
+                1
+              ],
+              "first_bin_count": 197,
+              "recorded_total": 761,
+              "above_first_bin_total": 564
+            },
+            "#4b": {
+              "column": "I",
+              "counts": [
+                219,
+                73,
+                36,
+                24,
+                19,
+                17,
+                17,
+                11,
+                8,
+                8,
+                7,
+                3,
+                3,
+                5,
+                0
+              ],
+              "first_bin_count": 219,
+              "recorded_total": 450,
+              "above_first_bin_total": 231
+            }
+          },
+          "combined": {
+            "#1a": {
+              "column": "J",
+              "counts": [
+                132,
+                47,
+                31,
+                28,
+                40,
+                26,
+                13,
+                13,
+                15,
+                10,
+                10,
+                6,
+                6,
+                4,
+                3
+              ],
+              "first_bin_count": 132,
+              "recorded_total": 384,
+              "above_first_bin_total": 252
+            },
+            "#1b": {
+              "column": "K",
+              "counts": [
+                77,
+                46,
+                44,
+                60,
+                81,
+                59,
+                57,
+                34,
+                24,
+                18,
+                17,
+                12,
+                3,
+                5,
+                3
+              ],
+              "first_bin_count": 77,
+              "recorded_total": 540,
+              "above_first_bin_total": 463
+            },
+            "#2a": {
+              "column": "L",
+              "counts": [
+                85,
+                59,
+                62,
+                71,
+                83,
+                75,
+                69,
+                46,
+                34,
+                22,
+                18,
+                7,
+                7,
+                3,
+                0
+              ],
+              "first_bin_count": 85,
+              "recorded_total": 641,
+              "above_first_bin_total": 556
+            },
+            "#2b": {
+              "column": "M",
+              "counts": [
+                114,
+                85,
+                55,
+                57,
+                85,
+                71,
+                66,
+                61,
+                38,
+                26,
+                24,
+                11,
+                9,
+                1,
+                4
+              ],
+              "first_bin_count": 114,
+              "recorded_total": 707,
+              "above_first_bin_total": 593
+            },
+            "#3a": {
+              "column": "N",
+              "counts": [
+                137,
+                77,
+                82,
+                107,
+                113,
+                83,
+                56,
+                39,
+                21,
+                16,
+                9,
+                2,
+                6,
+                5,
+                3
+              ],
+              "first_bin_count": 137,
+              "recorded_total": 756,
+              "above_first_bin_total": 619
+            },
+            "#3b": {
+              "column": "O",
+              "counts": [
+                166,
+                175,
+                132,
+                121,
+                77,
+                40,
+                18,
+                12,
+                5,
+                13,
+                16,
+                10,
+                4,
+                6,
+                4
+              ],
+              "first_bin_count": 166,
+              "recorded_total": 799,
+              "above_first_bin_total": 633
+            },
+            "#4a": {
+              "column": "P",
+              "counts": [
+                125,
+                75,
+                97,
+                98,
+                82,
+                79,
+                55,
+                43,
+                25,
+                16,
+                9,
+                15,
+                7,
+                11,
+                10
+              ],
+              "first_bin_count": 125,
+              "recorded_total": 747,
+              "above_first_bin_total": 622
+            },
+            "#4b": {
+              "column": "Q",
+              "counts": [
+                126,
+                110,
+                115,
+                123,
+                101,
+                106,
+                58,
+                46,
+                18,
+                13,
+                5,
+                10,
+                4,
+                4,
+                5
+              ],
+              "first_bin_count": 126,
+              "recorded_total": 844,
+              "above_first_bin_total": 718
+            }
+          }
+        },
+        "units": "Counted myofibers in deposited CSA bins (µm²)",
+        "count_cells": 240
+      },
+      "stain": {
+        "status": "completed",
+        "cells": "Fig. 8e!A3:B5",
+        "raw_arm_headers": [
+          "Aged + PBS",
+          "Aged + ⍺Spp1+ ⍺IL6R"
+        ],
+        "readings": {
+          "PBS": {
+            "A3": 26476586.8,
+            "A4": 27515553.7,
+            "A5": 28850264.5
+          },
+          "combined": {
+            "B3": 25380297.5,
+            "B4": 24351024.8,
+            "B5": 22303016.5
+          }
+        },
+        "units": "Picrosirius Red integrated density (native ImageJ units)"
+      }
+    },
+    "analyses": {
+      "fiber_primary": {
+        "status": "completed",
+        "ta_percent": {
+          "PBS": {
+            "#1a": 33.05084745762712,
+            "#1b": 38.340486409155936,
+            "#2a": 19.965870307167236,
+            "#2b": 25.68659127625202,
+            "#3a": 28.63202545068929,
+            "#3b": 31.793770139634802,
+            "#4a": 25.88699080157687,
+            "#4b": 48.666666666666664
+          },
+          "combined": {
+            "#1a": 34.375,
+            "#1b": 14.25925925925926,
+            "#2a": 13.260530421216849,
+            "#2b": 16.124469589816126,
+            "#3a": 18.12169312169312,
+            "#3b": 20.775969962453065,
+            "#4a": 16.733601070950467,
+            "#4b": 14.928909952606634
+          }
+        },
+        "mouse_percent": {
+          "PBS": {
+            "#1": 35.69566693339153,
+            "#2": 22.826230791709627,
+            "#3": 30.212897795162046,
+            "#4": 37.27682873412177
+          },
+          "combined": {
+            "#1": 24.31712962962963,
+            "#2": 14.692500005516486,
+            "#3": 19.448831542073094,
+            "#4": 15.831255511778553
+          }
+        },
+        "mean_percent": {
+          "PBS": 31.502906063596242,
+          "combined": 18.57242917224944
+        },
+        "sample_sd_pp": {
+          "PBS": 6.528558846149034,
+          "combined": 4.333495426503533
+        },
+        "difference_pp": -12.930476891346801,
+        "exact_difference_pp": "-11239215248625827498597197152926951/869203459630109781907230919207104",
+        "relative_to_PBS": {
+          "status": "completed",
+          "percent": -41.045346309459525
+        },
+        "margin_pp": -10.0,
+        "finite_H197A": "POSITIVE"
+      },
+      "fiber_welch": {
+        "status": "completed",
+        "confidence": 0.95,
+        "nominal_interval_pp": [
+          -22.87890907724156,
+          -2.982044705452049
+        ],
+        "population_margin": "unresolved",
+        "t": -3.3003187375348335,
+        "df": 5.213823914111567,
+        "exploratory_two_sided_p_against_zero": 0.02017465073664321,
+        "assumptions": "Independent comparable mice. Random sampling and normality are unverified at n=4/arm. The published first-bin result informed selection; no project-wide familywise control."
+      },
+      "fiber_pooled_within_mouse": {
+        "status": "completed",
+        "mouse_percent": {
+          "PBS": {
+            "#1": 35.91931730023274,
+            "#2": 22.904564315352697,
+            "#3": 30.202774813233724,
+            "#4": 34.35177539223782
+          },
+          "combined": {
+            "#1": 22.61904761904762,
+            "#2": 14.762611275964392,
+            "#3": 19.485530546623796,
+            "#4": 15.776241357636707
+          }
+        },
+        "mean_percent": {
+          "PBS": 30.844607955264244,
+          "combined": 18.160857699818127
+        },
+        "difference_pp": -12.683750255446117,
+        "exact_difference_pp": "-4473146232560823003665/352667479449948533346",
+        "at_or_below_margin": true
+      },
+      "fiber_leave_one_mouse_out": {
+        "status": "completed",
+        "omissions": [
+          {
+            "omitted_arm": "PBS",
+            "omitted_mouse": "#1",
+            "difference_pp": -11.532889934748374,
+            "exact_difference_pp": "-729208396800506104939289433709/63228592393257422121716077632",
+            "at_or_below_margin": true
+          },
+          {
+            "omitted_arm": "PBS",
+            "omitted_mouse": "#2",
+            "difference_pp": -15.822701981975674,
+            "exact_difference_pp": "-25276827837900409290823078123/1597503881871398475480160704",
+            "at_or_below_margin": true
+          },
+          {
+            "omitted_arm": "PBS",
+            "omitted_mouse": "#3",
+            "difference_pp": -13.360479647491534,
+            "exact_difference_pp": "-10288158653896415961510881213/770044109593628629639874624",
+            "at_or_below_margin": true
+          },
+          {
+            "omitted_arm": "PBS",
+            "omitted_mouse": "#4",
+            "difference_pp": -11.005836001171627,
+            "exact_difference_pp": "-12570710549724034997308344597935/1142185886504743471625796214464",
+            "at_or_below_margin": true
+          },
+          {
+            "omitted_arm": "combined",
+            "omitted_mouse": "#1",
+            "difference_pp": -14.845377043806865,
+            "exact_difference_pp": "-7258304860869565671231400526236309/488926946041936752322817392053996",
+            "at_or_below_margin": true
+          },
+          {
+            "omitted_arm": "combined",
+            "omitted_mouse": "#2",
+            "difference_pp": -11.637167169102485,
+            "exact_difference_pp": "-117179213678478205026920731967/10069393347686664346093251408",
+            "at_or_below_margin": true
+          },
+          {
+            "omitted_arm": "combined",
+            "omitted_mouse": "#3",
+            "difference_pp": -13.222611014621354,
+            "exact_difference_pp": "-32364910248206723139245717181959/2447694348144864842667421236816",
+            "at_or_below_margin": true
+          },
+          {
+            "omitted_arm": "combined",
+            "omitted_mouse": "#4",
+            "difference_pp": -12.016752337856506,
+            "exact_difference_pp": "-149103561719623775349411668273/12407974927626759862776664752",
+            "at_or_below_margin": true
+          }
+        ]
+      },
+      "fiber_full_distribution": {
+        "status": "completed",
+        "first_retained_lower_edge_um2": 0,
+        "ta_midpoint_um2": {
+          "PBS": {
+            "#1a": 696.6101694915254,
+            "#1b": 658.7982832618026,
+            "#2a": 953.5836177474403,
+            "#2b": 822.4555735056542,
+            "#3a": 624.4962884411452,
+            "#3b": 616.8635875402792,
+            "#4a": 723.915900131406,
+            "#4b": 498.6666666666667
+          },
+          "combined": {
+            "#1a": 721.875,
+            "#1b": 956.2962962962963,
+            "#2a": 939.0015600624025,
+            "#2b": 937.3408769448373,
+            "#3a": 798.6772486772487,
+            "#3b": 628.4105131414268,
+            "#4a": 871.8875502008032,
+            "#4b": 788.1516587677725
+          }
+        },
+        "mouse_midpoint_um2": {
+          "PBS": {
+            "#1": 677.704226376664,
+            "#2": 888.0195956265472,
+            "#3": 620.6799379907122,
+            "#4": 611.2912833990364
+          },
+          "combined": {
+            "#1": 839.0856481481482,
+            "#2": 938.1712185036199,
+            "#3": 713.5438809093378,
+            "#4": 830.0196044842878
+          }
+        },
+        "mean_midpoint_um2": {
+          "PBS": 699.42376084824,
+          "combined": 830.2050880113484
+        },
+        "midpoint_difference_um2": 130.78132716310844,
+        "cumulative_profile": [
+          {
+            "upper_edge_um2": 200,
+            "PBS_percent": 31.502906063596242,
+            "combined_percent": 18.57242917224944,
+            "difference_pp": -12.930476891346801
+          },
+          {
+            "upper_edge_um2": 400,
+            "PBS_percent": 47.16930542856672,
+            "combined_percent": 30.71567917434471,
+            "difference_pp": -16.453626254222012
+          },
+          {
+            "upper_edge_um2": 600,
+            "PBS_percent": 56.15694313928877,
+            "combined_percent": 41.67203912209413,
+            "difference_pp": -14.484904017194648
+          },
+          {
+            "upper_edge_um2": 800,
+            "PBS_percent": 65.00010464635623,
+            "combined_percent": 53.488467578531974,
+            "difference_pp": -11.511637067824266
+          },
+          {
+            "upper_edge_um2": 1000,
+            "PBS_percent": 72.40470393202261,
+            "combined_percent": 65.72796990902752,
+            "difference_pp": -6.67673402299509
+          },
+          {
+            "upper_edge_um2": 1200,
+            "PBS_percent": 78.59002386672077,
+            "combined_percent": 75.54792384362824,
+            "difference_pp": -3.042100023092532
+          },
+          {
+            "upper_edge_um2": 1400,
+            "PBS_percent": 84.12595169935754,
+            "combined_percent": 82.7898823247529,
+            "difference_pp": -1.3360693746046537
+          },
+          {
+            "upper_edge_um2": 1600,
+            "PBS_percent": 87.99816820825937,
+            "combined_percent": 88.20903343885273,
+            "difference_pp": 0.21086523059336917
+          },
+          {
+            "upper_edge_um2": 1800,
+            "PBS_percent": 91.58391636350234,
+            "combined_percent": 91.69812237023899,
+            "difference_pp": 0.11420600673665433
+          },
+          {
+            "upper_edge_um2": 2000,
+            "PBS_percent": 93.92959602322405,
+            "combined_percent": 94.2572185076901,
+            "difference_pp": 0.32762248446604153
+          },
+          {
+            "upper_edge_um2": 2200,
+            "PBS_percent": 96.10790373684124,
+            "combined_percent": 96.37537700446738,
+            "difference_pp": 0.26747326762615037
+          },
+          {
+            "upper_edge_um2": 2400,
+            "PBS_percent": 97.53375743159863,
+            "combined_percent": 97.76807909803333,
+            "difference_pp": 0.2343216664346993
+          },
+          {
+            "upper_edge_um2": 2600,
+            "PBS_percent": 98.71907390733364,
+            "combined_percent": 98.66662604350145,
+            "difference_pp": -0.0524478638321802
+          },
+          {
+            "upper_edge_um2": 2800,
+            "PBS_percent": 99.46576512921186,
+            "combined_percent": 99.4086084069129,
+            "difference_pp": -0.057156722298949234
+          }
+        ],
+        "max_bin_location_ambiguity_of_contrast_um2": 200
+      },
+      "fiber_distribution_above_first_bin": {
+        "status": "completed",
+        "first_retained_lower_edge_um2": 200,
+        "ta_midpoint_um2": {
+          "PBS": {
+            "#1a": 991.1392405063291,
+            "#1b": 1006.2645011600928,
+            "#2a": 1166.5245202558635,
+            "#2b": 1072.1739130434783,
+            "#3a": 834.9182763744428,
+            "#3b": 857.7952755905512,
+            "#4a": 941.8439716312057,
+            "#4b": 876.6233766233767
+          },
+          "combined": {
+            "#1a": 1047.6190476190477,
+            "#1b": 1098.7041036717062,
+            "#2a": 1067.2661870503598,
+            "#2b": 1098.3136593591905,
+            "#3a": 953.3117932148626,
+            "#3b": 766.9826224328594,
+            "#4a": 1027.0096463022508,
+            "#4b": 908.9136490250696
+          }
+        },
+        "mouse_midpoint_um2": {
+          "PBS": {
+            "#1": 998.7018708332109,
+            "#2": 1119.349216649671,
+            "#3": 846.356775982497,
+            "#4": 909.2336741272911
+          },
+          "combined": {
+            "#1": 1073.1615756453768,
+            "#2": 1082.789923204775,
+            "#3": 860.1472078238611,
+            "#4": 967.9616476636602
+          }
+        },
+        "mean_midpoint_um2": {
+          "PBS": 968.4103843981675,
+          "combined": 996.0150885844183
+        },
+        "midpoint_difference_um2": 27.604704186250835,
+        "cumulative_profile": [
+          {
+            "upper_edge_um2": 400,
+            "PBS_percent": 23.482111476410942,
+            "combined_percent": 15.124395638329354,
+            "difference_pp": -8.357715838081589
+          },
+          {
+            "upper_edge_um2": 600,
+            "PBS_percent": 36.78038982452827,
+            "combined_percent": 28.6172208294681,
+            "difference_pp": -8.163168995060168
+          },
+          {
+            "upper_edge_um2": 800,
+            "PBS_percent": 49.54561350553125,
+            "combined_percent": 43.08469775151615,
+            "difference_pp": -6.460915754015094
+          },
+          {
+            "upper_edge_um2": 1000,
+            "PBS_percent": 60.17879298337498,
+            "combined_percent": 58.1221038538373,
+            "difference_pp": -2.056689129537685
+          },
+          {
+            "upper_edge_um2": 1200,
+            "PBS_percent": 69.09246233654895,
+            "combined_percent": 70.08644172404829,
+            "difference_pp": 0.9939793874993362
+          },
+          {
+            "upper_edge_um2": 1400,
+            "PBS_percent": 77.09478849901774,
+            "combined_percent": 78.81401113174707,
+            "difference_pp": 1.719222632729327
+          },
+          {
+            "upper_edge_um2": 1600,
+            "PBS_percent": 82.66586900331424,
+            "combined_percent": 85.38629733874247,
+            "difference_pp": 2.720428335428218
+          },
+          {
+            "upper_edge_um2": 1800,
+            "PBS_percent": 87.7798663039818,
+            "combined_percent": 89.68228272395656,
+            "difference_pp": 1.9024164199747453
+          },
+          {
+            "upper_edge_um2": 2000,
+            "PBS_percent": 91.15993668611907,
+            "combined_percent": 92.83462298313694,
+            "difference_pp": 1.6746862970178698
+          },
+          {
+            "upper_edge_um2": 2200,
+            "PBS_percent": 94.30926161278208,
+            "combined_percent": 95.46581250009356,
+            "difference_pp": 1.1565508873114803
+          },
+          {
+            "upper_edge_um2": 2400,
+            "PBS_percent": 96.38170876230757,
+            "combined_percent": 97.19005329747822,
+            "difference_pp": 0.8083445351706388
+          },
+          {
+            "upper_edge_um2": 2600,
+            "PBS_percent": 98.10813103324075,
+            "combined_percent": 98.32621852053761,
+            "difference_pp": 0.21808748729686514
+          },
+          {
+            "upper_edge_um2": 2800,
+            "PBS_percent": 99.21587577375858,
+            "combined_percent": 99.25829741489923,
+            "difference_pp": 0.04242164114063931
+          }
+        ],
+        "max_bin_location_ambiguity_of_contrast_um2": 200
+      },
+      "stain": {
+        "status": "completed",
+        "units": "Picrosirius Red integrated density (native ImageJ units)",
+        "readings": {
+          "PBS": {
+            "A3": 26476586.8,
+            "A4": 27515553.7,
+            "A5": 28850264.5
+          },
+          "combined": {
+            "B3": 25380297.5,
+            "B4": 24351024.8,
+            "B5": 22303016.5
+          }
+        },
+        "arithmetic_means": {
+          "PBS": 27614135.0,
+          "combined": 24011446.266666666
+        },
+        "difference": -3602688.7333333334,
+        "treated_to_PBS_ratio": 0.8695346157562663,
+        "exact_ratio": "360171694/414212025",
+        "descriptive_ratio_benchmark": 0.8,
+        "at_or_below_benchmark": false,
+        "mouse_interval": {
+          "status": "UNINTERPRETABLE",
+          "reason": "Entry independence, mouse identity and TA aggregation are unverified"
+        },
+        "inference": "Descriptive under comparable acquisition; no inferential p-value."
+      },
+      "stain_leave_one_entry_per_arm_out": {
+        "status": "completed",
+        "units": "Picrosirius Red integrated density (native ImageJ units)",
+        "omissions": [
+          {
+            "omitted_PBS": "A3",
+            "omitted_combined": "B3",
+            "difference": -4855888.45
+          },
+          {
+            "omitted_PBS": "A3",
+            "omitted_combined": "B4",
+            "difference": -4341252.1
+          },
+          {
+            "omitted_PBS": "A3",
+            "omitted_combined": "B5",
+            "difference": -3317247.95
+          },
+          {
+            "omitted_PBS": "A4",
+            "omitted_combined": "B3",
+            "difference": -4336405.0
+          },
+          {
+            "omitted_PBS": "A4",
+            "omitted_combined": "B4",
+            "difference": -3821768.65
+          },
+          {
+            "omitted_PBS": "A4",
+            "omitted_combined": "B5",
+            "difference": -2797764.5
+          },
+          {
+            "omitted_PBS": "A5",
+            "omitted_combined": "B3",
+            "difference": -3669049.6
+          },
+          {
+            "omitted_PBS": "A5",
+            "omitted_combined": "B4",
+            "difference": -3154413.25
+          },
+          {
+            "omitted_PBS": "A5",
+            "omitted_combined": "B5",
+            "difference": -2130409.1
+          }
+        ],
+        "descriptive_range": [
+          -4855888.45,
+          -2130409.1
+        ],
+        "interpretation": "Two entries retained per arm; the range has no confidence coverage."
+      }
+    }
+  }
+}

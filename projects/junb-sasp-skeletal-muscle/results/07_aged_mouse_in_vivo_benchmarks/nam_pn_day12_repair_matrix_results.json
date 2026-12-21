@@ -1,0 +1,2206 @@
+{
+  "exp_151_repair_matrix": {
+    "experiment": "exp_151_repair_matrix",
+    "hypothesis": "H151A",
+    "iteration": 151,
+    "status": "complete",
+    "registered": {
+      "pursuit": "G3AX",
+      "group_labels": {
+        "Y": "Young Veh.",
+        "O": "Aged Veh.",
+        "T": "Aged NAM/PN"
+      },
+      "expected_counts": {
+        "fibre": {
+          "Y": 6,
+          "O": 7,
+          "T": 6
+        },
+        "matrix": {
+          "Y": 5,
+          "O": 7,
+          "T": 8
+        }
+      },
+      "fibre_threshold_um": 32,
+      "restoration_fraction_target": 0.5,
+      "worsening_margin_pp": 5.0,
+      "alpha": 0.05,
+      "primary_family": [
+        "R",
+        "M"
+      ],
+      "primary_interval_confidence": 0.975,
+      "ordinary_interval_confidence": 0.95,
+      "side_key": "UPPER_BELOW: interval excludes every value >= bound; LOWER_AT_OR_ABOVE: interval excludes every value < bound; SPANS: neither; null: no interval (zero SE)."
+    },
+    "provenance": {
+      "script_sha256": "0675002c7dfe0c107e6b8698e10992ec0f98ae5fb119ee364c0a7106c9f61f23",
+      "registration_sha256": {
+        "brief.md": "1f1834751e08487669788f264af5319fdf2dd509aaa0e97855e4869d31cb4c52",
+        "design.yaml": "310c6402b64e221ac4049e9739f9549106a605e85cc3387389b7c6a7dbb9f0c1"
+      },
+      "production_ledger_exists": true,
+      "source": {
+        "path": "experiments/batch_130/storage/sources/ancel-supporting-values.xlsx",
+        "bytes": 1854970,
+        "sha256_expected": "af05ac278ce88dc2f688b01296590393237a8481423f911e448075e9bb31667d",
+        "sha256_observed": "af05ac278ce88dc2f688b01296590393237a8481423f911e448075e9bb31667d",
+        "sha256_match": true
+      },
+      "environment": {
+        "python": "3.13.12",
+        "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+        "scipy": "1.16.2",
+        "openpyxl": "3.1.5",
+        "started_utc": "2026-11-25T06:55:48.409302+00:00"
+      },
+      "compute": {
+        "provider": "local",
+        "cpu": 1,
+        "gpu": null,
+        "stochastic": false,
+        "seeds": []
+      }
+    },
+    "endpoints": {
+      "fibre": {
+        "sheet": "Fig5. O",
+        "measure": "percent of regenerating fibres with minimum Feret diameter > 32 um (0-100 scale)",
+        "expected_counts": {
+          "Y": 6,
+          "O": 7,
+          "T": 6
+        },
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "header_row": 1,
+        "observations": {
+          "Y": [
+            {
+              "cell": "A2",
+              "value_pp": 62.19376,
+              "number_format": "General"
+            },
+            {
+              "cell": "A3",
+              "value_pp": 65.07177,
+              "number_format": "General"
+            },
+            {
+              "cell": "A4",
+              "value_pp": 63.33333,
+              "number_format": "General"
+            },
+            {
+              "cell": "A5",
+              "value_pp": 70.16776,
+              "number_format": "General"
+            },
+            {
+              "cell": "A6",
+              "value_pp": 63.93443,
+              "number_format": "General"
+            },
+            {
+              "cell": "A7",
+              "value_pp": 68.06883,
+              "number_format": "General"
+            }
+          ],
+          "O": [
+            {
+              "cell": "B2",
+              "value_pp": 39.40678,
+              "number_format": "General"
+            },
+            {
+              "cell": "B3",
+              "value_pp": 24.47368,
+              "number_format": "General"
+            },
+            {
+              "cell": "B4",
+              "value_pp": 38.2755,
+              "number_format": "General"
+            },
+            {
+              "cell": "B5",
+              "value_pp": 33.48416,
+              "number_format": "General"
+            },
+            {
+              "cell": "B6",
+              "value_pp": 28.96016,
+              "number_format": "General"
+            },
+            {
+              "cell": "B7",
+              "value_pp": 26.89394,
+              "number_format": "General"
+            },
+            {
+              "cell": "B8",
+              "value_pp": 31.00394,
+              "number_format": "General"
+            }
+          ],
+          "T": [
+            {
+              "cell": "C2",
+              "value_pp": 43.54067,
+              "number_format": "General"
+            },
+            {
+              "cell": "C3",
+              "value_pp": 39.88235,
+              "number_format": "General"
+            },
+            {
+              "cell": "C4",
+              "value_pp": 50.60845,
+              "number_format": "General"
+            },
+            {
+              "cell": "C5",
+              "value_pp": 36.22736,
+              "number_format": "General"
+            },
+            {
+              "cell": "C6",
+              "value_pp": 36.94084,
+              "number_format": "General"
+            },
+            {
+              "cell": "C7",
+              "value_pp": 31.79487,
+              "number_format": "General"
+            }
+          ]
+        },
+        "headers_raw": [
+          "Young Veh.",
+          "Aged Veh.",
+          "Aged NAM/PN"
+        ],
+        "other_occupied_cells": [],
+        "observed_counts": {
+          "Y": 6,
+          "O": 7,
+          "T": 6
+        },
+        "number_formats": [
+          "General"
+        ],
+        "groups": {
+          "Y": {
+            "label": "Young Veh.",
+            "n": 6,
+            "mean_pp": 65.46164666666667,
+            "sd_pp": 3.0541158230078116,
+            "min_pp": 62.19376,
+            "max_pp": 70.16776
+          },
+          "O": {
+            "label": "Aged Veh.",
+            "n": 7,
+            "mean_pp": 31.78545142857143,
+            "sd_pp": 5.613568498330417,
+            "min_pp": 24.47368,
+            "max_pp": 39.40678
+          },
+          "T": {
+            "label": "Aged NAM/PN",
+            "n": 6,
+            "mean_pp": 39.83242333333333,
+            "sd_pp": 6.570180151726942,
+            "min_pp": 31.79487,
+            "max_pp": 50.60845
+          }
+        },
+        "diagnostics": {
+          "zero_sd_groups": [],
+          "sd_ratio_max_over_min": 2.1512544161656493,
+          "all_values_at_most_1": false
+        }
+      },
+      "matrix": {
+        "sheet": "Fig5. K",
+        "measure": "percent aniline-blue-positive area (0-100 scale)",
+        "expected_counts": {
+          "Y": 5,
+          "O": 7,
+          "T": 8
+        },
+        "valid": true,
+        "errors": [],
+        "warnings": [],
+        "header_row": 1,
+        "observations": {
+          "Y": [
+            {
+              "cell": "A2",
+              "value_pp": 6.188898,
+              "number_format": "General"
+            },
+            {
+              "cell": "A3",
+              "value_pp": 4.117593,
+              "number_format": "General"
+            },
+            {
+              "cell": "A4",
+              "value_pp": 5.206989,
+              "number_format": "General"
+            },
+            {
+              "cell": "A5",
+              "value_pp": 5.950972,
+              "number_format": "General"
+            },
+            {
+              "cell": "A6",
+              "value_pp": 5.16686,
+              "number_format": "General"
+            }
+          ],
+          "O": [
+            {
+              "cell": "B2",
+              "value_pp": 12.56119,
+              "number_format": "General"
+            },
+            {
+              "cell": "B3",
+              "value_pp": 11.58248,
+              "number_format": "General"
+            },
+            {
+              "cell": "B4",
+              "value_pp": 8.470577,
+              "number_format": "General"
+            },
+            {
+              "cell": "B5",
+              "value_pp": 12.78774,
+              "number_format": "General"
+            },
+            {
+              "cell": "B6",
+              "value_pp": 7.824707,
+              "number_format": "General"
+            },
+            {
+              "cell": "B7",
+              "value_pp": 6.922414,
+              "number_format": "General"
+            },
+            {
+              "cell": "B8",
+              "value_pp": 11.6723,
+              "number_format": "General"
+            }
+          ],
+          "T": [
+            {
+              "cell": "C2",
+              "value_pp": 7.432765,
+              "number_format": "General"
+            },
+            {
+              "cell": "C3",
+              "value_pp": 7.733378,
+              "number_format": "General"
+            },
+            {
+              "cell": "C4",
+              "value_pp": 8.926551,
+              "number_format": "General"
+            },
+            {
+              "cell": "C5",
+              "value_pp": 7.745461,
+              "number_format": "General"
+            },
+            {
+              "cell": "C6",
+              "value_pp": 7.241817,
+              "number_format": "General"
+            },
+            {
+              "cell": "C7",
+              "value_pp": 11.71342,
+              "number_format": "General"
+            },
+            {
+              "cell": "C8",
+              "value_pp": 8.026629,
+              "number_format": "General"
+            },
+            {
+              "cell": "C9",
+              "value_pp": 11.59467,
+              "number_format": "General"
+            }
+          ]
+        },
+        "headers_raw": [
+          "Young Veh.",
+          "Aged Veh.",
+          "Aged NAM/PN"
+        ],
+        "other_occupied_cells": [],
+        "observed_counts": {
+          "Y": 5,
+          "O": 7,
+          "T": 8
+        },
+        "number_formats": [
+          "General"
+        ],
+        "groups": {
+          "Y": {
+            "label": "Young Veh.",
+            "n": 5,
+            "mean_pp": 5.3262624,
+            "sd_pp": 0.8116217176568773,
+            "min_pp": 4.117593,
+            "max_pp": 6.188898
+          },
+          "O": {
+            "label": "Aged Veh.",
+            "n": 7,
+            "mean_pp": 10.260201142857143,
+            "sd_pp": 2.4392846033576063,
+            "min_pp": 6.922414,
+            "max_pp": 12.78774
+          },
+          "T": {
+            "label": "Aged NAM/PN",
+            "n": 8,
+            "mean_pp": 8.801836375,
+            "sd_pp": 1.830662962913236,
+            "min_pp": 7.241817,
+            "max_pp": 11.71342
+          }
+        },
+        "diagnostics": {
+          "zero_sd_groups": [],
+          "sd_ratio_max_over_min": 3.005445209622696,
+          "all_values_at_most_1": false
+        }
+      }
+    },
+    "contrasts": {
+      "fibre": {
+        "young_minus_aged_gap": {
+          "definition": "Y - O: young-minus-aged vehicle reference gap",
+          "coefficients": {
+            "Y": 1.0,
+            "O": -1.0
+          },
+          "arm_n": {
+            "Y": 6,
+            "O": 7
+          },
+          "estimate_pp": 33.67619523809523,
+          "se_pp": 2.460963187042599,
+          "variance_terms_pp2": {
+            "Y": 1.5546039100577804,
+            "O": 4.501735897921088
+          },
+          "welch_df": 9.500026742186419,
+          "ci95_pp": [
+            28.153457789700543,
+            39.198932686489925
+          ]
+        },
+        "R": {
+          "definition": "T - (O + Y)/2: half-gap restoration margin (primary)",
+          "coefficients": {
+            "T": 1.0,
+            "O": -0.5,
+            "Y": -0.5
+          },
+          "arm_n": {
+            "T": 6,
+            "O": 7,
+            "Y": 6
+          },
+          "estimate_pp": -8.791125714285718,
+          "se_pp": 2.951038713688085,
+          "variance_terms_pp2": {
+            "T": 7.194544537691111,
+            "O": 1.125433974480272,
+            "Y": 0.3886509775144451
+          },
+          "welch_df": 7.1590579238941245,
+          "ci95_pp": [
+            -15.73791721876709,
+            -1.8443342098043463
+          ],
+          "boundary_null_pp": 0.0,
+          "ci_simultaneous_pp": [
+            -17.127635068915268,
+            -0.4546163596561694
+          ],
+          "t_vs_null": -2.9789936924612337,
+          "p_two_sided_vs_null": 0.02001409284490688
+        },
+        "treated_minus_aged": {
+          "definition": "T - O: raw aged treatment difference",
+          "coefficients": {
+            "T": 1.0,
+            "O": -1.0
+          },
+          "arm_n": {
+            "T": 6,
+            "O": 7
+          },
+          "estimate_pp": 8.0469719047619,
+          "se_pp": 3.4199825197816724,
+          "variance_terms_pp2": {
+            "T": 7.194544537691111,
+            "O": 4.501735897921088
+          },
+          "welch_df": 9.963873755535902,
+          "ci95_pp": [
+            0.4230292876585171,
+            15.670914521865283
+          ],
+          "relative_to_aged_vehicle_percent": 25.316525464000826
+        }
+      },
+      "matrix": {
+        "M": {
+          "definition": "T - O: raw aged treatment difference (primary)",
+          "coefficients": {
+            "T": 1.0,
+            "O": -1.0
+          },
+          "arm_n": {
+            "T": 8,
+            "O": 7
+          },
+          "estimate_pp": -1.4583647678571428,
+          "se_pp": 1.1264685906144896,
+          "variance_terms_pp2": {
+            "T": 0.4189158604727835,
+            "O": 0.8500156251682107
+          },
+          "welch_df": 11.067250133112525,
+          "ci95_pp": [
+            -3.9358685478353475,
+            1.019139012121062
+          ],
+          "boundary_null_pp": 5.0,
+          "ci_simultaneous_pp": [
+            -4.37665809264468,
+            1.4599285569303944
+          ],
+          "t_vs_null": -5.733284373543073,
+          "p_two_sided_vs_null": 0.00012852181412640137,
+          "relative_to_aged_vehicle_percent": -14.213802902610874
+        },
+        "aged_minus_young_gap": {
+          "definition": "O - Y: observed aged-minus-young vehicle gap",
+          "coefficients": {
+            "O": 1.0,
+            "Y": -1.0
+          },
+          "arm_n": {
+            "O": 7,
+            "Y": 5
+          },
+          "estimate_pp": 4.933938742857143,
+          "se_pp": 0.9908388303264415,
+          "variance_terms_pp2": {
+            "O": 0.8500156251682107,
+            "Y": 0.13174596251445997
+          },
+          "welch_df": 7.725658554828676,
+          "ci95_pp": [
+            2.634859967861117,
+            7.2330175178531695
+          ]
+        }
+      }
+    },
+    "fibre_restoration_fraction": {
+      "value": 0.23895133781796685,
+      "unstable_gap_ci95_not_above_0": false,
+      "note": "descriptive (T - O)/(Y - O); no inference depends on this ratio"
+    },
+    "matrix_margin_context": {
+      "aged_minus_young_gap_pp": 4.933938742857143,
+      "worsening_margin_pp": 5.0,
+      "margin_at_least_abs_observed_gap": true,
+      "M_simultaneous_upper_pp": 1.4599285569303944,
+      "M_simultaneous_interval_vs_bound": {
+        "+5": "UPPER_BELOW",
+        "+0": "SPANS",
+        "-5": "LOWER_AT_OR_ABOVE"
+      },
+      "key": "UPPER_BELOW: interval excludes every value >= bound; LOWER_AT_OR_ABOVE: interval excludes every value < bound; SPANS: neither; null: no interval (zero SE). For M: +5 UPPER_BELOW = large worsening ruled out; +5 LOWER_AT_OR_ABOVE = harm-compatible throughout; +0 UPPER_BELOW = any increase excluded; +0 LOWER_AT_OR_ABOVE = increase indicated; -5 UPPER_BELOW = decrease of at least 5 pp supported; -5 LOWER_AT_OR_ABOVE = decrease beyond 5 pp ruled out. No safety or no-meaningful-worsening claim follows."
+    },
+    "boundary_null_tests": {
+      "nulls_pp": {
+        "R": 0.0,
+        "M": 5.0
+      },
+      "p_two_sided_unadjusted": {
+        "R": 0.02001409284490688,
+        "M": 0.00012852181412640137
+      },
+      "p_holm": {
+        "M": 0.00025704362825280274,
+        "R": 0.02001409284490688
+      },
+      "note": "supplementary; Holm over the two-member primary family; withheld unless both p-values exist; no project-wide error guarantee"
+    },
+    "decisions": {
+      "finite": {
+        "label": "NOT_MET",
+        "criteria": {
+          "fibre_gap_positive": true,
+          "R_at_or_above_0": false,
+          "M_below_5": true
+        },
+        "failed": [
+          "R_at_or_above_0"
+        ]
+      },
+      "population": {
+        "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+        "criteria": {
+          "fibre_gap_ci95_lower_above_0": true,
+          "R_simultaneous_vs_0": "UPPER_BELOW",
+          "M_simultaneous_vs_5": "UPPER_BELOW"
+        },
+        "unmet": [
+          "R_simultaneous_lower_at_or_above_0"
+        ],
+        "restoration_label_conditional_on_uncertain_gap": false
+      }
+    },
+    "leave_one_out": {
+      "fibre": {
+        "estimate_ranges": {
+          "young_minus_aged_gap": {
+            "n_deletions": 13,
+            "full_estimate_pp": 33.67619523809523,
+            "min_estimate_pp": 32.457566666666665,
+            "max_estimate_pp": 34.946416666666664
+          },
+          "R": {
+            "n_deletions": 19,
+            "full_estimate_pp": -8.791125714285718,
+            "min_estimate_pp": -10.946331047619053,
+            "max_estimate_pp": -7.183615047619048
+          },
+          "treated_minus_aged": {
+            "n_deletions": 13,
+            "full_estimate_pp": 8.0469719047619,
+            "min_estimate_pp": 5.891766571428565,
+            "max_estimate_pp": 9.65448257142857
+          }
+        },
+        "primary_decisions_and_criteria_unchanged_at_every_deletion": false,
+        "deletions_changing_any_decision_or_criterion": [
+          "A5",
+          "B2",
+          "B4",
+          "C2",
+          "C3",
+          "C5",
+          "C6",
+          "C7"
+        ],
+        "records": [
+          {
+            "deleted_group": "Y",
+            "cell": "A2",
+            "value_pp": 62.19376,
+            "estimates_pp": {
+              "young_minus_aged_gap": 34.32977257142856,
+              "R": -9.117914380952383
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.457172713905166,
+              -0.7786560479995988
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              28.734068039286136,
+              39.92547710357099
+            ]
+          },
+          {
+            "deleted_group": "Y",
+            "cell": "A3",
+            "value_pp": 65.07177,
+            "estimates_pp": {
+              "young_minus_aged_gap": 33.75417057142856,
+              "R": -8.830113380952382
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.17815664951599,
+              -0.4820701123887705
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              27.921713486193873,
+              39.58662765666325
+            ]
+          },
+          {
+            "deleted_group": "Y",
+            "cell": "A4",
+            "value_pp": 63.33333,
+            "estimates_pp": {
+              "young_minus_aged_gap": 34.101858571428565,
+              "R": -9.003957380952384
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.347761741737187,
+              -0.6601530201675807
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              28.370273178625585,
+              39.83344396423154
+            ]
+          },
+          {
+            "deleted_group": "Y",
+            "cell": "A5",
+            "value_pp": 70.16776,
+            "estimates_pp": {
+              "young_minus_aged_gap": 32.73497257142857,
+              "R": -8.320514380952387
+            },
+            "primary_ci_simultaneous_pp": [
+              -16.656043104512058,
+              0.01501434260728196
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "INSUFFICIENT_PRECISION",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "SPANS",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              27.363764055886858,
+              38.10618108697029
+            ]
+          },
+          {
+            "deleted_group": "Y",
+            "cell": "A6",
+            "value_pp": 63.93443,
+            "estimates_pp": {
+              "young_minus_aged_gap": 33.98163857142856,
+              "R": -8.943847380952382
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.289678149843475,
+              -0.59801661206129
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              28.199781923309438,
+              39.763495219547686
+            ]
+          },
+          {
+            "deleted_group": "Y",
+            "cell": "A7",
+            "value_pp": 68.06883,
+            "estimates_pp": {
+              "young_minus_aged_gap": 33.15475857142857,
+              "R": -8.530407380952388
+            },
+            "primary_ci_simultaneous_pp": [
+              -16.872339404606144,
+              -0.18847535729863196
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              27.47418149819045,
+              38.8353356446667
+            ]
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B2",
+            "value_pp": 39.40678,
+            "estimates_pp": {
+              "young_minus_aged_gap": 34.946416666666664,
+              "R": -8.156015000000004,
+              "treated_minus_aged": 9.317193333333329
+            },
+            "primary_ci_simultaneous_pp": [
+              -16.492631953291237,
+              0.1806019532912302
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "INSUFFICIENT_PRECISION",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "SPANS",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              29.529800260163572,
+              40.36303307316976
+            ]
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B3",
+            "value_pp": 24.47368,
+            "estimates_pp": {
+              "young_minus_aged_gap": 32.457566666666665,
+              "R": -9.400440000000003,
+              "treated_minus_aged": 6.828343333333329
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.740044092068555,
+              -1.0608359079314518
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              26.942708692825786,
+              37.97242464050755
+            ]
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B4",
+            "value_pp": 38.2755,
+            "estimates_pp": {
+              "young_minus_aged_gap": 34.75787,
+              "R": -8.250288333333335,
+              "treated_minus_aged": 9.128646666666665
+            },
+            "primary_ci_simultaneous_pp": [
+              -16.59867769051668,
+              0.09810102385000796
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "INSUFFICIENT_PRECISION",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "SPANS",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              29.00713400161144,
+              40.50860599838855
+            ]
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B5",
+            "value_pp": 33.48416,
+            "estimates_pp": {
+              "young_minus_aged_gap": 33.95931333333333,
+              "R": -8.64956666666667,
+              "treated_minus_aged": 8.330089999999995
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.042518159312813,
+              -0.2566151740205278
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              27.4437770922054,
+              40.47484957446125
+            ]
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B6",
+            "value_pp": 28.96016,
+            "estimates_pp": {
+              "young_minus_aged_gap": 33.20531333333333,
+              "R": -9.026566666666671,
+              "treated_minus_aged": 7.5760899999999936
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.412604538859494,
+              -0.6405287944738483
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              26.78500601425681,
+              39.62562065240985
+            ]
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B7",
+            "value_pp": 26.89394,
+            "estimates_pp": {
+              "young_minus_aged_gap": 32.86094333333333,
+              "R": -9.19875166666667,
+              "treated_minus_aged": 7.231719999999996
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.56524450750527,
+              -0.8322588258280721
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              26.74621657097898,
+              38.97567009568768
+            ]
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B8",
+            "value_pp": 31.00394,
+            "estimates_pp": {
+              "young_minus_aged_gap": 33.54594333333333,
+              "R": -8.85625166666667,
+              "treated_minus_aged": 7.916719999999994
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.252388106527814,
+              -0.4601152268055273
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              26.988268497056612,
+              40.103618169610044
+            ]
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C2",
+            "value_pp": 43.54067,
+            "estimates_pp": {
+              "R": -9.532775047619053,
+              "treated_minus_aged": 7.305322571428565
+            },
+            "primary_ci_simultaneous_pp": [
+              -20.051199328128646,
+              0.9856492328905411
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "INSUFFICIENT_PRECISION",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "SPANS",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              28.153457789700543,
+              39.198932686489925
+            ]
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C3",
+            "value_pp": 39.88235,
+            "estimates_pp": {
+              "R": -8.80111104761905,
+              "treated_minus_aged": 8.036986571428567
+            },
+            "primary_ci_simultaneous_pp": [
+              -19.76699651596618,
+              2.1647744207280795
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "INSUFFICIENT_PRECISION",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "SPANS",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              28.153457789700543,
+              39.198932686489925
+            ]
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C4",
+            "value_pp": 50.60845,
+            "estimates_pp": {
+              "R": -10.946331047619053,
+              "treated_minus_aged": 5.891766571428565
+            },
+            "primary_ci_simultaneous_pp": [
+              -17.439166757856686,
+              -4.45349533738142
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              28.153457789700543,
+              39.198932686489925
+            ]
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C5",
+            "value_pp": 36.22736,
+            "estimates_pp": {
+              "R": -8.070113047619051,
+              "treated_minus_aged": 8.767984571428567
+            },
+            "primary_ci_simultaneous_pp": [
+              -18.613521733979734,
+              2.4732956387416323
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "INSUFFICIENT_PRECISION",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "SPANS",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              28.153457789700543,
+              39.198932686489925
+            ]
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C6",
+            "value_pp": 36.94084,
+            "estimates_pp": {
+              "R": -8.212809047619052,
+              "treated_minus_aged": 8.625288571428566
+            },
+            "primary_ci_simultaneous_pp": [
+              -18.908581098052903,
+              2.482963002814799
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "INSUFFICIENT_PRECISION",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "SPANS",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              28.153457789700543,
+              39.198932686489925
+            ]
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C7",
+            "value_pp": 31.79487,
+            "estimates_pp": {
+              "R": -7.183615047619048,
+              "treated_minus_aged": 9.65448257142857
+            },
+            "primary_ci_simultaneous_pp": [
+              -15.883895331707452,
+              1.5166652364693558
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "INSUFFICIENT_PRECISION",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "SPANS",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            },
+            "young_minus_aged_gap_ci95_pp": [
+              28.153457789700543,
+              39.198932686489925
+            ]
+          }
+        ],
+        "fibre_gap_positive_at_every_deletion": true,
+        "fibre_gap_ci95_lower_above_0_at_every_deletion": true
+      },
+      "matrix": {
+        "estimate_ranges": {
+          "M": {
+            "n_deletions": 15,
+            "full_estimate_pp": -1.4583647678571428,
+            "min_estimate_pp": -2.0146626249999997,
+            "max_estimate_pp": -1.0371082916666658
+          },
+          "aged_minus_young_gap": {
+            "n_deletions": 12,
+            "full_estimate_pp": 4.933938742857143,
+            "min_estimate_pp": 4.512682266666666,
+            "max_estimate_pp": 5.4902366
+          }
+        },
+        "primary_decisions_and_criteria_unchanged_at_every_deletion": true,
+        "deletions_changing_any_decision_or_criterion": [],
+        "records": [
+          {
+            "deleted_group": "Y",
+            "cell": "A2",
+            "value_pp": 6.188898,
+            "estimates_pp": {
+              "aged_minus_young_gap": 5.1495976428571435
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.37665809264468,
+              1.4599285569303944
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "Y",
+            "cell": "A3",
+            "value_pp": 4.117593,
+            "estimates_pp": {
+              "aged_minus_young_gap": 4.631771392857143
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.37665809264468,
+              1.4599285569303944
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "Y",
+            "cell": "A4",
+            "value_pp": 5.206989,
+            "estimates_pp": {
+              "aged_minus_young_gap": 4.904120392857143
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.37665809264468,
+              1.4599285569303944
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "Y",
+            "cell": "A5",
+            "value_pp": 5.950972,
+            "estimates_pp": {
+              "aged_minus_young_gap": 5.090116142857143
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.37665809264468,
+              1.4599285569303944
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "Y",
+            "cell": "A6",
+            "value_pp": 5.16686,
+            "estimates_pp": {
+              "aged_minus_young_gap": 4.894088142857143
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.37665809264468,
+              1.4599285569303944
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B2",
+            "value_pp": 12.56119,
+            "estimates_pp": {
+              "M": -1.0748666250000003,
+              "aged_minus_young_gap": 4.550440600000001
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.25538829505437,
+              2.10565504505437
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B3",
+            "value_pp": 11.58248,
+            "estimates_pp": {
+              "M": -1.2379849583333336,
+              "aged_minus_young_gap": 4.713558933333334
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.603213314234674,
+              2.1272433975680065
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B4",
+            "value_pp": 8.470577,
+            "estimates_pp": {
+              "M": -1.7566354583333332,
+              "aged_minus_young_gap": 5.232209433333334
+            },
+            "primary_ci_simultaneous_pp": [
+              -5.046933906313006,
+              1.5336629896463392
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B5",
+            "value_pp": 12.78774,
+            "estimates_pp": {
+              "M": -1.0371082916666658,
+              "aged_minus_young_gap": 4.512682266666666
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.159259494741187,
+              2.085042911407856
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B6",
+            "value_pp": 7.824707,
+            "estimates_pp": {
+              "M": -1.864280458333333,
+              "aged_minus_young_gap": 5.3398544333333335
+            },
+            "primary_ci_simultaneous_pp": [
+              -5.010888880081772,
+              1.2823279634151064
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B7",
+            "value_pp": 6.922414,
+            "estimates_pp": {
+              "M": -2.0146626249999997,
+              "aged_minus_young_gap": 5.4902366
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.875367986427073,
+              0.8460427364270737
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "O",
+            "cell": "B8",
+            "value_pp": 11.6723,
+            "estimates_pp": {
+              "M": -1.2230149583333318,
+              "aged_minus_young_gap": 4.698588933333332
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.575668220087001,
+              2.129638303420338
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C2",
+            "value_pp": 7.432765,
+            "estimates_pp": {
+              "M": -1.2627831428571437
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.27246946374942,
+              1.746903178035133
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C3",
+            "value_pp": 7.733378,
+            "estimates_pp": {
+              "M": -1.3057278571428572
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.333659690761564,
+              1.7222039764758503
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C4",
+            "value_pp": 8.926551,
+            "estimates_pp": {
+              "M": -1.4761811428571434
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.532484225007309,
+              1.5801219392930221
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C5",
+            "value_pp": 7.745461,
+            "estimates_pp": {
+              "M": -1.307454
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.336028382343139,
+              1.7211203823431398
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C6",
+            "value_pp": 7.241817,
+            "estimates_pp": {
+              "M": -1.2355048571428568
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.231393302942056,
+              1.7603835886563424
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C7",
+            "value_pp": 11.71342,
+            "estimates_pp": {
+              "M": -1.8743052857142857
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.731318736008115,
+              0.982708164579543
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C8",
+            "value_pp": 8.026629,
+            "estimates_pp": {
+              "M": -1.3476208571428572
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.389127469392939,
+              1.6938857551072242
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          },
+          {
+            "deleted_group": "T",
+            "cell": "C9",
+            "value_pp": 11.59467,
+            "estimates_pp": {
+              "M": -1.8573410000000017
+            },
+            "primary_ci_simultaneous_pp": [
+              -4.728702532795831,
+              1.0140205327958278
+            ],
+            "decisions": {
+              "finite": {
+                "label": "NOT_MET",
+                "criteria": {
+                  "fibre_gap_positive": true,
+                  "R_at_or_above_0": false,
+                  "M_below_5": true
+                },
+                "failed": [
+                  "R_at_or_above_0"
+                ]
+              },
+              "population": {
+                "label": "MAGNITUDE_EXCLUDED_OR_HARM_COMPATIBLE",
+                "criteria": {
+                  "fibre_gap_ci95_lower_above_0": true,
+                  "R_simultaneous_vs_0": "UPPER_BELOW",
+                  "M_simultaneous_vs_5": "UPPER_BELOW"
+                },
+                "unmet": [
+                  "R_simultaneous_lower_at_or_above_0"
+                ],
+                "restoration_label_conditional_on_uncertain_gap": false
+              }
+            }
+          }
+        ]
+      }
+    },
+    "notes": [
+      "Intervals condition on independent mice within and across arms and comparable young-reference processing; cage clustering, blinding, cage-to-animal linkage and across-panel animal IDs are unverified.",
+      "Panels O and K have unequal counts and no shared key: no joint per-animal statistic; Bonferroni permits dependence between panels; cells, fibres and panels are never pooled into extra mice.",
+      "A NOT_MET finite result alone does not refute the population hypothesis; no claim about human efficacy, force, collagen mass or same-animal change follows from these tissue fractions.",
+      "Leave-one-out values are influence ranges, not confidence intervals."
+    ]
+  }
+}

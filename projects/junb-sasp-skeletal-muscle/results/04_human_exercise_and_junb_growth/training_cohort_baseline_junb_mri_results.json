@@ -1,0 +1,2222 @@
+{
+  "exp_143_baseline_junb": {
+    "id": "exp_143_baseline_junb",
+    "hypothesis": "H143A",
+    "study": "GSE277819",
+    "mode": "production",
+    "unit": "participant with one pretraining biopsy and a two-leg response class",
+    "phenotype": {
+      "L1_L4": {
+        "label": "low",
+        "definition": "neither trained leg exceeded the authors' 3.27% MRI threshold"
+      },
+      "L1_H4": {
+        "label": "medium",
+        "definition": "only the four-set leg exceeded the threshold"
+      },
+      "H1_H4": {
+        "label": "high",
+        "definition": "both legs exceeded the threshold and the between-dose gap exceeded 3.27 percentage points"
+      }
+    },
+    "started_utc": "2026-11-21T16:06:38.058910+00:00",
+    "status": "completed",
+    "runs": 1,
+    "seed_note": "reproducibility setting; adds zero biological replicates",
+    "registered_pattern": "NEGATIVE",
+    "inputs": {
+      "training_geo": {
+        "path": "data/runs/iteration_089/sources/GSE277819_gsm.soft",
+        "on_cifs": true,
+        "bytes": 216963,
+        "expected_sha256": "1343bbdc3baaeaf9cf87343acb333af19520274638863396900ae6096392e61f",
+        "sha256": "1343bbdc3baaeaf9cf87343acb333af19520274638863396900ae6096392e61f"
+      },
+      "training_counts": {
+        "path": "data/runs/iteration_090/sources/GSE277819_raw_counts.txt.gz",
+        "on_cifs": true,
+        "bytes": 3334747,
+        "expected_sha256": "7b928762b2b5eeafc19729168df5ae5b041ea974f5634e0b430eef1f59ea4007",
+        "sha256": "7b928762b2b5eeafc19729168df5ae5b041ea974f5634e0b430eef1f59ea4007"
+      },
+      "author_html": {
+        "path": "data/runs/iteration_090/sources/DE_PLIER_analysis.html",
+        "on_cifs": true,
+        "bytes": 7575718,
+        "expected_sha256": "05bd25a889df621c53fa695c3617838a336408e1dc5749897409b30e05a416b0",
+        "sha256": "05bd25a889df621c53fa695c3617838a336408e1dc5749897409b30e05a416b0"
+      },
+      "hgnc": {
+        "path": "data/runs/iteration_090/sources/hgnc_ids.json",
+        "on_cifs": true,
+        "bytes": 418,
+        "expected_sha256": "fb362bc4726274ba3670bde2785c5102952384a0806aad933274b1c9dc7b392e",
+        "sha256": "fb362bc4726274ba3670bde2785c5102952384a0806aad933274b1c9dc7b392e"
+      },
+      "training_py": {
+        "path": "experiments/batch_090/training.py",
+        "on_cifs": false,
+        "bytes": 19557,
+        "expected_sha256": "451df45e001416aa85aa23087b88f830733c993a8eaa3099d5466a2d45aa6955",
+        "sha256": "451df45e001416aa85aa23087b88f830733c993a8eaa3099d5466a2d45aa6955"
+      },
+      "archive": {
+        "path": "experiments/batch_090/results.json",
+        "on_cifs": true,
+        "bytes": 2870638,
+        "expected_sha256": "1d569ae73c6f0bdb7cce99b79821fe12c577a87420104bcf5b623d77e7dd8349",
+        "sha256": "1d569ae73c6f0bdb7cce99b79821fe12c577a87420104bcf5b623d77e7dd8349"
+      }
+    },
+    "arms": {
+      "key": {
+        "status": "completed",
+        "raw_profiles": 81,
+        "geo_profiles": 81,
+        "participants_n": 27,
+        "author_table_rows": [
+          81,
+          81
+        ],
+        "effective_n": {
+          "participants": 27,
+          "baseline_libraries_in_endpoint": 27,
+          "post_training_libraries_in_endpoint": 0,
+          "by_class_and_sex": {
+            "L1_L4": {
+              "1": 5,
+              "2": 4
+            },
+            "L1_H4": {
+              "1": 4,
+              "2": 5
+            },
+            "H1_H4": {
+              "1": 4,
+              "2": 5
+            }
+          }
+        },
+        "participants": [
+          {
+            "participant_id": "5",
+            "baseline": "A_5",
+            "gsm": "GSM8531277",
+            "post": {
+              "1set": "BE_5",
+              "4set": "BD_5"
+            },
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "6",
+            "baseline": "A_6",
+            "gsm": "GSM8531278",
+            "post": {
+              "1set": "BE_6",
+              "4set": "BD_6"
+            },
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "12",
+            "baseline": "A_12",
+            "gsm": "GSM8531267",
+            "post": {
+              "1set": "BE_12",
+              "4set": "BD_12"
+            },
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "17",
+            "baseline": "A_17",
+            "gsm": "GSM8531268",
+            "post": {
+              "1set": "BD_17",
+              "4set": "BE_17"
+            },
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "27",
+            "baseline": "A_27",
+            "gsm": "GSM8531269",
+            "post": {
+              "1set": "BE_27",
+              "4set": "BD_27"
+            },
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "30",
+            "baseline": "A_30",
+            "gsm": "GSM8531270",
+            "post": {
+              "1set": "BD_30",
+              "4set": "BE_30"
+            },
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "32",
+            "baseline": "A_32",
+            "gsm": "GSM8531271",
+            "post": {
+              "1set": "BE_32",
+              "4set": "BD_32"
+            },
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "35",
+            "baseline": "A_35",
+            "gsm": "GSM8531272",
+            "post": {
+              "1set": "BE_35",
+              "4set": "BD_35"
+            },
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "36",
+            "baseline": "A_36",
+            "gsm": "GSM8531273",
+            "post": {
+              "1set": "BD_36",
+              "4set": "BE_36"
+            },
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "38",
+            "baseline": "A_38",
+            "gsm": "GSM8531274",
+            "post": {
+              "1set": "BE_38",
+              "4set": "BD_38"
+            },
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "50",
+            "baseline": "A_50",
+            "gsm": "GSM8531275",
+            "post": {
+              "1set": "BD_50",
+              "4set": "BE_50"
+            },
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "59",
+            "baseline": "A_59",
+            "gsm": "GSM8531276",
+            "post": {
+              "1set": "BD_59",
+              "4set": "BE_59"
+            },
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "76",
+            "baseline": "A_76",
+            "gsm": "GSM8531279",
+            "post": {
+              "1set": "BE_76",
+              "4set": "BD_76"
+            },
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "77",
+            "baseline": "A_77",
+            "gsm": "GSM8531280",
+            "post": {
+              "1set": "BE_77",
+              "4set": "BD_77"
+            },
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "80",
+            "baseline": "A_80",
+            "gsm": "GSM8531281",
+            "post": {
+              "1set": "BD_80",
+              "4set": "BE_80"
+            },
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "86",
+            "baseline": "A_86",
+            "gsm": "GSM8531282",
+            "post": {
+              "1set": "BE_86",
+              "4set": "BD_86"
+            },
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "90",
+            "baseline": "A_90",
+            "gsm": "GSM8531283",
+            "post": {
+              "1set": "BE_90",
+              "4set": "BD_90"
+            },
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "94",
+            "baseline": "A_94",
+            "gsm": "GSM8531284",
+            "post": {
+              "1set": "BD_94",
+              "4set": "BE_94"
+            },
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "97",
+            "baseline": "A_97",
+            "gsm": "GSM8531285",
+            "post": {
+              "1set": "BD_97",
+              "4set": "BE_97"
+            },
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "98",
+            "baseline": "A_98",
+            "gsm": "GSM8531286",
+            "post": {
+              "1set": "BE_98",
+              "4set": "BD_98"
+            },
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "102",
+            "baseline": "A_102",
+            "gsm": "GSM8531260",
+            "post": {
+              "1set": "BD_102",
+              "4set": "BE_102"
+            },
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "104",
+            "baseline": "A_104",
+            "gsm": "GSM8531261",
+            "post": {
+              "1set": "BE_104",
+              "4set": "BD_104"
+            },
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "105",
+            "baseline": "A_105",
+            "gsm": "GSM8531262",
+            "post": {
+              "1set": "BE_105",
+              "4set": "BD_105"
+            },
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "106",
+            "baseline": "A_106",
+            "gsm": "GSM8531263",
+            "post": {
+              "1set": "BE_106",
+              "4set": "BD_106"
+            },
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "107",
+            "baseline": "A_107",
+            "gsm": "GSM8531264",
+            "post": {
+              "1set": "BE_107",
+              "4set": "BD_107"
+            },
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "1"
+          },
+          {
+            "participant_id": "110",
+            "baseline": "A_110",
+            "gsm": "GSM8531265",
+            "post": {
+              "1set": "BD_110",
+              "4set": "BE_110"
+            },
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2"
+          },
+          {
+            "participant_id": "114",
+            "baseline": "A_114",
+            "gsm": "GSM8531266",
+            "post": {
+              "1set": "BE_114",
+              "4set": "BD_114"
+            },
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2"
+          }
+        ],
+        "columns": [
+          "A_102",
+          "A_104",
+          "A_105",
+          "A_106",
+          "A_107",
+          "A_110",
+          "A_114",
+          "A_12",
+          "A_17",
+          "A_27",
+          "A_30",
+          "A_32",
+          "A_35",
+          "A_36",
+          "A_38",
+          "A_50",
+          "A_59",
+          "A_5",
+          "A_6",
+          "A_76",
+          "A_77",
+          "A_80",
+          "A_86",
+          "A_90",
+          "A_94",
+          "A_97",
+          "A_98",
+          "BD_102",
+          "BD_104",
+          "BD_105",
+          "BD_106",
+          "BD_107",
+          "BD_110",
+          "BD_114",
+          "BD_12",
+          "BD_17",
+          "BD_27",
+          "BD_30",
+          "BD_32",
+          "BD_35",
+          "BD_36",
+          "BD_38",
+          "BD_50",
+          "BD_59",
+          "BD_5",
+          "BD_6",
+          "BD_76",
+          "BD_77",
+          "BD_80",
+          "BD_86",
+          "BD_90",
+          "BD_94",
+          "BD_97",
+          "BD_98",
+          "BE_102",
+          "BE_104",
+          "BE_105",
+          "BE_106",
+          "BE_107",
+          "BE_110",
+          "BE_114",
+          "BE_12",
+          "BE_17",
+          "BE_27",
+          "BE_30",
+          "BE_32",
+          "BE_35",
+          "BE_36",
+          "BE_38",
+          "BE_50",
+          "BE_59",
+          "BE_5",
+          "BE_6",
+          "BE_76",
+          "BE_77",
+          "BE_80",
+          "BE_86",
+          "BE_90",
+          "BE_94",
+          "BE_97",
+          "BE_98"
+        ],
+        "samples": {
+          "A_102": {
+            "gsm": "GSM8531260",
+            "title": "A102",
+            "description": "A102_Baseline",
+            "participant_id": "102",
+            "condition": "Baseline"
+          },
+          "A_104": {
+            "gsm": "GSM8531261",
+            "title": "A104",
+            "description": "A104_Baseline",
+            "participant_id": "104",
+            "condition": "Baseline"
+          },
+          "A_105": {
+            "gsm": "GSM8531262",
+            "title": "A105",
+            "description": "A105_Baseline",
+            "participant_id": "105",
+            "condition": "Baseline"
+          },
+          "A_106": {
+            "gsm": "GSM8531263",
+            "title": "A106",
+            "description": "A106_Baseline",
+            "participant_id": "106",
+            "condition": "Baseline"
+          },
+          "A_107": {
+            "gsm": "GSM8531264",
+            "title": "A107",
+            "description": "A107_Baseline",
+            "participant_id": "107",
+            "condition": "Baseline"
+          },
+          "A_110": {
+            "gsm": "GSM8531265",
+            "title": "A110",
+            "description": "A110_Baseline",
+            "participant_id": "110",
+            "condition": "Baseline"
+          },
+          "A_114": {
+            "gsm": "GSM8531266",
+            "title": "A114",
+            "description": "A114_Baseline",
+            "participant_id": "114",
+            "condition": "Baseline"
+          },
+          "A_12": {
+            "gsm": "GSM8531267",
+            "title": "A12",
+            "description": "A12_Baseline",
+            "participant_id": "12",
+            "condition": "Baseline"
+          },
+          "A_17": {
+            "gsm": "GSM8531268",
+            "title": "A17",
+            "description": "A17_Baseline",
+            "participant_id": "17",
+            "condition": "Baseline"
+          },
+          "A_27": {
+            "gsm": "GSM8531269",
+            "title": "A27",
+            "description": "A27_Baseline",
+            "participant_id": "27",
+            "condition": "Baseline"
+          },
+          "A_30": {
+            "gsm": "GSM8531270",
+            "title": "A30",
+            "description": "A30_Baseline",
+            "participant_id": "30",
+            "condition": "Baseline"
+          },
+          "A_32": {
+            "gsm": "GSM8531271",
+            "title": "A32",
+            "description": "A32_Baseline",
+            "participant_id": "32",
+            "condition": "Baseline"
+          },
+          "A_35": {
+            "gsm": "GSM8531272",
+            "title": "A35",
+            "description": "A35_Baseline",
+            "participant_id": "35",
+            "condition": "Baseline"
+          },
+          "A_36": {
+            "gsm": "GSM8531273",
+            "title": "A36",
+            "description": "A36_Baseline",
+            "participant_id": "36",
+            "condition": "Baseline"
+          },
+          "A_38": {
+            "gsm": "GSM8531274",
+            "title": "A38",
+            "description": "A38_Baseline",
+            "participant_id": "38",
+            "condition": "Baseline"
+          },
+          "A_50": {
+            "gsm": "GSM8531275",
+            "title": "A50",
+            "description": "A50_Baseline",
+            "participant_id": "50",
+            "condition": "Baseline"
+          },
+          "A_59": {
+            "gsm": "GSM8531276",
+            "title": "A59",
+            "description": "A59_Baseline",
+            "participant_id": "59",
+            "condition": "Baseline"
+          },
+          "A_5": {
+            "gsm": "GSM8531277",
+            "title": "A5",
+            "description": "A5_Baseline",
+            "participant_id": "5",
+            "condition": "Baseline"
+          },
+          "A_6": {
+            "gsm": "GSM8531278",
+            "title": "A6",
+            "description": "A6_Baseline",
+            "participant_id": "6",
+            "condition": "Baseline"
+          },
+          "A_76": {
+            "gsm": "GSM8531279",
+            "title": "A76",
+            "description": "A76_Baseline",
+            "participant_id": "76",
+            "condition": "Baseline"
+          },
+          "A_77": {
+            "gsm": "GSM8531280",
+            "title": "A77",
+            "description": "A77_Baseline",
+            "participant_id": "77",
+            "condition": "Baseline"
+          },
+          "A_80": {
+            "gsm": "GSM8531281",
+            "title": "A80",
+            "description": "A80_Baseline",
+            "participant_id": "80",
+            "condition": "Baseline"
+          },
+          "A_86": {
+            "gsm": "GSM8531282",
+            "title": "A86",
+            "description": "A86_Baseline",
+            "participant_id": "86",
+            "condition": "Baseline"
+          },
+          "A_90": {
+            "gsm": "GSM8531283",
+            "title": "A90",
+            "description": "A90_Baseline",
+            "participant_id": "90",
+            "condition": "Baseline"
+          },
+          "A_94": {
+            "gsm": "GSM8531284",
+            "title": "A94",
+            "description": "A94_Baseline",
+            "participant_id": "94",
+            "condition": "Baseline"
+          },
+          "A_97": {
+            "gsm": "GSM8531285",
+            "title": "A97",
+            "description": "A97_Baseline",
+            "participant_id": "97",
+            "condition": "Baseline"
+          },
+          "A_98": {
+            "gsm": "GSM8531286",
+            "title": "A98",
+            "description": "A98_Baseline",
+            "participant_id": "98",
+            "condition": "Baseline"
+          },
+          "BD_102": {
+            "gsm": "GSM8531287",
+            "title": "BD102",
+            "description": "BD102_1set",
+            "participant_id": "102",
+            "condition": "1set"
+          },
+          "BD_104": {
+            "gsm": "GSM8531288",
+            "title": "BD104",
+            "description": "BD104_4set",
+            "participant_id": "104",
+            "condition": "4set"
+          },
+          "BD_105": {
+            "gsm": "GSM8531289",
+            "title": "BD105",
+            "description": "BD105_4set",
+            "participant_id": "105",
+            "condition": "4set"
+          },
+          "BD_106": {
+            "gsm": "GSM8531290",
+            "title": "BD106",
+            "description": "BD106_4set",
+            "participant_id": "106",
+            "condition": "4set"
+          },
+          "BD_107": {
+            "gsm": "GSM8531291",
+            "title": "BD107",
+            "description": "BD107_4set",
+            "participant_id": "107",
+            "condition": "4set"
+          },
+          "BD_110": {
+            "gsm": "GSM8531292",
+            "title": "BD110",
+            "description": "BD110_1set",
+            "participant_id": "110",
+            "condition": "1set"
+          },
+          "BD_114": {
+            "gsm": "GSM8531293",
+            "title": "BD114",
+            "description": "BD114_4set",
+            "participant_id": "114",
+            "condition": "4set"
+          },
+          "BD_12": {
+            "gsm": "GSM8531294",
+            "title": "BD12",
+            "description": "BD12_4set",
+            "participant_id": "12",
+            "condition": "4set"
+          },
+          "BD_17": {
+            "gsm": "GSM8531295",
+            "title": "BD17",
+            "description": "BD17_1set",
+            "participant_id": "17",
+            "condition": "1set"
+          },
+          "BD_27": {
+            "gsm": "GSM8531296",
+            "title": "BD27",
+            "description": "BD27_4set",
+            "participant_id": "27",
+            "condition": "4set"
+          },
+          "BD_30": {
+            "gsm": "GSM8531297",
+            "title": "BD30",
+            "description": "BD30_1set",
+            "participant_id": "30",
+            "condition": "1set"
+          },
+          "BD_32": {
+            "gsm": "GSM8531298",
+            "title": "BD32",
+            "description": "BD32_4set",
+            "participant_id": "32",
+            "condition": "4set"
+          },
+          "BD_35": {
+            "gsm": "GSM8531299",
+            "title": "BD35",
+            "description": "BD35_4set",
+            "participant_id": "35",
+            "condition": "4set"
+          },
+          "BD_36": {
+            "gsm": "GSM8531300",
+            "title": "BD36",
+            "description": "BD36_1set",
+            "participant_id": "36",
+            "condition": "1set"
+          },
+          "BD_38": {
+            "gsm": "GSM8531301",
+            "title": "BD38",
+            "description": "BD38_4set",
+            "participant_id": "38",
+            "condition": "4set"
+          },
+          "BD_50": {
+            "gsm": "GSM8531302",
+            "title": "BD50",
+            "description": "BD50_1set",
+            "participant_id": "50",
+            "condition": "1set"
+          },
+          "BD_59": {
+            "gsm": "GSM8531303",
+            "title": "BD59",
+            "description": "BD59_1set",
+            "participant_id": "59",
+            "condition": "1set"
+          },
+          "BD_5": {
+            "gsm": "GSM8531304",
+            "title": "BD5",
+            "description": "BD5_4set",
+            "participant_id": "5",
+            "condition": "4set"
+          },
+          "BD_6": {
+            "gsm": "GSM8531305",
+            "title": "BD6",
+            "description": "BD6_4set",
+            "participant_id": "6",
+            "condition": "4set"
+          },
+          "BD_76": {
+            "gsm": "GSM8531306",
+            "title": "BD76",
+            "description": "BD76_4set",
+            "participant_id": "76",
+            "condition": "4set"
+          },
+          "BD_77": {
+            "gsm": "GSM8531307",
+            "title": "BD77",
+            "description": "BD77_4set",
+            "participant_id": "77",
+            "condition": "4set"
+          },
+          "BD_80": {
+            "gsm": "GSM8531308",
+            "title": "BD80",
+            "description": "BD80_1set",
+            "participant_id": "80",
+            "condition": "1set"
+          },
+          "BD_86": {
+            "gsm": "GSM8531309",
+            "title": "BD86",
+            "description": "BD86_4set",
+            "participant_id": "86",
+            "condition": "4set"
+          },
+          "BD_90": {
+            "gsm": "GSM8531310",
+            "title": "BD90",
+            "description": "BD90_4set",
+            "participant_id": "90",
+            "condition": "4set"
+          },
+          "BD_94": {
+            "gsm": "GSM8531311",
+            "title": "BD94",
+            "description": "BD94_1set",
+            "participant_id": "94",
+            "condition": "1set"
+          },
+          "BD_97": {
+            "gsm": "GSM8531312",
+            "title": "BD97",
+            "description": "BD97_1set",
+            "participant_id": "97",
+            "condition": "1set"
+          },
+          "BD_98": {
+            "gsm": "GSM8531313",
+            "title": "BD98",
+            "description": "BD98_4set",
+            "participant_id": "98",
+            "condition": "4set"
+          },
+          "BE_102": {
+            "gsm": "GSM8531314",
+            "title": "BE102",
+            "description": "BE102_4set",
+            "participant_id": "102",
+            "condition": "4set"
+          },
+          "BE_104": {
+            "gsm": "GSM8531315",
+            "title": "BE104",
+            "description": "BE104_1set",
+            "participant_id": "104",
+            "condition": "1set"
+          },
+          "BE_105": {
+            "gsm": "GSM8531316",
+            "title": "BE105",
+            "description": "BE105_1set",
+            "participant_id": "105",
+            "condition": "1set"
+          },
+          "BE_106": {
+            "gsm": "GSM8531317",
+            "title": "BE106",
+            "description": "BE106_1set",
+            "participant_id": "106",
+            "condition": "1set"
+          },
+          "BE_107": {
+            "gsm": "GSM8531318",
+            "title": "BE107",
+            "description": "BE107_1set",
+            "participant_id": "107",
+            "condition": "1set"
+          },
+          "BE_110": {
+            "gsm": "GSM8531319",
+            "title": "BE110",
+            "description": "BE110_4set",
+            "participant_id": "110",
+            "condition": "4set"
+          },
+          "BE_114": {
+            "gsm": "GSM8531320",
+            "title": "BE114",
+            "description": "BE114_1set",
+            "participant_id": "114",
+            "condition": "1set"
+          },
+          "BE_12": {
+            "gsm": "GSM8531321",
+            "title": "BE12",
+            "description": "BE12_1set",
+            "participant_id": "12",
+            "condition": "1set"
+          },
+          "BE_17": {
+            "gsm": "GSM8531322",
+            "title": "BE17",
+            "description": "BE17_4set",
+            "participant_id": "17",
+            "condition": "4set"
+          },
+          "BE_27": {
+            "gsm": "GSM8531323",
+            "title": "BE27",
+            "description": "BE27_1set",
+            "participant_id": "27",
+            "condition": "1set"
+          },
+          "BE_30": {
+            "gsm": "GSM8531324",
+            "title": "BE30",
+            "description": "BE30_4set",
+            "participant_id": "30",
+            "condition": "4set"
+          },
+          "BE_32": {
+            "gsm": "GSM8531325",
+            "title": "BE32",
+            "description": "BE32_1set",
+            "participant_id": "32",
+            "condition": "1set"
+          },
+          "BE_35": {
+            "gsm": "GSM8531326",
+            "title": "BE35",
+            "description": "BE35_1set",
+            "participant_id": "35",
+            "condition": "1set"
+          },
+          "BE_36": {
+            "gsm": "GSM8531327",
+            "title": "BE36",
+            "description": "BE36_4set",
+            "participant_id": "36",
+            "condition": "4set"
+          },
+          "BE_38": {
+            "gsm": "GSM8531328",
+            "title": "BE38",
+            "description": "BE38_1set",
+            "participant_id": "38",
+            "condition": "1set"
+          },
+          "BE_50": {
+            "gsm": "GSM8531329",
+            "title": "BE50",
+            "description": "BE50_4set",
+            "participant_id": "50",
+            "condition": "4set"
+          },
+          "BE_59": {
+            "gsm": "GSM8531330",
+            "title": "BE59",
+            "description": "BE59_4set",
+            "participant_id": "59",
+            "condition": "4set"
+          },
+          "BE_5": {
+            "gsm": "GSM8531331",
+            "title": "BE5",
+            "description": "BE5_1set",
+            "participant_id": "5",
+            "condition": "1set"
+          },
+          "BE_6": {
+            "gsm": "GSM8531332",
+            "title": "BE6",
+            "description": "BE6_1set",
+            "participant_id": "6",
+            "condition": "1set"
+          },
+          "BE_76": {
+            "gsm": "GSM8531333",
+            "title": "BE76",
+            "description": "BE76_1set",
+            "participant_id": "76",
+            "condition": "1set"
+          },
+          "BE_77": {
+            "gsm": "GSM8531334",
+            "title": "BE77",
+            "description": "BE77_1set",
+            "participant_id": "77",
+            "condition": "1set"
+          },
+          "BE_80": {
+            "gsm": "GSM8531335",
+            "title": "BE80",
+            "description": "BE80_4set",
+            "participant_id": "80",
+            "condition": "4set"
+          },
+          "BE_86": {
+            "gsm": "GSM8531336",
+            "title": "BE86",
+            "description": "BE86_1set",
+            "participant_id": "86",
+            "condition": "1set"
+          },
+          "BE_90": {
+            "gsm": "GSM8531337",
+            "title": "BE90",
+            "description": "BE90_1set",
+            "participant_id": "90",
+            "condition": "1set"
+          },
+          "BE_94": {
+            "gsm": "GSM8531338",
+            "title": "BE94",
+            "description": "BE94_4set",
+            "participant_id": "94",
+            "condition": "4set"
+          },
+          "BE_97": {
+            "gsm": "GSM8531339",
+            "title": "BE97",
+            "description": "BE97_4set",
+            "participant_id": "97",
+            "condition": "4set"
+          },
+          "BE_98": {
+            "gsm": "GSM8531340",
+            "title": "BE98",
+            "description": "BE98_1set",
+            "participant_id": "98",
+            "condition": "1set"
+          }
+        }
+      },
+      "counts": {
+        "status": "completed",
+        "target": {
+          "symbol": "JUNB",
+          "ensembl": "ENSG00000171223",
+          "row": "ENSG00000171223"
+        },
+        "feature_rows": 65217,
+        "library_columns": 81,
+        "denominator": "sum over every deposited feature row of the library column",
+        "baseline": {
+          "A_5": {
+            "junb_count": 108.0,
+            "total_counts": 27294895.0,
+            "detected_features": 25148
+          },
+          "A_6": {
+            "junb_count": 144.0,
+            "total_counts": 23624661.0,
+            "detected_features": 23799
+          },
+          "A_12": {
+            "junb_count": 106.0,
+            "total_counts": 20079964.0,
+            "detected_features": 24925
+          },
+          "A_17": {
+            "junb_count": 145.0,
+            "total_counts": 23258784.0,
+            "detected_features": 24193
+          },
+          "A_27": {
+            "junb_count": 175.0,
+            "total_counts": 21586404.0,
+            "detected_features": 24600
+          },
+          "A_30": {
+            "junb_count": 124.0,
+            "total_counts": 28143140.0,
+            "detected_features": 25300
+          },
+          "A_32": {
+            "junb_count": 122.0,
+            "total_counts": 26742439.0,
+            "detected_features": 25554
+          },
+          "A_35": {
+            "junb_count": 60.0,
+            "total_counts": 26276768.0,
+            "detected_features": 24338
+          },
+          "A_36": {
+            "junb_count": 125.0,
+            "total_counts": 22663623.0,
+            "detected_features": 23907
+          },
+          "A_38": {
+            "junb_count": 137.0,
+            "total_counts": 24339492.0,
+            "detected_features": 24248
+          },
+          "A_50": {
+            "junb_count": 259.0,
+            "total_counts": 29645497.0,
+            "detected_features": 26108
+          },
+          "A_59": {
+            "junb_count": 168.0,
+            "total_counts": 23186193.0,
+            "detected_features": 24298
+          },
+          "A_76": {
+            "junb_count": 88.0,
+            "total_counts": 23332502.0,
+            "detected_features": 25274
+          },
+          "A_77": {
+            "junb_count": 135.0,
+            "total_counts": 24232997.0,
+            "detected_features": 25863
+          },
+          "A_80": {
+            "junb_count": 81.0,
+            "total_counts": 24808906.0,
+            "detected_features": 24797
+          },
+          "A_86": {
+            "junb_count": 132.0,
+            "total_counts": 19771977.0,
+            "detected_features": 23479
+          },
+          "A_90": {
+            "junb_count": 58.0,
+            "total_counts": 21358579.0,
+            "detected_features": 24825
+          },
+          "A_94": {
+            "junb_count": 131.0,
+            "total_counts": 19839036.0,
+            "detected_features": 25233
+          },
+          "A_97": {
+            "junb_count": 103.0,
+            "total_counts": 26002105.0,
+            "detected_features": 25270
+          },
+          "A_98": {
+            "junb_count": 85.0,
+            "total_counts": 19809645.0,
+            "detected_features": 25236
+          },
+          "A_102": {
+            "junb_count": 61.0,
+            "total_counts": 21456847.0,
+            "detected_features": 24169
+          },
+          "A_104": {
+            "junb_count": 60.0,
+            "total_counts": 25861162.0,
+            "detected_features": 23922
+          },
+          "A_105": {
+            "junb_count": 110.0,
+            "total_counts": 30004859.0,
+            "detected_features": 24390
+          },
+          "A_106": {
+            "junb_count": 145.0,
+            "total_counts": 26174560.0,
+            "detected_features": 24945
+          },
+          "A_107": {
+            "junb_count": 73.0,
+            "total_counts": 22799994.0,
+            "detected_features": 23832
+          },
+          "A_110": {
+            "junb_count": 130.0,
+            "total_counts": 30449468.0,
+            "detected_features": 25712
+          },
+          "A_114": {
+            "junb_count": 119.0,
+            "total_counts": 27203566.0,
+            "detected_features": 24529
+          }
+        }
+      },
+      "archive": {
+        "status": "completed",
+        "baseline_libraries_compared": 27,
+        "fields_exactly_equal": [
+          "gsm",
+          "sex_code",
+          "junb_count",
+          "total_counts"
+        ],
+        "class_mapping_participants_equal": 27,
+        "target_row_equal": true,
+        "mismatches": 0
+      },
+      "coverage": {
+        "status": "completed",
+        "floor_cpm": 1.0,
+        "rule": "CPM = 1e6 * JUNB count / full-column total >= floor for every baseline library; a value below the floor stays reported",
+        "participants": [
+          {
+            "participant_id": "5",
+            "baseline": "A_5",
+            "gsm": "GSM8531277",
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1",
+            "junb_count": 108.0,
+            "total_counts": 27294895.0,
+            "cpm": 3.956783860132087,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "6",
+            "baseline": "A_6",
+            "gsm": "GSM8531278",
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2",
+            "junb_count": 144.0,
+            "total_counts": 23624661.0,
+            "cpm": 6.095325558322298,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "12",
+            "baseline": "A_12",
+            "gsm": "GSM8531267",
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1",
+            "junb_count": 106.0,
+            "total_counts": 20079964.0,
+            "cpm": 5.278893926303852,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "17",
+            "baseline": "A_17",
+            "gsm": "GSM8531268",
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "1",
+            "junb_count": 145.0,
+            "total_counts": 23258784.0,
+            "cpm": 6.234203817362077,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "27",
+            "baseline": "A_27",
+            "gsm": "GSM8531269",
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "1",
+            "junb_count": 175.0,
+            "total_counts": 21586404.0,
+            "cpm": 8.106954729467677,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "30",
+            "baseline": "A_30",
+            "gsm": "GSM8531270",
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "2",
+            "junb_count": 124.0,
+            "total_counts": 28143140.0,
+            "cpm": 4.4060470864302985,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "32",
+            "baseline": "A_32",
+            "gsm": "GSM8531271",
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "1",
+            "junb_count": 122.0,
+            "total_counts": 26742439.0,
+            "cpm": 4.562037142535877,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "35",
+            "baseline": "A_35",
+            "gsm": "GSM8531272",
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "2",
+            "junb_count": 60.0,
+            "total_counts": 26276768.0,
+            "cpm": 2.283385841059296,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "36",
+            "baseline": "A_36",
+            "gsm": "GSM8531273",
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2",
+            "junb_count": 125.0,
+            "total_counts": 22663623.0,
+            "cpm": 5.515446493263676,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "38",
+            "baseline": "A_38",
+            "gsm": "GSM8531274",
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2",
+            "junb_count": 137.0,
+            "total_counts": 24339492.0,
+            "cpm": 5.628712382329097,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "50",
+            "baseline": "A_50",
+            "gsm": "GSM8531275",
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2",
+            "junb_count": 259.0,
+            "total_counts": 29645497.0,
+            "cpm": 8.73657135854393,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "59",
+            "baseline": "A_59",
+            "gsm": "GSM8531276",
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "2",
+            "junb_count": 168.0,
+            "total_counts": 23186193.0,
+            "cpm": 7.245691433690731,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "76",
+            "baseline": "A_76",
+            "gsm": "GSM8531279",
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "1",
+            "junb_count": 88.0,
+            "total_counts": 23332502.0,
+            "cpm": 3.77156294682842,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "77",
+            "baseline": "A_77",
+            "gsm": "GSM8531280",
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1",
+            "junb_count": 135.0,
+            "total_counts": 24232997.0,
+            "cpm": 5.57091638314485,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "80",
+            "baseline": "A_80",
+            "gsm": "GSM8531281",
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "1",
+            "junb_count": 81.0,
+            "total_counts": 24808906.0,
+            "cpm": 3.2649565442345585,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "86",
+            "baseline": "A_86",
+            "gsm": "GSM8531282",
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2",
+            "junb_count": 132.0,
+            "total_counts": 19771977.0,
+            "cpm": 6.676115393013051,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "90",
+            "baseline": "A_90",
+            "gsm": "GSM8531283",
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1",
+            "junb_count": 58.0,
+            "total_counts": 21358579.0,
+            "cpm": 2.7155364596118496,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "94",
+            "baseline": "A_94",
+            "gsm": "GSM8531284",
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "2",
+            "junb_count": 131.0,
+            "total_counts": 19839036.0,
+            "cpm": 6.603143418863699,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "97",
+            "baseline": "A_97",
+            "gsm": "GSM8531285",
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "2",
+            "junb_count": 103.0,
+            "total_counts": 26002105.0,
+            "cpm": 3.961217755254815,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "98",
+            "baseline": "A_98",
+            "gsm": "GSM8531286",
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "1",
+            "junb_count": 85.0,
+            "total_counts": 19809645.0,
+            "cpm": 4.290839134169239,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "102",
+            "baseline": "A_102",
+            "gsm": "GSM8531260",
+            "class": "L1_L4",
+            "label": "low",
+            "class_code": 0,
+            "sex_code": "1",
+            "junb_count": 61.0,
+            "total_counts": 21456847.0,
+            "cpm": 2.842915364032749,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "104",
+            "baseline": "A_104",
+            "gsm": "GSM8531261",
+            "class": "H1_H4",
+            "label": "high",
+            "class_code": 2,
+            "sex_code": "1",
+            "junb_count": 60.0,
+            "total_counts": 25861162.0,
+            "cpm": 2.3200813637067044,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "105",
+            "baseline": "A_105",
+            "gsm": "GSM8531262",
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2",
+            "junb_count": 110.0,
+            "total_counts": 30004859.0,
+            "cpm": 3.666072885061716,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "106",
+            "baseline": "A_106",
+            "gsm": "GSM8531263",
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2",
+            "junb_count": 145.0,
+            "total_counts": 26174560.0,
+            "cpm": 5.539730180755665,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "107",
+            "baseline": "A_107",
+            "gsm": "GSM8531264",
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "1",
+            "junb_count": 73.0,
+            "total_counts": 22799994.0,
+            "cpm": 3.2017552285320776,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "110",
+            "baseline": "A_110",
+            "gsm": "GSM8531265",
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2",
+            "junb_count": 130.0,
+            "total_counts": 30449468.0,
+            "cpm": 4.26936851573236,
+            "at_or_above_floor": true
+          },
+          {
+            "participant_id": "114",
+            "baseline": "A_114",
+            "gsm": "GSM8531266",
+            "class": "L1_H4",
+            "label": "medium",
+            "class_code": 1,
+            "sex_code": "2",
+            "junb_count": 119.0,
+            "total_counts": 27203566.0,
+            "cpm": 4.374426499819913,
+            "at_or_above_floor": true
+          }
+        ],
+        "qualified_n": 27,
+        "required_n": 27,
+        "by_class": {
+          "L1_L4": {
+            "n": 9,
+            "at_or_above_floor": 9,
+            "min_cpm": 2.283385841059296
+          },
+          "L1_H4": {
+            "n": 9,
+            "at_or_above_floor": 9,
+            "min_cpm": 3.2017552285320776
+          },
+          "H1_H4": {
+            "n": 9,
+            "at_or_above_floor": 9,
+            "min_cpm": 2.3200813637067044
+          }
+        },
+        "min_cpm": 2.283385841059296,
+        "all_qualified": true
+      },
+      "primary": {
+        "status": "completed",
+        "n": 27,
+        "residual_sum_of_squares": {
+          "cpm": 1456.2692307692307,
+          "class": 1445.9835164835165
+        },
+        "statistic": "Pearson correlation of midranked baseline CPM and midranked class code, each minus its recorded-sex stratum mean rank",
+        "participants": {
+          "5": {
+            "cpm_midrank": 9.0,
+            "class_midrank": 5.0,
+            "cpm_residual": -2.3076923076923084,
+            "class_residual": -8.307692307692308
+          },
+          "6": {
+            "cpm_midrank": 21.0,
+            "class_midrank": 23.0,
+            "cpm_residual": 4.5,
+            "class_residual": 8.357142857142858
+          },
+          "12": {
+            "cpm_midrank": 16.0,
+            "class_midrank": 5.0,
+            "cpm_residual": 4.692307692307692,
+            "class_residual": -8.307692307692308
+          },
+          "17": {
+            "cpm_midrank": 22.0,
+            "class_midrank": 14.0,
+            "cpm_residual": 10.692307692307692,
+            "class_residual": 0.6923076923076916
+          },
+          "27": {
+            "cpm_midrank": 26.0,
+            "class_midrank": 23.0,
+            "cpm_residual": 14.692307692307692,
+            "class_residual": 9.692307692307692
+          },
+          "30": {
+            "cpm_midrank": 14.0,
+            "class_midrank": 5.0,
+            "cpm_residual": -2.5,
+            "class_residual": -9.642857142857142
+          },
+          "32": {
+            "cpm_midrank": 15.0,
+            "class_midrank": 23.0,
+            "cpm_residual": 3.6923076923076916,
+            "class_residual": 9.692307692307692
+          },
+          "35": {
+            "cpm_midrank": 1.0,
+            "class_midrank": 5.0,
+            "cpm_residual": -15.5,
+            "class_residual": -9.642857142857142
+          },
+          "36": {
+            "cpm_midrank": 17.0,
+            "class_midrank": 23.0,
+            "cpm_residual": 0.5,
+            "class_residual": 8.357142857142858
+          },
+          "38": {
+            "cpm_midrank": 20.0,
+            "class_midrank": 23.0,
+            "cpm_residual": 3.5,
+            "class_residual": 8.357142857142858
+          },
+          "50": {
+            "cpm_midrank": 27.0,
+            "class_midrank": 14.0,
+            "cpm_residual": 10.5,
+            "class_residual": -0.6428571428571423
+          },
+          "59": {
+            "cpm_midrank": 25.0,
+            "class_midrank": 5.0,
+            "cpm_residual": 8.5,
+            "class_residual": -9.642857142857142
+          },
+          "76": {
+            "cpm_midrank": 8.0,
+            "class_midrank": 14.0,
+            "cpm_residual": -3.3076923076923084,
+            "class_residual": 0.6923076923076916
+          },
+          "77": {
+            "cpm_midrank": 19.0,
+            "class_midrank": 5.0,
+            "cpm_residual": 7.692307692307692,
+            "class_residual": -8.307692307692308
+          },
+          "80": {
+            "cpm_midrank": 6.0,
+            "class_midrank": 23.0,
+            "cpm_residual": -5.307692307692308,
+            "class_residual": 9.692307692307692
+          },
+          "86": {
+            "cpm_midrank": 24.0,
+            "class_midrank": 23.0,
+            "cpm_residual": 7.5,
+            "class_residual": 8.357142857142858
+          },
+          "90": {
+            "cpm_midrank": 3.0,
+            "class_midrank": 5.0,
+            "cpm_residual": -8.307692307692308,
+            "class_residual": -8.307692307692308
+          },
+          "94": {
+            "cpm_midrank": 23.0,
+            "class_midrank": 5.0,
+            "cpm_residual": 6.5,
+            "class_residual": -9.642857142857142
+          },
+          "97": {
+            "cpm_midrank": 10.0,
+            "class_midrank": 23.0,
+            "cpm_residual": -6.5,
+            "class_residual": 8.357142857142858
+          },
+          "98": {
+            "cpm_midrank": 12.0,
+            "class_midrank": 14.0,
+            "cpm_residual": 0.6923076923076916,
+            "class_residual": 0.6923076923076916
+          },
+          "102": {
+            "cpm_midrank": 4.0,
+            "class_midrank": 5.0,
+            "cpm_residual": -7.307692307692308,
+            "class_residual": -8.307692307692308
+          },
+          "104": {
+            "cpm_midrank": 2.0,
+            "class_midrank": 23.0,
+            "cpm_residual": -9.307692307692308,
+            "class_residual": 9.692307692307692
+          },
+          "105": {
+            "cpm_midrank": 7.0,
+            "class_midrank": 14.0,
+            "cpm_residual": -9.5,
+            "class_residual": -0.6428571428571423
+          },
+          "106": {
+            "cpm_midrank": 18.0,
+            "class_midrank": 14.0,
+            "cpm_residual": 1.5,
+            "class_residual": -0.6428571428571423
+          },
+          "107": {
+            "cpm_midrank": 5.0,
+            "class_midrank": 14.0,
+            "cpm_residual": -6.307692307692308,
+            "class_residual": 0.6923076923076916
+          },
+          "110": {
+            "cpm_midrank": 11.0,
+            "class_midrank": 14.0,
+            "cpm_residual": -5.5,
+            "class_residual": -0.6428571428571423
+          },
+          "114": {
+            "cpm_midrank": 13.0,
+            "class_midrank": 14.0,
+            "cpm_residual": -3.5,
+            "class_residual": -0.6428571428571423
+          }
+        },
+        "coefficient": 0.13525387377953754,
+        "sign": "positive",
+        "finite_threshold": 0.5,
+        "finite_prediction": "refuted",
+        "registered_pattern": "NEGATIVE"
+      },
+      "permutation": {
+        "status": "completed",
+        "two_sided_p": 0.5117,
+        "exceedances": 5116,
+        "permutations": 9999,
+        "seed": 143,
+        "tie_tolerance": 1e-12,
+        "null": "exchangeability of class and baseline CPM within recorded sex at the observed margins"
+      },
+      "bootstrap": {
+        "status": "completed",
+        "draws": 9999,
+        "seed": 143,
+        "coefficient_interval": {
+          "percentile_2_5_97_5": [
+            -0.30441549355001635,
+            0.5186784711209614
+          ],
+          "valid_draws": 9999,
+          "invalid_single_sex": 0,
+          "invalid_constant_residual": 0,
+          "withheld_under_95pct_valid": false
+        },
+        "high_minus_low_mean_cpm": {
+          "estimate": 0.580837065428705,
+          "sign": "positive",
+          "percentile_2_5_97_5": [
+            -0.9726305641908629,
+            2.1171077943237138
+          ]
+        },
+        "scope": "approximate participant percentile interval conditional on the three sampled classes; sex composition varies; may under-cover"
+      },
+      "class_summaries": {
+        "status": "completed",
+        "cpm_by_class": {
+          "L1_L4": {
+            "label": "low",
+            "n": 9,
+            "mean_cpm": 4.544812641474379,
+            "median_cpm": 4.4060470864302985,
+            "min_cpm": 2.283385841059296,
+            "max_cpm": 7.245691433690731
+          },
+          "L1_H4": {
+            "label": "medium",
+            "n": 9,
+            "mean_cpm": 4.898281174089488,
+            "median_cpm": 4.290839134169239,
+            "min_cpm": 3.2017552285320776,
+            "max_cpm": 8.73657135854393
+          },
+          "H1_H4": {
+            "label": "high",
+            "n": 9,
+            "mean_cpm": 5.125649706903084,
+            "median_cpm": 5.515446493263676,
+            "min_cpm": 2.3200813637067044,
+            "max_cpm": 8.106954729467677
+          }
+        },
+        "scope": "descriptive; no test or significance label"
+      },
+      "sensitivities": {
+        "status": "completed",
+        "unadjusted_rank": {
+          "n": 27,
+          "coefficient": 0.15724272550828775,
+          "sign": "positive"
+        },
+        "within_sex_rank": {
+          "1": {
+            "n": 13,
+            "coefficient": 0.05241424183609591,
+            "sign": "positive"
+          },
+          "2": {
+            "n": 14,
+            "coefficient": 0.06056756834393306,
+            "sign": "positive"
+          }
+        },
+        "leave_one_participant_out_reranked": {
+          "coefficient_by_omitted_participant": {
+            "5": {
+              "n": 26,
+              "coefficient": 0.12355691738724701,
+              "sign": "positive"
+            },
+            "6": {
+              "n": 26,
+              "coefficient": 0.11417888392960758,
+              "sign": "positive"
+            },
+            "12": {
+              "n": 26,
+              "coefficient": 0.17040145137362678,
+              "sign": "positive"
+            },
+            "17": {
+              "n": 26,
+              "coefficient": 0.1420277902292749,
+              "sign": "positive"
+            },
+            "27": {
+              "n": 26,
+              "coefficient": 0.03342370005094424,
+              "sign": "positive"
+            },
+            "30": {
+              "n": 26,
+              "coefficient": 0.1220605901747453,
+              "sign": "positive"
+            },
+            "32": {
+              "n": 26,
+              "coefficient": 0.11187155141911971,
+              "sign": "positive"
+            },
+            "35": {
+              "n": 26,
+              "coefficient": 0.029949327081216774,
+              "sign": "positive"
+            },
+            "36": {
+              "n": 26,
+              "coefficient": 0.13400754945044982,
+              "sign": "positive"
+            },
+            "38": {
+              "n": 26,
+              "coefficient": 0.11417888392960762,
+              "sign": "positive"
+            },
+            "50": {
+              "n": 26,
+              "coefficient": 0.14637891448803905,
+              "sign": "positive"
+            },
+            "59": {
+              "n": 26,
+              "coefficient": 0.20672010722881343,
+              "sign": "positive"
+            },
+            "76": {
+              "n": 26,
+              "coefficient": 0.13898466632728068,
+              "sign": "positive"
+            },
+            "77": {
+              "n": 26,
+              "coefficient": 0.19120559965461909,
+              "sign": "positive"
+            },
+            "80": {
+              "n": 26,
+              "coefficient": 0.17735435140902614,
+              "sign": "positive"
+            },
+            "86": {
+              "n": 26,
+              "coefficient": 0.0945054827129089,
+              "sign": "positive"
+            },
+            "90": {
+              "n": 26,
+              "coefficient": 0.09090572076650412,
+              "sign": "positive"
+            },
+            "94": {
+              "n": 26,
+              "coefficient": 0.19327177311541482,
+              "sign": "positive"
+            },
+            "97": {
+              "n": 26,
+              "coefficient": 0.18094059003538474,
+              "sign": "positive"
+            },
+            "98": {
+              "n": 26,
+              "coefficient": 0.13797456728384402,
+              "sign": "positive"
+            },
+            "102": {
+              "n": 26,
+              "coefficient": 0.09090572076650412,
+              "sign": "positive"
+            },
+            "104": {
+              "n": 26,
+              "coefficient": 0.21076516264036071,
+              "sign": "positive"
+            },
+            "105": {
+              "n": 26,
+              "coefficient": 0.13607225028852651,
+              "sign": "positive"
+            },
+            "106": {
+              "n": 26,
+              "coefficient": 0.13835882993213947,
+              "sign": "positive"
+            },
+            "107": {
+              "n": 26,
+              "coefficient": 0.13302596894653312,
+              "sign": "positive"
+            },
+            "110": {
+              "n": 26,
+              "coefficient": 0.13694180546843476,
+              "sign": "positive"
+            },
+            "114": {
+              "n": 26,
+              "coefficient": 0.13739934607099494,
+              "sign": "positive"
+            }
+          },
+          "defined": 27,
+          "omissions": 27,
+          "range": [
+            0.029949327081216774,
+            0.21076516264036071
+          ]
+        },
+        "scope": "descriptive; omissions and resamples add no participants"
+      },
+      "decision": {
+        "status": "completed",
+        "coefficient": 0.13525387377953754,
+        "finite_threshold": 0.5,
+        "finite_prediction": "refuted",
+        "two_sided_p": 0.5117,
+        "alpha": 0.05,
+        "permutation_rejects_zero": false,
+        "interval": [
+          -0.30441549355001635,
+          0.5186784711209614
+        ],
+        "interval_includes_zero": true,
+        "interval_includes_threshold": true,
+        "interval_test_disagreement": false
+      }
+    },
+    "errors": {},
+    "environment": {
+      "provider": "local",
+      "cpu_requested": 1,
+      "affinity": [
+        0
+      ],
+      "address_space_limit_bytes": 75161927680,
+      "gpu": "unused",
+      "cuda": "unused",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "versions": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.2",
+        "lxml": "6.0.2",
+        "PyYAML": "6.0.2"
+      },
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "script": "experiments/batch_143/measure.py",
+      "script_sha256": "b3479cc3c7e5e6580053fd224b93b4ea9b3736e292c1d97103f9e7e418f5c4d8"
+    },
+    "registration_sha256": {
+      "brief.md": "7e642aaa06ced051ab69da5939f3ef1c0070580f57059445f5ea94d975e741bf",
+      "design.yaml": "779bf3cfdc699647ffec0abca53ea10f3333a429d3fb9d1f52d041d1500b2cc8",
+      "inputs.sha256": "5b40b4c7877bed05cdcc56b8a405f7244594a7e1b2d63fe8701c1a18a5e4ac10",
+      "sources.md": "53994dbdb0ddfaa62ddcfe762a238d28b67a0992f7bc7a24b84ebc4e37ea88f8"
+    },
+    "design": {
+      "experiment": "exp_143_baseline_junb",
+      "hypothesis": "H143A",
+      "pursuit": "G3AT",
+      "input_digests": "experiments/batch_143/inputs.sha256",
+      "participants": 27,
+      "profiles": 81,
+      "baseline_per_person": 1,
+      "classes": [
+        "L1_L4",
+        "L1_H4",
+        "H1_H4"
+      ],
+      "class_codes": [
+        0,
+        1,
+        2
+      ],
+      "sex_codes": [
+        "1",
+        "2"
+      ],
+      "class_sex_counts": [
+        [
+          5,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "target": {
+        "symbol": "JUNB",
+        "ensembl": "ENSG00000171223"
+      },
+      "floor_cpm": 1.0,
+      "required_above_or_equal": 27,
+      "primary": "correlation of midranked baseline CPM and midranked class after subtracting recorded-sex group means from each",
+      "finite_threshold": 0.5,
+      "permutation": {
+        "draws": 9999,
+        "stratification": "sex",
+        "sidedness": "two",
+        "plus_one": true,
+        "absolute_tie_tolerance": 1e-12
+      },
+      "bootstrap": {
+        "draws": 9999,
+        "stratification": "response_class",
+        "sample_size_each": 9,
+        "minimum_valid_fraction": 0.95,
+        "interval": [
+          2.5,
+          97.5
+        ],
+        "percentile_method": "linear"
+      },
+      "random_generator": {
+        "family": "PCG64",
+        "seed": 143,
+        "independent_initialization_per_procedure": true
+      },
+      "ordering": "numeric participant ID, ascending sex code and low/medium/high classes",
+      "sensitivities": [
+        "unadjusted_rank",
+        "within_sex_rank",
+        "leave_one_participant_out_reranked"
+      ],
+      "summaries": [
+        "class_CPM_mean_median_min_max",
+        "high_minus_low_mean_CPM_and_bootstrap_interval"
+      ],
+      "results_file": "experiments/batch_143/storage/production/experiments/batch_143/results.json",
+      "compute": {
+        "provider_order": [
+          "local"
+        ],
+        "cpu": 1,
+        "storage": "local",
+        "runs": 1,
+        "metered_usd": 0
+      }
+    },
+    "seeds": [
+      143
+    ],
+    "class_codes": {
+      "L1_L4": 0,
+      "L1_H4": 1,
+      "H1_H4": 2
+    },
+    "sex_codes": {
+      "values": [
+        "1",
+        "2"
+      ],
+      "source": "author design table Sex column"
+    },
+    "effective_n": {
+      "participants": 27,
+      "baseline_libraries_in_endpoint": 27,
+      "post_training_libraries_in_endpoint": 0,
+      "by_class_and_sex": {
+        "L1_L4": {
+          "1": 5,
+          "2": 4
+        },
+        "L1_H4": {
+          "1": 4,
+          "2": 5
+        },
+        "H1_H4": {
+          "1": 4,
+          "2": 5
+        }
+      }
+    },
+    "finite_decision": "refuted",
+    "finished_utc": "2026-11-21T16:06:43.215840+00:00"
+  }
+}

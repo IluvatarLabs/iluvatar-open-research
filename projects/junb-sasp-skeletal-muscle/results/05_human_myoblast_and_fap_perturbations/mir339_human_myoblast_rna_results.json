@@ -1,0 +1,3406 @@
+{
+  "exp_196_yu": {
+    "experiment": "exp_196_yu",
+    "hypothesis": "H196A",
+    "started_utc": "2026-12-04T09:17:19.992659+00:00",
+    "status": "completed",
+    "files": {
+      "design.yaml": {
+        "expected_sha256": "a75cc5d8a4868d59b41e90d449e70ea9f873fd2a7b910023eb6de39fd3f343ad",
+        "observed_sha256": "a75cc5d8a4868d59b41e90d449e70ea9f873fd2a7b910023eb6de39fd3f343ad",
+        "verified": true
+      },
+      "brief.md": {
+        "expected_sha256": "f0e8462520b786fb476253f05235f2be04c4fb5562dc556d47cbaac8c47eee01",
+        "observed_sha256": "f0e8462520b786fb476253f05235f2be04c4fb5562dc556d47cbaac8c47eee01",
+        "verified": true
+      },
+      "source.md": {
+        "expected_sha256": "7d6892ebb62bab1731bfbd4d490e03512b54f5a5a7cb50199056ebe980b513dd",
+        "observed_sha256": "7d6892ebb62bab1731bfbd4d490e03512b54f5a5a7cb50199056ebe980b513dd",
+        "verified": true
+      },
+      "GSE327356_counts_human.csv.gz": {
+        "expected_sha256": "cfc62c8b5678c16a3d21d98c11f66edb6a421d595e5ad461ca77725d30edf42a",
+        "observed_sha256": "cfc62c8b5678c16a3d21d98c11f66edb6a421d595e5ad461ca77725d30edf42a",
+        "verified": true
+      },
+      "GSE327356_family.soft.gz": {
+        "expected_sha256": "3cc1846945383f55c2341d363e569be29b2c081221b2988fd16be671ac097f32",
+        "observed_sha256": "3cc1846945383f55c2341d363e569be29b2c081221b2988fd16be671ac097f32",
+        "verified": true
+      },
+      "GSE327356_human_BioSamples.xml": {
+        "expected_sha256": "bac60225a76759ec1d478d7469bcedd6cd62e4bf7ae2dbf64dd6af41067122af",
+        "observed_sha256": "bac60225a76759ec1d478d7469bcedd6cd62e4bf7ae2dbf64dd6af41067122af",
+        "verified": true
+      },
+      "hgnc_complete_set.txt": {
+        "expected_sha256": "93072525b78fe9af096a1ce20faf94aaa2f82344ee45bf690bd7111cf8937d6f",
+        "observed_sha256": "93072525b78fe9af096a1ce20faf94aaa2f82344ee45bf690bd7111cf8937d6f",
+        "verified": true
+      }
+    },
+    "script_sha256": "3ff9a8d6bb3d7cfe27378c40744c70e4884e59767e7a4f975170323ba521c25b",
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "pyyaml": "6.0.2",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "device": "local CPU",
+      "gpu_used": null,
+      "cuda_used": null,
+      "deterministic": true,
+      "seeds": [],
+      "cpu_affinity": [
+        0
+      ],
+      "thread_limits": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": "1"
+      },
+      "job_id": "49799ba86024"
+    },
+    "delta": 0.32192809488736235,
+    "confidence_scope": "One primary matrix endpoint. Companion intervals are pointwise descriptions; gene changes, deletions and sensitivity comparisons are descriptive.",
+    "contrast": "Day-5 miR-339-5p mimic minus day-5 negative control in the same donor.",
+    "interpretation_limits": [
+      "Six donors. A paired-t interval assumes independent preparations and approximately normal differences; six differences give limited evidence about that distribution.",
+      "Controls have odd library IDs, mimics even. Processing order, randomization and individual age/sex assignments are unknown; an arm-specific handling effect cannot be separated.",
+      "Relative RNA abundance can change with library composition or cell-state mixture. Matrix and cytokine RNA do not measure net proteolysis, fibrosis or inflammation.",
+      "The published myogenic direction was known at registration. Fusion, proliferation and tissue repair have no verified individual cross-assay linkage. No older-adult inference.",
+      "Practical margin has no clinical calibration. No project-wide multiplicity control."
+    ],
+    "analyses": {
+      "total_cpm": {
+        "status": "completed",
+        "panels": {
+          "matrix": {
+            "registered_genes": [
+              "SERPINE1",
+              "MMP1",
+              "MMP3",
+              "PLAU",
+              "PLAUR"
+            ],
+            "markers": {
+              "SERPINE1": {
+                "status": "measured",
+                "hgnc_id": "HGNC:8583",
+                "approved_symbol": "SERPINE1",
+                "ensembl_gene_id": "ENSG00000106366",
+                "counts_by_library": {
+                  "1001": 42484,
+                  "1002": 49485,
+                  "1003": 8296,
+                  "1004": 9717,
+                  "1005": 22040,
+                  "1006": 23336,
+                  "1007": 42164,
+                  "1008": 35099,
+                  "1009": 10837,
+                  "1010": 16440,
+                  "1011": 74349,
+                  "1012": 75452
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 9.914928790413091,
+                    "mimic": 10.032320326628497,
+                    "difference": 0.11739153621540496
+                  },
+                  "2": {
+                    "control": 7.460441943468836,
+                    "mimic": 7.704961388087801,
+                    "difference": 0.2445194446189648
+                  },
+                  "3": {
+                    "control": 8.987814486888208,
+                    "mimic": 9.027399497024215,
+                    "difference": 0.03958501013600724
+                  },
+                  "4": {
+                    "control": 9.62716701656614,
+                    "mimic": 9.615088026972,
+                    "difference": -0.012078989594141894
+                  },
+                  "5": {
+                    "control": 7.895727975924581,
+                    "mimic": 8.323779713261041,
+                    "difference": 0.42805173733645996
+                  },
+                  "6": {
+                    "control": 10.837562774499602,
+                    "mimic": 10.806787150873447,
+                    "difference": -0.030775623626155182
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.13111551918109
+              },
+              "MMP1": {
+                "status": "measured",
+                "hgnc_id": "HGNC:7155",
+                "approved_symbol": "MMP1",
+                "ensembl_gene_id": "ENSG00000196611",
+                "counts_by_library": {
+                  "1001": 302,
+                  "1002": 311,
+                  "1003": 14,
+                  "1004": 33,
+                  "1005": 3381,
+                  "1006": 2308,
+                  "1007": 13782,
+                  "1008": 8900,
+                  "1009": 10,
+                  "1010": 16,
+                  "1011": 338,
+                  "1012": 533
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 2.9736546007641893,
+                    "mimic": 2.9212616998423395,
+                    "difference": -0.05239290092184964
+                  },
+                  "2": {
+                    "control": 0.37354366846862164,
+                    "mimic": 0.7699512675747827,
+                    "difference": 0.39640759910616125
+                  },
+                  "3": {
+                    "control": 6.298810084754045,
+                    "mimic": 5.714529406767135,
+                    "difference": -0.5842806779869096
+                  },
+                  "4": {
+                    "control": 8.017692640283409,
+                    "mimic": 7.640940711510331,
+                    "difference": -0.376751928773077
+                  },
+                  "5": {
+                    "control": 0.28550143029569347,
+                    "mimic": 0.3905160942416703,
+                    "difference": 0.10501466394597676
+                  },
+                  "6": {
+                    "control": 3.2194768779083405,
+                    "mimic": 3.7704919516404027,
+                    "difference": 0.5510150737320626
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.006501971517060714
+              },
+              "MMP3": {
+                "status": "measured",
+                "hgnc_id": "HGNC:7173",
+                "approved_symbol": "MMP3",
+                "ensembl_gene_id": "ENSG00000149968",
+                "counts_by_library": {
+                  "1001": 13,
+                  "1002": 16,
+                  "1003": 8,
+                  "1004": 10,
+                  "1005": 31,
+                  "1006": 88,
+                  "1007": 11,
+                  "1008": 23,
+                  "1009": 13,
+                  "1010": 31,
+                  "1011": 6,
+                  "1012": 8
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 0.37305562944406995,
+                    "mimic": 0.42036698907047226,
+                    "difference": 0.04731135962640249
+                  },
+                  "2": {
+                    "control": 0.22512056241607253,
+                    "mimic": 0.27941264930698634,
+                    "difference": 0.05429208689091384
+                  },
+                  "3": {
+                    "control": 0.7762570290206458,
+                    "mimic": 1.5675448569067445,
+                    "difference": 0.7912878278860989
+                  },
+                  "4": {
+                    "control": 0.27028675376302835,
+                    "mimic": 0.5976276895771075,
+                    "difference": 0.32734093581407925
+                  },
+                  "5": {
+                    "control": 0.36118887271839273,
+                    "mimic": 0.6801403433911596,
+                    "difference": 0.3189514706727671
+                  },
+                  "6": {
+                    "control": 0.19861296947709506,
+                    "mimic": 0.25074430732743175,
+                    "difference": 0.05213133785033667
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.26521916979009974
+              },
+              "PLAU": {
+                "status": "measured",
+                "hgnc_id": "HGNC:9052",
+                "approved_symbol": "PLAU",
+                "ensembl_gene_id": "ENSG00000122861",
+                "counts_by_library": {
+                  "1001": 20914,
+                  "1002": 20637,
+                  "1003": 30171,
+                  "1004": 28531,
+                  "1005": 19749,
+                  "1006": 18106,
+                  "1007": 32420,
+                  "1008": 24852,
+                  "1009": 27210,
+                  "1010": 24147,
+                  "1011": 9625,
+                  "1012": 6104
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 8.894018711743595,
+                    "mimic": 8.772486839263584,
+                    "difference": -0.121531872480011
+                  },
+                  "2": {
+                    "control": 9.31716536289635,
+                    "mimic": 9.254342139550085,
+                    "difference": -0.06282322334626561
+                  },
+                  "3": {
+                    "control": 8.829799478672077,
+                    "mimic": 8.662108455950326,
+                    "difference": -0.16769102272175096
+                  },
+                  "4": {
+                    "control": 9.248587583002529,
+                    "mimic": 9.11777840218113,
+                    "difference": -0.1308091808213983
+                  },
+                  "5": {
+                    "control": 9.220249671746561,
+                    "mimic": 8.876975551353723,
+                    "difference": -0.3432741203928378
+                  },
+                  "6": {
+                    "control": 7.893399773655994,
+                    "mimic": 7.188176102425228,
+                    "difference": -0.7052236712307665
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.25522551516550507
+              },
+              "PLAUR": {
+                "status": "measured",
+                "hgnc_id": "HGNC:9053",
+                "approved_symbol": "PLAUR",
+                "ensembl_gene_id": "ENSG00000011422",
+                "counts_by_library": {
+                  "1001": 1527,
+                  "1002": 1346,
+                  "1003": 1979,
+                  "1004": 1792,
+                  "1005": 2256,
+                  "1006": 2089,
+                  "1007": 2003,
+                  "1008": 1705,
+                  "1009": 1424,
+                  "1010": 1437,
+                  "1011": 1618,
+                  "1012": 1898
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 5.156318550969118,
+                    "mimic": 4.880528327175525,
+                    "difference": -0.27579022379359347
+                  },
+                  "2": {
+                    "control": 5.418710601838607,
+                    "mimic": 5.296279666815665,
+                    "difference": -0.12243093502294272
+                  },
+                  "3": {
+                    "control": 5.724236444221475,
+                    "mimic": 5.573576088745323,
+                    "difference": -0.1506603554761511
+                  },
+                  "4": {
+                    "control": 5.26751259222829,
+                    "mimic": 5.2870911660471815,
+                    "difference": 0.019578573818891797
+                  },
+                  "5": {
+                    "control": 5.007282308055918,
+                    "mimic": 4.853961533337054,
+                    "difference": -0.15332077471886377
+                  },
+                  "6": {
+                    "control": 5.350543889806476,
+                    "mimic": 5.524658783785658,
+                    "difference": 0.17411489397918317
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.08475147020224601
+              }
+            },
+            "unavailable_genes": [],
+            "leave_one_gene_out": {
+              "SERPINE1": -0.017063961015147653,
+              "MMP1": 0.014089425900859666,
+              "MMP3": -0.05058987366740009,
+              "PLAU": 0.0795212975715011,
+              "PLAUR": 0.036902786330686346
+            },
+            "status": "measured",
+            "donors": {
+              "1": {
+                "control": 5.462395256666812,
+                "mimic": 5.405392836396084,
+                "difference": -0.05700242027072932,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "2": {
+                "control": 4.558996427817698,
+                "mimic": 4.660989422267064,
+                "difference": 0.10199299444936631,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "3": {
+                "control": 6.12338350471129,
+                "mimic": 6.109031661078749,
+                "difference": -0.014351843632541106,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "4": {
+                "control": 6.48624931716868,
+                "mimic": 6.4517051992575505,
+                "difference": -0.03454411791112923,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "5": {
+                "control": 4.5539900517482295,
+                "mimic": 4.6250746471169295,
+                "difference": 0.07108459536870046,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "6": {
+                "control": 5.499919257069502,
+                "mimic": 5.508171659210434,
+                "difference": 0.008252402140932143,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              }
+            },
+            "n_donors": 6,
+            "mean_difference": 0.012571935024099874,
+            "ratio_geometric_means_1_plus_normalized_counts": 1.0087522804979425,
+            "mean_control": 5.447488969197035,
+            "mean_mimic": 5.460060904221135,
+            "median_difference": -0.0030497207458044812,
+            "range_difference": [
+              -0.05700242027072932,
+              0.10199299444936631
+            ],
+            "sd_difference": 0.06200632043543081,
+            "interval": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "df": 5,
+              "se": 0.025313974315719127,
+              "bounds": [
+                -0.052499707539651906,
+                0.07764357758785165
+              ],
+              "magnitude": "excludes_material_mean_change"
+            },
+            "n_by_sign": {
+              "decrease": 3,
+              "zero": 0,
+              "increase": 3
+            },
+            "magnitude": "subthreshold",
+            "finite_archive": "NEGATIVE",
+            "biological_detectability": "detected",
+            "omitted_donors": [],
+            "leave_one_donor_out": {
+              "1": 0.026486806083065712,
+              "2": -0.005312276860953412,
+              "3": 0.017956690755428068,
+              "4": 0.021995145611145694,
+              "5": 0.0008694029551797577,
+              "6": 0.013435841600733422
+            }
+          },
+          "cytokine": {
+            "registered_genes": [
+              "CCL2",
+              "CXCL1",
+              "CXCL2",
+              "CXCL3",
+              "CXCL6",
+              "IL6",
+              "CXCL8"
+            ],
+            "markers": {
+              "CCL2": {
+                "status": "measured",
+                "hgnc_id": "HGNC:10618",
+                "approved_symbol": "CCL2",
+                "ensembl_gene_id": "ENSG00000108691",
+                "counts_by_library": {
+                  "1001": 2073,
+                  "1002": 2014,
+                  "1003": 4172,
+                  "1004": 3066,
+                  "1005": 5063,
+                  "1006": 3954,
+                  "1007": 1668,
+                  "1008": 1517,
+                  "1009": 2240,
+                  "1010": 2405,
+                  "1011": 4640,
+                  "1012": 6954
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 5.5866438696815495,
+                    "mimic": 5.445576961927506,
+                    "difference": -0.14106690775404349
+                  },
+                  "2": {
+                    "control": 6.476839717388555,
+                    "mimic": 6.055729770540288,
+                    "difference": -0.4211099468482668
+                  },
+                  "3": {
+                    "control": 6.875251851579962,
+                    "mimic": 6.479716192027406,
+                    "difference": -0.39553565955255526
+                  },
+                  "4": {
+                    "control": 5.01097210243642,
+                    "mimic": 5.123112293959822,
+                    "difference": 0.11214019152340204
+                  },
+                  "5": {
+                    "control": 5.644397801149799,
+                    "mimic": 5.576718107490341,
+                    "difference": -0.06767969365945788
+                  },
+                  "6": {
+                    "control": 6.847242214209683,
+                    "mimic": 7.375054489088218,
+                    "difference": 0.5278122748785349
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.06423995690206441
+              },
+              "CXCL1": {
+                "status": "measured",
+                "hgnc_id": "HGNC:4602",
+                "approved_symbol": "CXCL1",
+                "ensembl_gene_id": "ENSG00000163739",
+                "counts_by_library": {
+                  "1001": 1477,
+                  "1002": 2090,
+                  "1003": 8,
+                  "1004": 9,
+                  "1005": 4010,
+                  "1006": 6294,
+                  "1007": 87,
+                  "1008": 121,
+                  "1009": 8,
+                  "1010": 3,
+                  "1011": 4550,
+                  "1012": 3519
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 5.109657151037223,
+                    "mimic": 5.497811903128277,
+                    "difference": 0.38815475209105355
+                  },
+                  "2": {
+                    "control": 0.22512056241607253,
+                    "mimic": 0.2537843046106053,
+                    "difference": 0.028663742194532913
+                  },
+                  "3": {
+                    "control": 6.542085019140433,
+                    "mimic": 7.144357942994445,
+                    "difference": 0.6022729238540107
+                  },
+                  "4": {
+                    "control": 1.3948700112578325,
+                    "mimic": 1.8875316091821992,
+                    "difference": 0.4926615979243668
+                  },
+                  "5": {
+                    "control": 0.23274308165302393,
+                    "mimic": 0.08173048293002687,
+                    "difference": -0.15101259872299694
+                  },
+                  "6": {
+                    "control": 6.819231777993284,
+                    "mimic": 6.4008354805005,
+                    "difference": -0.41839629749278395
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.15705735330803053
+              },
+              "CXCL2": {
+                "status": "measured",
+                "hgnc_id": "HGNC:4603",
+                "approved_symbol": "CXCL2",
+                "ensembl_gene_id": "ENSG00000081041",
+                "counts_by_library": {
+                  "1001": 162,
+                  "1002": 298,
+                  "1003": 15,
+                  "1004": 12,
+                  "1005": 314,
+                  "1006": 343,
+                  "1007": 29,
+                  "1008": 30,
+                  "1009": 5,
+                  "1010": 10,
+                  "1011": 950,
+                  "1012": 902
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 2.2256796577485383,
+                    "mimic": 2.8679439575896404,
+                    "difference": 0.6422642998411021
+                  },
+                  "2": {
+                    "control": 0.3968614627181899,
+                    "mimic": 0.32934268978849,
+                    "difference": -0.06751877292969993
+                  },
+                  "3": {
+                    "control": 3.0389234900578286,
+                    "mimic": 3.1135557612435822,
+                    "difference": 0.07463227118575316
+                  },
+                  "4": {
+                    "control": 0.625940185531289,
+                    "mimic": 0.7393517284851417,
+                    "difference": 0.11341154295385257
+                  },
+                  "5": {
+                    "control": 0.14980161677040166,
+                    "mimic": 0.2561518789904676,
+                    "difference": 0.1063502622200659
+                  },
+                  "6": {
+                    "control": 4.606982870678474,
+                    "mimic": 4.48557466260258,
+                    "difference": -0.12140820807589436
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.12462189919919657
+              },
+              "CXCL3": {
+                "status": "measured",
+                "hgnc_id": "HGNC:4604",
+                "approved_symbol": "CXCL3",
+                "ensembl_gene_id": "ENSG00000163734",
+                "counts_by_library": {
+                  "1001": 42,
+                  "1002": 78,
+                  "1003": 7,
+                  "1004": 6,
+                  "1005": 109,
+                  "1006": 88,
+                  "1007": 21,
+                  "1008": 8,
+                  "1009": 7,
+                  "1010": 6,
+                  "1011": 129,
+                  "1012": 99
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 0.9659705460238641,
+                    "mimic": 1.4054784461799823,
+                    "difference": 0.43950790015611824
+                  },
+                  "2": {
+                    "control": 0.19882798906722315,
+                    "mimic": 0.17404892445112316,
+                    "difference": -0.024779064616099813
+                  },
+                  "3": {
+                    "control": 1.8097769106300459,
+                    "mimic": 1.5675448569067445,
+                    "difference": -0.2422320537233014
+                  },
+                  "4": {
+                    "control": 0.47857162394245756,
+                    "mimic": 0.23696824997736393,
+                    "difference": -0.24160337396509363
+                  },
+                  "5": {
+                    "control": 0.20562231215843435,
+                    "mimic": 0.15907802163798673,
+                    "difference": -0.046544290520447514
+                  },
+                  "6": {
+                    "control": 2.0611823866674297,
+                    "mimic": 1.7437443468000524,
+                    "difference": -0.31743803986737723
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.0721814870893669
+              },
+              "CXCL6": {
+                "status": "measured",
+                "hgnc_id": "HGNC:10643",
+                "approved_symbol": "CXCL6",
+                "ensembl_gene_id": "ENSG00000124875",
+                "counts_by_library": {
+                  "1001": 1058,
+                  "1002": 1200,
+                  "1003": 2,
+                  "1004": 1,
+                  "1005": 1427,
+                  "1006": 1758,
+                  "1007": 84,
+                  "1008": 76,
+                  "1009": 0,
+                  "1010": 1,
+                  "1011": 888,
+                  "1012": 695
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 4.644780666223864,
+                    "mimic": 4.720830877163683,
+                    "difference": 0.07605021093981928
+                  },
+                  "2": {
+                    "control": 0.05965808871957368,
+                    "mimic": 0.030505682918223948,
+                    "difference": -0.02915240580134975
+                  },
+                  "3": {
+                    "control": 5.079222210505617,
+                    "mimic": 5.330391296966124,
+                    "difference": 0.25116908646050745
+                  },
+                  "4": {
+                    "control": 1.3637058807680786,
+                    "mimic": 1.4307551985905167,
+                    "difference": 0.0670493178224381
+                  },
+                  "5": {
+                    "control": 0.0,
+                    "mimic": 0.02776114526227967,
+                    "difference": 0.027761145262279574
+                  },
+                  "6": {
+                    "control": 4.513742578874312,
+                    "mimic": 4.1285146571315545,
+                    "difference": -0.38522792174275716
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.001274905490156261
+              },
+              "IL6": {
+                "status": "measured",
+                "hgnc_id": "HGNC:6018",
+                "approved_symbol": "IL6",
+                "ensembl_gene_id": "ENSG00000136244",
+                "counts_by_library": {
+                  "1001": 1296,
+                  "1002": 2196,
+                  "1003": 225,
+                  "1004": 270,
+                  "1005": 960,
+                  "1006": 1212,
+                  "1007": 528,
+                  "1008": 486,
+                  "1009": 130,
+                  "1010": 316,
+                  "1011": 2867,
+                  "1012": 2760
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 4.926876906405149,
+                    "mimic": 5.567645052555312,
+                    "difference": 0.6407681461501625
+                  },
+                  "2": {
+                    "control": 2.5234634102720626,
+                    "mimic": 2.7591383291264,
+                    "difference": 0.23567491885433714
+                  },
+                  "3": {
+                    "control": 4.527954984189279,
+                    "mimic": 4.809909302962976,
+                    "difference": 0.28195431877369725
+                  },
+                  "4": {
+                    "control": 3.4449692758624697,
+                    "mimic": 3.566168948726376,
+                    "difference": 0.12119967286390627
+                  },
+                  "5": {
+                    "control": 1.9429234061372893,
+                    "mimic": 2.835829005259797,
+                    "difference": 0.8929055991225079
+                  },
+                  "6": {
+                    "control": 6.1603873041185055,
+                    "mimic": 6.055025913861735,
+                    "difference": -0.10536139025677013
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.3445235442513068
+              },
+              "CXCL8": {
+                "status": "measured",
+                "hgnc_id": "HGNC:6025",
+                "approved_symbol": "CXCL8",
+                "ensembl_gene_id": "ENSG00000169429",
+                "counts_by_library": {
+                  "1001": 64,
+                  "1002": 123,
+                  "1003": 21,
+                  "1004": 46,
+                  "1005": 742,
+                  "1006": 944,
+                  "1007": 79,
+                  "1008": 130,
+                  "1009": 8,
+                  "1010": 21,
+                  "1011": 1093,
+                  "1012": 1129
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 1.2944091466298813,
+                    "mimic": 1.8481711267460899,
+                    "difference": 0.5537619801162085
+                  },
+                  "2": {
+                    "control": 0.5293678832816808,
+                    "mimic": 0.9877014415902091,
+                    "difference": 0.4583335583085282
+                  },
+                  "3": {
+                    "control": 4.17459662284899,
+                    "mimic": 4.46390690187327,
+                    "difference": 0.2893102790242796
+                  },
+                  "4": {
+                    "control": 1.3102213449122766,
+                    "mimic": 1.9637862713876844,
+                    "difference": 0.653564926475408
+                  },
+                  "5": {
+                    "control": 0.23274308165302393,
+                    "mimic": 0.4936542073520627,
+                    "difference": 0.2609111256990388
+                  },
+                  "6": {
+                    "control": 4.801510469960089,
+                    "mimic": 4.796414018595335,
+                    "difference": -0.005096451364754373
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.3684642363764515
+              }
+            },
+            "unavailable_genes": [],
+            "status": "measured",
+            "donors": {
+              "1": {
+                "control": 3.536288277678582,
+                "mimic": 3.9076369036129273,
+                "difference": 0.3713486259343458,
+                "detected": true,
+                "magnitude": "material_increase",
+                "joint_label": "material_increase"
+              },
+              "2": {
+                "control": 1.4871627305519082,
+                "mimic": 1.5128930204321913,
+                "difference": 0.025730289880283124,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "3": {
+                "control": 4.578258726993165,
+                "mimic": 4.701340322139221,
+                "difference": 0.12308159514605593,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "4": {
+                "control": 1.947035774958689,
+                "mimic": 2.1353820429013006,
+                "difference": 0.18834626794261147,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "5": {
+                "control": 1.2011758999317104,
+                "mimic": 1.3472746927032802,
+                "difference": 0.14609879277156995,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "6": {
+                "control": 5.115754228928826,
+                "mimic": 4.99788050979714,
+                "difference": -0.11787371913168602,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              }
+            },
+            "n_donors": 6,
+            "mean_difference": 0.12278864209053005,
+            "ratio_geometric_means_1_plus_normalized_counts": 1.088837486629887,
+            "mean_control": 2.977612606507147,
+            "mean_mimic": 3.100401248597677,
+            "median_difference": 0.13459019395881294,
+            "range_difference": [
+              -0.11787371913168602,
+              0.3713486259343458
+            ],
+            "sd_difference": 0.16368384933455454,
+            "interval": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "df": 5,
+              "se": 0.06682365166737642,
+              "bounds": [
+                -0.048987023076516076,
+                0.29456430725757615
+              ],
+              "magnitude": "excludes_material_mean_change"
+            },
+            "n_by_sign": {
+              "decrease": 1,
+              "zero": 0,
+              "increase": 5
+            },
+            "magnitude": "subthreshold",
+            "finite_archive": "NEGATIVE",
+            "biological_detectability": "detected",
+            "omitted_donors": []
+          },
+          "myogenic": {
+            "registered_genes": [
+              "MYOG",
+              "CKM",
+              "MYH1"
+            ],
+            "markers": {
+              "MYOG": {
+                "status": "measured",
+                "hgnc_id": "HGNC:7612",
+                "approved_symbol": "MYOG",
+                "ensembl_gene_id": "ENSG00000122180",
+                "counts_by_library": {
+                  "1001": 30082,
+                  "1002": 33046,
+                  "1003": 12811,
+                  "1004": 6703,
+                  "1005": 26884,
+                  "1006": 17627,
+                  "1007": 39360,
+                  "1008": 30058,
+                  "1009": 4921,
+                  "1010": 6191,
+                  "1011": 17193,
+                  "1012": 16211
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 9.417525664505078,
+                    "mimic": 9.450489871947774,
+                    "difference": 0.032964207442694585
+                  },
+                  "2": {
+                    "control": 8.08444744101385,
+                    "mimic": 7.172363031890461,
+                    "difference": -0.91208440912339
+                  },
+                  "3": {
+                    "control": 9.273925965598142,
+                    "mimic": 8.623524329613193,
+                    "difference": -0.6504016359849492
+                  },
+                  "4": {
+                    "control": 9.528015459316848,
+                    "mimic": 9.391715617566085,
+                    "difference": -0.1362998417507613
+                  },
+                  "5": {
+                    "control": 6.764050445525521,
+                    "mimic": 6.922248562197426,
+                    "difference": 0.1581981166719054
+                  },
+                  "6": {
+                    "control": 8.727689277498914,
+                    "mimic": 8.591141300236307,
+                    "difference": -0.1365479772626073
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.2740285900011846
+              },
+              "CKM": {
+                "status": "measured",
+                "hgnc_id": "HGNC:1994",
+                "approved_symbol": "CKM",
+                "ensembl_gene_id": "ENSG00000104879",
+                "counts_by_library": {
+                  "1001": 20281,
+                  "1002": 11635,
+                  "1003": 3369,
+                  "1004": 675,
+                  "1005": 8297,
+                  "1006": 2040,
+                  "1007": 13633,
+                  "1008": 5850,
+                  "1009": 1190,
+                  "1010": 561,
+                  "1011": 12544,
+                  "1012": 4838
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 8.84977313107005,
+                    "mimic": 7.948275031616578,
+                    "difference": -0.9014980994534719
+                  },
+                  "2": {
+                    "control": 6.172276531379304,
+                    "mimic": 3.9471793773395225,
+                    "difference": -2.2250971540397813
+                  },
+                  "3": {
+                    "control": 7.583051173891134,
+                    "mimic": 5.540060222351485,
+                    "difference": -2.0429909515396485
+                  },
+                  "4": {
+                    "control": 8.00207128673556,
+                    "mimic": 7.039335566388894,
+                    "difference": -0.9627357203466667
+                  },
+                  "5": {
+                    "control": 4.757088543526585,
+                    "mimic": 3.572842116097644,
+                    "difference": -1.1842464274289404
+                  },
+                  "6": {
+                    "control": 8.274126140712792,
+                    "mimic": 6.855418313842256,
+                    "difference": -1.4187078268705353
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -1.4558793632798408
+              },
+              "MYH1": {
+                "status": "measured",
+                "hgnc_id": "HGNC:7567",
+                "approved_symbol": "MYH1",
+                "ensembl_gene_id": "ENSG00000109061",
+                "counts_by_library": {
+                  "1001": 2546,
+                  "1002": 2119,
+                  "1003": 1515,
+                  "1004": 343,
+                  "1005": 626,
+                  "1006": 120,
+                  "1007": 1140,
+                  "1008": 320,
+                  "1009": 1133,
+                  "1010": 355,
+                  "1011": 3821,
+                  "1012": 1540
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 5.877567987996636,
+                    "mimic": 5.517255528783311,
+                    "difference": -0.36031245921332394
+                  },
+                  "2": {
+                    "control": 5.043549625230037,
+                    "mimic": 3.0583048372887536,
+                    "difference": -1.9852447879412838
+                  },
+                  "3": {
+                    "control": 3.944068664910477,
+                    "mimic": 1.8789921470071693,
+                    "difference": -2.065076517903308
+                  },
+                  "4": {
+                    "control": 4.482462123941427,
+                    "mimic": 3.025124296064427,
+                    "difference": -1.4573378278769997
+                  },
+                  "5": {
+                    "control": 4.688956403149221,
+                    "mimic": 2.981351504741431,
+                    "difference": -1.7076048984077898
+                  },
+                  "6": {
+                    "control": 6.569750861239395,
+                    "mimic": 5.230376132719948,
+                    "difference": -1.3393747285194482
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -1.4858252033103592
+              }
+            },
+            "unavailable_genes": [],
+            "status": "measured",
+            "donors": {
+              "1": {
+                "control": 8.048288927857255,
+                "mimic": 7.63867347744922,
+                "difference": -0.4096154504080338,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "2": {
+                "control": 6.433424532541064,
+                "mimic": 4.725949082172913,
+                "difference": -1.707475450368152,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "3": {
+                "control": 6.9336819347999175,
+                "mimic": 5.34752556632395,
+                "difference": -1.5861563684759685,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "4": {
+                "control": 7.337516289997946,
+                "mimic": 6.485391826673136,
+                "difference": -0.8521244633248091,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "5": {
+                "control": 5.403365130733775,
+                "mimic": 4.4921473943455,
+                "difference": -0.911217736388275,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "6": {
+                "control": 7.857188759817034,
+                "mimic": 6.892311915599504,
+                "difference": -0.9648768442175304,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              }
+            },
+            "n_donors": 6,
+            "mean_difference": -1.071911052197128,
+            "ratio_geometric_means_1_plus_normalized_counts": 0.47568846531982767,
+            "mean_control": 7.002244262624498,
+            "mean_mimic": 5.930333210427371,
+            "median_difference": -0.9380472903029027,
+            "range_difference": [
+              -1.707475450368152,
+              -0.4096154504080338
+            ],
+            "sd_difference": 0.4883872688262855,
+            "interval": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "df": 5,
+              "se": 0.19938326758264618,
+              "bounds": [
+                -1.584442058174893,
+                -0.559380046219363
+              ],
+              "magnitude": "supports_material_decrease"
+            },
+            "n_by_sign": {
+              "decrease": 6,
+              "zero": 0,
+              "increase": 0
+            },
+            "magnitude": "material_decrease",
+            "finite_archive": "POSITIVE",
+            "biological_detectability": "detected",
+            "omitted_donors": []
+          }
+        },
+        "normalization": {
+          "denominators": {
+            "1001": 44053918,
+            "1002": 47299783,
+            "1003": 47372338,
+            "1004": 46794427,
+            "1005": 43497681,
+            "1006": 44806545,
+            "1007": 53385743,
+            "1008": 44814545,
+            "1009": 45696777,
+            "1010": 51469742,
+            "1011": 40651919,
+            "1012": 42145012
+          },
+          "unit": "log2(1 + CPM)"
+        },
+        "H196A": {
+          "finite_archive": "NEGATIVE",
+          "magnitude": "subthreshold",
+          "mean_difference": 0.012571935024099874,
+          "population": "excludes_material_mean_change",
+          "interval": {
+            "status": "estimable",
+            "confidence": 0.95,
+            "df": 5,
+            "se": 0.025313974315719127,
+            "bounds": [
+              -0.052499707539651906,
+              0.07764357758785165
+            ],
+            "magnitude": "excludes_material_mean_change"
+          },
+          "biological_detectability": "detected"
+        },
+        "joint": {
+          "donors": {
+            "1": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": -0.05700242027072932
+              },
+              "cytokine": {
+                "label": "material_increase",
+                "difference": 0.3713486259343458
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -0.4096154504080338
+              }
+            },
+            "2": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": 0.10199299444936631
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": 0.025730289880283124
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -1.707475450368152
+              }
+            },
+            "3": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": -0.014351843632541106
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": 0.12308159514605593
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -1.5861563684759685
+              }
+            },
+            "4": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": -0.03454411791112923
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": 0.18834626794261147
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -0.8521244633248091
+              }
+            },
+            "5": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": 0.07108459536870046
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": 0.14609879277156995
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -0.911217736388275
+              }
+            },
+            "6": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": 0.008252402140932143
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": -0.11787371913168602
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -0.9648768442175304
+              }
+            }
+          },
+          "myogenic_rows_by_matrix_columns": {
+            "material_decrease": {
+              "material_decrease": 0,
+              "subthreshold": 6,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            },
+            "subthreshold": {
+              "material_decrease": 0,
+              "subthreshold": 0,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            },
+            "material_increase": {
+              "material_decrease": 0,
+              "subthreshold": 0,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            },
+            "undetected_both_arms": {
+              "material_decrease": 0,
+              "subthreshold": 0,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            },
+            "unavailable": {
+              "material_decrease": 0,
+              "subthreshold": 0,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            }
+          },
+          "material_myogenic_decrease_by_matrix": {
+            "material_decrease": 0,
+            "subthreshold": 6,
+            "material_increase": 0,
+            "undetected_both_arms": 0,
+            "unavailable": 0
+          }
+        }
+      },
+      "median_ratio": {
+        "status": "completed",
+        "panels": {
+          "matrix": {
+            "registered_genes": [
+              "SERPINE1",
+              "MMP1",
+              "MMP3",
+              "PLAU",
+              "PLAUR"
+            ],
+            "markers": {
+              "SERPINE1": {
+                "status": "measured",
+                "hgnc_id": "HGNC:8583",
+                "approved_symbol": "SERPINE1",
+                "ensembl_gene_id": "ENSG00000106366",
+                "counts_by_library": {
+                  "1001": 42484,
+                  "1002": 49485,
+                  "1003": 8296,
+                  "1004": 9717,
+                  "1005": 22040,
+                  "1006": 23336,
+                  "1007": 42164,
+                  "1008": 35099,
+                  "1009": 10837,
+                  "1010": 16440,
+                  "1011": 74349,
+                  "1012": 75452
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 10.035618136692548,
+                    "mimic": 10.113123354611536,
+                    "difference": 0.07750521791898812
+                  },
+                  "2": {
+                    "control": 7.399581042492066,
+                    "mimic": 7.666096856155276,
+                    "difference": 0.26651581366320976
+                  },
+                  "3": {
+                    "control": 8.92511853161415,
+                    "mimic": 8.98411760283262,
+                    "difference": 0.058999071218471144
+                  },
+                  "4": {
+                    "control": 9.624546790668592,
+                    "mimic": 9.584669741822637,
+                    "difference": -0.03987704884595544
+                  },
+                  "5": {
+                    "control": 7.7681580042914735,
+                    "mimic": 8.23683610675749,
+                    "difference": 0.4686781024660167
+                  },
+                  "6": {
+                    "control": 10.982797850673176,
+                    "mimic": 10.914627597127229,
+                    "difference": -0.06817025354594719
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.12727515047913052
+              },
+              "MMP1": {
+                "status": "measured",
+                "hgnc_id": "HGNC:7155",
+                "approved_symbol": "MMP1",
+                "ensembl_gene_id": "ENSG00000196611",
+                "counts_by_library": {
+                  "1001": 302,
+                  "1002": 311,
+                  "1003": 14,
+                  "1004": 33,
+                  "1005": 3381,
+                  "1006": 2308,
+                  "1007": 13782,
+                  "1008": 8900,
+                  "1009": 10,
+                  "1010": 16,
+                  "1011": 338,
+                  "1012": 533
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 3.0796348980249877,
+                    "mimic": 2.991719188755956,
+                    "difference": -0.0879157092690317
+                  },
+                  "2": {
+                    "control": 0.3598062732027071,
+                    "mimic": 0.7539278847249095,
+                    "difference": 0.3941216115222024
+                  },
+                  "3": {
+                    "control": 6.236803023934061,
+                    "mimic": 5.672001302707938,
+                    "difference": -0.5648017212261234
+                  },
+                  "4": {
+                    "control": 8.015079226271727,
+                    "mimic": 7.610637384969535,
+                    "difference": -0.40444184130219174
+                  },
+                  "5": {
+                    "control": 0.263318407051024,
+                    "mimic": 0.3703033957733985,
+                    "difference": 0.1069849887223745
+                  },
+                  "6": {
+                    "control": 3.349870075625854,
+                    "mimic": 3.8707521806517304,
+                    "difference": 0.5208821050258763
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.005861761087815609
+              },
+              "MMP3": {
+                "status": "measured",
+                "hgnc_id": "HGNC:7173",
+                "approved_symbol": "MMP3",
+                "ensembl_gene_id": "ENSG00000149968",
+                "counts_by_library": {
+                  "1001": 13,
+                  "1002": 16,
+                  "1003": 8,
+                  "1004": 10,
+                  "1005": 31,
+                  "1006": 88,
+                  "1007": 11,
+                  "1008": 23,
+                  "1009": 13,
+                  "1010": 31,
+                  "1011": 6,
+                  "1012": 8
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 0.4014860236807617,
+                    "mimic": 0.44124231704850286,
+                    "difference": 0.03975629336774117
+                  },
+                  "2": {
+                    "control": 0.21643522435666118,
+                    "mimic": 0.2726124646147214,
+                    "difference": 0.0561772402580602
+                  },
+                  "3": {
+                    "control": 0.7504468358178975,
+                    "mimic": 1.5389557744518967,
+                    "difference": 0.7885089386339992
+                  },
+                  "4": {
+                    "control": 0.26983887102147236,
+                    "mimic": 0.5873695977152513,
+                    "difference": 0.31753072669377896
+                  },
+                  "5": {
+                    "control": 0.3337753460404013,
+                    "mimic": 0.6479685704066828,
+                    "difference": 0.31419322436628144
+                  },
+                  "6": {
+                    "control": 0.21814247636750075,
+                    "mimic": 0.26850838418143874,
+                    "difference": 0.05036590781393799
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.26108872185563314
+              },
+              "PLAU": {
+                "status": "measured",
+                "hgnc_id": "HGNC:9052",
+                "approved_symbol": "PLAU",
+                "ensembl_gene_id": "ENSG00000122861",
+                "counts_by_library": {
+                  "1001": 20914,
+                  "1002": 20637,
+                  "1003": 30171,
+                  "1004": 28531,
+                  "1005": 19749,
+                  "1006": 18106,
+                  "1007": 32420,
+                  "1008": 24852,
+                  "1009": 27210,
+                  "1010": 24147,
+                  "1011": 9625,
+                  "1012": 6104
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 9.014584489761242,
+                    "mimic": 8.853185106506263,
+                    "difference": -0.16139938325497916
+                  },
+                  "2": {
+                    "control": 9.256047479859,
+                    "mimic": 9.215352711358642,
+                    "difference": -0.040694768500356915
+                  },
+                  "3": {
+                    "control": 8.767118161581163,
+                    "mimic": 8.618850870040564,
+                    "difference": -0.14826729154059848
+                  },
+                  "4": {
+                    "control": 9.245968353487772,
+                    "mimic": 9.087376271622054,
+                    "difference": -0.15859208186571827
+                  },
+                  "5": {
+                    "control": 9.092341799126649,
+                    "mimic": 8.789942583284267,
+                    "difference": -0.3023992158423816
+                  },
+                  "6": {
+                    "control": 8.038128895752406,
+                    "mimic": 7.295361526016449,
+                    "difference": -0.7427673697359571
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.2590200184566653
+              },
+              "PLAUR": {
+                "status": "measured",
+                "hgnc_id": "HGNC:9053",
+                "approved_symbol": "PLAUR",
+                "ensembl_gene_id": "ENSG00000011422",
+                "counts_by_library": {
+                  "1001": 1527,
+                  "1002": 1346,
+                  "1003": 1979,
+                  "1004": 1792,
+                  "1005": 2256,
+                  "1006": 2089,
+                  "1007": 2003,
+                  "1008": 1705,
+                  "1009": 1424,
+                  "1010": 1437,
+                  "1011": 1618,
+                  "1012": 1898
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 5.273874628018519,
+                    "mimic": 4.958733880613414,
+                    "difference": -0.31514074740510534
+                  },
+                  "2": {
+                    "control": 5.358955846372177,
+                    "mimic": 5.258232509710278,
+                    "difference": -0.1007233366618987
+                  },
+                  "3": {
+                    "control": 5.66262812177037,
+                    "mimic": 5.531133979972016,
+                    "difference": -0.1314941417983535
+                  },
+                  "4": {
+                    "control": 5.264957215861439,
+                    "mimic": 5.257421755542148,
+                    "difference": -0.007535460319290976
+                  },
+                  "5": {
+                    "control": 4.883310047836292,
+                    "mimic": 4.769843149326151,
+                    "difference": -0.1134668985101408
+                  },
+                  "6": {
+                    "control": 5.492462587235697,
+                    "mimic": 5.630297165178545,
+                    "difference": 0.13783457794284804
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.08842100112532354
+              }
+            },
+            "unavailable_genes": [],
+            "status": "measured",
+            "donors": {
+              "1": {
+                "control": 5.561039635235612,
+                "mimic": 5.471600769507135,
+                "difference": -0.08943886572847681,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "2": {
+                "control": 4.518165173256522,
+                "mimic": 4.6332444853127654,
+                "difference": 0.11507931205624367,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "3": {
+                "control": 6.068422934943528,
+                "mimic": 6.069011906001007,
+                "difference": 0.0005889710574793483,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "4": {
+                "control": 6.4840780914622,
+                "mimic": 6.4254949503343255,
+                "difference": -0.05858314112787433,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "5": {
+                "control": 4.468180720869168,
+                "mimic": 4.562978761109598,
+                "difference": 0.09479804024042959,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "6": {
+                "control": 5.616280377130927,
+                "mimic": 5.5959093706310785,
+                "difference": -0.020371006499848576,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              }
+            },
+            "n_donors": 6,
+            "mean_difference": 0.007012218332992148,
+            "ratio_geometric_means_1_plus_normalized_counts": 1.004872330755084,
+            "mean_control": 5.452694488816326,
+            "mean_mimic": 5.459706707149318,
+            "median_difference": -0.009891017721184614,
+            "range_difference": [
+              -0.08943886572847681,
+              0.11507931205624367
+            ],
+            "sd_difference": 0.08219672643237744,
+            "interval": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "df": 5,
+              "se": 0.033556673047743915,
+              "bounds": [
+                -0.07924795586792503,
+                0.09327239253390933
+              ],
+              "magnitude": "excludes_material_mean_change"
+            },
+            "n_by_sign": {
+              "decrease": 3,
+              "zero": 0,
+              "increase": 3
+            },
+            "magnitude": "subthreshold",
+            "finite_archive": "NEGATIVE",
+            "biological_detectability": "detected",
+            "omitted_donors": []
+          },
+          "cytokine": {
+            "registered_genes": [
+              "CCL2",
+              "CXCL1",
+              "CXCL2",
+              "CXCL3",
+              "CXCL6",
+              "IL6",
+              "CXCL8"
+            ],
+            "markers": {
+              "CCL2": {
+                "status": "measured",
+                "hgnc_id": "HGNC:10618",
+                "approved_symbol": "CCL2",
+                "ensembl_gene_id": "ENSG00000108691",
+                "counts_by_library": {
+                  "1001": 2073,
+                  "1002": 2014,
+                  "1003": 4172,
+                  "1004": 3066,
+                  "1005": 5063,
+                  "1006": 3954,
+                  "1007": 1668,
+                  "1008": 1517,
+                  "1009": 2240,
+                  "1010": 2405,
+                  "1011": 4640,
+                  "1012": 6954
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 5.70503969882835,
+                    "mimic": 5.524649155110217,
+                    "difference": -0.1803905437181328
+                  },
+                  "2": {
+                    "control": 6.41632571755004,
+                    "mimic": 6.017270517238428,
+                    "difference": -0.39905520031161235
+                  },
+                  "3": {
+                    "control": 6.812976273772224,
+                    "mimic": 6.436843142954609,
+                    "difference": -0.3761331308176157
+                  },
+                  "4": {
+                    "control": 5.008429992329547,
+                    "mimic": 5.0935377233316235,
+                    "difference": 0.08510773100207647
+                  },
+                  "5": {
+                    "control": 5.518941696873914,
+                    "mimic": 5.491376638149319,
+                    "difference": -0.027565058724595026
+                  },
+                  "6": {
+                    "control": 6.991351771841464,
+                    "mimic": 7.482326565226211,
+                    "difference": 0.4909747933847468
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.06784356819752209
+              },
+              "CXCL1": {
+                "status": "measured",
+                "hgnc_id": "HGNC:4602",
+                "approved_symbol": "CXCL1",
+                "ensembl_gene_id": "ENSG00000163739",
+                "counts_by_library": {
+                  "1001": 1477,
+                  "1002": 2090,
+                  "1003": 8,
+                  "1004": 9,
+                  "1005": 4010,
+                  "1006": 6294,
+                  "1007": 87,
+                  "1008": 121,
+                  "1009": 8,
+                  "1010": 3,
+                  "1011": 4550,
+                  "1012": 3519
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 5.22710616043299,
+                    "mimic": 5.576948352468675,
+                    "difference": 0.3498421920356858
+                  },
+                  "2": {
+                    "control": 0.21643522435666118,
+                    "mimic": 0.24755568004098524,
+                    "difference": 0.03112045568432406
+                  },
+                  "3": {
+                    "control": 6.4799514648073115,
+                    "mimic": 7.10130284255588,
+                    "difference": 0.6213513777485682
+                  },
+                  "4": {
+                    "control": 1.3932447065224023,
+                    "mimic": 1.8653694159429937,
+                    "difference": 0.47212470942059137
+                  },
+                  "5": {
+                    "control": 0.21435984483140344,
+                    "mimic": 0.07706127586014311,
+                    "difference": -0.13729856897126033
+                  },
+                  "6": {
+                    "control": 6.963317778763092,
+                    "mimic": 6.50750307901553,
+                    "difference": -0.4558146997475623
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.1468875776950578
+              },
+              "CXCL2": {
+                "status": "measured",
+                "hgnc_id": "HGNC:4603",
+                "approved_symbol": "CXCL2",
+                "ensembl_gene_id": "ENSG00000081041",
+                "counts_by_library": {
+                  "1001": 162,
+                  "1002": 298,
+                  "1003": 15,
+                  "1004": 12,
+                  "1005": 314,
+                  "1006": 343,
+                  "1007": 29,
+                  "1008": 30,
+                  "1009": 5,
+                  "1010": 10,
+                  "1011": 950,
+                  "1012": 902
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 2.321496889946593,
+                    "mimic": 2.9380076512400177,
+                    "difference": 0.6165107612934246
+                  },
+                  "2": {
+                    "control": 0.38237505124979165,
+                    "mimic": 0.3214570897232066,
+                    "difference": -0.060917961526585074
+                  },
+                  "3": {
+                    "control": 2.9838926240657546,
+                    "mimic": 3.0752670892691842,
+                    "difference": 0.09137446520342962
+                  },
+                  "4": {
+                    "control": 0.6250172342247734,
+                    "mimic": 0.7272156292656492,
+                    "difference": 0.1021983950408758
+                  },
+                  "5": {
+                    "control": 0.13765844043536102,
+                    "mimic": 0.24231640655799008,
+                    "difference": 0.10465796612262906
+                  },
+                  "6": {
+                    "control": 4.746609874164048,
+                    "mimic": 4.588824965511655,
+                    "difference": -0.1577849086523928
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.11600645291356354
+              },
+              "CXCL3": {
+                "status": "measured",
+                "hgnc_id": "HGNC:4604",
+                "approved_symbol": "CXCL3",
+                "ensembl_gene_id": "ENSG00000163734",
+                "counts_by_library": {
+                  "1001": 42,
+                  "1002": 78,
+                  "1003": 7,
+                  "1004": 6,
+                  "1005": 109,
+                  "1006": 88,
+                  "1007": 21,
+                  "1008": 8,
+                  "1009": 7,
+                  "1010": 6,
+                  "1011": 129,
+                  "1012": 99
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 1.0261978231294597,
+                    "mimic": 1.4563558971664041,
+                    "difference": 0.4301580740369444
+                  },
+                  "2": {
+                    "control": 0.19109108851212434,
+                    "mimic": 0.16966335089107712,
+                    "difference": -0.021427737621047216
+                  },
+                  "3": {
+                    "control": 1.765154234206065,
+                    "mimic": 1.5389557744518967,
+                    "difference": -0.2261984597541684
+                  },
+                  "4": {
+                    "control": 0.4778314480510101,
+                    "mimic": 0.2323958628473942,
+                    "difference": -0.24543558520361589
+                  },
+                  "5": {
+                    "control": 0.189243093864992,
+                    "mimic": 0.1502142194213715,
+                    "difference": -0.03902887444362049
+                  },
+                  "6": {
+                    "control": 2.172983682016351,
+                    "mimic": 1.820261478471854,
+                    "difference": -0.3527222035444968
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.07577579775500073
+              },
+              "CXCL6": {
+                "status": "measured",
+                "hgnc_id": "HGNC:10643",
+                "approved_symbol": "CXCL6",
+                "ensembl_gene_id": "ENSG00000124875",
+                "counts_by_library": {
+                  "1001": 1058,
+                  "1002": 1200,
+                  "1003": 2,
+                  "1004": 1,
+                  "1005": 1427,
+                  "1006": 1758,
+                  "1007": 84,
+                  "1008": 76,
+                  "1009": 0,
+                  "1010": 1,
+                  "1011": 888,
+                  "1012": 695
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 4.760950001866484,
+                    "mimic": 4.798723273049767,
+                    "difference": 0.03777327118328255
+                  },
+                  "2": {
+                    "control": 0.05722815192996594,
+                    "mimic": 0.029699288686937723,
+                    "difference": -0.02752886324302822
+                  },
+                  "3": {
+                    "control": 5.018297893558995,
+                    "mimic": 5.288118800415014,
+                    "difference": 0.2698209068560189
+                  },
+                  "4": {
+                    "control": 1.3621023662620988,
+                    "mimic": 1.411670634952564,
+                    "difference": 0.04956826869046527
+                  },
+                  "5": {
+                    "control": 0.0,
+                    "mimic": 0.02614712647942096,
+                    "difference": 0.02614712647942096
+                  },
+                  "6": {
+                    "control": 4.65298932611772,
+                    "mimic": 4.230456991771397,
+                    "difference": -0.4225323343463234
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.011125270730027328
+              },
+              "IL6": {
+                "status": "measured",
+                "hgnc_id": "HGNC:6018",
+                "approved_symbol": "IL6",
+                "ensembl_gene_id": "ENSG00000136244",
+                "counts_by_library": {
+                  "1001": 1296,
+                  "1002": 2196,
+                  "1003": 225,
+                  "1004": 270,
+                  "1005": 960,
+                  "1006": 1212,
+                  "1007": 528,
+                  "1008": 486,
+                  "1009": 130,
+                  "1010": 316,
+                  "1011": 2867,
+                  "1012": 2760
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 5.043871430131747,
+                    "mimic": 5.64686384719323,
+                    "difference": 0.6029924170614827
+                  },
+                  "2": {
+                    "control": 2.4730827941759124,
+                    "mimic": 2.7259198442053156,
+                    "difference": 0.25283705002940327
+                  },
+                  "3": {
+                    "control": 4.46791314296783,
+                    "mimic": 4.76811171649482,
+                    "difference": 0.3001985735269903
+                  },
+                  "4": {
+                    "control": 3.4425868355349434,
+                    "mimic": 3.5383078177237257,
+                    "difference": 0.09572098218878233
+                  },
+                  "5": {
+                    "control": 1.8492271749268177,
+                    "mimic": 2.7611441051551946,
+                    "difference": 0.9119169302283769
+                  },
+                  "6": {
+                    "control": 6.303763999470951,
+                    "mimic": 6.161359928805595,
+                    "difference": -0.1424040706653562
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.33687698039494657
+              },
+              "CXCL8": {
+                "status": "measured",
+                "hgnc_id": "HGNC:6025",
+                "approved_symbol": "CXCL8",
+                "ensembl_gene_id": "ENSG00000169429",
+                "counts_by_library": {
+                  "1001": 64,
+                  "1002": 123,
+                  "1003": 21,
+                  "1004": 46,
+                  "1005": 742,
+                  "1006": 944,
+                  "1007": 79,
+                  "1008": 130,
+                  "1009": 8,
+                  "1010": 21,
+                  "1011": 1093,
+                  "1012": 1129
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 1.3671790317173909,
+                    "mimic": 1.9070367991216914,
+                    "difference": 0.5398577674043006
+                  },
+                  "2": {
+                    "control": 0.5108407822538954,
+                    "mimic": 0.9684736192158652,
+                    "difference": 0.45763283696196977
+                  },
+                  "3": {
+                    "control": 4.1153255306526235,
+                    "mimic": 4.422534185247258,
+                    "difference": 0.30720865459463464
+                  },
+                  "4": {
+                    "control": 1.3086563412704917,
+                    "mimic": 1.9411981705186165,
+                    "difference": 0.6325418292481249
+                  },
+                  "5": {
+                    "control": 0.21435984483140344,
+                    "mimic": 0.468916740754671,
+                    "difference": 0.2545568959232676
+                  },
+                  "6": {
+                    "control": 4.941855645662128,
+                    "mimic": 4.900566437399675,
+                    "difference": -0.041289208262452526
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": 0.35841812931164085
+              }
+            },
+            "unavailable_genes": [],
+            "status": "measured",
+            "donors": {
+              "1": {
+                "control": 3.6359772908647163,
+                "mimic": 3.978369282192858,
+                "difference": 0.34239199132814147,
+                "detected": true,
+                "magnitude": "material_increase",
+                "joint_label": "material_increase"
+              },
+              "2": {
+                "control": 1.4639112585754843,
+                "mimic": 1.4971484842859737,
+                "difference": 0.03323722571048937,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "3": {
+                "control": 4.5205015948615435,
+                "mimic": 4.661590507341238,
+                "difference": 0.14108891247969435,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "4": {
+                "control": 1.9454098463136096,
+                "mimic": 2.1156707506546524,
+                "difference": 0.1702609043410428,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "5": {
+                "control": 1.1605414422519844,
+                "mimic": 1.3167395017683015,
+                "difference": 0.15619805951631704,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              },
+              "6": {
+                "control": 5.2532674397193935,
+                "mimic": 5.098757063743131,
+                "difference": -0.15451037597626271,
+                "detected": true,
+                "magnitude": "subthreshold",
+                "joint_label": "subthreshold"
+              }
+            },
+            "n_donors": 6,
+            "mean_difference": 0.11477778623323705,
+            "ratio_geometric_means_1_plus_normalized_counts": 1.0828082511411958,
+            "mean_control": 2.9966014787644553,
+            "mean_mimic": 3.1113792649976926,
+            "median_difference": 0.1486434859980057,
+            "range_difference": [
+              -0.15451037597626271,
+              0.34239199132814147
+            ],
+            "sd_difference": 0.16520259954110028,
+            "interval": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "df": 5,
+              "se": 0.06744367884284036,
+              "bounds": [
+                -0.05859170952865757,
+                0.2881472819951317
+              ],
+              "magnitude": "excludes_material_mean_change"
+            },
+            "n_by_sign": {
+              "decrease": 1,
+              "zero": 0,
+              "increase": 5
+            },
+            "magnitude": "subthreshold",
+            "finite_archive": "NEGATIVE",
+            "biological_detectability": "detected",
+            "omitted_donors": []
+          },
+          "myogenic": {
+            "registered_genes": [
+              "MYOG",
+              "CKM",
+              "MYH1"
+            ],
+            "markers": {
+              "MYOG": {
+                "status": "measured",
+                "hgnc_id": "HGNC:7612",
+                "approved_symbol": "MYOG",
+                "ensembl_gene_id": "ENSG00000122180",
+                "counts_by_library": {
+                  "1001": 30082,
+                  "1002": 33046,
+                  "1003": 12811,
+                  "1004": 6703,
+                  "1005": 26884,
+                  "1006": 17627,
+                  "1007": 39360,
+                  "1008": 30058,
+                  "1009": 4921,
+                  "1010": 6191,
+                  "1011": 17193,
+                  "1012": 16211
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 9.53816558585438,
+                    "mimic": 9.531255587903804,
+                    "difference": -0.006909997950575786
+                  },
+                  "2": {
+                    "control": 8.023461894236137,
+                    "mimic": 7.133583206733768,
+                    "difference": -0.8898786875023692
+                  },
+                  "3": {
+                    "control": 9.211207260583182,
+                    "mimic": 8.580269689227157,
+                    "difference": -0.630937571356025
+                  },
+                  "4": {
+                    "control": 9.525395469657916,
+                    "mimic": 9.361303905271434,
+                    "difference": -0.16409156438648154
+                  },
+                  "5": {
+                    "control": 6.637150246424998,
+                    "mimic": 6.8357655256311824,
+                    "difference": 0.1986152792061846
+                  },
+                  "6": {
+                    "control": 8.872673787190982,
+                    "mimic": 8.698770181688381,
+                    "difference": -0.1739036055026002
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -0.27785102458197786
+              },
+              "CKM": {
+                "status": "measured",
+                "hgnc_id": "HGNC:1994",
+                "approved_symbol": "CKM",
+                "ensembl_gene_id": "ENSG00000104879",
+                "counts_by_library": {
+                  "1001": 20281,
+                  "1002": 11635,
+                  "1003": 3369,
+                  "1004": 675,
+                  "1005": 8297,
+                  "1006": 2040,
+                  "1007": 13633,
+                  "1008": 5850,
+                  "1009": 1190,
+                  "1010": 561,
+                  "1011": 12544,
+                  "1012": 4838
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 8.970331321144918,
+                    "mimic": 8.028834681175926,
+                    "difference": -0.9414966399689924
+                  },
+                  "2": {
+                    "control": 6.111927462431483,
+                    "mimic": 3.9106893429858176,
+                    "difference": -2.2012381194456654
+                  },
+                  "3": {
+                    "control": 7.520563582821212,
+                    "mimic": 5.497639827129319,
+                    "difference": -2.0229237556918926
+                  },
+                  "4": {
+                    "control": 7.999457983033186,
+                    "mimic": 7.00911202205836,
+                    "difference": -0.9903459609748264
+                  },
+                  "5": {
+                    "control": 4.633902747510803,
+                    "mimic": 3.493154318048225,
+                    "difference": -1.1407484294625783
+                  },
+                  "6": {
+                    "control": 8.418990161276719,
+                    "mimic": 6.962418698515433,
+                    "difference": -1.4565714627612865
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -1.4588873947175403
+              },
+              "MYH1": {
+                "status": "measured",
+                "hgnc_id": "HGNC:7567",
+                "approved_symbol": "MYH1",
+                "ensembl_gene_id": "ENSG00000109061",
+                "counts_by_library": {
+                  "1001": 2546,
+                  "1002": 2119,
+                  "1003": 1515,
+                  "1004": 343,
+                  "1005": 626,
+                  "1006": 120,
+                  "1007": 1140,
+                  "1008": 320,
+                  "1009": 1133,
+                  "1010": 355,
+                  "1011": 3821,
+                  "1012": 1540
+                },
+                "paired_levels": {
+                  "1": {
+                    "control": 5.996404888750113,
+                    "mimic": 5.596415307792682,
+                    "difference": -0.3999895809574303
+                  },
+                  "2": {
+                    "control": 4.984228525099551,
+                    "mimic": 3.0239952358822055,
+                    "difference": -1.9602332892173457
+                  },
+                  "3": {
+                    "control": 3.8854120039520863,
+                    "mimic": 1.8475456402675827,
+                    "difference": -2.0378663636845036
+                  },
+                  "4": {
+                    "control": 4.479956042978115,
+                    "mimic": 2.9984430511255526,
+                    "difference": -1.4815129918525622
+                  },
+                  "5": {
+                    "control": 4.566009393371599,
+                    "mimic": 2.9054681981403623,
+                    "difference": -1.6605411952312363
+                  },
+                  "6": {
+                    "control": 6.713605562859557,
+                    "mimic": 5.33550261738385,
+                    "difference": -1.3781029454757068
+                  }
+                },
+                "all_zero": false,
+                "mean_difference": -1.486374394403131
+              }
+            },
+            "unavailable_genes": [],
+            "status": "measured",
+            "donors": {
+              "1": {
+                "control": 8.168300598583137,
+                "mimic": 7.718835192290804,
+                "difference": -0.4494654062923331,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "2": {
+                "control": 6.373205960589057,
+                "mimic": 4.689422595200597,
+                "difference": -1.68378336538846,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "3": {
+                "control": 6.87239428245216,
+                "mimic": 5.308485052208019,
+                "difference": -1.5639092302441409,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "4": {
+                "control": 7.334936498556406,
+                "mimic": 6.456286326151782,
+                "difference": -0.8786501724046234,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "5": {
+                "control": 5.279020795769133,
+                "mimic": 4.41146268060659,
+                "difference": -0.8675581151625433,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              },
+              "6": {
+                "control": 8.001756503775752,
+                "mimic": 6.998897165862554,
+                "difference": -1.0028593379131978,
+                "detected": true,
+                "magnitude": "material_decrease",
+                "joint_label": "material_decrease"
+              }
+            },
+            "n_donors": 6,
+            "mean_difference": -1.074370937900883,
+            "ratio_geometric_means_1_plus_normalized_counts": 0.47487807767143203,
+            "mean_control": 7.004935773287607,
+            "mean_mimic": 5.930564835386725,
+            "median_difference": -0.9407547551589106,
+            "range_difference": [
+              -1.68378336538846,
+              -0.4494654062923331
+            ],
+            "sd_difference": 0.46641831878901563,
+            "interval": {
+              "status": "estimable",
+              "confidence": 0.95,
+              "df": 5,
+              "se": 0.19041448128664473,
+              "bounds": [
+                -1.5638469447384429,
+                -0.5848949310633231
+              ],
+              "magnitude": "supports_material_decrease"
+            },
+            "n_by_sign": {
+              "decrease": 6,
+              "zero": 0,
+              "increase": 0
+            },
+            "magnitude": "material_decrease",
+            "finite_archive": "POSITIVE",
+            "biological_detectability": "detected",
+            "omitted_donors": []
+          }
+        },
+        "normalization": {
+          "eligible_genes": 20082,
+          "geometric_mean_library_total": 45871182.933659755,
+          "medians": {
+            "1001": 0.8911640358578075,
+            "1002": 0.9836775689398143,
+            "1003": 1.087158861172163,
+            "1004": 1.0575258681859294,
+            "1005": 0.9993506594264124,
+            "1006": 1.0156319799598599,
+            "1007": 1.1764011027797827,
+            "1008": 1.0067647212686177,
+            "1009": 1.0984939379877305,
+            "1010": 1.2026782529320217,
+            "1011": 0.8084972780035473,
+            "1012": 0.8602127328761084
+          },
+          "centered_factors": {
+            "1001": 0.8832371879510338,
+            "1002": 0.9749278189896997,
+            "1003": 1.0774886516526352,
+            "1004": 1.0481192422705115,
+            "1005": 0.9904614983246833,
+            "1006": 1.0065979975386015,
+            "1007": 1.165937089148308,
+            "1008": 0.9978096125542945,
+            "1009": 1.0887229036746595,
+            "1010": 1.1919805057068436,
+            "1011": 0.8013057456953504,
+            "1012": 0.8525611948577284
+          },
+          "effective_denominators": {
+            "1001": 40515134.6223131,
+            "1002": 44721092.33199044,
+            "1003": 49425679.04890042,
+            "1004": 48078469.49847948,
+            "1005": 45433640.57839829,
+            "1006": 46173840.88574878,
+            "1007": 53482913.5054608,
+            "1008": 45770707.2704422,
+            "1009": 49941007.478525534,
+            "1010": 54677555.830634885,
+            "1011": 36756842.44658406,
+            "1012": 39107990.5314584
+          }
+        },
+        "H196A": {
+          "finite_archive": "NEGATIVE",
+          "magnitude": "subthreshold",
+          "mean_difference": 0.007012218332992148,
+          "population": "excludes_material_mean_change",
+          "interval": {
+            "status": "estimable",
+            "confidence": 0.95,
+            "df": 5,
+            "se": 0.033556673047743915,
+            "bounds": [
+              -0.07924795586792503,
+              0.09327239253390933
+            ],
+            "magnitude": "excludes_material_mean_change"
+          },
+          "biological_detectability": "detected"
+        },
+        "joint": {
+          "donors": {
+            "1": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": -0.08943886572847681
+              },
+              "cytokine": {
+                "label": "material_increase",
+                "difference": 0.34239199132814147
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -0.4494654062923331
+              }
+            },
+            "2": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": 0.11507931205624367
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": 0.03323722571048937
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -1.68378336538846
+              }
+            },
+            "3": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": 0.0005889710574793483
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": 0.14108891247969435
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -1.5639092302441409
+              }
+            },
+            "4": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": -0.05858314112787433
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": 0.1702609043410428
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -0.8786501724046234
+              }
+            },
+            "5": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": 0.09479804024042959
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": 0.15619805951631704
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -0.8675581151625433
+              }
+            },
+            "6": {
+              "matrix": {
+                "label": "subthreshold",
+                "difference": -0.020371006499848576
+              },
+              "cytokine": {
+                "label": "subthreshold",
+                "difference": -0.15451037597626271
+              },
+              "myogenic": {
+                "label": "material_decrease",
+                "difference": -1.0028593379131978
+              }
+            }
+          },
+          "myogenic_rows_by_matrix_columns": {
+            "material_decrease": {
+              "material_decrease": 0,
+              "subthreshold": 6,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            },
+            "subthreshold": {
+              "material_decrease": 0,
+              "subthreshold": 0,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            },
+            "material_increase": {
+              "material_decrease": 0,
+              "subthreshold": 0,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            },
+            "undetected_both_arms": {
+              "material_decrease": 0,
+              "subthreshold": 0,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            },
+            "unavailable": {
+              "material_decrease": 0,
+              "subthreshold": 0,
+              "material_increase": 0,
+              "undetected_both_arms": 0,
+              "unavailable": 0
+            }
+          },
+          "material_myogenic_decrease_by_matrix": {
+            "material_decrease": 0,
+            "subthreshold": 6,
+            "material_increase": 0,
+            "undetected_both_arms": 0,
+            "unavailable": 0
+          }
+        }
+      }
+    },
+    "errors": {},
+    "design": {
+      "experiments": [
+        {
+          "id": "exp_196_yu",
+          "hypothesis": "H196A",
+          "decision": "abs(mean paired matrix difference) >= log2(1.25)"
+        }
+      ],
+      "pursuit": "G3CK",
+      "registration": "experiments/batch_196/brief.md",
+      "unit": "donor",
+      "pairs_control_then_mimic": [
+        [
+          1001,
+          1002
+        ],
+        [
+          1003,
+          1004
+        ],
+        [
+          1005,
+          1006
+        ],
+        [
+          1007,
+          1008
+        ],
+        [
+          1009,
+          1010
+        ],
+        [
+          1011,
+          1012
+        ]
+      ],
+      "input_dir": "experiments/batch_196/storage/input",
+      "counts": {
+        "file": "GSE327356_counts_human.csv.gz",
+        "sha256": "cfc62c8b5678c16a3d21d98c11f66edb6a421d595e5ad461ca77725d30edf42a"
+      },
+      "metadata": {
+        "file": "GSE327356_family.soft.gz",
+        "sha256": "3cc1846945383f55c2341d363e569be29b2c081221b2988fd16be671ac097f32"
+      },
+      "symbol_map": {
+        "file": "hgnc_complete_set.txt",
+        "sha256": "93072525b78fe9af096a1ce20faf94aaa2f82344ee45bf690bd7111cf8937d6f"
+      },
+      "panels": {
+        "matrix": [
+          "SERPINE1",
+          "MMP1",
+          "MMP3",
+          "PLAU",
+          "PLAUR"
+        ],
+        "cytokine": [
+          "CCL2",
+          "CXCL1",
+          "CXCL2",
+          "CXCL3",
+          "CXCL6",
+          "IL6",
+          "CXCL8"
+        ],
+        "myogenic": [
+          "MYOG",
+          "CKM",
+          "MYH1"
+        ]
+      },
+      "primary": "matrix",
+      "scale": "log2(1 + CPM), total counts over all deposited human feature rows",
+      "delta": "log2(1.25)",
+      "confidence": 0.95,
+      "power_reference": {
+        "alpha": 0.05,
+        "target": 0.8,
+        "df": 5,
+        "model": "exact noncentral paired t against zero"
+      },
+      "deterministic": true,
+      "seeds": []
+    },
+    "library_qc": {
+      "features": 62710,
+      "expected_features": 62710,
+      "unique_features": 62710,
+      "duplicate_features": [],
+      "positive_in_every_library": 20082,
+      "libraries": {
+        "1001": {
+          "total": 44053918,
+          "nonzero_features": 26743,
+          "largest_gene_fraction": 0.040082882071919235,
+          "top_ten_gene_fraction": 0.1424208398444833
+        },
+        "1002": {
+          "total": 47299783,
+          "nonzero_features": 27392,
+          "largest_gene_fraction": 0.0406326177014385,
+          "top_ten_gene_fraction": 0.1335169127520099
+        },
+        "1003": {
+          "total": 47372338,
+          "nonzero_features": 26933,
+          "largest_gene_fraction": 0.034930659322746534,
+          "top_ten_gene_fraction": 0.1169088382338233
+        },
+        "1004": {
+          "total": 46794427,
+          "nonzero_features": 27315,
+          "largest_gene_fraction": 0.03477486752856275,
+          "top_ten_gene_fraction": 0.12439994189906417
+        },
+        "1005": {
+          "total": 43497681,
+          "nonzero_features": 27746,
+          "largest_gene_fraction": 0.0381621263901402,
+          "top_ten_gene_fraction": 0.11854802098530264
+        },
+        "1006": {
+          "total": 44806545,
+          "nonzero_features": 28002,
+          "largest_gene_fraction": 0.042728333550377515,
+          "top_ten_gene_fraction": 0.12576095746726287
+        },
+        "1007": {
+          "total": 53385743,
+          "nonzero_features": 27849,
+          "largest_gene_fraction": 0.03412695782842247,
+          "top_ten_gene_fraction": 0.11200366734616768
+        },
+        "1008": {
+          "total": 44814545,
+          "nonzero_features": 27356,
+          "largest_gene_fraction": 0.031102536018161066,
+          "top_ten_gene_fraction": 0.11086039141979462
+        },
+        "1009": {
+          "total": 45696777,
+          "nonzero_features": 27504,
+          "largest_gene_fraction": 0.041470670896549225,
+          "top_ten_gene_fraction": 0.10276923906471566
+        },
+        "1010": {
+          "total": 51469742,
+          "nonzero_features": 27912,
+          "largest_gene_fraction": 0.04126251497433191,
+          "top_ten_gene_fraction": 0.1047567908927929
+        },
+        "1011": {
+          "total": 40651919,
+          "nonzero_features": 26751,
+          "largest_gene_fraction": 0.05180641041816501,
+          "top_ten_gene_fraction": 0.152219431510724
+        },
+        "1012": {
+          "total": 42145012,
+          "nonzero_features": 27227,
+          "largest_gene_fraction": 0.041645402782184524,
+          "top_ten_gene_fraction": 0.12517125395527234
+        }
+      }
+    },
+    "design_precision": {
+      "n_donors": 6,
+      "df": 5,
+      "alpha_two_sided": 0.05,
+      "target_power": 0.8,
+      "t_critical": 2.5705818356363146,
+      "ci_halfwidth_per_paired_sd": 1.0494356398959843,
+      "sd_at_halfwidth_delta": 0.30676306640326273,
+      "minimum_detectable_dz": 1.4345447820405852,
+      "power_at_solved_dz": 0.8000000000000966,
+      "largest_sd_for_delta_at_target": 0.2244113247056895,
+      "scope": "Two-sided paired-t test against zero under normal differences; margin clearance is unmeasured."
+    },
+    "marker_mapping": {
+      "SERPINE1": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:8583",
+            "symbol": "SERPINE1",
+            "ensembl_gene_id": "ENSG00000106366"
+          }
+        ],
+        "hgnc_id": "HGNC:8583",
+        "symbol": "SERPINE1",
+        "ensembl_gene_id": "ENSG00000106366",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "MMP1": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:7155",
+            "symbol": "MMP1",
+            "ensembl_gene_id": "ENSG00000196611"
+          }
+        ],
+        "hgnc_id": "HGNC:7155",
+        "symbol": "MMP1",
+        "ensembl_gene_id": "ENSG00000196611",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "MMP3": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:7173",
+            "symbol": "MMP3",
+            "ensembl_gene_id": "ENSG00000149968"
+          }
+        ],
+        "hgnc_id": "HGNC:7173",
+        "symbol": "MMP3",
+        "ensembl_gene_id": "ENSG00000149968",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "PLAU": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:9052",
+            "symbol": "PLAU",
+            "ensembl_gene_id": "ENSG00000122861"
+          }
+        ],
+        "hgnc_id": "HGNC:9052",
+        "symbol": "PLAU",
+        "ensembl_gene_id": "ENSG00000122861",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "PLAUR": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:9053",
+            "symbol": "PLAUR",
+            "ensembl_gene_id": "ENSG00000011422"
+          }
+        ],
+        "hgnc_id": "HGNC:9053",
+        "symbol": "PLAUR",
+        "ensembl_gene_id": "ENSG00000011422",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "CCL2": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:10618",
+            "symbol": "CCL2",
+            "ensembl_gene_id": "ENSG00000108691"
+          }
+        ],
+        "hgnc_id": "HGNC:10618",
+        "symbol": "CCL2",
+        "ensembl_gene_id": "ENSG00000108691",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "CXCL1": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:4602",
+            "symbol": "CXCL1",
+            "ensembl_gene_id": "ENSG00000163739"
+          }
+        ],
+        "hgnc_id": "HGNC:4602",
+        "symbol": "CXCL1",
+        "ensembl_gene_id": "ENSG00000163739",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "CXCL2": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:4603",
+            "symbol": "CXCL2",
+            "ensembl_gene_id": "ENSG00000081041"
+          }
+        ],
+        "hgnc_id": "HGNC:4603",
+        "symbol": "CXCL2",
+        "ensembl_gene_id": "ENSG00000081041",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "CXCL3": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:4604",
+            "symbol": "CXCL3",
+            "ensembl_gene_id": "ENSG00000163734"
+          }
+        ],
+        "hgnc_id": "HGNC:4604",
+        "symbol": "CXCL3",
+        "ensembl_gene_id": "ENSG00000163734",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "CXCL6": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:10643",
+            "symbol": "CXCL6",
+            "ensembl_gene_id": "ENSG00000124875"
+          }
+        ],
+        "hgnc_id": "HGNC:10643",
+        "symbol": "CXCL6",
+        "ensembl_gene_id": "ENSG00000124875",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "IL6": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:6018",
+            "symbol": "IL6",
+            "ensembl_gene_id": "ENSG00000136244"
+          }
+        ],
+        "hgnc_id": "HGNC:6018",
+        "symbol": "IL6",
+        "ensembl_gene_id": "ENSG00000136244",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "CXCL8": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:6025",
+            "symbol": "CXCL8",
+            "ensembl_gene_id": "ENSG00000169429"
+          }
+        ],
+        "hgnc_id": "HGNC:6025",
+        "symbol": "CXCL8",
+        "ensembl_gene_id": "ENSG00000169429",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "MYOG": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:7612",
+            "symbol": "MYOG",
+            "ensembl_gene_id": "ENSG00000122180"
+          }
+        ],
+        "hgnc_id": "HGNC:7612",
+        "symbol": "MYOG",
+        "ensembl_gene_id": "ENSG00000122180",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "CKM": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:1994",
+            "symbol": "CKM",
+            "ensembl_gene_id": "ENSG00000104879"
+          }
+        ],
+        "hgnc_id": "HGNC:1994",
+        "symbol": "CKM",
+        "ensembl_gene_id": "ENSG00000104879",
+        "deposited_rows": 1,
+        "status": "verified"
+      },
+      "MYH1": {
+        "lookup": "approved symbol",
+        "candidates": [
+          {
+            "hgnc_id": "HGNC:7567",
+            "symbol": "MYH1",
+            "ensembl_gene_id": "ENSG00000109061"
+          }
+        ],
+        "hgnc_id": "HGNC:7567",
+        "symbol": "MYH1",
+        "ensembl_gene_id": "ENSG00000109061",
+        "deposited_rows": 1,
+        "status": "verified"
+      }
+    },
+    "verified_pairs": {
+      "1": {
+        "control": {
+          "column": "1001",
+          "library": "P29458_1001",
+          "gsm": "GSM9654277",
+          "biosample": "SAMN57163409"
+        },
+        "mimic": {
+          "column": "1002",
+          "library": "P29458_1002",
+          "gsm": "GSM9654278",
+          "biosample": "SAMN57163408"
+        }
+      },
+      "2": {
+        "control": {
+          "column": "1003",
+          "library": "P29458_1003",
+          "gsm": "GSM9654279",
+          "biosample": "SAMN57163407"
+        },
+        "mimic": {
+          "column": "1004",
+          "library": "P29458_1004",
+          "gsm": "GSM9654280",
+          "biosample": "SAMN57163406"
+        }
+      },
+      "3": {
+        "control": {
+          "column": "1005",
+          "library": "P29458_1005",
+          "gsm": "GSM9654281",
+          "biosample": "SAMN57163405"
+        },
+        "mimic": {
+          "column": "1006",
+          "library": "P29458_1006",
+          "gsm": "GSM9654282",
+          "biosample": "SAMN57163404"
+        }
+      },
+      "4": {
+        "control": {
+          "column": "1007",
+          "library": "P29458_1007",
+          "gsm": "GSM9654283",
+          "biosample": "SAMN57163403"
+        },
+        "mimic": {
+          "column": "1008",
+          "library": "P29458_1008",
+          "gsm": "GSM9654284",
+          "biosample": "SAMN57163402"
+        }
+      },
+      "5": {
+        "control": {
+          "column": "1009",
+          "library": "P29458_1009",
+          "gsm": "GSM9654285",
+          "biosample": "SAMN57163401"
+        },
+        "mimic": {
+          "column": "1010",
+          "library": "P29458_1010",
+          "gsm": "GSM9654286",
+          "biosample": "SAMN57163400"
+        }
+      },
+      "6": {
+        "control": {
+          "column": "1011",
+          "library": "P29458_1011",
+          "gsm": "GSM9654287",
+          "biosample": "SAMN57163399"
+        },
+        "mimic": {
+          "column": "1012",
+          "library": "P29458_1012",
+          "gsm": "GSM9654288",
+          "biosample": "SAMN57163398"
+        }
+      }
+    },
+    "qc_checkpoint": {
+      "status": "completed",
+      "utc": "2026-12-04T09:17:20.815060+00:00",
+      "sha256": "1186e20046536b5037ae22f1dd95370a3ac85d112ee40415612b2a489dfe0c00"
+    },
+    "normalization_comparison": {
+      "matrix": {
+        "status": "measured",
+        "change_in_mean": -0.005559716691107726,
+        "mean_sign_changed": false,
+        "practical_class_changed": false,
+        "finite_decision_changed": false,
+        "conditional_decision_changed": false,
+        "heterogeneity": {
+          "sd_difference": {
+            "total_cpm": 0.06200632043543081,
+            "median_ratio": 0.08219672643237744
+          },
+          "median_difference": {
+            "total_cpm": -0.0030497207458044812,
+            "median_ratio": -0.009891017721184614
+          },
+          "range_difference": {
+            "total_cpm": [
+              -0.05700242027072932,
+              0.10199299444936631
+            ],
+            "median_ratio": [
+              -0.08943886572847681,
+              0.11507931205624367
+            ]
+          },
+          "n_by_sign": {
+            "total_cpm": {
+              "decrease": 3,
+              "zero": 0,
+              "increase": 3
+            },
+            "median_ratio": {
+              "decrease": 3,
+              "zero": 0,
+              "increase": 3
+            }
+          }
+        },
+        "donors": {
+          "1": {
+            "change_in_difference": -0.032436445457747494,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "2": {
+            "change_in_difference": 0.013086317606877354,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "3": {
+            "change_in_difference": 0.014940814690020454,
+            "sign_changed": true,
+            "label_changed": false
+          },
+          "4": {
+            "change_in_difference": -0.0240390232167451,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "5": {
+            "change_in_difference": 0.023713444871729134,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "6": {
+            "change_in_difference": -0.02862340864078072,
+            "sign_changed": true,
+            "label_changed": false
+          }
+        }
+      },
+      "cytokine": {
+        "status": "measured",
+        "change_in_mean": -0.008010855857292998,
+        "mean_sign_changed": false,
+        "practical_class_changed": false,
+        "finite_decision_changed": false,
+        "conditional_decision_changed": false,
+        "heterogeneity": {
+          "sd_difference": {
+            "total_cpm": 0.16368384933455454,
+            "median_ratio": 0.16520259954110028
+          },
+          "median_difference": {
+            "total_cpm": 0.13459019395881294,
+            "median_ratio": 0.1486434859980057
+          },
+          "range_difference": {
+            "total_cpm": [
+              -0.11787371913168602,
+              0.3713486259343458
+            ],
+            "median_ratio": [
+              -0.15451037597626271,
+              0.34239199132814147
+            ]
+          },
+          "n_by_sign": {
+            "total_cpm": {
+              "decrease": 1,
+              "zero": 0,
+              "increase": 5
+            },
+            "median_ratio": {
+              "decrease": 1,
+              "zero": 0,
+              "increase": 5
+            }
+          }
+        },
+        "donors": {
+          "1": {
+            "change_in_difference": -0.028956634606204346,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "2": {
+            "change_in_difference": 0.007506935830206247,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "3": {
+            "change_in_difference": 0.018007317333638417,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "4": {
+            "change_in_difference": -0.018085363601568677,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "5": {
+            "change_in_difference": 0.010099266744747093,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "6": {
+            "change_in_difference": -0.03663665684457669,
+            "sign_changed": false,
+            "label_changed": false
+          }
+        }
+      },
+      "myogenic": {
+        "status": "measured",
+        "change_in_mean": -0.0024598857037549937,
+        "mean_sign_changed": false,
+        "practical_class_changed": false,
+        "finite_decision_changed": false,
+        "conditional_decision_changed": false,
+        "heterogeneity": {
+          "sd_difference": {
+            "total_cpm": 0.4883872688262855,
+            "median_ratio": 0.46641831878901563
+          },
+          "median_difference": {
+            "total_cpm": -0.9380472903029027,
+            "median_ratio": -0.9407547551589106
+          },
+          "range_difference": {
+            "total_cpm": [
+              -1.707475450368152,
+              -0.4096154504080338
+            ],
+            "median_ratio": [
+              -1.68378336538846,
+              -0.4494654062923331
+            ]
+          },
+          "n_by_sign": {
+            "total_cpm": {
+              "decrease": 6,
+              "zero": 0,
+              "increase": 0
+            },
+            "median_ratio": {
+              "decrease": 6,
+              "zero": 0,
+              "increase": 0
+            }
+          }
+        },
+        "donors": {
+          "1": {
+            "change_in_difference": -0.03984995588429929,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "2": {
+            "change_in_difference": 0.023692084979691996,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "3": {
+            "change_in_difference": 0.022247138231827668,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "4": {
+            "change_in_difference": -0.02652570907981433,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "5": {
+            "change_in_difference": 0.04365962122573164,
+            "sign_changed": false,
+            "label_changed": false
+          },
+          "6": {
+            "change_in_difference": -0.03798249369566742,
+            "sign_changed": false,
+            "label_changed": false
+          }
+        }
+      }
+    },
+    "decision": {
+      "finite_archive": "NEGATIVE",
+      "magnitude": "subthreshold",
+      "mean_difference": 0.012571935024099874,
+      "population": "excludes_material_mean_change",
+      "interval": {
+        "status": "estimable",
+        "confidence": 0.95,
+        "df": 5,
+        "se": 0.025313974315719127,
+        "bounds": [
+          -0.052499707539651906,
+          0.07764357758785165
+        ],
+        "magnitude": "excludes_material_mean_change"
+      },
+      "biological_detectability": "detected"
+    },
+    "sensitivity_decision": {
+      "finite_archive": "NEGATIVE",
+      "magnitude": "subthreshold",
+      "mean_difference": 0.007012218332992148,
+      "population": "excludes_material_mean_change",
+      "interval": {
+        "status": "estimable",
+        "confidence": 0.95,
+        "df": 5,
+        "se": 0.033556673047743915,
+        "bounds": [
+          -0.07924795586792503,
+          0.09327239253390933
+        ],
+        "magnitude": "excludes_material_mean_change"
+      },
+      "biological_detectability": "detected"
+    },
+    "finished_utc": "2026-12-04T09:17:20.893530+00:00"
+  }
+}

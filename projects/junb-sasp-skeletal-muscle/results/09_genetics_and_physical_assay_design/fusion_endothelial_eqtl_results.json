@@ -1,0 +1,1269 @@
+{
+  "exp_147_fusion_eqtl": {
+    "status": "completed",
+    "mode": "production",
+    "input_sha256": {
+      "data/runs/iteration_080/sources/gene": "d7c3f0a373a28de1a9221ee613e3a9dfd2cb736cee7bfa06d220007472f8e025",
+      "data/runs/iteration_147/sources/CEBPB-ensembl.json": "4c77b93526f3a4cf362ad51da51a9dddbeecfaf75e23bfcca9b8063916af0565",
+      "data/runs/iteration_146/sources/eqtl_permute.tar.gz": "ad47efc3dae71c33136e08705fe1ffd618293435d14506f57f5360ffef726b90",
+      "data/runs/iteration_076/experiments/batch_076/supplementary_tables.xlsx": "3727dc3f7ba779638a2e1b5d46f640a4fbedd6c53ebe2b50f94634713555bc6c",
+      "data/runs/iteration_080/sources/r7.tsv": "70b0b6eac8a607568d11b3f2d8ad6cf6e9bb430ffafa4883627797d8967785ea",
+      "data/runs/iteration_080/sources/QTD000281.chr19.11790000-13795000.tsv.gz": "58da00d6a027b4da2f0dad6dccdf5acc0c3ac9b02bb615e4e76133ac26055b3d",
+      "data/runs/iteration_147/sources/QTD000281.chr20.48500000-52000000.tsv.gz": "710c16d6003689ea902ea78207747c8a269401d527aac34597ae07f708f326d4",
+      "data/runs/iteration_079/sources/gtex_junb_muscle_v8.json": "cd8ff86d51eec6c960745147bdb0a7fed3c226158af1ff5426f3b8d92795bc5c"
+    },
+    "units": "source-normalized expression per additional ALT dosage",
+    "sampling": "One deterministic census. Donors supply pseudobulks. Compartments overlap. Specific variant regression N is unknown. Bulk AN and ma_samples are diagnostics.",
+    "interval_scope": "FUSION intervals are nominal after lead selection or an approximate within-locus sensitivity. Bulk two-gene intervals are descriptive at FUSION-selected loci. Both GTEx products reuse participants.",
+    "annotations": {
+      "JUNB": {
+        "display_name": "JUNB",
+        "id": "ENSG00000171223",
+        "seq_region_name": "19",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "start": 12791486,
+        "end": 12793315
+      },
+      "CEBPB": {
+        "display_name": "CEBPB",
+        "id": "ENSG00000172216",
+        "seq_region_name": "20",
+        "assembly_name": "GRCh38",
+        "strand": 1,
+        "start": 50190734,
+        "end": 50192690
+      }
+    },
+    "fusion": {
+      "Endothelial": {
+        "status": "read",
+        "member": "eqtl_permute/Endothelial.permute.tsv",
+        "total_rows": 11494,
+        "distinct_features": 11494,
+        "unnamed_features": 0,
+        "duplicate_feature_names": 0,
+        "duplicates": {},
+        "valid_q": 11494,
+        "missing_q": 0,
+        "invalid_q": 0,
+        "q_le": 199,
+        "q_lt": 199,
+        "q_equal": 0,
+        "targets": {
+          "JUNB": {
+            "source_rows": [
+              {
+                "variant": "chr19:12892623:T:C",
+                "effect_allele": "C",
+                "other_allele": "T",
+                "feature": "JUNB",
+                "featureCoordinates_tss": "chr19:12791487",
+                "p-value": "0.00617272",
+                "beta": "0.479399",
+                "se": "0.173724",
+                "snp": "rs138646475",
+                "strand": "+",
+                "n_variants_tested": "449",
+                "distance_var_pheno": "101136.0",
+                "n_effective_tests": "28.1838",
+                "p_beta": "0.300443",
+                "qvalue": "0.7011728603119247"
+              }
+            ],
+            "allele_key": [
+              "19",
+              12892623,
+              "T",
+              "C"
+            ],
+            "beta_alt": 0.479399,
+            "q": 0.7011728603119247,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.173724,
+            "nominal_p": 0.00617272,
+            "p_beta": 0.300443,
+            "m": 449,
+            "position_minus_displayed_tss": 101136,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": 0.13889996000000004,
+              "high": 0.81989804,
+              "half_width": 0.34049904
+            },
+            "two_locus_cis_window_sensitivity_95": {
+              "low": -0.22078020963439637,
+              "high": 1.1795782096343963,
+              "half_width": 0.7001792096343964
+            }
+          },
+          "CEBPB": {
+            "source_rows": [
+              {
+                "variant": "chr20:50140195:C:T",
+                "effect_allele": "T",
+                "other_allele": "C",
+                "feature": "CEBPB",
+                "featureCoordinates_tss": "chr20:50190735",
+                "p-value": "0.000858098",
+                "beta": "-0.554661",
+                "se": "0.164588",
+                "snp": "rs78516455",
+                "strand": "+",
+                "n_variants_tested": "1108",
+                "distance_var_pheno": "-50540.0",
+                "n_effective_tests": "73.9651",
+                "p_beta": "0.140601",
+                "qvalue": "0.6044189721994165"
+              }
+            ],
+            "allele_key": [
+              "20",
+              50140195,
+              "C",
+              "T"
+            ],
+            "beta_alt": -0.554661,
+            "q": 0.6044189721994165,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.164588,
+            "nominal_p": 0.000858098,
+            "p_beta": 0.140601,
+            "m": 1108,
+            "position_minus_displayed_tss": -50540,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": -0.87725348,
+              "high": -0.23206851999999994,
+              "half_width": 0.32259248
+            },
+            "two_locus_cis_window_sensitivity_95": {
+              "low": -1.2521665922994276,
+              "high": 0.1428445922994278,
+              "half_width": 0.6975055922994278
+            }
+          }
+        }
+      },
+      "FAP": {
+        "status": "read",
+        "member": "eqtl_permute/FAP.permute.tsv",
+        "total_rows": 10272,
+        "distinct_features": 10272,
+        "unnamed_features": 0,
+        "duplicate_feature_names": 0,
+        "duplicates": {},
+        "valid_q": 10272,
+        "missing_q": 0,
+        "invalid_q": 0,
+        "q_le": 228,
+        "q_lt": 228,
+        "q_equal": 0,
+        "targets": {
+          "JUNB": {
+            "source_rows": [
+              {
+                "variant": "chr19:12923308:T:A",
+                "effect_allele": "A",
+                "other_allele": "T",
+                "feature": "JUNB",
+                "featureCoordinates_tss": "chr19:12791487",
+                "p-value": "0.0538222",
+                "beta": "0.316959",
+                "se": "0.163675",
+                "snp": "rs73004683",
+                "strand": "+",
+                "n_variants_tested": "449",
+                "distance_var_pheno": "131821",
+                "n_effective_tests": "31.3822",
+                "p_beta": "0.922145",
+                "qvalue": "0.8199181359113672"
+              }
+            ],
+            "allele_key": [
+              "19",
+              12923308,
+              "T",
+              "A"
+            ],
+            "beta_alt": 0.316959,
+            "q": 0.8199181359113672,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.163675,
+            "nominal_p": 0.0538222,
+            "p_beta": 0.922145,
+            "m": 449,
+            "position_minus_displayed_tss": 131821,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": -0.0038439999999999586,
+              "high": 0.6377619999999999,
+              "half_width": 0.32080299999999995
+            }
+          },
+          "CEBPB": {
+            "source_rows": [
+              {
+                "variant": "chr20:50080229:AT:A",
+                "effect_allele": "A",
+                "other_allele": "AT",
+                "feature": "CEBPB",
+                "featureCoordinates_tss": "chr20:50190735",
+                "p-value": "0.00467642",
+                "beta": "0.429443",
+                "se": "0.150594",
+                "snp": "chr20:50080229:AT:A",
+                "strand": "+",
+                "n_variants_tested": "1108",
+                "distance_var_pheno": "-110505",
+                "n_effective_tests": "63.2026",
+                "p_beta": "0.502002",
+                "qvalue": "0.7243172656716322"
+              }
+            ],
+            "allele_key": [
+              "20",
+              50080229,
+              "AT",
+              "A"
+            ],
+            "beta_alt": 0.429443,
+            "q": 0.7243172656716322,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.150594,
+            "nominal_p": 0.00467642,
+            "p_beta": 0.502002,
+            "m": 1108,
+            "position_minus_displayed_tss": -110506,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": 0.13427876,
+              "high": 0.7246072400000001,
+              "half_width": 0.29516424
+            }
+          }
+        }
+      },
+      "Macrophage": {
+        "status": "read",
+        "member": "eqtl_permute/Macrophage.permute.tsv",
+        "total_rows": 5911,
+        "distinct_features": 5911,
+        "unnamed_features": 0,
+        "duplicate_feature_names": 0,
+        "duplicates": {},
+        "valid_q": 5911,
+        "missing_q": 0,
+        "invalid_q": 0,
+        "q_le": 14,
+        "q_lt": 14,
+        "q_equal": 0,
+        "targets": {
+          "JUNB": {
+            "source_rows": [],
+            "allele_key": null,
+            "beta_alt": null,
+            "discovery": "absent"
+          },
+          "CEBPB": {
+            "source_rows": [
+              {
+                "variant": "chr20:50348031:C:T",
+                "effect_allele": "T",
+                "other_allele": "C",
+                "feature": "CEBPB",
+                "featureCoordinates_tss": "chr20:50190735",
+                "p-value": "0.00449555",
+                "beta": "0.521081",
+                "se": "0.181789",
+                "snp": "rs55809131",
+                "strand": "+",
+                "n_variants_tested": "1108",
+                "distance_var_pheno": "157296",
+                "n_effective_tests": "62.4257",
+                "p_beta": "0.478768",
+                "qvalue": "0.8744938606763117"
+              }
+            ],
+            "allele_key": [
+              "20",
+              50348031,
+              "C",
+              "T"
+            ],
+            "beta_alt": 0.521081,
+            "q": 0.8744938606763117,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.181789,
+            "nominal_p": 0.00449555,
+            "p_beta": 0.478768,
+            "m": 1108,
+            "position_minus_displayed_tss": 157296,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": 0.16477456000000001,
+              "high": 0.87738744,
+              "half_width": 0.35630644
+            }
+          }
+        }
+      },
+      "NMJ": {
+        "status": "read",
+        "member": "eqtl_permute/NMJ.permute.tsv",
+        "total_rows": 10596,
+        "distinct_features": 10596,
+        "unnamed_features": 0,
+        "duplicate_feature_names": 0,
+        "duplicates": {},
+        "valid_q": 10596,
+        "missing_q": 0,
+        "invalid_q": 0,
+        "q_le": 31,
+        "q_lt": 31,
+        "q_equal": 0,
+        "targets": {
+          "JUNB": {
+            "source_rows": [],
+            "allele_key": null,
+            "beta_alt": null,
+            "discovery": "absent"
+          },
+          "CEBPB": {
+            "source_rows": [
+              {
+                "variant": "chr20:50143954:C:T",
+                "effect_allele": "T",
+                "other_allele": "C",
+                "feature": "CEBPB",
+                "featureCoordinates_tss": "chr20:50190735",
+                "p-value": "0.0027934",
+                "beta": "-0.315447",
+                "se": "0.104552",
+                "snp": "rs7274302",
+                "strand": "+",
+                "n_variants_tested": "1108",
+                "distance_var_pheno": "-46781",
+                "n_effective_tests": "66.237",
+                "p_beta": "0.345588",
+                "qvalue": "0.882354408343376"
+              }
+            ],
+            "allele_key": [
+              "20",
+              50143954,
+              "C",
+              "T"
+            ],
+            "beta_alt": -0.315447,
+            "q": 0.882354408343376,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.104552,
+            "nominal_p": 0.0027934,
+            "p_beta": 0.345588,
+            "m": 1108,
+            "position_minus_displayed_tss": -46781,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": -0.52036892,
+              "high": -0.11052507999999997,
+              "half_width": 0.20492192
+            }
+          }
+        }
+      },
+      "Satellite_Cell": {
+        "status": "read",
+        "member": "eqtl_permute/Satellite_Cell.permute.tsv",
+        "total_rows": 9747,
+        "distinct_features": 9747,
+        "unnamed_features": 0,
+        "duplicate_feature_names": 0,
+        "duplicates": {},
+        "valid_q": 9747,
+        "missing_q": 0,
+        "invalid_q": 0,
+        "q_le": 29,
+        "q_lt": 29,
+        "q_equal": 0,
+        "targets": {
+          "JUNB": {
+            "source_rows": [],
+            "allele_key": null,
+            "beta_alt": null,
+            "discovery": "absent"
+          },
+          "CEBPB": {
+            "source_rows": [
+              {
+                "variant": "chr20:50192901:C:CG",
+                "effect_allele": "CG",
+                "other_allele": "C",
+                "feature": "CEBPB",
+                "featureCoordinates_tss": "chr20:50190735",
+                "p-value": "0.000873781",
+                "beta": "-0.588698",
+                "se": "0.174915",
+                "snp": "rs148222860",
+                "strand": "+",
+                "n_variants_tested": "1108",
+                "distance_var_pheno": "2166",
+                "n_effective_tests": "68.2983",
+                "p_beta": "0.144136",
+                "qvalue": "0.9012089630905512"
+              }
+            ],
+            "allele_key": [
+              "20",
+              50192901,
+              "C",
+              "CG"
+            ],
+            "beta_alt": -0.588698,
+            "q": 0.9012089630905512,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.174915,
+            "nominal_p": 0.000873781,
+            "p_beta": 0.144136,
+            "m": 1108,
+            "position_minus_displayed_tss": 2166,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": -0.9315314,
+              "high": -0.2458646000000001,
+              "half_width": 0.34283339999999995
+            }
+          }
+        }
+      },
+      "Smooth_Muscle": {
+        "status": "read",
+        "member": "eqtl_permute/Smooth_Muscle.permute.tsv",
+        "total_rows": 13534,
+        "distinct_features": 13534,
+        "unnamed_features": 0,
+        "duplicate_feature_names": 0,
+        "duplicates": {},
+        "valid_q": 13534,
+        "missing_q": 0,
+        "invalid_q": 0,
+        "q_le": 122,
+        "q_lt": 122,
+        "q_equal": 0,
+        "targets": {
+          "JUNB": {
+            "source_rows": [
+              {
+                "variant": "chr19:12682788:C:T",
+                "effect_allele": "T",
+                "other_allele": "C",
+                "feature": "JUNB",
+                "featureCoordinates_tss": "chr19:12791487",
+                "p-value": "0.0477719",
+                "beta": "-0.374189",
+                "se": "0.188204",
+                "snp": "rs11882854",
+                "strand": "+",
+                "n_variants_tested": "449",
+                "distance_var_pheno": "-108699",
+                "n_effective_tests": "30.6403",
+                "p_beta": "0.889555",
+                "qvalue": "0.9010574163477084"
+              }
+            ],
+            "allele_key": [
+              "19",
+              12682788,
+              "C",
+              "T"
+            ],
+            "beta_alt": -0.374189,
+            "q": 0.9010574163477084,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.188204,
+            "nominal_p": 0.0477719,
+            "p_beta": 0.889555,
+            "m": 449,
+            "position_minus_displayed_tss": -108699,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": -0.7430688400000001,
+              "high": -0.0053091599999999795,
+              "half_width": 0.36887984
+            }
+          },
+          "CEBPB": {
+            "source_rows": [
+              {
+                "variant": "chr20:50369334:T:C",
+                "effect_allele": "C",
+                "other_allele": "T",
+                "feature": "CEBPB",
+                "featureCoordinates_tss": "chr20:50190735",
+                "p-value": "0.0182755",
+                "beta": "-0.34842",
+                "se": "0.146761",
+                "snp": "rs6095892",
+                "strand": "+",
+                "n_variants_tested": "1108",
+                "distance_var_pheno": "178599",
+                "n_effective_tests": "68.5036",
+                "p_beta": "0.88487",
+                "qvalue": "0.9010574163477084"
+              }
+            ],
+            "allele_key": [
+              "20",
+              50369334,
+              "T",
+              "C"
+            ],
+            "beta_alt": -0.34842,
+            "q": 0.9010574163477084,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.146761,
+            "nominal_p": 0.0182755,
+            "p_beta": 0.88487,
+            "m": 1108,
+            "position_minus_displayed_tss": 178599,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": -0.63607156,
+              "high": -0.060768440000000035,
+              "half_width": 0.28765156
+            }
+          }
+        }
+      },
+      "Type_1": {
+        "status": "read",
+        "member": "eqtl_permute/Type_1.permute.tsv",
+        "total_rows": 13088,
+        "distinct_features": 13088,
+        "unnamed_features": 0,
+        "duplicate_feature_names": 0,
+        "duplicates": {},
+        "valid_q": 13088,
+        "missing_q": 0,
+        "invalid_q": 0,
+        "q_le": 3443,
+        "q_lt": 3443,
+        "q_equal": 0,
+        "targets": {
+          "JUNB": {
+            "source_rows": [
+              {
+                "variant": "chr19:13008718:C:T",
+                "effect_allele": "T",
+                "other_allele": "C",
+                "feature": "JUNB",
+                "featureCoordinates_tss": "chr19:12791487",
+                "p-value": "0.0192077",
+                "beta": "-0.321359",
+                "se": "0.136447",
+                "snp": "rs7250834",
+                "strand": "+",
+                "n_variants_tested": "449",
+                "distance_var_pheno": "217231",
+                "n_effective_tests": "26.0513",
+                "p_beta": "0.618742",
+                "qvalue": "0.3835981216767249"
+              }
+            ],
+            "allele_key": [
+              "19",
+              13008718,
+              "C",
+              "T"
+            ],
+            "beta_alt": -0.321359,
+            "q": 0.3835981216767249,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.136447,
+            "nominal_p": 0.0192077,
+            "p_beta": 0.618742,
+            "m": 449,
+            "position_minus_displayed_tss": 217231,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": -0.58879512,
+              "high": -0.053922880000000006,
+              "half_width": 0.26743612
+            }
+          },
+          "CEBPB": {
+            "source_rows": [
+              {
+                "variant": "chr20:50056497:C:T",
+                "effect_allele": "T",
+                "other_allele": "C",
+                "feature": "CEBPB",
+                "featureCoordinates_tss": "chr20:50190735",
+                "p-value": "0.0279415",
+                "beta": "0.315419",
+                "se": "0.142744",
+                "snp": "chr20:50056497:C:T",
+                "strand": "+",
+                "n_variants_tested": "1108",
+                "distance_var_pheno": "-134238",
+                "n_effective_tests": "71.7232",
+                "p_beta": "0.962097",
+                "qvalue": "0.4797339021936311"
+              }
+            ],
+            "allele_key": [
+              "20",
+              50056497,
+              "C",
+              "T"
+            ],
+            "beta_alt": 0.315419,
+            "q": 0.4797339021936311,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.142744,
+            "nominal_p": 0.0279415,
+            "p_beta": 0.962097,
+            "m": 1108,
+            "position_minus_displayed_tss": -134238,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": 0.035640759999999994,
+              "high": 0.5951972400000001,
+              "half_width": 0.27977824
+            }
+          }
+        }
+      },
+      "Type_2a": {
+        "status": "read",
+        "member": "eqtl_permute/Type_2a.permute.tsv",
+        "total_rows": 11932,
+        "distinct_features": 11932,
+        "unnamed_features": 0,
+        "duplicate_feature_names": 0,
+        "duplicates": {},
+        "valid_q": 11932,
+        "missing_q": 0,
+        "invalid_q": 0,
+        "q_le": 1841,
+        "q_lt": 1841,
+        "q_equal": 0,
+        "targets": {
+          "JUNB": {
+            "source_rows": [
+              {
+                "variant": "chr19:12580521:G:A",
+                "effect_allele": "A",
+                "other_allele": "G",
+                "feature": "JUNB",
+                "featureCoordinates_tss": "chr19:12791487",
+                "p-value": "0.0133223",
+                "beta": "-0.302046",
+                "se": "0.121255",
+                "snp": "rs3745652",
+                "strand": "+",
+                "n_variants_tested": "449",
+                "distance_var_pheno": "-210966",
+                "n_effective_tests": "25.2242",
+                "p_beta": "0.532065",
+                "qvalue": "0.4918541242990947"
+              }
+            ],
+            "allele_key": [
+              "19",
+              12580521,
+              "G",
+              "A"
+            ],
+            "beta_alt": -0.302046,
+            "q": 0.4918541242990947,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.121255,
+            "nominal_p": 0.0133223,
+            "p_beta": 0.532065,
+            "m": 449,
+            "position_minus_displayed_tss": -210966,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": -0.5397058,
+              "high": -0.06438619999999998,
+              "half_width": 0.2376598
+            }
+          },
+          "CEBPB": {
+            "source_rows": [
+              {
+                "variant": "chr20:50279908:T:A",
+                "effect_allele": "A",
+                "other_allele": "T",
+                "feature": "CEBPB",
+                "featureCoordinates_tss": "chr20:50190735",
+                "p-value": "0.0150176",
+                "beta": "-0.240329",
+                "se": "0.098207",
+                "snp": "rs6020413",
+                "strand": "+",
+                "n_variants_tested": "1108",
+                "distance_var_pheno": "89173",
+                "n_effective_tests": "70.454",
+                "p_beta": "0.865403",
+                "qvalue": "0.6022963962430185"
+              }
+            ],
+            "allele_key": [
+              "20",
+              50279908,
+              "T",
+              "A"
+            ],
+            "beta_alt": -0.240329,
+            "q": 0.6022963962430185,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.098207,
+            "nominal_p": 0.0150176,
+            "p_beta": 0.865403,
+            "m": 1108,
+            "position_minus_displayed_tss": 89173,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": -0.43281472,
+              "high": -0.04784327999999999,
+              "half_width": 0.19248572
+            }
+          }
+        }
+      },
+      "Type_2x": {
+        "status": "read",
+        "member": "eqtl_permute/Type_2x.permute.tsv",
+        "total_rows": 11867,
+        "distinct_features": 11867,
+        "unnamed_features": 0,
+        "duplicate_feature_names": 0,
+        "duplicates": {},
+        "valid_q": 11867,
+        "missing_q": 0,
+        "invalid_q": 0,
+        "q_le": 1155,
+        "q_lt": 1155,
+        "q_equal": 0,
+        "targets": {
+          "JUNB": {
+            "source_rows": [
+              {
+                "variant": "chr19:12671609:A:G",
+                "effect_allele": "G",
+                "other_allele": "A",
+                "feature": "JUNB",
+                "featureCoordinates_tss": "chr19:12791487",
+                "p-value": "0.00167822",
+                "beta": "0.333638",
+                "se": "0.105151",
+                "snp": "rs12976574",
+                "strand": "+",
+                "n_variants_tested": "449",
+                "distance_var_pheno": "-119878",
+                "n_effective_tests": "28.0849",
+                "p_beta": "0.124289",
+                "qvalue": "0.3034216488180177"
+              }
+            ],
+            "allele_key": [
+              "19",
+              12671609,
+              "A",
+              "G"
+            ],
+            "beta_alt": 0.333638,
+            "q": 0.3034216488180177,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.105151,
+            "nominal_p": 0.00167822,
+            "p_beta": 0.124289,
+            "m": 449,
+            "position_minus_displayed_tss": -119878,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": 0.12754204,
+              "high": 0.53973396,
+              "half_width": 0.20609596
+            }
+          },
+          "CEBPB": {
+            "source_rows": [
+              {
+                "variant": "chr20:50140195:C:T",
+                "effect_allele": "T",
+                "other_allele": "C",
+                "feature": "CEBPB",
+                "featureCoordinates_tss": "chr20:50190735",
+                "p-value": "0.02873",
+                "beta": "0.366012",
+                "se": "0.166475",
+                "snp": "rs78516455",
+                "strand": "+",
+                "n_variants_tested": "1108",
+                "distance_var_pheno": "-50540",
+                "n_effective_tests": "72.4965",
+                "p_beta": "0.966827",
+                "qvalue": "0.6762382072069697"
+              }
+            ],
+            "allele_key": [
+              "20",
+              50140195,
+              "C",
+              "T"
+            ],
+            "beta_alt": 0.366012,
+            "q": 0.6762382072069697,
+            "discovery": "tested_above_threshold",
+            "strict_q_lt": false,
+            "se": 0.166475,
+            "nominal_p": 0.02873,
+            "p_beta": 0.966827,
+            "m": 1108,
+            "position_minus_displayed_tss": -50540,
+            "magnitude_checks": {
+              "ALT_REF_key": true,
+              "cis_distance": true,
+              "finite_beta": true,
+              "positive_SE": true,
+              "nominal_p": true,
+              "p_beta": true,
+              "positive_variant_count": true
+            },
+            "nominal_95_after_selection": {
+              "low": 0.039721000000000006,
+              "high": 0.692303,
+              "half_width": 0.326291
+            }
+          }
+        }
+      }
+    },
+    "primary": {
+      "status": "refuted_both_tested_above_threshold",
+      "documented_discoveries": 0,
+      "targets": {
+        "JUNB": "tested_above_threshold",
+        "CEBPB": "tested_above_threshold"
+      },
+      "strict_q_lt_discoveries": 0,
+      "incomplete_target_coverage": false
+    },
+    "extended_data_4b": {
+      "tested_label": 14090,
+      "discoveries_label": 199,
+      "tested_agreement": {
+        "total_rows": false,
+        "distinct_features": false,
+        "valid_q": false
+      },
+      "discovery_agreement": {
+        "q_le": true,
+        "q_lt": true
+      }
+    },
+    "supplementary_table_4": {
+      "Endothelial": {
+        "nsamples_eqtl": 268,
+        "ntested_eqtl": 11494,
+        "nsig_eqtl": 199,
+        "n_pheno_pcs_eqtl": 10,
+        "tested_agreement": {
+          "total_rows": true,
+          "distinct_features": true,
+          "valid_q": true
+        },
+        "discovery_agreement": {
+          "q_le": true,
+          "q_lt": true
+        }
+      },
+      "FAP": {
+        "nsamples_eqtl": 264,
+        "ntested_eqtl": 10272,
+        "nsig_eqtl": 228,
+        "n_pheno_pcs_eqtl": 10,
+        "tested_agreement": {
+          "total_rows": true,
+          "distinct_features": true,
+          "valid_q": true
+        },
+        "discovery_agreement": {
+          "q_le": true,
+          "q_lt": true
+        }
+      },
+      "Macrophage": {
+        "nsamples_eqtl": 31,
+        "ntested_eqtl": 5911,
+        "nsig_eqtl": 14,
+        "n_pheno_pcs_eqtl": 0,
+        "tested_agreement": {
+          "total_rows": true,
+          "distinct_features": true,
+          "valid_q": true
+        },
+        "discovery_agreement": {
+          "q_le": true,
+          "q_lt": true
+        }
+      },
+      "NMJ": {
+        "nsamples_eqtl": 158,
+        "ntested_eqtl": 10596,
+        "nsig_eqtl": 31,
+        "n_pheno_pcs_eqtl": 10,
+        "tested_agreement": {
+          "total_rows": true,
+          "distinct_features": true,
+          "valid_q": true
+        },
+        "discovery_agreement": {
+          "q_le": true,
+          "q_lt": true
+        }
+      },
+      "Satellite_Cell": {
+        "nsamples_eqtl": 129,
+        "ntested_eqtl": 9747,
+        "nsig_eqtl": 29,
+        "n_pheno_pcs_eqtl": 50,
+        "tested_agreement": {
+          "total_rows": true,
+          "distinct_features": true,
+          "valid_q": true
+        },
+        "discovery_agreement": {
+          "q_le": true,
+          "q_lt": true
+        }
+      },
+      "Smooth_Muscle": {
+        "nsamples_eqtl": 226,
+        "ntested_eqtl": 13534,
+        "nsig_eqtl": 122,
+        "n_pheno_pcs_eqtl": 25,
+        "tested_agreement": {
+          "total_rows": true,
+          "distinct_features": true,
+          "valid_q": true
+        },
+        "discovery_agreement": {
+          "q_le": true,
+          "q_lt": true
+        }
+      },
+      "Type_1": {
+        "nsamples_eqtl": 280,
+        "ntested_eqtl": 13088,
+        "nsig_eqtl": 3443,
+        "n_pheno_pcs_eqtl": 40,
+        "tested_agreement": {
+          "total_rows": true,
+          "distinct_features": true,
+          "valid_q": true
+        },
+        "discovery_agreement": {
+          "q_le": true,
+          "q_lt": true
+        }
+      },
+      "Type_2a": {
+        "nsamples_eqtl": 279,
+        "ntested_eqtl": 11932,
+        "nsig_eqtl": 1841,
+        "n_pheno_pcs_eqtl": 50,
+        "tested_agreement": {
+          "total_rows": true,
+          "distinct_features": true,
+          "valid_q": true
+        },
+        "discovery_agreement": {
+          "q_le": true,
+          "q_lt": true
+        }
+      },
+      "Type_2x": {
+        "nsamples_eqtl": 275,
+        "ntested_eqtl": 11867,
+        "nsig_eqtl": 1155,
+        "n_pheno_pcs_eqtl": 55,
+        "tested_agreement": {
+          "total_rows": true,
+          "distinct_features": true,
+          "valid_q": true
+        },
+        "discovery_agreement": {
+          "q_le": true,
+          "q_lt": true
+        }
+      }
+    },
+    "catalogue_r7": {
+      "study_id": "QTS000015",
+      "dataset_id": "QTD000281",
+      "study_label": "GTEx",
+      "sample_group": "muscle",
+      "tissue_id": "UBERON_0001134",
+      "tissue_label": "muscle",
+      "condition_label": "naive",
+      "sample_size": "702",
+      "quant_method": "ge",
+      "pmid": "32913098",
+      "study_type": "bulk"
+    },
+    "bulk": {
+      "JUNB": {
+        "gene_id": "ENSG00000171223",
+        "key": [
+          "19",
+          12892623,
+          "T",
+          "C"
+        ],
+        "region_rows": 399332,
+        "regional_gene_rows": 6745,
+        "site_rows": 52,
+        "site_gene_rows": 1,
+        "exact_rows": [
+          {
+            "molecular_trait_id": "ENSG00000171223",
+            "chromosome": "19",
+            "position": "12892623",
+            "ref": "T",
+            "alt": "C",
+            "variant": "chr19_12892623_T_C",
+            "ma_samples": "18",
+            "maf": "0.0128205",
+            "pvalue": "0.0297337",
+            "beta": "0.425574",
+            "se": "0.195382",
+            "type": "SNP",
+            "ac": "18",
+            "an": "1404",
+            "r2": "NA",
+            "molecular_trait_object_id": "ENSG00000171223",
+            "gene_id": "ENSG00000171223",
+            "median_tpm": "151.802",
+            "rsid": "rs138646475"
+          }
+        ],
+        "inconsistent_candidate_rows": [],
+        "alias_count": 1,
+        "rsid_aliases": [
+          "rs138646475"
+        ],
+        "status": "matched",
+        "beta_alt": 0.425574,
+        "se": 0.195382,
+        "nominal_p": 0.0297337,
+        "nominal_95": {
+          "low": 0.04262527999999999,
+          "high": 0.80852272,
+          "half_width": 0.38294872
+        },
+        "simultaneous_two_gene_95": {
+          "low": -0.012355747724909272,
+          "high": 0.8635037477249092,
+          "half_width": 0.4379297477249093
+        },
+        "bulk_magnitude": "magnitude_unresolved",
+        "descriptive_point_directions": "concordant"
+      },
+      "CEBPB": {
+        "gene_id": "ENSG00000172216",
+        "key": [
+          "20",
+          50140195,
+          "C",
+          "T"
+        ],
+        "region_rows": 236445,
+        "regional_gene_rows": 7442,
+        "site_rows": 27,
+        "site_gene_rows": 1,
+        "exact_rows": [
+          {
+            "molecular_trait_id": "ENSG00000172216",
+            "chromosome": "20",
+            "position": "50140195",
+            "ref": "C",
+            "alt": "T",
+            "variant": "chr20_50140195_C_T",
+            "ma_samples": "90",
+            "maf": "0.0676638",
+            "pvalue": "0.662821",
+            "beta": "0.0307891",
+            "se": "0.0705832",
+            "type": "SNP",
+            "ac": "95",
+            "an": "1404",
+            "r2": "NA",
+            "molecular_trait_object_id": "ENSG00000172216",
+            "gene_id": "ENSG00000172216",
+            "median_tpm": "321.971",
+            "rsid": "rs78516455"
+          }
+        ],
+        "inconsistent_candidate_rows": [],
+        "alias_count": 1,
+        "rsid_aliases": [
+          "rs78516455"
+        ],
+        "status": "matched",
+        "beta_alt": 0.0307891,
+        "se": 0.0705832,
+        "nominal_p": 0.662821,
+        "nominal_95": {
+          "low": -0.10755397199999998,
+          "high": 0.16913217199999997,
+          "half_width": 0.13834307199999998
+        },
+        "simultaneous_two_gene_95": {
+          "low": -0.12741627700308533,
+          "high": 0.1889944770030853,
+          "half_width": 0.15820537700308532
+        },
+        "bulk_magnitude": "bounded_small",
+        "descriptive_point_directions": "opposite"
+      }
+    },
+    "original_portal_JUNB": {
+      "status": "compared",
+      "listed_rows": 10,
+      "queried_variant": "chr19_12892623_T_C_b38",
+      "exact_pair_member": false,
+      "matching_rows": []
+    },
+    "failed_sections": []
+  }
+}

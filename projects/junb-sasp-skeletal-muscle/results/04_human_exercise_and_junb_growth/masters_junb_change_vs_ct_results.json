@@ -1,0 +1,2411 @@
+{
+  "exp_142_masters_junb": {
+    "id": "exp_142_masters_junb",
+    "hypothesis": "H142A",
+    "study": "GSE157585",
+    "mode": "production",
+    "started_utc": "2026-11-21T15:04:47.127877+00:00",
+    "status": "completed",
+    "runs": 1,
+    "seeds": [
+      142
+    ],
+    "seed_note": "reproducibility setting; adds zero biological replicates",
+    "registered_pattern": "NEGATIVE",
+    "inputs": {
+      "counts.txt.gz": {
+        "path": "data/runs/iteration_098/sources/counts.txt.gz",
+        "bytes": 5393058,
+        "expected_sha256": "ddecbf4ac764eaa0b55c85eac2a43f5843abd7fa018c4f7dac8d7038bfb3d182",
+        "sha256": "ddecbf4ac764eaa0b55c85eac2a43f5843abd7fa018c4f7dac8d7038bfb3d182"
+      },
+      "GSE157585_family.soft.gz": {
+        "path": "data/runs/iteration_098/sources/GSE157585_family.soft.gz",
+        "bytes": 10229,
+        "expected_sha256": "a932793c3fa364a1e26e4efbf1fb9aefa54dd10a9411ee8cb82698f180a1c61f",
+        "sha256": "a932793c3fa364a1e26e4efbf1fb9aefa54dd10a9411ee8cb82698f180a1c61f"
+      },
+      "masters.html": {
+        "path": "data/runs/iteration_098/sources/masters.html",
+        "bytes": 4945595,
+        "expected_sha256": "9c631d01f75141af2392af5d054360ab2f79edc2db1753cb1d5f2d92f2e6c22a",
+        "sha256": "9c631d01f75141af2392af5d054360ab2f79edc2db1753cb1d5f2d92f2e6c22a"
+      }
+    },
+    "arms": {
+      "crosswalk": {
+        "status": "completed",
+        "participants": [
+          {
+            "SubjectID": "UABMAS012",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "2",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_012_1",
+                "GSM": "GSM4771048",
+                "geo_title": "P_012_1: plaPRT_Subject-012_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 144.39,
+                "ct_avg_area_cm2_wide_source": "144.390",
+                "ct_avg_area_cm2_long": 144.39
+              },
+              "w16": {
+                "SeqID": "P_012_3",
+                "GSM": "GSM4771049",
+                "geo_title": "P_012_3: plaPRT_Subject-012_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 165.735,
+                "ct_avg_area_cm2_wide_source": "165.735",
+                "ct_avg_area_cm2_long": 165.735
+              }
+            },
+            "notebook_age": "66"
+          },
+          {
+            "SubjectID": "UABMAS048",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "2",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_048_1",
+                "GSM": "GSM4771056",
+                "geo_title": "P_048_1: plaPRT_Subject-048_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 143.775,
+                "ct_avg_area_cm2_wide_source": "143.775",
+                "ct_avg_area_cm2_long": 143.775
+              },
+              "w16": {
+                "SeqID": "P_048_3",
+                "GSM": "GSM4771057",
+                "geo_title": "P_048_3: plaPRT_Subject-048_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 147.655,
+                "ct_avg_area_cm2_wide_source": "147.655",
+                "ct_avg_area_cm2_long": 147.655
+              }
+            },
+            "notebook_age": "72"
+          },
+          {
+            "SubjectID": "UABMAS080",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_080_1",
+                "GSM": "GSM4771062",
+                "geo_title": "P_080_1: plaPRT_Subject-080_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 88.17,
+                "ct_avg_area_cm2_wide_source": "88.170",
+                "ct_avg_area_cm2_long": 88.17
+              },
+              "w16": {
+                "SeqID": "P_080_3",
+                "GSM": "GSM4771063",
+                "geo_title": "P_080_3: plaPRT_Subject-080_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 90.6,
+                "ct_avg_area_cm2_wide_source": "90.600",
+                "ct_avg_area_cm2_long": 90.6
+              }
+            },
+            "notebook_age": "69"
+          },
+          {
+            "SubjectID": "UABMAS081",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_081_1",
+                "GSM": "GSM4771064",
+                "geo_title": "P_081_1: plaPRT_Subject-081_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 68.105,
+                "ct_avg_area_cm2_wide_source": "68.105",
+                "ct_avg_area_cm2_long": 68.105
+              },
+              "w16": {
+                "SeqID": "P_081_3",
+                "GSM": "GSM4771065",
+                "geo_title": "P_081_3: plaPRT_Subject-081_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 78.35,
+                "ct_avg_area_cm2_wide_source": "78.350",
+                "ct_avg_area_cm2_long": 78.35
+              }
+            },
+            "notebook_age": "67"
+          },
+          {
+            "SubjectID": "UABMAS086",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "2",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_086_1",
+                "GSM": "GSM4771066",
+                "geo_title": "P_086_1: plaPRT_Subject-086_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 104.715,
+                "ct_avg_area_cm2_wide_source": "104.715",
+                "ct_avg_area_cm2_long": 104.715
+              },
+              "w16": {
+                "SeqID": "P_086_3",
+                "GSM": "GSM4771067",
+                "geo_title": "P_086_3: plaPRT_Subject-086_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 103.14,
+                "ct_avg_area_cm2_wide_source": "103.140",
+                "ct_avg_area_cm2_long": 103.14
+              }
+            },
+            "notebook_age": "76"
+          },
+          {
+            "SubjectID": "UABMAS284",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_284_1",
+                "GSM": "GSM4771080",
+                "geo_title": "P_284_1: plaPRT_Subject-284_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 98.03,
+                "ct_avg_area_cm2_wide_source": "98.030",
+                "ct_avg_area_cm2_long": 98.03
+              },
+              "w16": {
+                "SeqID": "P_284_3",
+                "GSM": "GSM4771081",
+                "geo_title": "P_284_3: plaPRT_Subject-284_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 103.06,
+                "ct_avg_area_cm2_wide_source": "103.060",
+                "ct_avg_area_cm2_long": 103.06
+              }
+            },
+            "notebook_age": "69"
+          },
+          {
+            "SubjectID": "UABMAS394",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_394_1",
+                "GSM": "GSM4771091",
+                "geo_title": "P_394_1: plaPRT_Subject-394_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 100.225,
+                "ct_avg_area_cm2_wide_source": "100.225",
+                "ct_avg_area_cm2_long": 100.225
+              },
+              "w16": {
+                "SeqID": "P_394_3",
+                "GSM": "GSM4771092",
+                "geo_title": "P_394_3: plaPRT_Subject-394_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 104.55,
+                "ct_avg_area_cm2_wide_source": "104.550",
+                "ct_avg_area_cm2_long": 104.55
+              }
+            },
+            "notebook_age": "65"
+          },
+          {
+            "SubjectID": "UABMAS410",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "2",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_410_1",
+                "GSM": "GSM4771093",
+                "geo_title": "P_410_1: plaPRT_Subject-410_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 145.91,
+                "ct_avg_area_cm2_wide_source": "145.910",
+                "ct_avg_area_cm2_long": 145.91
+              },
+              "w16": {
+                "SeqID": "P_410_3",
+                "GSM": "GSM4771094",
+                "geo_title": "P_410_3: plaPRT_Subject-410_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 161.15,
+                "ct_avg_area_cm2_wide_source": "161.150",
+                "ct_avg_area_cm2_long": 161.15
+              }
+            },
+            "notebook_age": "64"
+          },
+          {
+            "SubjectID": "UABMAS412",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_412_1",
+                "GSM": "GSM4771095",
+                "geo_title": "P_412_1: plaPRT_Subject-412_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 95.89,
+                "ct_avg_area_cm2_wide_source": "95.890",
+                "ct_avg_area_cm2_long": 95.89
+              },
+              "w16": {
+                "SeqID": "P_412_3",
+                "GSM": "GSM4771096",
+                "geo_title": "P_412_3: plaPRT_Subject-412_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 103.47,
+                "ct_avg_area_cm2_wide_source": "103.470",
+                "ct_avg_area_cm2_long": 103.47
+              }
+            },
+            "notebook_age": "69"
+          },
+          {
+            "SubjectID": "UABMAS413",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "2",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_413_1",
+                "GSM": "GSM4771097",
+                "geo_title": "P_413_1: plaPRT_Subject-413_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 127.835,
+                "ct_avg_area_cm2_wide_source": "127.835",
+                "ct_avg_area_cm2_long": 127.835
+              },
+              "w16": {
+                "SeqID": "P_413_3",
+                "GSM": "GSM4771098",
+                "geo_title": "P_413_3: plaPRT_Subject-413_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 136.4,
+                "ct_avg_area_cm2_wide_source": "136.400",
+                "ct_avg_area_cm2_long": 136.4
+              }
+            },
+            "notebook_age": "66"
+          },
+          {
+            "SubjectID": "UABMAS464",
+            "site_code": "1",
+            "site": "UAB",
+            "sex_code": "2",
+            "treatment_code": "1",
+            "long_batch": "1",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_464_1",
+                "GSM": "GSM4771106",
+                "geo_title": "P_464_1: plaPRT_Subject-464_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 133.4,
+                "ct_avg_area_cm2_wide_source": "133.400",
+                "ct_avg_area_cm2_long": 133.4
+              },
+              "w16": {
+                "SeqID": "P_464_3",
+                "GSM": "GSM4771107",
+                "geo_title": "P_464_3: plaPRT_Subject-464_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "1",
+                "ct_avg_area_cm2_wide": 140.34,
+                "ct_avg_area_cm2_wide_source": "140.340",
+                "ct_avg_area_cm2_long": 140.34
+              }
+            },
+            "notebook_age": "73"
+          },
+          {
+            "SubjectID": "UKMET11",
+            "site_code": "2",
+            "site": "UK",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "2",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_11_1",
+                "GSM": "GSM4771110",
+                "geo_title": "P_11_1: plaPRT_Subject-11_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 95.845,
+                "ct_avg_area_cm2_wide_source": "95.845",
+                "ct_avg_area_cm2_long": 95.845
+              },
+              "w16": {
+                "SeqID": "P_11_3",
+                "GSM": "GSM4771111",
+                "geo_title": "P_11_3: plaPRT_Subject-11_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 103.0,
+                "ct_avg_area_cm2_wide_source": "103.000",
+                "ct_avg_area_cm2_long": 103.0
+              }
+            },
+            "notebook_age": "67"
+          },
+          {
+            "SubjectID": "UKMET17",
+            "site_code": "2",
+            "site": "UK",
+            "sex_code": "2",
+            "treatment_code": "1",
+            "long_batch": "2",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_17_1",
+                "GSM": "GSM4771121",
+                "geo_title": "P_17_1: plaPRT_Subject-17_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 133.875,
+                "ct_avg_area_cm2_wide_source": "133.875",
+                "ct_avg_area_cm2_long": 133.875
+              },
+              "w16": {
+                "SeqID": "P_17_3",
+                "GSM": "GSM4771122",
+                "geo_title": "P_17_3: plaPRT_Subject-17_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 135.81,
+                "ct_avg_area_cm2_wide_source": "135.810",
+                "ct_avg_area_cm2_long": 135.81
+              }
+            },
+            "notebook_age": "75"
+          },
+          {
+            "SubjectID": "UKMET18",
+            "site_code": "2",
+            "site": "UK",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "2",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_18_1",
+                "GSM": "GSM4771123",
+                "geo_title": "P_18_1: plaPRT_Subject-18_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 92.545,
+                "ct_avg_area_cm2_wide_source": "92.545",
+                "ct_avg_area_cm2_long": 92.545
+              },
+              "w16": {
+                "SeqID": "P_18_3",
+                "GSM": "GSM4771124",
+                "geo_title": "P_18_3: plaPRT_Subject-18_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 104.705,
+                "ct_avg_area_cm2_wide_source": "104.705",
+                "ct_avg_area_cm2_long": 104.705
+              }
+            },
+            "notebook_age": "68"
+          },
+          {
+            "SubjectID": "UKMET26",
+            "site_code": "2",
+            "site": "UK",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "2",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_26_1",
+                "GSM": "GSM4771138",
+                "geo_title": "P_26_1: plaPRT_Subject-26_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 62.74,
+                "ct_avg_area_cm2_wide_source": "62.740",
+                "ct_avg_area_cm2_long": 62.74
+              },
+              "w16": {
+                "SeqID": "P_26_3",
+                "GSM": "GSM4771139",
+                "geo_title": "P_26_3: plaPRT_Subject-26_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 68.76,
+                "ct_avg_area_cm2_wide_source": "68.760",
+                "ct_avg_area_cm2_long": 68.76
+              }
+            },
+            "notebook_age": "71"
+          },
+          {
+            "SubjectID": "UKMET27",
+            "site_code": "2",
+            "site": "UK",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "2",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_27_1",
+                "GSM": "GSM4771140",
+                "geo_title": "P_27_1: plaPRT_Subject-27_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 60.97,
+                "ct_avg_area_cm2_wide_source": "60.970",
+                "ct_avg_area_cm2_long": 60.97
+              },
+              "w16": {
+                "SeqID": "P_27_3",
+                "GSM": "GSM4771141",
+                "geo_title": "P_27_3: plaPRT_Subject-27_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 55.725,
+                "ct_avg_area_cm2_wide_source": "55.725",
+                "ct_avg_area_cm2_long": 55.725
+              }
+            },
+            "notebook_age": "72"
+          },
+          {
+            "SubjectID": "UKMET31",
+            "site_code": "2",
+            "site": "UK",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "2",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_31_1",
+                "GSM": "GSM4771146",
+                "geo_title": "P_31_1: plaPRT_Subject-31_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 95.82,
+                "ct_avg_area_cm2_wide_source": "95.820",
+                "ct_avg_area_cm2_long": 95.82
+              },
+              "w16": {
+                "SeqID": "P_31_3",
+                "GSM": "GSM4771147",
+                "geo_title": "P_31_3: plaPRT_Subject-31_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 99.23,
+                "ct_avg_area_cm2_wide_source": "99.230",
+                "ct_avg_area_cm2_long": 99.23
+              }
+            },
+            "notebook_age": "66"
+          },
+          {
+            "SubjectID": "UKMET36",
+            "site_code": "2",
+            "site": "UK",
+            "sex_code": "2",
+            "treatment_code": "1",
+            "long_batch": "2",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_36_1",
+                "GSM": "GSM4771152",
+                "geo_title": "P_36_1: plaPRT_Subject-36_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 111.865,
+                "ct_avg_area_cm2_wide_source": "111.865",
+                "ct_avg_area_cm2_long": 111.865
+              },
+              "w16": {
+                "SeqID": "P_36_3",
+                "GSM": "GSM4771153",
+                "geo_title": "P_36_3: plaPRT_Subject-36_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 124.805,
+                "ct_avg_area_cm2_wide_source": "124.805",
+                "ct_avg_area_cm2_long": 124.805
+              }
+            },
+            "notebook_age": "68"
+          },
+          {
+            "SubjectID": "UKMET37",
+            "site_code": "2",
+            "site": "UK",
+            "sex_code": "2",
+            "treatment_code": "1",
+            "long_batch": "2",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_37_1",
+                "GSM": "GSM4771154",
+                "geo_title": "P_37_1: plaPRT_Subject-37_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 134.055,
+                "ct_avg_area_cm2_wide_source": "134.055",
+                "ct_avg_area_cm2_long": 134.055
+              },
+              "w16": {
+                "SeqID": "P_37_3",
+                "GSM": "GSM4771155",
+                "geo_title": "P_37_3: plaPRT_Subject-37_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 143.715,
+                "ct_avg_area_cm2_wide_source": "143.715",
+                "ct_avg_area_cm2_long": 143.715
+              }
+            },
+            "notebook_age": "75"
+          },
+          {
+            "SubjectID": "UKMET38",
+            "site_code": "2",
+            "site": "UK",
+            "sex_code": "1",
+            "treatment_code": "1",
+            "long_batch": "2",
+            "biopsies": {
+              "w0": {
+                "SeqID": "P_38_1",
+                "GSM": "GSM4771156",
+                "geo_title": "P_38_1: plaPRT_Subject-38_Biopsy-1",
+                "geo_biopsy": "1",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 89.52,
+                "ct_avg_area_cm2_wide_source": "89.520",
+                "ct_avg_area_cm2_long": 89.52
+              },
+              "w16": {
+                "SeqID": "P_38_3",
+                "GSM": "GSM4771157",
+                "geo_title": "P_38_3: plaPRT_Subject-38_Biopsy-3",
+                "geo_biopsy": "3",
+                "geo_batch": "2",
+                "ct_avg_area_cm2_wide": 88.985,
+                "ct_avg_area_cm2_wide_source": "88.985",
+                "ct_avg_area_cm2_long": 88.985
+              }
+            },
+            "notebook_age": "72"
+          }
+        ],
+        "n": 20,
+        "by_site": {
+          "UAB": 11,
+          "UK": 9
+        },
+        "count_header": [
+          "P_001_1",
+          "P_008_1",
+          "P_012_1",
+          "P_012_3",
+          "P_013_1",
+          "P_013_3",
+          "P_015_1",
+          "M_018_1",
+          "M_018_3",
+          "P_042_3",
+          "P_048_1",
+          "P_048_3",
+          "M_063_1",
+          "M_063_3",
+          "M_065_1",
+          "M_065_3",
+          "P_080_1",
+          "P_080_3",
+          "P_081_1",
+          "P_081_3",
+          "P_086_1",
+          "P_086_3",
+          "P_102_1",
+          "M_157_1",
+          "M_157_3",
+          "M_159_1",
+          "M_159_3",
+          "P_169_1",
+          "P_198_1",
+          "P_206_1",
+          "M_240_1",
+          "M_240_3",
+          "P_269_3",
+          "P_270_1",
+          "P_284_1",
+          "P_284_3",
+          "M_302_1",
+          "M_302_3",
+          "P_329_1",
+          "M_334_1",
+          "M_334_3",
+          "P_364_1",
+          "M_367_1",
+          "M_392_1",
+          "M_392_3",
+          "P_394_1",
+          "P_394_3",
+          "P_410_1",
+          "P_410_3",
+          "P_412_1",
+          "P_412_3",
+          "P_413_1",
+          "P_413_3",
+          "M_427_1",
+          "M_427_3",
+          "P_450_1",
+          "M_454_1",
+          "M_454_3",
+          "M_460_1",
+          "M_460_3",
+          "P_464_1",
+          "P_464_3",
+          "M_10_1",
+          "M_10_3",
+          "P_11_1",
+          "P_11_3",
+          "P_1_1",
+          "P_12_1",
+          "P_12_3",
+          "M_13_1",
+          "M_13_3",
+          "P_1_3",
+          "M_14_1",
+          "M_14_3",
+          "M_16_3",
+          "P_17_1",
+          "P_17_3",
+          "P_18_1",
+          "P_18_3",
+          "P_19_1",
+          "M_20_1",
+          "M_20_3",
+          "M_21_1",
+          "M_21_3",
+          "M_2_1",
+          "M_22_1",
+          "M_22_3",
+          "P_23_1",
+          "M_24_1",
+          "M_24_3",
+          "M_25_1",
+          "M_25_3",
+          "P_26_1",
+          "P_26_3",
+          "P_27_1",
+          "P_27_3",
+          "P_29_1",
+          "P_29_3",
+          "M_30_1",
+          "M_30_3",
+          "P_31_1",
+          "P_31_3",
+          "M_3_1",
+          "M_33_1",
+          "M_33_3",
+          "M_35_1",
+          "P_36_1",
+          "P_36_3",
+          "P_37_1",
+          "P_37_3",
+          "P_38_1",
+          "P_38_3",
+          "M_41_1",
+          "M_7_1",
+          "M_7_3",
+          "Y_sCMB_101",
+          "Y_sCMB_106",
+          "Y_sCMB_107",
+          "Y_sCMB_112",
+          "Y_sCMB_116",
+          "Y_sCMB_123",
+          "Y_sCMB_18",
+          "Y_sCMB_1",
+          "Y_sCMB_20",
+          "Y_sCMB_24",
+          "Y_sCMB_56",
+          "Y_sCMB_65",
+          "Y_sCMB_71",
+          "Y_sCMB_73",
+          "Y_sCMB_79",
+          "Y_sCMB_82",
+          "Y_sCMB_83",
+          "Y_sCMB_87",
+          "Y_sCMB_90",
+          "Y_sCMB_91",
+          "Y_sCMB_99"
+        ],
+        "census": {
+          "notebook_tables": {
+            "design": {
+              "position": 0,
+              "rows": 31
+            },
+            "ct_wide": {
+              "position": 3,
+              "rows": 77
+            },
+            "long": {
+              "position": 4,
+              "rows": 53
+            },
+            "gsm": {
+              "position": 24,
+              "rows": 49
+            }
+          },
+          "geo_libraries": 136,
+          "geo_libraries_by_arm_biopsy_batch": [
+            {
+              "arm": "Young",
+              "biopsy": "0",
+              "batch": "1",
+              "n": 21
+            },
+            {
+              "arm": "metPRT",
+              "biopsy": "1",
+              "batch": "1",
+              "n": 13
+            },
+            {
+              "arm": "metPRT",
+              "biopsy": "1",
+              "batch": "2",
+              "n": 15
+            },
+            {
+              "arm": "metPRT",
+              "biopsy": "3",
+              "batch": "1",
+              "n": 12
+            },
+            {
+              "arm": "metPRT",
+              "biopsy": "3",
+              "batch": "2",
+              "n": 12
+            },
+            {
+              "arm": "plaPRT",
+              "biopsy": "1",
+              "batch": "1",
+              "n": 23
+            },
+            {
+              "arm": "plaPRT",
+              "biopsy": "1",
+              "batch": "2",
+              "n": 14
+            },
+            {
+              "arm": "plaPRT",
+              "biopsy": "3",
+              "batch": "1",
+              "n": 14
+            },
+            {
+              "arm": "plaPRT",
+              "biopsy": "3",
+              "batch": "2",
+              "n": 12
+            }
+          ],
+          "geo_placebo_codes_with_biopsy_1_and_3": 24,
+          "geo_placebo_pairs_in_eligible_crosswalk": 20,
+          "geo_placebo_pairs_without_published_crosswalk": [
+            "P_013",
+            "P_1",
+            "P_12",
+            "P_29"
+          ],
+          "crosswalk_exclusions": {
+            "observed_long_baseline_only": {
+              "n": 9,
+              "members": [
+                "UABMAS008",
+                "UABMAS015",
+                "UABMAS169",
+                "UABMAS198",
+                "UABMAS206",
+                "UABMAS270",
+                "UABMAS329",
+                "UABMAS364",
+                "UABMAS450"
+              ]
+            },
+            "long_pair_outside_GSE157585_GSM_table": {
+              "n": 2,
+              "members": [
+                {
+                  "SubjectID": "UKMET05",
+                  "SeqIDs": [
+                    "P_5_1",
+                    "P_5_3"
+                  ],
+                  "long_batch": [
+                    "3",
+                    "3"
+                  ],
+                  "SeqIDs_in_GSE157585_GEO": [
+                    false,
+                    false
+                  ]
+                },
+                {
+                  "SubjectID": "UKMET08",
+                  "SeqIDs": [
+                    "P_8_1",
+                    "P_8_3"
+                  ],
+                  "long_batch": [
+                    "3",
+                    "3"
+                  ],
+                  "SeqIDs_in_GSE157585_GEO": [
+                    false,
+                    false
+                  ]
+                }
+              ]
+            },
+            "GSM_table_library_not_in_eligible_pair": {
+              "n": 9,
+              "members": [
+                "P_008_1",
+                "P_015_1",
+                "P_169_1",
+                "P_198_1",
+                "P_206_1",
+                "P_270_1",
+                "P_329_1",
+                "P_364_1",
+                "P_450_1"
+              ]
+            }
+          }
+        }
+      },
+      "release_counts": {
+        "status": "completed",
+        "header_libraries": 136,
+        "feature_rows": 58721,
+        "duplicated_labels": 0,
+        "version_stripped_ids_with_multiple_rows": 45,
+        "fractional_values_present": false,
+        "target": {
+          "label": "ENSG00000171223.5_JUNB",
+          "stable_id": "ENSG00000171223",
+          "data_row": 13017,
+          "rows_for_stable_id": 1
+        },
+        "denominator": "exact sum (math.fsum) over all deposited feature rows of the same library column",
+        "libraries": {
+          "P_012_1": {
+            "junb_count": 1271.0,
+            "library_total": 32015600.0
+          },
+          "P_012_3": {
+            "junb_count": 490.0,
+            "library_total": 35168608.0
+          },
+          "P_048_1": {
+            "junb_count": 352.0,
+            "library_total": 32820095.0
+          },
+          "P_048_3": {
+            "junb_count": 365.0,
+            "library_total": 29749997.0
+          },
+          "P_080_1": {
+            "junb_count": 489.0,
+            "library_total": 47093800.0
+          },
+          "P_080_3": {
+            "junb_count": 506.0,
+            "library_total": 42036310.0
+          },
+          "P_081_1": {
+            "junb_count": 269.0,
+            "library_total": 44909303.0
+          },
+          "P_081_3": {
+            "junb_count": 357.0,
+            "library_total": 39918268.0
+          },
+          "P_086_1": {
+            "junb_count": 190.0,
+            "library_total": 21633085.0
+          },
+          "P_086_3": {
+            "junb_count": 517.0,
+            "library_total": 38618479.0
+          },
+          "P_284_1": {
+            "junb_count": 170.0,
+            "library_total": 33252026.0
+          },
+          "P_284_3": {
+            "junb_count": 246.0,
+            "library_total": 31008954.0
+          },
+          "P_394_1": {
+            "junb_count": 444.0,
+            "library_total": 60563174.0
+          },
+          "P_394_3": {
+            "junb_count": 361.0,
+            "library_total": 51895075.0
+          },
+          "P_410_1": {
+            "junb_count": 240.0,
+            "library_total": 62327767.0
+          },
+          "P_410_3": {
+            "junb_count": 181.0,
+            "library_total": 41900455.0
+          },
+          "P_412_1": {
+            "junb_count": 432.0,
+            "library_total": 45458326.0
+          },
+          "P_412_3": {
+            "junb_count": 425.0,
+            "library_total": 42870114.0
+          },
+          "P_413_1": {
+            "junb_count": 233.0,
+            "library_total": 37268250.0
+          },
+          "P_413_3": {
+            "junb_count": 313.0,
+            "library_total": 35309183.0
+          },
+          "P_464_1": {
+            "junb_count": 272.0,
+            "library_total": 34357804.0
+          },
+          "P_464_3": {
+            "junb_count": 300.0,
+            "library_total": 37260764.0
+          },
+          "P_11_1": {
+            "junb_count": 156.0,
+            "library_total": 40149601.0
+          },
+          "P_11_3": {
+            "junb_count": 161.0,
+            "library_total": 26831998.0
+          },
+          "P_17_1": {
+            "junb_count": 127.0,
+            "library_total": 29996259.0
+          },
+          "P_17_3": {
+            "junb_count": 158.0,
+            "library_total": 34015354.0
+          },
+          "P_18_1": {
+            "junb_count": 134.0,
+            "library_total": 38224522.0
+          },
+          "P_18_3": {
+            "junb_count": 113.0,
+            "library_total": 29401560.0
+          },
+          "P_26_1": {
+            "junb_count": 149.0,
+            "library_total": 49555078.0
+          },
+          "P_26_3": {
+            "junb_count": 176.0,
+            "library_total": 32823790.0
+          },
+          "P_27_1": {
+            "junb_count": 149.0,
+            "library_total": 34541100.0
+          },
+          "P_27_3": {
+            "junb_count": 149.0,
+            "library_total": 24902698.0
+          },
+          "P_31_1": {
+            "junb_count": 149.0,
+            "library_total": 29538039.0
+          },
+          "P_31_3": {
+            "junb_count": 123.0,
+            "library_total": 26100303.0
+          },
+          "P_36_1": {
+            "junb_count": 280.0,
+            "library_total": 31337887.0
+          },
+          "P_36_3": {
+            "junb_count": 386.0,
+            "library_total": 27848538.0
+          },
+          "P_37_1": {
+            "junb_count": 256.0,
+            "library_total": 48224703.0
+          },
+          "P_37_3": {
+            "junb_count": 95.0,
+            "library_total": 25144755.0
+          },
+          "P_38_1": {
+            "junb_count": 88.0,
+            "library_total": 26466365.0
+          },
+          "P_38_3": {
+            "junb_count": 175.0,
+            "library_total": 23660203.0
+          }
+        }
+      },
+      "coverage": {
+        "status": "completed",
+        "floor_cpm": 1.0,
+        "rule": "CPM = 1e6 * JUNB count / library total >= 1 at both visits for every participant; a count below the floor stays reported",
+        "participants": [
+          {
+            "SubjectID": "UABMAS012",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_012_1",
+                "GSM": "GSM4771048",
+                "junb_count": 1271.0,
+                "library_total": 32015600.0,
+                "cpm": 39.69939654418471,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_012_3",
+                "GSM": "GSM4771049",
+                "junb_count": 490.0,
+                "library_total": 35168608.0,
+                "cpm": 13.93288014128964,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS048",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_048_1",
+                "GSM": "GSM4771056",
+                "junb_count": 352.0,
+                "library_total": 32820095.0,
+                "cpm": 10.725136536015512,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_048_3",
+                "GSM": "GSM4771057",
+                "junb_count": 365.0,
+                "library_total": 29749997.0,
+                "cpm": 12.268908800226097,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS080",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_080_1",
+                "GSM": "GSM4771062",
+                "junb_count": 489.0,
+                "library_total": 47093800.0,
+                "cpm": 10.383532439514331,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_080_3",
+                "GSM": "GSM4771063",
+                "junb_count": 506.0,
+                "library_total": 42036310.0,
+                "cpm": 12.037212590734057,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS081",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_081_1",
+                "GSM": "GSM4771064",
+                "junb_count": 269.0,
+                "library_total": 44909303.0,
+                "cpm": 5.989850254411652,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_081_3",
+                "GSM": "GSM4771065",
+                "junb_count": 357.0,
+                "library_total": 39918268.0,
+                "cpm": 8.943273791337841,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS086",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_086_1",
+                "GSM": "GSM4771066",
+                "junb_count": 190.0,
+                "library_total": 21633085.0,
+                "cpm": 8.782843501054057,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_086_3",
+                "GSM": "GSM4771067",
+                "junb_count": 517.0,
+                "library_total": 38618479.0,
+                "cpm": 13.387373438503365,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS284",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_284_1",
+                "GSM": "GSM4771080",
+                "junb_count": 170.0,
+                "library_total": 33252026.0,
+                "cpm": 5.112470440147016,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_284_3",
+                "GSM": "GSM4771081",
+                "junb_count": 246.0,
+                "library_total": 31008954.0,
+                "cpm": 7.933192457894581,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS394",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_394_1",
+                "GSM": "GSM4771091",
+                "junb_count": 444.0,
+                "library_total": 60563174.0,
+                "cpm": 7.331187761064174,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_394_3",
+                "GSM": "GSM4771092",
+                "junb_count": 361.0,
+                "library_total": 51895075.0,
+                "cpm": 6.956344123214004,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS410",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_410_1",
+                "GSM": "GSM4771093",
+                "junb_count": 240.0,
+                "library_total": 62327767.0,
+                "cpm": 3.850611237203476,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_410_3",
+                "GSM": "GSM4771094",
+                "junb_count": 181.0,
+                "library_total": 41900455.0,
+                "cpm": 4.319762160100648,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS412",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_412_1",
+                "GSM": "GSM4771095",
+                "junb_count": 432.0,
+                "library_total": 45458326.0,
+                "cpm": 9.503209599051228,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_412_3",
+                "GSM": "GSM4771096",
+                "junb_count": 425.0,
+                "library_total": 42870114.0,
+                "cpm": 9.913666196455647,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS413",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_413_1",
+                "GSM": "GSM4771097",
+                "junb_count": 233.0,
+                "library_total": 37268250.0,
+                "cpm": 6.251970511091881,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_413_3",
+                "GSM": "GSM4771098",
+                "junb_count": 313.0,
+                "library_total": 35309183.0,
+                "cpm": 8.864549485611152,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UABMAS464",
+            "site": "UAB",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_464_1",
+                "GSM": "GSM4771106",
+                "junb_count": 272.0,
+                "library_total": 34357804.0,
+                "cpm": 7.916687574095247,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_464_3",
+                "GSM": "GSM4771107",
+                "junb_count": 300.0,
+                "library_total": 37260764.0,
+                "cpm": 8.051364700949234,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UKMET11",
+            "site": "UK",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_11_1",
+                "GSM": "GSM4771110",
+                "junb_count": 156.0,
+                "library_total": 40149601.0,
+                "cpm": 3.885468251602301,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_11_3",
+                "GSM": "GSM4771111",
+                "junb_count": 161.0,
+                "library_total": 26831998.0,
+                "cpm": 6.0002985987103905,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UKMET17",
+            "site": "UK",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_17_1",
+                "GSM": "GSM4771121",
+                "junb_count": 127.0,
+                "library_total": 29996259.0,
+                "cpm": 4.233861295836924,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_17_3",
+                "GSM": "GSM4771122",
+                "junb_count": 158.0,
+                "library_total": 34015354.0,
+                "cpm": 4.644961213691911,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UKMET18",
+            "site": "UK",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_18_1",
+                "GSM": "GSM4771123",
+                "junb_count": 134.0,
+                "library_total": 38224522.0,
+                "cpm": 3.505603026245822,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_18_3",
+                "GSM": "GSM4771124",
+                "junb_count": 113.0,
+                "library_total": 29401560.0,
+                "cpm": 3.8433334829852566,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UKMET26",
+            "site": "UK",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_26_1",
+                "GSM": "GSM4771138",
+                "junb_count": 149.0,
+                "library_total": 49555078.0,
+                "cpm": 3.0067554328135655,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_26_3",
+                "GSM": "GSM4771139",
+                "junb_count": 176.0,
+                "library_total": 32823790.0,
+                "cpm": 5.361964599456675,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UKMET27",
+            "site": "UK",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_27_1",
+                "GSM": "GSM4771140",
+                "junb_count": 149.0,
+                "library_total": 34541100.0,
+                "cpm": 4.313701648181442,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_27_3",
+                "GSM": "GSM4771141",
+                "junb_count": 149.0,
+                "library_total": 24902698.0,
+                "cpm": 5.983287433353607,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UKMET31",
+            "site": "UK",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_31_1",
+                "GSM": "GSM4771146",
+                "junb_count": 149.0,
+                "library_total": 29538039.0,
+                "cpm": 5.044342991083464,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_31_3",
+                "GSM": "GSM4771147",
+                "junb_count": 123.0,
+                "library_total": 26100303.0,
+                "cpm": 4.71258896879473,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UKMET36",
+            "site": "UK",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_36_1",
+                "GSM": "GSM4771152",
+                "junb_count": 280.0,
+                "library_total": 31337887.0,
+                "cpm": 8.934871709761415,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_36_3",
+                "GSM": "GSM4771153",
+                "junb_count": 386.0,
+                "library_total": 27848538.0,
+                "cpm": 13.860691717461075,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UKMET37",
+            "site": "UK",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_37_1",
+                "GSM": "GSM4771154",
+                "junb_count": 256.0,
+                "library_total": 48224703.0,
+                "cpm": 5.308482667067954,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_37_3",
+                "GSM": "GSM4771155",
+                "junb_count": 95.0,
+                "library_total": 25144755.0,
+                "cpm": 3.7781239069539554,
+                "at_or_above_floor": true
+              }
+            }
+          },
+          {
+            "SubjectID": "UKMET38",
+            "site": "UK",
+            "qualified": true,
+            "visits": {
+              "biopsy_1": {
+                "SeqID": "P_38_1",
+                "GSM": "GSM4771156",
+                "junb_count": 88.0,
+                "library_total": 26466365.0,
+                "cpm": 3.3249749257217602,
+                "at_or_above_floor": true
+              },
+              "biopsy_3": {
+                "SeqID": "P_38_3",
+                "GSM": "GSM4771157",
+                "junb_count": 175.0,
+                "library_total": 23660203.0,
+                "cpm": 7.39638624402335,
+                "at_or_above_floor": true
+              }
+            }
+          }
+        ],
+        "qualified_n": 20,
+        "by_site": {
+          "UAB": {
+            "participants": 11,
+            "qualified": 11,
+            "below_floor_biopsies": {
+              "biopsy_1": 0,
+              "biopsy_3": 0
+            }
+          },
+          "UK": {
+            "participants": 9,
+            "qualified": 9,
+            "below_floor_biopsies": {
+              "biopsy_1": 0,
+              "biopsy_3": 0
+            }
+          }
+        },
+        "below_floor_biopsies": [],
+        "all_qualified": true
+      },
+      "pairs": {
+        "status": "completed",
+        "order": "lexical SubjectID",
+        "x": "log2(CPM biopsy 3 / CPM biopsy 1)",
+        "y": "wide avg_area_w16 minus avg_area_w0, cm2",
+        "participants": [
+          {
+            "SubjectID": "UABMAS012",
+            "site": "UAB",
+            "sex_code": "2",
+            "notebook_age": "66",
+            "cpm": {
+              "biopsy_1": 39.69939654418471,
+              "biopsy_3": 13.93288014128964
+            },
+            "cpm_change": -25.766516402895068,
+            "log2_cpm_ratio": -1.5106235615710304,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "144.390",
+              "biopsy_3": "165.735"
+            },
+            "ct_change_cm2_decimal": "21.345",
+            "ct_change_cm2": 21.345,
+            "global_midrank": {
+              "log2_cpm_ratio": 1.0,
+              "ct_change": 20.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": -8.636363636363637,
+              "ct_change": 8.727272727272727
+            }
+          },
+          {
+            "SubjectID": "UABMAS048",
+            "site": "UAB",
+            "sex_code": "2",
+            "notebook_age": "72",
+            "cpm": {
+              "biopsy_1": 10.725136536015512,
+              "biopsy_3": 12.268908800226097
+            },
+            "cpm_change": 1.5437722642105847,
+            "log2_cpm_ratio": 0.19401092702807288,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "143.775",
+              "biopsy_3": "147.655"
+            },
+            "ct_change_cm2_decimal": "3.880",
+            "ct_change_cm2": 3.88,
+            "global_midrank": {
+              "log2_cpm_ratio": 10.0,
+              "ct_change": 7.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 0.3636363636363633,
+              "ct_change": -4.272727272727273
+            }
+          },
+          {
+            "SubjectID": "UABMAS080",
+            "site": "UAB",
+            "sex_code": "1",
+            "notebook_age": "69",
+            "cpm": {
+              "biopsy_1": 10.383532439514331,
+              "biopsy_3": 12.037212590734057
+            },
+            "cpm_change": 1.6536801512197261,
+            "log2_cpm_ratio": 0.21320402489987866,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "88.170",
+              "biopsy_3": "90.600"
+            },
+            "ct_change_cm2_decimal": "2.430",
+            "ct_change_cm2": 2.43,
+            "global_midrank": {
+              "log2_cpm_ratio": 11.0,
+              "ct_change": 5.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 1.3636363636363633,
+              "ct_change": -6.272727272727273
+            }
+          },
+          {
+            "SubjectID": "UABMAS081",
+            "site": "UAB",
+            "sex_code": "1",
+            "notebook_age": "67",
+            "cpm": {
+              "biopsy_1": 5.989850254411652,
+              "biopsy_3": 8.943273791337841
+            },
+            "cpm_change": 2.9534235369261888,
+            "log2_cpm_ratio": 0.5782831074577484,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "68.105",
+              "biopsy_3": "78.350"
+            },
+            "ct_change_cm2_decimal": "10.245",
+            "ct_change_cm2": 10.245,
+            "global_midrank": {
+              "log2_cpm_ratio": 14.0,
+              "ct_change": 16.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 4.363636363636363,
+              "ct_change": 4.727272727272727
+            }
+          },
+          {
+            "SubjectID": "UABMAS086",
+            "site": "UAB",
+            "sex_code": "2",
+            "notebook_age": "76",
+            "cpm": {
+              "biopsy_1": 8.782843501054057,
+              "biopsy_3": 13.387373438503365
+            },
+            "cpm_change": 4.604529937449309,
+            "log2_cpm_ratio": 0.6081129339643285,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "104.715",
+              "biopsy_3": "103.140"
+            },
+            "ct_change_cm2_decimal": "-1.575",
+            "ct_change_cm2": -1.575,
+            "global_midrank": {
+              "log2_cpm_ratio": 15.0,
+              "ct_change": 2.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 5.363636363636363,
+              "ct_change": -9.272727272727273
+            }
+          },
+          {
+            "SubjectID": "UABMAS284",
+            "site": "UAB",
+            "sex_code": "1",
+            "notebook_age": "69",
+            "cpm": {
+              "biopsy_1": 5.112470440147016,
+              "biopsy_3": 7.933192457894581
+            },
+            "cpm_change": 2.820722017747565,
+            "log2_cpm_ratio": 0.6338809524040755,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "98.030",
+              "biopsy_3": "103.060"
+            },
+            "ct_change_cm2_decimal": "5.030",
+            "ct_change_cm2": 5.03,
+            "global_midrank": {
+              "log2_cpm_ratio": 18.0,
+              "ct_change": 9.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 8.363636363636363,
+              "ct_change": -2.2727272727272734
+            }
+          },
+          {
+            "SubjectID": "UABMAS394",
+            "site": "UAB",
+            "sex_code": "1",
+            "notebook_age": "65",
+            "cpm": {
+              "biopsy_1": 7.331187761064174,
+              "biopsy_3": 6.956344123214004
+            },
+            "cpm_change": -0.3748436378501703,
+            "log2_cpm_ratio": -0.07571765221790992,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "100.225",
+              "biopsy_3": "104.550"
+            },
+            "ct_change_cm2_decimal": "4.325",
+            "ct_change_cm2": 4.325,
+            "global_midrank": {
+              "log2_cpm_ratio": 4.0,
+              "ct_change": 8.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": -5.636363636363637,
+              "ct_change": -3.2727272727272734
+            }
+          },
+          {
+            "SubjectID": "UABMAS410",
+            "site": "UAB",
+            "sex_code": "2",
+            "notebook_age": "64",
+            "cpm": {
+              "biopsy_1": 3.850611237203476,
+              "biopsy_3": 4.319762160100648
+            },
+            "cpm_change": 0.469150922897172,
+            "log2_cpm_ratio": 0.1658644077684706,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "145.910",
+              "biopsy_3": "161.150"
+            },
+            "ct_change_cm2_decimal": "15.240",
+            "ct_change_cm2": 15.24,
+            "global_midrank": {
+              "log2_cpm_ratio": 9.0,
+              "ct_change": 19.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": -0.6363636363636367,
+              "ct_change": 7.727272727272727
+            }
+          },
+          {
+            "SubjectID": "UABMAS412",
+            "site": "UAB",
+            "sex_code": "1",
+            "notebook_age": "69",
+            "cpm": {
+              "biopsy_1": 9.503209599051228,
+              "biopsy_3": 9.913666196455647
+            },
+            "cpm_change": 0.4104565974044192,
+            "log2_cpm_ratio": 0.061003833273591906,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "95.890",
+              "biopsy_3": "103.470"
+            },
+            "ct_change_cm2_decimal": "7.580",
+            "ct_change_cm2": 7.58,
+            "global_midrank": {
+              "log2_cpm_ratio": 6.0,
+              "ct_change": 13.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": -3.6363636363636367,
+              "ct_change": 1.7272727272727266
+            }
+          },
+          {
+            "SubjectID": "UABMAS413",
+            "site": "UAB",
+            "sex_code": "2",
+            "notebook_age": "66",
+            "cpm": {
+              "biopsy_1": 6.251970511091881,
+              "biopsy_3": 8.864549485611152
+            },
+            "cpm_change": 2.6125789745192707,
+            "log2_cpm_ratio": 0.5037363387593838,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "127.835",
+              "biopsy_3": "136.400"
+            },
+            "ct_change_cm2_decimal": "8.565",
+            "ct_change_cm2": 8.565,
+            "global_midrank": {
+              "log2_cpm_ratio": 13.0,
+              "ct_change": 14.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 3.3636363636363633,
+              "ct_change": 2.7272727272727266
+            }
+          },
+          {
+            "SubjectID": "UABMAS464",
+            "site": "UAB",
+            "sex_code": "2",
+            "notebook_age": "73",
+            "cpm": {
+              "biopsy_1": 7.916687574095247,
+              "biopsy_3": 8.051364700949234
+            },
+            "cpm_change": 0.1346771268539868,
+            "log2_cpm_ratio": 0.024336422128145175,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "133.400",
+              "biopsy_3": "140.340"
+            },
+            "ct_change_cm2_decimal": "6.940",
+            "ct_change_cm2": 6.94,
+            "global_midrank": {
+              "log2_cpm_ratio": 5.0,
+              "ct_change": 11.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": -4.636363636363637,
+              "ct_change": -0.2727272727272734
+            }
+          },
+          {
+            "SubjectID": "UKMET11",
+            "site": "UK",
+            "sex_code": "1",
+            "notebook_age": "67",
+            "cpm": {
+              "biopsy_1": 3.885468251602301,
+              "biopsy_3": 6.0002985987103905
+            },
+            "cpm_change": 2.1148303471080894,
+            "log2_cpm_ratio": 0.6269458233253971,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "95.845",
+              "biopsy_3": "103.000"
+            },
+            "ct_change_cm2_decimal": "7.155",
+            "ct_change_cm2": 7.155,
+            "global_midrank": {
+              "log2_cpm_ratio": 16.0,
+              "ct_change": 12.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 4.444444444444445,
+              "ct_change": 2.4444444444444446
+            }
+          },
+          {
+            "SubjectID": "UKMET17",
+            "site": "UK",
+            "sex_code": "2",
+            "notebook_age": "75",
+            "cpm": {
+              "biopsy_1": 4.233861295836924,
+              "biopsy_3": 4.644961213691911
+            },
+            "cpm_change": 0.4110999178549868,
+            "log2_cpm_ratio": 0.13369254342750575,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "133.875",
+              "biopsy_3": "135.810"
+            },
+            "ct_change_cm2_decimal": "1.935",
+            "ct_change_cm2": 1.935,
+            "global_midrank": {
+              "log2_cpm_ratio": 8.0,
+              "ct_change": 4.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": -3.5555555555555554,
+              "ct_change": -5.555555555555555
+            }
+          },
+          {
+            "SubjectID": "UKMET18",
+            "site": "UK",
+            "sex_code": "1",
+            "notebook_age": "68",
+            "cpm": {
+              "biopsy_1": 3.505603026245822,
+              "biopsy_3": 3.8433334829852566
+            },
+            "cpm_change": 0.33773045673943436,
+            "log2_cpm_ratio": 0.13269552846982705,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "92.545",
+              "biopsy_3": "104.705"
+            },
+            "ct_change_cm2_decimal": "12.160",
+            "ct_change_cm2": 12.16,
+            "global_midrank": {
+              "log2_cpm_ratio": 7.0,
+              "ct_change": 17.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": -4.555555555555555,
+              "ct_change": 7.444444444444445
+            }
+          },
+          {
+            "SubjectID": "UKMET26",
+            "site": "UK",
+            "sex_code": "1",
+            "notebook_age": "71",
+            "cpm": {
+              "biopsy_1": 3.0067554328135655,
+              "biopsy_3": 5.361964599456675
+            },
+            "cpm_change": 2.3552091666431094,
+            "log2_cpm_ratio": 0.8345541694764125,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "62.740",
+              "biopsy_3": "68.760"
+            },
+            "ct_change_cm2_decimal": "6.020",
+            "ct_change_cm2": 6.02,
+            "global_midrank": {
+              "log2_cpm_ratio": 19.0,
+              "ct_change": 10.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 7.444444444444445,
+              "ct_change": 0.44444444444444464
+            }
+          },
+          {
+            "SubjectID": "UKMET27",
+            "site": "UK",
+            "sex_code": "1",
+            "notebook_age": "72",
+            "cpm": {
+              "biopsy_1": 4.313701648181442,
+              "biopsy_3": 5.983287433353607
+            },
+            "cpm_change": 1.6695857851721652,
+            "log2_cpm_ratio": 0.47201197307961484,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "60.970",
+              "biopsy_3": "55.725"
+            },
+            "ct_change_cm2_decimal": "-5.245",
+            "ct_change_cm2": -5.245,
+            "global_midrank": {
+              "log2_cpm_ratio": 12.0,
+              "ct_change": 1.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 0.44444444444444464,
+              "ct_change": -8.555555555555555
+            }
+          },
+          {
+            "SubjectID": "UKMET31",
+            "site": "UK",
+            "sex_code": "1",
+            "notebook_age": "66",
+            "cpm": {
+              "biopsy_1": 5.044342991083464,
+              "biopsy_3": 4.71258896879473
+            },
+            "cpm_change": -0.33175402228873363,
+            "log2_cpm_ratio": -0.09814652010612195,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "95.820",
+              "biopsy_3": "99.230"
+            },
+            "ct_change_cm2_decimal": "3.410",
+            "ct_change_cm2": 3.41,
+            "global_midrank": {
+              "log2_cpm_ratio": 3.0,
+              "ct_change": 6.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": -8.555555555555555,
+              "ct_change": -3.5555555555555554
+            }
+          },
+          {
+            "SubjectID": "UKMET36",
+            "site": "UK",
+            "sex_code": "2",
+            "notebook_age": "68",
+            "cpm": {
+              "biopsy_1": 8.934871709761415,
+              "biopsy_3": 13.860691717461075
+            },
+            "cpm_change": 4.925820007699659,
+            "log2_cpm_ratio": 0.6334803371586375,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "111.865",
+              "biopsy_3": "124.805"
+            },
+            "ct_change_cm2_decimal": "12.940",
+            "ct_change_cm2": 12.94,
+            "global_midrank": {
+              "log2_cpm_ratio": 17.0,
+              "ct_change": 18.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 5.444444444444445,
+              "ct_change": 8.444444444444445
+            }
+          },
+          {
+            "SubjectID": "UKMET37",
+            "site": "UK",
+            "sex_code": "2",
+            "notebook_age": "75",
+            "cpm": {
+              "biopsy_1": 5.308482667067954,
+              "biopsy_3": 3.7781239069539554
+            },
+            "cpm_change": -1.530358760113999,
+            "log2_cpm_ratio": -0.49062953491576183,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "134.055",
+              "biopsy_3": "143.715"
+            },
+            "ct_change_cm2_decimal": "9.660",
+            "ct_change_cm2": 9.66,
+            "global_midrank": {
+              "log2_cpm_ratio": 2.0,
+              "ct_change": 15.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": -9.555555555555555,
+              "ct_change": 5.444444444444445
+            }
+          },
+          {
+            "SubjectID": "UKMET38",
+            "site": "UK",
+            "sex_code": "1",
+            "notebook_age": "72",
+            "cpm": {
+              "biopsy_1": 3.3249749257217602,
+              "biopsy_3": 7.39638624402335
+            },
+            "cpm_change": 4.071411318301589,
+            "log2_cpm_ratio": 1.1534771041548046,
+            "ct_avg_area_cm2_wide_source": {
+              "biopsy_1": "89.520",
+              "biopsy_3": "88.985"
+            },
+            "ct_change_cm2_decimal": "-0.535",
+            "ct_change_cm2": -0.535,
+            "global_midrank": {
+              "log2_cpm_ratio": 20.0,
+              "ct_change": 3.0
+            },
+            "site_residual_midrank": {
+              "log2_cpm_ratio": 8.444444444444445,
+              "ct_change": -6.555555555555555
+            }
+          }
+        ]
+      },
+      "primary": {
+        "status": "completed",
+        "n": 20,
+        "coefficient": -0.23233232544617224,
+        "sign": "negative",
+        "statistic": "partial Spearman controlling for site: Pearson of global average-tie ranks minus site-specific rank means",
+        "shortlist_threshold": 0.5,
+        "finite_cohort_prediction": "missed",
+        "registered_pattern": "NEGATIVE"
+      },
+      "bootstrap_interval": {
+        "status": "completed",
+        "resamples": 9999,
+        "seed": 142,
+        "coefficient_interval": {
+          "percentile_2_5_97_5": [
+            -0.6276977110246207,
+            0.25824865670462804
+          ],
+          "valid_draws": 9999,
+          "invalid_draws": 0,
+          "withheld_over_1pct_invalid": false
+        },
+        "scope": "approximate percentile interval, conditional on independent participants within the two fixed sites; nominal coverage uncertain at site sizes 11 and 9",
+        "population_decision": "excludes_large_positive",
+        "interval_includes_zero": true,
+        "rule": "lower > 0.50 supports; upper < 0.50 excludes; otherwise, including equality, inconclusive"
+      },
+      "permutation": {
+        "status": "completed",
+        "two_sided_p": 0.3376,
+        "exceedances": 3375,
+        "permutations": 9999,
+        "seed": 142,
+        "monte_carlo_se": 0.004729150080727889,
+        "null": "CT change shuffled within site; reranked each draw with average ties",
+        "scope": "tests zero association only; it cannot establish magnitude"
+      },
+      "mean_changes": {
+        "status": "completed",
+        "cpm_change": {
+          "mean": 0.2542602852799643,
+          "sign": "positive",
+          "bootstrap": {
+            "percentile_2_5_97_5": [
+              -2.809137731149288,
+              2.1952916205647965
+            ],
+            "valid_draws": 9999,
+            "invalid_draws": 0,
+            "withheld_over_1pct_invalid": false
+          }
+        },
+        "ct_change_cm2": {
+          "mean": 6.57525,
+          "sign": "positive",
+          "bootstrap": {
+            "percentile_2_5_97_5": [
+              4.0267,
+              9.14105
+            ],
+            "valid_draws": 9999,
+            "invalid_draws": 0,
+            "withheld_over_1pct_invalid": false
+          }
+        }
+      },
+      "pooled_spearman": {
+        "status": "completed",
+        "spearman_rho": -0.25112781954887214,
+        "scope": "descriptive"
+      },
+      "site_spearman": {
+        "status": "completed",
+        "UAB": {
+          "n": 11,
+          "spearman_rho": -0.3545454545454546
+        },
+        "UK": {
+          "n": 9,
+          "spearman_rho": -0.19999999999999998
+        }
+      },
+      "leave_one_out": {
+        "status": "completed",
+        "coefficient_by_omitted_participant": {
+          "UABMAS012": -0.11981828114775665,
+          "UABMAS048": -0.23494302767227349,
+          "UABMAS080": -0.21964425865736453,
+          "UABMAS081": -0.28857516051922777,
+          "UABMAS086": -0.17762273499152767,
+          "UABMAS284": -0.22372367282516858,
+          "UABMAS394": -0.28529438365674287,
+          "UABMAS410": -0.22046774661161472,
+          "UABMAS412": -0.2227362067938613,
+          "UABMAS413": -0.26562609607781507,
+          "UABMAS464": -0.23863992594324746,
+          "UKMET11": -0.2726544666255437,
+          "UKMET17": -0.26391902418990887,
+          "UKMET18": -0.18009319904720122,
+          "UKMET26": -0.2460023836321964,
+          "UKMET27": -0.2540851115210893,
+          "UKMET31": -0.2984196054180061,
+          "UKMET36": -0.3390924286329363,
+          "UKMET37": -0.14513253610344432,
+          "UKMET38": -0.1439345314505777
+        },
+        "undefined": 0,
+        "range": [
+          -0.3390924286329363,
+          -0.11981828114775665
+        ],
+        "signs": [
+          "negative"
+        ],
+        "all_retain_primary_sign": true
+      },
+      "influence_P012_P36": {
+        "status": "completed",
+        "identity": {
+          "UABMAS012": {
+            "required_baseline_alias": "P_012_1",
+            "observed_baseline_alias": "P_012_1",
+            "verified": true
+          },
+          "UKMET36": {
+            "required_baseline_alias": "P_36_1",
+            "observed_baseline_alias": "P_36_1",
+            "verified": true
+          }
+        },
+        "omitted": [
+          "UABMAS012",
+          "UKMET36"
+        ],
+        "n": 18,
+        "n_by_site": {
+          "UAB": 10,
+          "UK": 8
+        },
+        "coefficient": -0.23620156215147897,
+        "sign": "negative"
+      },
+      "age_65_plus": {
+        "status": "completed",
+        "rule": "notebook Age >= 65",
+        "excluded": {
+          "UABMAS410": 64.0
+        },
+        "n": 19,
+        "n_by_site": {
+          "UAB": 10,
+          "UK": 9
+        },
+        "coefficient": -0.22046774661161472,
+        "sign": "negative"
+      },
+      "site_sex_adjusted": {
+        "status": "completed",
+        "sex_codes": [
+          "1",
+          "2"
+        ],
+        "scope": "descriptive; site also identifies sequencing batch and scanner",
+        "n": 20,
+        "residual_df": 17,
+        "covariates": [
+          "site UK indicator",
+          "sex code 2 indicator"
+        ],
+        "partial_rank_correlation": -0.18703468042945764
+      },
+      "robustness": {
+        "status": "completed",
+        "primary_sign": "negative",
+        "site_sign_disagreement": [],
+        "site_undefined": [],
+        "leave_one_out_sign_disagreement": false,
+        "robustness_limited": false,
+        "rule": "a site coefficient or leave-one-out sign disagreement limits robustness (brief.md)"
+      }
+    },
+    "errors": {},
+    "environment": {
+      "provider": "local",
+      "cpu_requested": 1,
+      "affinity": [
+        0
+      ],
+      "gpu": "unused",
+      "cuda": "unused",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "versions": {
+        "numpy": "2.4.6",
+        "scipy": "1.16.2",
+        "beautifulsoup4": "4.14.3",
+        "PyYAML": "6.0.2"
+      },
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "script": "experiments/batch_142/measure.py",
+      "script_sha256": "cb362b76b01f4b8287b156ca7c600b7aa85707955917c01bc4019d4e78200993"
+    },
+    "registration_sha256": {
+      "brief.md": "8c6f13b7e49524911143f3509ad6bbfaf9f0eed1018becc3b6a709ab99c960bb",
+      "design.yaml": "63b8b8242eae0a7660c62032d9775e0a0e2635a05a34e23495282d77aba83506",
+      "inputs.sha256": "d36372ec9d19adb2f0c8303fa9c15f4b375af3a6d5efe2298ea99d97cc055405",
+      "sources.md": "17210013d937982b32e785ea2a2155368c5f90ad7ba9324791a12651fd56bd77",
+      "experiments/batch_098/implement.py": "1c0762c0b6f1168f2ec721960b92ad63c77960d636ecb828d908dc5aa5ebe49b"
+    },
+    "design": {
+      "batch": "batch_142",
+      "experiments": [
+        {
+          "id": "exp_142_masters_junb",
+          "hypothesis": "H142A",
+          "pursuit": "G3AS"
+        }
+      ],
+      "study": "GSE157585",
+      "inputs": "experiments/batch_142/inputs.sha256",
+      "feature": "ENSG00000171223.5_JUNB",
+      "visits": [
+        1,
+        3
+      ],
+      "arm": "plaPRT",
+      "roster": {
+        "UAB": 11,
+        "UK": 9
+      },
+      "coverage": "all 20 participants at or above 1 CPM at both visits",
+      "denominator": "sum across all deposited gene rows in the same RSEM library",
+      "predictor": "within-person log2 follow-up CPM over baseline CPM",
+      "outcome": "week-16 minus baseline average mid-thigh muscle area in cm2 from author wide table",
+      "primary": "global midrank partial Spearman controlling for site",
+      "shortlist_threshold": 0.5,
+      "inference": {
+        "bootstrap": "resample complete people with replacement within site, rerank, percentile interval",
+        "interval": [
+          0.025,
+          0.975
+        ],
+        "max_invalid_fraction": 0.01,
+        "permutation": "shuffle outcome within site, two-sided absolute-coefficient plus-one test",
+        "equality_tolerance": 1e-12,
+        "resamples_each": 9999,
+        "generator": "PCG64",
+        "seed_each": 142
+      },
+      "sensitivities": [
+        "unadjusted and separate-site Spearman",
+        "each single participant omitted in turn",
+        "jointly omit UABMAS012 and UKMET36 with exact baseline aliases P_012_1 and P_36_1",
+        "restrict to notebook ages at least 65",
+        "adjust both rank vectors for site and sex code"
+      ],
+      "compute": {
+        "provider": "local",
+        "cpu": 1,
+        "storage": "mounted CIFS"
+      }
+    },
+    "finished_utc": "2026-11-21T15:04:49.166893+00:00"
+  }
+}

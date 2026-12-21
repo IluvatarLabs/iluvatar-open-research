@@ -1,0 +1,327 @@
+{
+  "exp_095_cd36": {
+    "status": "completed",
+    "hypothesis": "H095A",
+    "inputs": {
+      "fig6.xlsx": {
+        "path": "data/runs/iteration_095/sources/fig6.xlsx",
+        "expected_sha256": "79c9c14eeb50361c2218042718a6f1225d21688e855c9584adc31fa15e419885",
+        "sha256": "79c9c14eeb50361c2218042718a6f1225d21688e855c9584adc31fa15e419885",
+        "status": "verified"
+      },
+      "ed12.xlsx": {
+        "path": "data/runs/iteration_095/sources/ed12.xlsx",
+        "expected_sha256": "0e33989ad7fd0c12e2519c91a12f49520500b99ea182c8879c406e1806d4c81b",
+        "sha256": "0e33989ad7fd0c12e2519c91a12f49520500b99ea182c8879c406e1806d4c81b",
+        "status": "verified"
+      },
+      "nature.html": {
+        "path": "data/runs/iteration_095/sources/nature.html",
+        "expected_sha256": "df9ffd29529632ccbe89e05dd71c4dc388ac9bb6c5eb800e854fb7d422dc1439",
+        "sha256": "df9ffd29529632ccbe89e05dd71c4dc388ac9bb6c5eb800e854fb7d422dc1439",
+        "status": "verified"
+      },
+      "reporting.pdf": {
+        "path": "data/runs/iteration_095/sources/reporting.pdf",
+        "expected_sha256": "617bbe2fe5322c6f53e13581917fefc43b4e92c8798729e8344b16f16f72877a",
+        "sha256": "617bbe2fe5322c6f53e13581917fefc43b4e92c8798729e8344b16f16f72877a",
+        "status": "verified"
+      },
+      "fig6_full.png": {
+        "path": "data/runs/iteration_095/sources/fig6_full.png",
+        "expected_sha256": "96473c1eba3964a7f4dc0cd26a78d2fc848e3b4330772e79aee4c2279b999773",
+        "sha256": "96473c1eba3964a7f4dc0cd26a78d2fc848e3b4330772e79aee4c2279b999773",
+        "status": "verified"
+      }
+    },
+    "endpoints": {
+      "csa": {
+        "status": "completed",
+        "primary": {
+          "status": "completed",
+          "arms": {
+            "IgA Ab": {
+              "status": "completed",
+              "source_cells": {
+                "G5": "eMHC+ fibers analysis",
+                "H5": "IgA Ab",
+                "G15": "N of each column:",
+                "H16": "Muscles",
+                "I16": "Mice",
+                "H17": 6,
+                "I17": 4,
+                "H15": null
+              },
+              "range": "H6:H11",
+              "excel_number_formats": [
+                "General"
+              ],
+              "TA_count": 6,
+              "mouse_count": 4,
+              "TA_mean": 451.69749833333333,
+              "partition_count": 45,
+              "mouse_mean_extrema": [
+                440.69856625,
+                459.7684325
+              ],
+              "analytic_extrema": [
+                440.69856625,
+                459.7684325
+              ],
+              "analytic_check": "passed"
+            },
+            "anti-CD36": {
+              "status": "completed",
+              "source_cells": {
+                "G5": "eMHC+ fibers analysis",
+                "I5": "anti-CD36",
+                "G15": "N of each column:",
+                "J16": "Muscles",
+                "K16": "Mice",
+                "J17": 6,
+                "K17": 4,
+                "J15": "anti-CD36"
+              },
+              "range": "I6:I11",
+              "excel_number_formats": [
+                "General"
+              ],
+              "TA_count": 6,
+              "mouse_count": 4,
+              "TA_mean": 598.5514153801672,
+              "partition_count": 45,
+              "mouse_mean_extrema": [
+                586.0122387827507,
+                608.0675633851254
+              ],
+              "analytic_extrema": [
+                586.0122387827507,
+                608.0675633851254
+              ],
+              "analytic_check": "passed"
+            }
+          },
+          "contrast_extrema": [
+            126.24380628275075,
+            167.36899713512537
+          ],
+          "TA_mean_difference": 146.85391704683389,
+          "strict_direction": true,
+          "reversal_attained": false,
+          "tie_attained": false
+        },
+        "secondary": {
+          "status": "completed",
+          "arms": {
+            "IgA Ab": {
+              "status": "completed",
+              "partition_count": 45,
+              "outer_limits": [
+                353.003922080248,
+                544.0906188638871
+              ]
+            },
+            "anti-CD36": {
+              "status": "completed",
+              "partition_count": 45,
+              "outer_limits": [
+                477.6834262656929,
+                712.9906746248085
+              ]
+            }
+          },
+          "contrast_outer_limits": [
+            -66.40719259819423,
+            359.98675254456055
+          ]
+        },
+        "unit": "µm²",
+        "measurement_unit": "µm²",
+        "unit_source": "Fig. 6f axes",
+        "source_heading": "Analysis of eMHC and Sirius Red in regenerating tissue of old IgA Ab- or anti-CD36-treated animals at 7 DPI"
+      },
+      "sirius_red": {
+        "status": "completed",
+        "primary": {
+          "status": "completed",
+          "arms": {
+            "IgA Ab": {
+              "status": "completed",
+              "source_cells": {
+                "A5": "Sirius Red analysis",
+                "B5": "IgA Ab",
+                "A15": "N of each column:",
+                "B16": "Muscles",
+                "C16": "Mice",
+                "B17": 8,
+                "C17": 4,
+                "B15": "IgA Ab"
+              },
+              "range": "B6:B13",
+              "excel_number_formats": [
+                "General"
+              ],
+              "TA_count": 8,
+              "mouse_count": 4,
+              "TA_mean": 22.1652719625,
+              "partition_count": 105,
+              "mouse_mean_extrema": [
+                22.1652719625,
+                22.1652719625
+              ],
+              "analytic_extrema": [
+                22.1652719625,
+                22.1652719625
+              ],
+              "analytic_check": "passed"
+            },
+            "anti-CD36": {
+              "status": "completed",
+              "source_cells": {
+                "A5": "Sirius Red analysis",
+                "C5": "anti-CD36",
+                "A15": "N of each column:",
+                "D16": "Muscles",
+                "E16": "Mice",
+                "D17": 8,
+                "E17": 4,
+                "D15": "anti-CD36"
+              },
+              "range": "C6:C13",
+              "excel_number_formats": [
+                "General"
+              ],
+              "TA_count": 8,
+              "mouse_count": 4,
+              "TA_mean": 16.3600381375,
+              "partition_count": 105,
+              "mouse_mean_extrema": [
+                16.3600381375,
+                16.3600381375
+              ],
+              "analytic_extrema": [
+                16.3600381375,
+                16.3600381375
+              ],
+              "analytic_check": "passed"
+            }
+          },
+          "contrast_extrema": [
+            -5.805233825,
+            -5.805233825
+          ],
+          "TA_mean_difference": -5.805233825000002,
+          "strict_direction": true,
+          "reversal_attained": false,
+          "tie_attained": false
+        },
+        "secondary": {
+          "status": "completed",
+          "arms": {
+            "IgA Ab": {
+              "status": "completed",
+              "partition_count": 105,
+              "outer_limits": [
+                17.317275142889727,
+                27.013268782110273
+              ]
+            },
+            "anti-CD36": {
+              "status": "completed",
+              "partition_count": 105,
+              "outer_limits": [
+                12.302823042532069,
+                20.417253232467928
+              ]
+            }
+          },
+          "contrast_outer_limits": [
+            -14.710445739578205,
+            3.099978089578201
+          ]
+        },
+        "unit": "percentage points",
+        "measurement_unit": "%",
+        "unit_source": "Fig. 6f axes",
+        "source_heading": "Analysis of eMHC and Sirius Red in regenerating tissue of old IgA Ab- or anti-CD36-treated animals at 7 DPI"
+      }
+    },
+    "runs": 1,
+    "seeds": [],
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "openpyxl": "3.1.5",
+        "scipy": "1.16.2",
+        "beautifulsoup4": "4.14.3"
+      },
+      "gpu": "unused (CPU census)",
+      "cuda": "unused"
+    },
+    "contrast": "anti-CD36 minus IgA, equal weight per contributing mouse",
+    "sampling_model": "Per endpoint: outer envelope from 97.5% two-sided arm t intervals (df 3, q=.9875). At least nominal 95% under independent normal equal-precision mouse means within arms. Four mice cannot establish these assumptions; one versus two TA may change precision. No joint endpoint coverage.",
+    "linkage_scope": "The registered releases identify treatment arms and aggregate counts only. Each partition assumes four represented mice and one TA per side. Mouse/limb assignments, common rosters, individual co-response and pool-to-histology links are unidentified. G3I only; G1, G2 and human specificity are unassessed.",
+    "finite_conjunction": "HOLDS",
+    "secretory": {
+      "status": "completed",
+      "heading": "Cytokine array of SPiDER+ cells secretion, sorted from regenerating muscle of IgA Ab- and anti-CD36 treaated old mice at 7 DPI ",
+      "source_cells": {
+        "C4": "anti-CD36",
+        "D4": "IgA Ab",
+        "G4": "anti-CD36",
+        "H4": "IgA Ab",
+        "G5": "Pool of 4 mice",
+        "H5": "Pool of 4 mice",
+        "A2": "Normalised to IgA Ab cells secretion"
+      },
+      "unique_released_paired_analytes": 45,
+      "culture_hours": 24,
+      "pools_per_arm": 1,
+      "mice_per_pool": 4,
+      "selection": "Article describes selection by 30% reduction; count covers the released profile.",
+      "inference": "One normalized pool per arm precludes between-animal intervals or linkage to histology."
+    },
+    "source_scope": {
+      "figure_legends": {
+        "status": "completed",
+        "6d": "SA-β-gal staining",
+        "6e": "List overlap",
+        "12e": "Whole-muscle secretome; three mice in the anti-CD36 pool and two in the IgA pool."
+      },
+      "article_methods": {
+        "status": "completed",
+        "geriatric_age_months_min": 28,
+        "dose": "20 µg anti-CD36 i.p.; equal-dose control IgA",
+        "schedule": "4 days starting at 3 DPI",
+        "allocation": "Animal methods say random; statistics say not randomized."
+      },
+      "reporting_summary": {
+        "status": "completed",
+        "allocation": "Random allocation reported",
+        "assessment": "Unblinded",
+        "sizing": "Based on prior experiments",
+        "reconciliation": "Actual treatment randomization unresolved."
+      },
+      "worksheet_schedule": {
+        "status": "completed",
+        "sheet": "Fig. 6f",
+        "cell": "A3",
+        "text": "Mice were injured with CTX, treated with IgA Ab or anti-CD36 Ab for 7 days and muscle tissue analysed",
+        "reconciliation": "Day-7 harvest; actual dosing dates unresolved."
+      },
+      "force": {
+        "status": "completed",
+        "sheet": "Fig. 6g",
+        "cell": "A1",
+        "text": "Force-frequency measurements in EDL muscles from IgA Ab- and anti-CD36-treated old mice at 10 DPI"
+      },
+      "whole_muscle": {
+        "status": "completed",
+        "sheet": "Ext.Fig.12e",
+        "cell": "A1",
+        "text": "Cytokine array of whole muscle secretome of IgA Ab- and anti-CD36 treaated young mice at 7 DPI "
+      }
+    }
+  }
+}

@@ -1,0 +1,1496 @@
+{
+  "exp_194_nfix": {
+    "experiment": "exp_194_nfix",
+    "hypothesis": "H194A",
+    "status": "completed",
+    "errors": {},
+    "registration_sha256": {
+      "brief.md": "306f91cf09383ef6f7d2ff6ad43acc9becb2f5fc3bbf6159db976a2e6923f508",
+      "design.yaml": "0f0576a8210bda8fccf05dd212b896650e152d67ef66282e1c967de69f0a525a",
+      "inputs.json": "c8f73bb524315c9200f195c24e843804a5fcb058397718090fc521a170fd5532"
+    },
+    "inputs": {
+      "GSE305570_Data_Preprocess.raw.txt.gz": {
+        "path": "experiments/batch_194/storage/sources/GSE305570_Data_Preprocess.raw.txt.gz",
+        "expected_sha256": "199bfe88b9b86099665744debd12036718405717824d8be6dfbfa8400598f1ad",
+        "sha256": "199bfe88b9b86099665744debd12036718405717824d8be6dfbfa8400598f1ad",
+        "bytes": 494838
+      },
+      "GSE305570_Data_Preprocess.count.txt.gz": {
+        "path": "experiments/batch_194/storage/sources/GSE305570_Data_Preprocess.count.txt.gz",
+        "expected_sha256": "7630fbb3a310e5364dcaf0ebd1fa8b7bd55113b74e5f48572ca79fb5dbd2e69a",
+        "sha256": "7630fbb3a310e5364dcaf0ebd1fa8b7bd55113b74e5f48572ca79fb5dbd2e69a",
+        "bytes": 280890
+      },
+      "GSE305570_family.soft.gz": {
+        "path": "experiments/batch_194/storage/sources/GSE305570_family.soft.gz",
+        "expected_sha256": "d3372c758287e9f3a4990eee5ef7d300c4f504adee69a36aa792c006b26241da",
+        "sha256": "d3372c758287e9f3a4990eee5ef7d300c4f504adee69a36aa792c006b26241da",
+        "bytes": 2782
+      },
+      "PRJNA1305512_RunInfo.csv": {
+        "path": "experiments/batch_194/storage/sources/PRJNA1305512_RunInfo.csv",
+        "expected_sha256": "12735bdafed44afca62ed8fca91d8cc4b935d87a7e87c53157e3051155334fbd",
+        "sha256": "12735bdafed44afca62ed8fca91d8cc4b935d87a7e87c53157e3051155334fbd",
+        "bytes": 3836
+      }
+    },
+    "script_sha256": "aae0f44b240e688552ad74cd980b19e85830229cc729bcff0d245db92bc51515",
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "numpy": "2.4.6",
+      "pandas": "2.3.2",
+      "scipy": "1.16.2",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "architecture": "x86_64",
+      "provider": "local",
+      "device": "CPU",
+      "gpu_used": null,
+      "cuda_used": null,
+      "seeds_used": [],
+      "deterministic": true
+    },
+    "design": {
+      "source": "b19129649dc032c3eda03ba874911ac35ef797aa:experiments/batch_194/brief.md and design.yaml",
+      "primary_table": "GSE305570_Data_Preprocess.raw.txt.gz",
+      "panel": [
+        "CCL2",
+        "CXCL1",
+        "CXCL2",
+        "CXCL3",
+        "CXCL6",
+        "IL6",
+        "CXCL8",
+        "SERPINE1",
+        "MMP1",
+        "MMP3",
+        "PLAU",
+        "PLAUR"
+      ],
+      "groups": {
+        "chemokine_cytokine": [
+          "CCL2",
+          "CXCL1",
+          "CXCL2",
+          "CXCL3",
+          "CXCL6",
+          "IL6",
+          "CXCL8"
+        ],
+        "matrix_remodelling": [
+          "SERPINE1",
+          "MMP1",
+          "MMP3",
+          "PLAU",
+          "PLAUR"
+        ]
+      },
+      "line": "iCell-0086a",
+      "culture": "proliferating, 36 h",
+      "independent_unit": "culture",
+      "contrast": "siNFIX minus siCtrl, unpaired",
+      "verified_rna_fusion_pairs": 0,
+      "normalization": "log2(1 + 10^6 * count / full library total); unweighted panel mean",
+      "margin": 0.32192809488736235,
+      "margin_ratio": 1.25,
+      "reference": "pointwise two-sided Welch 95% CI",
+      "primary_contrasts": 1,
+      "gene_wise_tests": 0,
+      "scope": "Outcome-informed secondary analysis, one line."
+    },
+    "characterization": {
+      "short_table": {
+        "gene_rows": 16013,
+        "unique_ensembl_ids": 16013,
+        "sample_columns": [
+          "NC1",
+          "NC2",
+          "NC3",
+          "NFIX1",
+          "NFIX2",
+          "NFIX3"
+        ],
+        "missing_symbols": 0,
+        "duplicated_symbols": 18,
+        "detected_in_any": 16013,
+        "by_library": {
+          "NC1": {
+            "library_total": 17084253,
+            "detected_genes": 15671,
+            "zero_counts": 342,
+            "zero_fraction": 0.021357646911884094,
+            "largest_gene_count": 360365,
+            "largest_gene_fraction": 0.02109340104012742,
+            "missing_counts": 0
+          },
+          "NC2": {
+            "library_total": 14570688,
+            "detected_genes": 15627,
+            "zero_counts": 386,
+            "zero_fraction": 0.024105414350839943,
+            "largest_gene_count": 296452,
+            "largest_gene_fraction": 0.02034577914234386,
+            "missing_counts": 0
+          },
+          "NC3": {
+            "library_total": 16623524,
+            "detected_genes": 15648,
+            "zero_counts": 365,
+            "zero_fraction": 0.022793979891338287,
+            "largest_gene_count": 366173,
+            "largest_gene_fraction": 0.02202739924458857,
+            "missing_counts": 0
+          },
+          "NFIX1": {
+            "library_total": 18126246,
+            "detected_genes": 15749,
+            "zero_counts": 264,
+            "zero_fraction": 0.01648660463373509,
+            "largest_gene_count": 371408,
+            "largest_gene_fraction": 0.02049006727592685,
+            "missing_counts": 0
+          },
+          "NFIX2": {
+            "library_total": 15486148,
+            "detected_genes": 15626,
+            "zero_counts": 387,
+            "zero_fraction": 0.02416786361081621,
+            "largest_gene_count": 288147,
+            "largest_gene_fraction": 0.018606757471257538,
+            "missing_counts": 0
+          },
+          "NFIX3": {
+            "library_total": 14147549,
+            "detected_genes": 15571,
+            "zero_counts": 442,
+            "zero_fraction": 0.02760257290951102,
+            "largest_gene_count": 261689,
+            "largest_gene_fraction": 0.01849712625133866,
+            "missing_counts": 0
+          }
+        }
+      },
+      "raw_table": {
+        "gene_rows": 42361,
+        "unique_ensembl_ids": 42361,
+        "sample_columns": [
+          "NC1",
+          "NC2",
+          "NC3",
+          "NFIX1",
+          "NFIX2",
+          "NFIX3"
+        ],
+        "missing_symbols": 0,
+        "duplicated_symbols": 343,
+        "detected_in_any": 20996,
+        "by_library": {
+          "NC1": {
+            "library_total": 17086614,
+            "detected_genes": 17351,
+            "zero_counts": 25010,
+            "zero_fraction": 0.5904015485942258,
+            "largest_gene_count": 360365,
+            "largest_gene_fraction": 0.021090486388935806,
+            "missing_counts": 0
+          },
+          "NC2": {
+            "library_total": 14572969,
+            "detected_genes": 17334,
+            "zero_counts": 25027,
+            "zero_fraction": 0.5908028611222587,
+            "largest_gene_count": 296452,
+            "largest_gene_fraction": 0.020342594566693992,
+            "missing_counts": 0
+          },
+          "NC3": {
+            "library_total": 16625937,
+            "detected_genes": 17370,
+            "zero_counts": 24991,
+            "zero_fraction": 0.5899530228276009,
+            "largest_gene_count": 366173,
+            "largest_gene_fraction": 0.02202420230510918,
+            "missing_counts": 0
+          },
+          "NFIX1": {
+            "library_total": 18128740,
+            "detected_genes": 17497,
+            "zero_counts": 24864,
+            "zero_fraction": 0.5869549821770025,
+            "largest_gene_count": 371408,
+            "largest_gene_fraction": 0.020487248424325134,
+            "missing_counts": 0
+          },
+          "NFIX2": {
+            "library_total": 15488233,
+            "detected_genes": 17163,
+            "zero_counts": 25198,
+            "zero_fraction": 0.5948395930218834,
+            "largest_gene_count": 288147,
+            "largest_gene_fraction": 0.018604252660713458,
+            "missing_counts": 0
+          },
+          "NFIX3": {
+            "library_total": 14149422,
+            "detected_genes": 16977,
+            "zero_counts": 25384,
+            "zero_fraction": 0.5992304242109487,
+            "largest_gene_count": 261689,
+            "largest_gene_fraction": 0.018494677733125776,
+            "missing_counts": 0
+          }
+        }
+      },
+      "spearman": {
+        "genes": 20996,
+        "scale": "raw counts, genes positive in at least one library; average tied ranks",
+        "undefined_for": [],
+        "rho": {
+          "NC1": {
+            "NC1": 1.0,
+            "NC2": 0.9742425337921313,
+            "NC3": 0.974200510222852,
+            "NFIX1": 0.9748464797916017,
+            "NFIX2": 0.9725158347600429,
+            "NFIX3": 0.9727603194002459
+          },
+          "NC2": {
+            "NC1": 0.9742425337921313,
+            "NC2": 1.0,
+            "NC3": 0.9727711677088892,
+            "NFIX1": 0.9740347370720894,
+            "NFIX2": 0.9720435113432133,
+            "NFIX3": 0.9724534451291553
+          },
+          "NC3": {
+            "NC1": 0.974200510222852,
+            "NC2": 0.9727711677088892,
+            "NC3": 1.0,
+            "NFIX1": 0.9713725493419267,
+            "NFIX2": 0.9704894423538933,
+            "NFIX3": 0.9698649047237871
+          },
+          "NFIX1": {
+            "NC1": 0.9748464797916017,
+            "NC2": 0.9740347370720894,
+            "NC3": 0.9713725493419267,
+            "NFIX1": 1.0,
+            "NFIX2": 0.9750746510507416,
+            "NFIX3": 0.9751428427801465
+          },
+          "NFIX2": {
+            "NC1": 0.9725158347600429,
+            "NC2": 0.9720435113432133,
+            "NC3": 0.9704894423538933,
+            "NFIX1": 0.9750746510507416,
+            "NFIX2": 1.0,
+            "NFIX3": 0.9752636529314761
+          },
+          "NFIX3": {
+            "NC1": 0.9727603194002459,
+            "NC2": 0.9724534451291553,
+            "NC3": 0.9698649047237871,
+            "NFIX1": 0.9751428427801465,
+            "NFIX2": 0.9752636529314761,
+            "NFIX3": 1.0
+          }
+        }
+      },
+      "short_vs_raw": {
+        "raw_rows": 42361,
+        "short_rows": 16013,
+        "shared_ids": 16013,
+        "only_raw": 26348,
+        "only_short": [],
+        "symbol_mismatch_ids": [],
+        "exact_count_rows": 16013,
+        "mismatching_rows": 0,
+        "mismatching_cells": 0,
+        "mismatching_cells_by_library": {
+          "NC1": 0,
+          "NC2": 0,
+          "NC3": 0,
+          "NFIX1": 0,
+          "NFIX2": 0,
+          "NFIX3": 0
+        },
+        "all_short_rows_match_exactly": true
+      },
+      "gaps": [
+        "Randomization, laboratory block, run order, donor age and annotation release unverified.",
+        "FASTQ quality, per-cell absolute abundance, cell composition and RNA–fusion pairing unavailable.",
+        "Three cultures per arm cannot validate repeat-culture normality or independence."
+      ]
+    },
+    "genes": {
+      "CCL2": {
+        "ensembl_id": "ENSG00000108691",
+        "counts": {
+          "NC1": 1315,
+          "NC2": 1157,
+          "NC3": 956,
+          "NFIX1": 1720,
+          "NFIX2": 1103,
+          "NFIX3": 1138
+        },
+        "cpm": {
+          "NC1": 76.9608302733356,
+          "NC2": 79.393567638825,
+          "NC3": 57.500518617386795,
+          "NFIX1": 94.87697435122352,
+          "NFIX2": 71.21535426281359,
+          "NFIX3": 80.42731356800299
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 6.2846775500912395,
+          "NC2": 6.329008169589994,
+          "NC3": 5.87037750938538,
+          "NFIX1": 6.5831124765761135,
+          "NFIX2": 6.174233707120975,
+          "NFIX3": 6.34744090091986
+        },
+        "delta": 0.2069079518501122
+      },
+      "CXCL1": {
+        "ensembl_id": "ENSG00000163739",
+        "counts": {
+          "NC1": 51853,
+          "NC2": 57767,
+          "NC3": 59775,
+          "NFIX1": 76420,
+          "NFIX2": 64599,
+          "NFIX3": 56626
+        },
+        "cpm": {
+          "NC1": 3034.7147773104725,
+          "NC2": 3963.9829056110666,
+          "NC3": 3595.286088236711,
+          "NFIX1": 4215.4060348375015,
+          "NFIX2": 4170.843762487302,
+          "NFIX3": 4002.0009297906304
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 11.56782053236869,
+          "NC2": 11.95309893065608,
+          "NC3": 11.812292077945775,
+          "NFIX1": 12.041798088126876,
+          "NFIX2": 12.026469413923063,
+          "NFIX3": 11.966866235487258
+        },
+        "delta": 0.23397406552221664
+      },
+      "CXCL2": {
+        "ensembl_id": "ENSG00000081041",
+        "counts": {
+          "NC1": 3115,
+          "NC2": 2880,
+          "NC3": 3864,
+          "NFIX1": 4038,
+          "NFIX2": 4199,
+          "NFIX3": 3439
+        },
+        "cpm": {
+          "NC1": 182.30645346117143,
+          "NC2": 197.6261666376975,
+          "NC3": 232.4079539096052,
+          "NFIX1": 222.74024559897708,
+          "NFIX2": 271.10904129606007,
+          "NFIX3": 243.0487973289651
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 7.518113767864945,
+          "NC2": 7.6339118830929005,
+          "NC3": 7.8667099147892285,
+          "NFIX1": 7.805680976362836,
+          "NFIX2": 8.08804108321011,
+          "NFIX3": 7.931025831931181
+        },
+        "delta": 0.26867077525235084
+      },
+      "CXCL3": {
+        "ensembl_id": "ENSG00000163734",
+        "counts": {
+          "NC1": 6431,
+          "NC2": 6331,
+          "NC3": 6732,
+          "NFIX1": 7877,
+          "NFIX2": 7487,
+          "NFIX3": 5834
+        },
+        "cpm": {
+          "NC1": 376.37650151165116,
+          "NC2": 434.43446561918853,
+          "NC3": 404.9095097617656,
+          "NFIX1": 434.50344590964403,
+          "NFIX2": 483.39923605229853,
+          "NFIX3": 412.31366199976225
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 8.559860781743113,
+          "NC2": 8.766311794383926,
+          "NC3": 8.66501433007006,
+          "NFIX1": 8.766540323930867,
+          "NFIX2": 8.920052779529449,
+          "NFIX3": 8.691093242269044
+        },
+        "delta": 0.12883314651075323
+      },
+      "CXCL6": {
+        "ensembl_id": "ENSG00000124875",
+        "counts": {
+          "NC1": 9465,
+          "NC2": 9578,
+          "NC3": 9897,
+          "NFIX1": 10229,
+          "NFIX2": 6712,
+          "NFIX3": 6471
+        },
+        "cpm": {
+          "NC1": 553.94240192937,
+          "NC2": 657.2442444638426,
+          "NC3": 595.2747204563568,
+          "NFIX1": 564.2421922317822,
+          "NFIX2": 433.36124914959635,
+          "NFIX3": 457.3331688036444
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 9.116194230132876,
+          "NC2": 9.362479191507857,
+          "NC3": 9.219833363623273,
+          "NFIX1": 9.142725348743948,
+          "NFIX2": 8.762751590906408,
+          "NFIX3": 8.840252884688319
+        },
+        "delta": -0.31759232030844425
+      },
+      "IL6": {
+        "ensembl_id": "ENSG00000136244",
+        "counts": {
+          "NC1": 10482,
+          "NC2": 9242,
+          "NC3": 11617,
+          "NFIX1": 18454,
+          "NFIX2": 19558,
+          "NFIX3": 17151
+        },
+        "cpm": {
+          "NC1": 613.4626790304973,
+          "NC2": 634.1878583561113,
+          "NC3": 698.7275363788519,
+          "NFIX1": 1017.9416771380692,
+          "NFIX2": 1262.7650939910318,
+          "NFIX3": 1212.1343189849026
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 9.263181577243728,
+          "NC2": 9.311039525339913,
+          "NC3": 9.450649456924783,
+          "NFIX1": 9.99285576059003,
+          "NFIX2": 10.303512607964237,
+          "NFIX3": 10.244523580054745
+        },
+        "delta": 0.838673796366864
+      },
+      "CXCL8": {
+        "ensembl_id": "ENSG00000169429",
+        "counts": {
+          "NC1": 21938,
+          "NC2": 16261,
+          "NC3": 37177,
+          "NFIX1": 16716,
+          "NFIX2": 13819,
+          "NFIX3": 13344
+        },
+        "cpm": {
+          "NC1": 1283.9290452748567,
+          "NC2": 1115.8330193387496,
+          "NC3": 2236.08449857593,
+          "NFIX1": 922.0718042180538,
+          "NFIX2": 892.2257303334732,
+          "NFIX3": 943.0773921365834
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 10.327472979601549,
+          "NC2": 10.125197785452004,
+          "NC3": 11.127404035191498,
+          "NFIX1": 9.850299066854971,
+          "NFIX2": 9.802880999925081,
+          "NFIX3": 9.882761321263386
+        },
+        "delta": -0.6813778040672034
+      },
+      "SERPINE1": {
+        "ensembl_id": "ENSG00000106366",
+        "counts": {
+          "NC1": 104051,
+          "NC2": 77207,
+          "NC3": 99917,
+          "NFIX1": 100919,
+          "NFIX2": 88769,
+          "NFIX3": 79608
+        },
+        "cpm": {
+          "NC1": 6089.620799065279,
+          "NC2": 5297.959530415525,
+          "NC3": 6009.706400306942,
+          "NFIX1": 5566.796147994841,
+          "NFIX2": 5731.383302407705,
+          "NFIX3": 5626.2368879803
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 12.572373569950866,
+          "NC2": 12.371493393833903,
+          "NC3": 12.5533188363859,
+          "NFIX1": 12.442890675866566,
+          "NFIX2": 12.484919364951999,
+          "NFIX3": 12.45821098200476
+        },
+        "delta": -0.03705492578244833
+      },
+      "MMP1": {
+        "ensembl_id": "ENSG00000196611",
+        "counts": {
+          "NC1": 87941,
+          "NC2": 90582,
+          "NC3": 101325,
+          "NFIX1": 90882,
+          "NFIX2": 61346,
+          "NFIX3": 57965
+        },
+        "cpm": {
+          "NC1": 5146.777471534149,
+          "NC2": 6215.754661936082,
+          "NC3": 6094.393356596985,
+          "NFIX1": 5013.144873830172,
+          "NFIX2": 3960.8133477847346,
+          "NFIX3": 4096.63377062328
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 12.329733974651738,
+          "NC2": 12.60194593013031,
+          "NC3": 12.573503610560934,
+          "NFIX1": 12.291787965264906,
+          "NFIX2": 11.951945197052899,
+          "NFIX3": 12.000575332721324
+        },
+        "delta": -0.4202916734346154
+      },
+      "MMP3": {
+        "ensembl_id": "ENSG00000149968",
+        "counts": {
+          "NC1": 93079,
+          "NC2": 92955,
+          "NC3": 91595,
+          "NFIX1": 122064,
+          "NFIX2": 99756,
+          "NFIX3": 95170
+        },
+        "cpm": {
+          "NC1": 5447.480700389206,
+          "NC2": 6378.5903888219345,
+          "NC3": 5509.16318280287,
+          "NFIX1": 6733.176161167296,
+          "NFIX2": 6440.760543827046,
+          "NFIX3": 6726.069799882992
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 12.411638277563107,
+          "NC2": 12.639248081224942,
+          "NC3": 12.427879329326835,
+          "NFIX1": 12.71728574617785,
+          "NFIX2": 12.653239317836402,
+          "NFIX3": 12.715762512271315
+        },
+        "delta": 0.20250729605689458
+      },
+      "PLAU": {
+        "ensembl_id": "ENSG00000122861",
+        "counts": {
+          "NC1": 6476,
+          "NC2": 6129,
+          "NC3": 5938,
+          "NFIX1": 8546,
+          "NFIX2": 5918,
+          "NFIX3": 5658
+        },
+        "cpm": {
+          "NC1": 379.01014209134706,
+          "NC2": 420.57318587585,
+          "NC3": 357.15280287661386,
+          "NFIX1": 471.406176049742,
+          "NFIX2": 382.09652450347306,
+          "NFIX3": 399.87499136007114
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 8.569894112935245,
+          "NC2": 8.719639297181123,
+          "NC3": 8.484431422290804,
+          "NFIX1": 8.88388401585207,
+          "NFIX2": 8.58156412729755,
+          "NFIX3": 8.647008607347708
+        },
+        "delta": 0.1128306393633857
+      },
+      "PLAUR": {
+        "ensembl_id": "ENSG00000011422",
+        "counts": {
+          "NC1": 5248,
+          "NC2": 3954,
+          "NC3": 5576,
+          "NFIX1": 4768,
+          "NFIX2": 3724,
+          "NFIX3": 3514
+        },
+        "cpm": {
+          "NC1": 307.1410169387569,
+          "NC2": 271.32425794633883,
+          "NC3": 335.3795939440887,
+          "NFIX1": 263.00779866664755,
+          "NFIX2": 240.4405977105329,
+          "NFIX3": 248.3493672038335
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 8.267446923419586,
+          "NC2": 8.089181689453993,
+          "NC3": 8.393946378695334,
+          "NFIX1": 8.044436736523302,
+          "NFIX2": 7.915524472293353,
+          "NFIX3": 7.9620247315262995
+        },
+        "delta": -0.276196350408653
+      },
+      "NFIX": {
+        "ensembl_id": "ENSG00000008441",
+        "counts": {
+          "NC1": 1188,
+          "NC2": 846,
+          "NC3": 1189,
+          "NFIX1": 543,
+          "NFIX2": 258,
+          "NFIX3": 237
+        },
+        "cpm": {
+          "NC1": 69.52811130397163,
+          "NC2": 58.052686449823646,
+          "NC3": 71.51476635572479,
+          "NFIX1": 29.952440158554868,
+          "NFIX2": 16.65780725277054,
+          "NFIX3": 16.7498008045841
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 6.140126500700716,
+          "NC2": 5.883930787696564,
+          "NC3": 6.180202899380493,
+          "NFIX1": 4.951981244742915,
+          "NFIX2": 4.1422342950670945,
+          "NFIX3": 4.149730929090529
+        }
+      },
+      "MSTN": {
+        "ensembl_id": "ENSG00000138379",
+        "counts": {
+          "NC1": 4,
+          "NC2": 7,
+          "NC3": 9,
+          "NFIX1": 5,
+          "NFIX2": 12,
+          "NFIX3": 13
+        },
+        "cpm": {
+          "NC1": 0.23410138486185736,
+          "NC2": 0.4803413772444037,
+          "NC3": 0.5413228740130556,
+          "NFIX1": 0.2758051579977428,
+          "NFIX2": 0.7747817326870018,
+          "NFIX3": 0.918765444977187
+        },
+        "log2_1_plus_cpm": {
+          "NC1": 0.3034609207670066,
+          "NC2": 0.56592990995276,
+          "NC3": 0.6241691071126599,
+          "NFIX1": 0.3514080163645008,
+          "NFIX2": 0.8276416091060796,
+          "NFIX3": 0.9401783634091044
+        }
+      }
+    },
+    "primary": {
+      "status": "estimable",
+      "values": {
+        "NC1": 9.732367356463888,
+        "NC2": 9.82521297265391,
+        "NC3": 9.870446688765819,
+        "NFIX1": 9.880274765072528,
+        "NFIX2": 9.80542788850096,
+        "NFIX3": 9.807295513540433
+      },
+      "arms": {
+        "siCtrl": {
+          "n": 3,
+          "mean": 9.809342339294538,
+          "sd": 0.07039448312657369
+        },
+        "siNFIX": {
+          "n": 3,
+          "mean": 9.830999389037974,
+          "sd": 0.04268394333156282
+        }
+      },
+      "delta": 0.021657049743434038,
+      "sign": 1,
+      "at_or_above_m": false,
+      "at_or_below_minus_m": false,
+      "ratio_geometric_means_1_plus_cpm": 1.0151247617993935,
+      "welch": {
+        "status": "estimable",
+        "se": 0.047529998502663325,
+        "df": 3.2955319527887417,
+        "t_critical": 3.0269313301962937,
+        "ci95": [
+          -0.1222129918484605,
+          0.16552709133532859
+        ],
+        "material_rise": "excluded",
+        "material_fall": false,
+        "inside_practical_band": true
+      },
+      "decision": "NEGATIVE",
+      "finite_H194A": "fails_predicted_magnitude"
+    },
+    "NFIX": {
+      "status": "estimable",
+      "values": {
+        "NC1": 6.140126500700716,
+        "NC2": 5.883930787696564,
+        "NC3": 6.180202899380493,
+        "NFIX1": 4.951981244742915,
+        "NFIX2": 4.1422342950670945,
+        "NFIX3": 4.149730929090529
+      },
+      "arms": {
+        "siCtrl": {
+          "n": 3,
+          "mean": 6.0680867292592575,
+          "sd": 0.1607376357372994
+        },
+        "siNFIX": {
+          "n": 3,
+          "mean": 4.414648822966846,
+          "sd": 0.46535862353589363
+        }
+      },
+      "delta": -1.6534379062924112,
+      "sign": -1,
+      "at_or_above_m": false,
+      "at_or_below_minus_m": true,
+      "ratio_geometric_means_1_plus_cpm": 0.31788174927703894,
+      "welch": {
+        "status": "estimable",
+        "se": 0.2842506147994749,
+        "df": 2.470523754949067,
+        "t_critical": 3.605354664239778,
+        "ci95": [
+          -2.6782621861727227,
+          -0.6286136264120998
+        ],
+        "material_rise": "excluded",
+        "material_fall": true,
+        "inside_practical_band": false
+      },
+      "observed_engagement": true,
+      "upper95_meets_minus_m": true
+    },
+    "MSTN": {
+      "status": "estimable",
+      "values": {
+        "NC1": 0.3034609207670066,
+        "NC2": 0.56592990995276,
+        "NC3": 0.6241691071126599,
+        "NFIX1": 0.3514080163645008,
+        "NFIX2": 0.8276416091060796,
+        "NFIX3": 0.9401783634091044
+      },
+      "arms": {
+        "siCtrl": {
+          "n": 3,
+          "mean": 0.4978533126108089,
+          "sd": 0.1708486245965217
+        },
+        "siNFIX": {
+          "n": 3,
+          "mean": 0.7064093296265616,
+          "sd": 0.31254692380601945
+        }
+      },
+      "delta": 0.2085560170157528,
+      "sign": 1,
+      "at_or_above_m": false,
+      "at_or_below_minus_m": false,
+      "ratio_geometric_means_1_plus_cpm": 1.1555310422900757,
+      "welch": {
+        "status": "estimable",
+        "se": 0.2056492419202568,
+        "df": 3.097262277922821,
+        "t_critical": 3.1266499297963097,
+        "ci95": [
+          -0.4344371707968825,
+          0.851549204828388
+        ],
+        "material_rise": "inconclusive",
+        "material_fall": false,
+        "inside_practical_band": false
+      }
+    },
+    "attribution": "Observed RNA engagement; reagent specificity remains unverified.",
+    "exchangeability": {
+      "assignments": [
+        {
+          "siNFIX": [
+            "NC1",
+            "NC2",
+            "NC3"
+          ],
+          "delta": -0.021657049743434038,
+          "tied": true,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC1",
+            "NC2",
+            "NFIX1"
+          ],
+          "delta": -0.0151049988722932,
+          "tied": false,
+          "in_tail": false
+        },
+        {
+          "siNFIX": [
+            "NC1",
+            "NC2",
+            "NFIX2"
+          ],
+          "delta": -0.06500291658667479,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC1",
+            "NC2",
+            "NFIX3"
+          ],
+          "delta": -0.06375783322702588,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC1",
+            "NC3",
+            "NFIX1"
+          ],
+          "delta": 0.015050811868976503,
+          "tied": false,
+          "in_tail": false
+        },
+        {
+          "siNFIX": [
+            "NC1",
+            "NC3",
+            "NFIX2"
+          ],
+          "delta": -0.03484710584540096,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC1",
+            "NC3",
+            "NFIX3"
+          ],
+          "delta": -0.03360202248575206,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC1",
+            "NFIX1",
+            "NFIX2"
+          ],
+          "delta": -0.028295054974263323,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC1",
+            "NFIX1",
+            "NFIX3"
+          ],
+          "delta": -0.02704997161461276,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC1",
+            "NFIX2",
+            "NFIX3"
+          ],
+          "delta": -0.07694788932899144,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC2",
+            "NC3",
+            "NFIX1"
+          ],
+          "delta": 0.07694788932899144,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC2",
+            "NC3",
+            "NFIX2"
+          ],
+          "delta": 0.02704997161461276,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC2",
+            "NC3",
+            "NFIX3"
+          ],
+          "delta": 0.028295054974263323,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC2",
+            "NFIX1",
+            "NFIX2"
+          ],
+          "delta": 0.03360202248575206,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC2",
+            "NFIX1",
+            "NFIX3"
+          ],
+          "delta": 0.03484710584540096,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC2",
+            "NFIX2",
+            "NFIX3"
+          ],
+          "delta": -0.015050811868976501,
+          "tied": false,
+          "in_tail": false
+        },
+        {
+          "siNFIX": [
+            "NC3",
+            "NFIX1",
+            "NFIX2"
+          ],
+          "delta": 0.06375783322702588,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC3",
+            "NFIX1",
+            "NFIX3"
+          ],
+          "delta": 0.06500291658667479,
+          "tied": false,
+          "in_tail": true
+        },
+        {
+          "siNFIX": [
+            "NC3",
+            "NFIX2",
+            "NFIX3"
+          ],
+          "delta": 0.015104998872293201,
+          "tied": false,
+          "in_tail": false
+        },
+        {
+          "siNFIX": [
+            "NFIX1",
+            "NFIX2",
+            "NFIX3"
+          ],
+          "delta": 0.021657049743434038,
+          "tied": true,
+          "in_tail": true
+        }
+      ],
+      "total": 20,
+      "tail_count": 16,
+      "tail_fraction": 0.8,
+      "tied_count": 2,
+      "minimum_without_extra_ties": {
+        "numerator": 2,
+        "denominator": 20,
+        "fraction": 0.1
+      },
+      "scope": "Exchangeability reference only; random assignment is unverified."
+    },
+    "decomposition": {
+      "per_gene_delta_over_12": {
+        "CCL2": 0.017242329320842683,
+        "CXCL1": 0.019497838793518053,
+        "CXCL2": 0.022389231271029236,
+        "CXCL3": 0.010736095542562768,
+        "CXCL6": -0.026466026692370356,
+        "IL6": 0.069889483030572,
+        "CXCL8": -0.05678148367226695,
+        "SERPINE1": -0.003087910481870694,
+        "MMP1": -0.035024306119551284,
+        "MMP3": 0.016875608004741215,
+        "PLAU": 0.009402553280282142,
+        "PLAUR": -0.023016362534054414
+      },
+      "signed_sums": {
+        "chemokine_cytokine": 0.05650746759388744,
+        "matrix_remodelling": -0.034850417850453036
+      },
+      "reconstructed_delta": 0.021657049743434402,
+      "reconstruction_residual": 3.642919299551295e-16
+    },
+    "median_of_ratios": {
+      "eligible_genes": 14672,
+      "geometric_mean_library_total": 15947149.374475624,
+      "medians": {
+        "NC1": 1.0606421755366497,
+        "NC2": 0.9180972277011672,
+        "NC3": 1.028004753378346,
+        "NFIX1": 1.1375507228060795,
+        "NFIX2": 0.9982955416878683,
+        "NFIX3": 0.9008200191416244
+      },
+      "centered_factors": {
+        "NC1": 1.0564496138496247,
+        "NC2": 0.9144681251153904,
+        "NC3": 1.023941202595149,
+        "NFIX1": 1.1330541530038543,
+        "NFIX2": 0.9943494270255027,
+        "NFIX3": 0.8972592108065724
+      },
+      "effective_denominators": {
+        "NC1": 16847359.79866706,
+        "NC2": 14583159.789411796,
+        "NC3": 16328943.30846505,
+        "NFIX1": 18068983.827322423,
+        "NFIX2": 15857038.84319994,
+        "NFIX3": 14308726.662356524
+      },
+      "panel": {
+        "status": "estimable",
+        "values": {
+          "NC1": 9.752657683410183,
+          "NC2": 9.824207026663094,
+          "NC3": 9.89637798803217,
+          "NFIX1": 9.885027071902398,
+          "NFIX2": 9.771566872192457,
+          "NFIX3": 9.791184203048298
+        },
+        "arms": {
+          "siCtrl": {
+            "n": 3,
+            "mean": 9.824414232701814,
+            "sd": 0.07186037636219282
+          },
+          "siNFIX": {
+            "n": 3,
+            "mean": 9.815926049047718,
+            "sd": 0.060641763143473776
+          }
+        },
+        "delta": -0.008488183654096204,
+        "sign": -1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "ratio_geometric_means_1_plus_cpm": 0.9941337136799347,
+        "welch": {
+          "status": "estimable",
+          "se": 0.05428731321424671,
+          "df": 3.8900381369430073,
+          "t_critical": 2.8076729596160477,
+          "ci95": [
+            -0.16090920501594363,
+            0.14393283770775123
+          ],
+          "material_rise": "excluded",
+          "material_fall": false,
+          "inside_practical_band": true
+        },
+        "decision": "NEGATIVE",
+        "finite_H194A": "fails_predicted_magnitude",
+        "delta_minus_primary": -0.030145233397530242,
+        "sign_changed": true,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false,
+        "denominator_sensitive": false
+      },
+      "NFIX": {
+        "status": "estimable",
+        "values": {
+          "NC1": 6.1601840550955975,
+          "NC2": 5.882939356430331,
+          "NC3": 6.205851679167177,
+          "NFIX1": 4.956590883531358,
+          "NFIX2": 4.110227670666042,
+          "NFIX3": 4.134493572434632
+        },
+        "arms": {
+          "siCtrl": {
+            "n": 3,
+            "mean": 6.082991696897701,
+            "sd": 0.17474863995734102
+          },
+          "siNFIX": {
+            "n": 3,
+            "mean": 4.400437375544011,
+            "sd": 0.48179586116127526
+          }
+        },
+        "delta": -1.68255432135369,
+        "sign": -1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": true,
+        "ratio_geometric_means_1_plus_cpm": 0.3115305773343194,
+        "welch": {
+          "status": "estimable",
+          "se": 0.29589656920342694,
+          "df": 2.5172610271579066,
+          "t_critical": 3.557178548971753,
+          "ci95": [
+            -2.735111250038456,
+            -0.629997392668924
+          ],
+          "material_rise": "excluded",
+          "material_fall": true,
+          "inside_practical_band": false
+        },
+        "observed_engagement": true,
+        "upper95_meets_minus_m": true,
+        "delta_minus_primary": -0.029116415061278822,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false,
+        "denominator_sensitive": false
+      }
+    },
+    "leave_one_gene_out": {
+      "CCL2": {
+        "delta": 0.00481605864282693,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": -0.016840991100607106,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "CXCL1": {
+        "delta": 0.002355502854453803,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": -0.019301546888980236,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "CXCL2": {
+        "delta": -0.0007987434846493085,
+        "sign": -1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": -0.022455793228083346,
+        "sign_changed": true,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "CXCL3": {
+        "delta": 0.011913768219132292,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": -0.009743281524301746,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "CXCL6": {
+        "delta": 0.052497901566331606,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": 0.03084085182289757,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "IL6": {
+        "delta": -0.05261719994960501,
+        "sign": -1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": -0.07427424969303904,
+        "sign_changed": true,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "CXCL8": {
+        "delta": 0.08556930918076411,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": 0.06391225943733007,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "SERPINE1": {
+        "delta": 0.026994502063968803,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": 0.005337452320534765,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "MMP1": {
+        "delta": 0.0618342063959858,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": 0.04017715665255177,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "MMP3": {
+        "delta": 0.005216118260392171,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": -0.016440931483041866,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "PLAU": {
+        "delta": 0.013368541596165705,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": -0.008288508147268333,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "PLAUR": {
+        "delta": 0.048734631575444,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": 0.02707758183200996,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      }
+    },
+    "leave_one_culture_out": {
+      "NC1": {
+        "delta": -0.01683044167189074,
+        "sign": -1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": -0.03848749141532477,
+        "sign_changed": true,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "NC2": {
+        "delta": 0.029592366423120353,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": 0.007935316679686315,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "NC3": {
+        "delta": 0.052209224479074834,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": 0.030552174735640796,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "NFIX1": {
+        "delta": -0.002980638273843084,
+        "sign": -1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": -0.024637688017277122,
+        "sign_changed": true,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "NFIX2": {
+        "delta": 0.034442800011941443,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": 0.012785750268507406,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      },
+      "NFIX3": {
+        "delta": 0.03350898749220477,
+        "sign": 1,
+        "at_or_above_m": false,
+        "at_or_below_minus_m": false,
+        "delta_minus_primary": 0.01185193774877073,
+        "sign_changed": false,
+        "crosses_plus_m": false,
+        "crosses_minus_m": false
+      }
+    },
+    "repository_program_sha256": "aae0f44b240e688552ad74cd980b19e85830229cc729bcff0d245db92bc51515",
+    "design_precision": {
+      "n_ctrl": 3,
+      "n_siNFIX": 3,
+      "alpha_two_sided": 0.05,
+      "target_power": 0.8,
+      "df": 4,
+      "t_critical": 2.7764451051977987,
+      "standardized_MDE": 3.0708922663636926,
+      "achieved_power": 0.8,
+      "equal_sd_halfwidth_multiplier": 2.266957935527523,
+      "sd_for_halfwidth_m": 0.14200885241059816,
+      "scope": "Equal-variance normal design reference for a departure from zero; biological SD unknown."
+    },
+    "verified_samples": {
+      "NC1": {
+        "gsm": "GSM9179599",
+        "arm": "siCtrl",
+        "replicate": 1,
+        "library": "Sample1",
+        "sample_name": "Con_Nr1",
+        "biosample": "SAMN50608315",
+        "experiment": "SRX30098995",
+        "run": "SRR34980203",
+        "title": "human immortalized skeletal muscle cell, siCtrl, rep1",
+        "soft_relations": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN50608315",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX30098995"
+        ]
+      },
+      "NC2": {
+        "gsm": "GSM9179600",
+        "arm": "siCtrl",
+        "replicate": 2,
+        "library": "Sample2",
+        "sample_name": "Con_Nr2",
+        "biosample": "SAMN50608312",
+        "experiment": "SRX30098996",
+        "run": "SRR34980202",
+        "title": "human immortalized skeletal muscle cell, siCtrl, rep2",
+        "soft_relations": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN50608312",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX30098996"
+        ]
+      },
+      "NC3": {
+        "gsm": "GSM9179601",
+        "arm": "siCtrl",
+        "replicate": 3,
+        "library": "Sample3",
+        "sample_name": "Con_Nr3",
+        "biosample": "SAMN50608314",
+        "experiment": "SRX30098997",
+        "run": "SRR34980201",
+        "title": "human immortalized skeletal muscle cell, siCtrl, rep3",
+        "soft_relations": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN50608314",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX30098997"
+        ]
+      },
+      "NFIX1": {
+        "gsm": "GSM9179602",
+        "arm": "siNFIX",
+        "replicate": 1,
+        "library": "Sample4",
+        "sample_name": "NFIX_Sr1",
+        "biosample": "SAMN50608316",
+        "experiment": "SRX30098998",
+        "run": "SRR34980200",
+        "title": "human immortalized skeletal muscle cell, siNFIX, rep1",
+        "soft_relations": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN50608316",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX30098998"
+        ]
+      },
+      "NFIX2": {
+        "gsm": "GSM9179603",
+        "arm": "siNFIX",
+        "replicate": 2,
+        "library": "Sample5",
+        "sample_name": "NFIX_Sr2",
+        "biosample": "SAMN50608313",
+        "experiment": "SRX30098999",
+        "run": "SRR34980199",
+        "title": "human immortalized skeletal muscle cell, siNFIX, rep2",
+        "soft_relations": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN50608313",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX30098999"
+        ]
+      },
+      "NFIX3": {
+        "gsm": "GSM9179604",
+        "arm": "siNFIX",
+        "replicate": 3,
+        "library": "Sample6",
+        "sample_name": "NFIX_Sr3",
+        "biosample": "SAMN50608311",
+        "experiment": "SRX30099000",
+        "run": "SRR34980198",
+        "title": "human immortalized skeletal muscle cell, siNFIX, rep3",
+        "soft_relations": [
+          "BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN50608311",
+          "SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX30099000"
+        ]
+      }
+    }
+  }
+}

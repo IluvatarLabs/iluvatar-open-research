@@ -1,0 +1,418 @@
+{
+  "exp_078_gong_design": {
+    "experiment_id": "exp_078_gong_design",
+    "iteration": 78,
+    "batch": "batch_078",
+    "status": "completed",
+    "method": "pinned public record reconciliation and exhaustive untied donor-rank enumeration",
+    "scope": "public metadata and abstract ranks only",
+    "seeds": [],
+    "runs": 1,
+    "rank_definition": {
+      "u": "older-group rank sum minus older(older+1)/2 over ranks 1..N, no ties",
+      "two_sided": "twice the smaller inclusive U tail, capped at one",
+      "sensitivity": "report extremal one-sided probability with direction fixed in advance"
+    },
+    "inputs": {
+      "article": {
+        "path": "data/runs/iteration_076/sources/gong_primary.html",
+        "bytes": 233642,
+        "sha256": "804c2bba7b596ec20e739412b590944460a8a72ec60d4e6104f7c937af1fddc0",
+        "expected_sha256": "804c2bba7b596ec20e739412b590944460a8a72ec60d4e6104f7c937af1fddc0"
+      },
+      "hra": {
+        "path": "data/runs/iteration_078/sources/hra.json",
+        "bytes": 1068,
+        "sha256": "90bd0e033dbe9b31bcbe707d237bda520cd07ab523b7918e567b0505a2e02458",
+        "expected_sha256": "90bd0e033dbe9b31bcbe707d237bda520cd07ab523b7918e567b0505a2e02458"
+      },
+      "bioproject": {
+        "path": "data/runs/iteration_078/sources/bioproject.json",
+        "bytes": 2515,
+        "sha256": "844c02981f3ded31fe93562c128d1d98e87b0ae9e8bf5f2cd8fa2e6eba8e5ef2",
+        "expected_sha256": "844c02981f3ded31fe93562c128d1d98e87b0ae9e8bf5f2cd8fa2e6eba8e5ef2"
+      },
+      "biosample": {
+        "path": "data/runs/iteration_078/sources/biosample.json",
+        "bytes": 4551,
+        "sha256": "872a21b06cc640b78e036f55c11e9ecae58cfc3b3c58bef4986c3af0904d8452",
+        "expected_sha256": "872a21b06cc640b78e036f55c11e9ecae58cfc3b3c58bef4986c3af0904d8452"
+      }
+    },
+    "components": {
+      "article_table": {
+        "status": "completed",
+        "table_id": "acel70485-tbl-0001",
+        "rows": 8,
+        "groups": {
+          "ADULT": {
+            "n": 5,
+            "age_range": [
+              22,
+              60
+            ]
+          },
+          "OLD": {
+            "n": 3,
+            "age_range": [
+              99,
+              101
+            ]
+          }
+        },
+        "age_range_overlap": null,
+        "counts_match_registered_full_layout": true,
+        "old_age_range_matches_published": true,
+        "accession_mentions_in_article_text": 2
+      },
+      "functional_ranges": {
+        "status": "completed",
+        "sppb_sum_check": {
+          "rows": 8,
+          "agreeing": 8
+        },
+        "sppb_total_range": {
+          "ADULT": [
+            12,
+            12
+          ],
+          "OLD": [
+            0,
+            4
+          ]
+        },
+        "sppb_total_range_overlap": null,
+        "scope": "published group ranges only; no causal or diagnostic claim"
+      },
+      "hra": {
+        "status": "completed",
+        "record_id": "HRA009010",
+        "bioproject": "PRJCA030669",
+        "biosample_list_length": 8,
+        "attribute_keys": [
+          "Accession",
+          "bioProject Accession",
+          "bioSample Accession"
+        ]
+      },
+      "bioproject": {
+        "status": "completed",
+        "record_id": "PRJCA030669",
+        "samples_preview_length": 6,
+        "more_flag": 1,
+        "role": "preview only; never used as catalog membership",
+        "attribute_keys": [
+          "Accession",
+          "Agency",
+          "Center",
+          "CrasAcc",
+          "DataType",
+          "Description",
+          "More",
+          "Organization",
+          "ProjectId",
+          "ReleaseDate",
+          "Relevance",
+          "SampleScope",
+          "SamplesAcc",
+          "Title"
+        ]
+      },
+      "biosample": {
+        "status": "completed",
+        "records": 8,
+        "role": "complete returned page; catalog membership",
+        "project_backlink_mismatches": [],
+        "catalog_description_counts": {
+          "young adults": 2,
+          "Middle-aged": 3,
+          "elderly": 3
+        },
+        "sample_names": 8,
+        "distinct_sample_names": 8,
+        "attribute_keys": [
+          "Accession",
+          "BioProject",
+          "Center",
+          "Organization",
+          "Release date",
+          "SampleName",
+          "SampleType",
+          "Taxon"
+        ]
+      },
+      "accession_reconciliation": {
+        "status": "completed",
+        "archive_list": 8,
+        "biosample_page": 8,
+        "shared": 8,
+        "only_in_archive": [],
+        "only_in_biosample": [],
+        "archive_project_is_registered": true,
+        "biosample_backlinks_agree": true
+      },
+      "bioproject_preview_coverage": {
+        "status": "completed",
+        "numerator": 6,
+        "numerator_source": "BioProject SamplesAcc preview",
+        "denominator": 8,
+        "denominator_source": "complete BioSample page",
+        "preview_not_in_biosample": []
+      },
+      "label_comparison": {
+        "status": "completed",
+        "table_labels": 8,
+        "catalog_sample_names": 8,
+        "exact_literal_matches": 0,
+        "method": "exact string equality; no normalization, fuzzy matching, or inference from age, rank or row order",
+        "note": "any match is only a candidate pending documented molecular identity"
+      },
+      "rank_design_adult5_older3": {
+        "status": "completed",
+        "adult": 5,
+        "older": 3,
+        "assignments": 56,
+        "binomial_coefficient": 56,
+        "u_range": [
+          0,
+          15
+        ],
+        "u_symmetric": true,
+        "u_counts": {
+          "0": 1,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6,
+          "7": 6,
+          "8": 6,
+          "9": 6,
+          "10": 5,
+          "11": 4,
+          "12": 3,
+          "13": 2,
+          "14": 1,
+          "15": 1
+        },
+        "min_two_sided_p": {
+          "exact": "1/28",
+          "value": 0.03571428571428571
+        },
+        "next_two_sided_p": {
+          "exact": "1/14",
+          "value": 0.07142857142857142
+        },
+        "thresholds": {
+          "0.05": {
+            "u_values": [
+              0,
+              15
+            ],
+            "assignments": 2,
+            "attainable": true
+          },
+          "0.025": {
+            "u_values": [],
+            "assignments": 0,
+            "attainable": false
+          }
+        },
+        "smallest_one_sided_p": {
+          "exact": "1/56",
+          "value": 0.017857142857142856,
+          "direction": "older ranks higher, fixed in advance; identical for the opposite direction by symmetry"
+        },
+        "scipy_exact_check": {
+          "older_highest_two_sided": {
+            "statistic": 15.0,
+            "p": 0.03571428571428571
+          },
+          "older_lowest_two_sided": {
+            "statistic": 0.0,
+            "p": 0.03571428571428571
+          },
+          "older_highest_greater": {
+            "statistic": 15.0,
+            "p": 0.017857142857142856
+          }
+        }
+      },
+      "rank_design_adult4_older3": {
+        "status": "completed",
+        "adult": 4,
+        "older": 3,
+        "assignments": 35,
+        "binomial_coefficient": 35,
+        "u_range": [
+          0,
+          12
+        ],
+        "u_symmetric": true,
+        "u_counts": {
+          "0": 1,
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 4,
+          "6": 5,
+          "7": 4,
+          "8": 4,
+          "9": 3,
+          "10": 2,
+          "11": 1,
+          "12": 1
+        },
+        "min_two_sided_p": {
+          "exact": "2/35",
+          "value": 0.05714285714285714
+        },
+        "next_two_sided_p": {
+          "exact": "4/35",
+          "value": 0.11428571428571428
+        },
+        "thresholds": {
+          "0.05": {
+            "u_values": [],
+            "assignments": 0,
+            "attainable": false
+          },
+          "0.025": {
+            "u_values": [],
+            "assignments": 0,
+            "attainable": false
+          }
+        },
+        "smallest_one_sided_p": {
+          "exact": "1/35",
+          "value": 0.02857142857142857,
+          "direction": "older ranks higher, fixed in advance; identical for the opposite direction by symmetry"
+        },
+        "scipy_exact_check": {
+          "older_highest_two_sided": {
+            "statistic": 12.0,
+            "p": 0.05714285714285714
+          },
+          "older_lowest_two_sided": {
+            "statistic": 0.0,
+            "p": 0.05714285714285714
+          },
+          "older_highest_greater": {
+            "statistic": 12.0,
+            "p": 0.02857142857142857
+          }
+        }
+      },
+      "rank_design_adult5_older2": {
+        "status": "completed",
+        "adult": 5,
+        "older": 2,
+        "assignments": 21,
+        "binomial_coefficient": 21,
+        "u_range": [
+          0,
+          10
+        ],
+        "u_symmetric": true,
+        "u_counts": {
+          "0": 1,
+          "1": 1,
+          "2": 2,
+          "3": 2,
+          "4": 3,
+          "5": 3,
+          "6": 3,
+          "7": 2,
+          "8": 2,
+          "9": 1,
+          "10": 1
+        },
+        "min_two_sided_p": {
+          "exact": "2/21",
+          "value": 0.09523809523809523
+        },
+        "next_two_sided_p": {
+          "exact": "4/21",
+          "value": 0.19047619047619047
+        },
+        "thresholds": {
+          "0.05": {
+            "u_values": [],
+            "assignments": 0,
+            "attainable": false
+          },
+          "0.025": {
+            "u_values": [],
+            "assignments": 0,
+            "attainable": false
+          }
+        },
+        "smallest_one_sided_p": {
+          "exact": "1/21",
+          "value": 0.047619047619047616,
+          "direction": "older ranks higher, fixed in advance; identical for the opposite direction by symmetry"
+        },
+        "scipy_exact_check": {
+          "older_highest_two_sided": {
+            "statistic": 10.0,
+            "p": 0.09523809523809523
+          },
+          "older_lowest_two_sided": {
+            "statistic": 0.0,
+            "p": 0.09523809523809523
+          },
+          "older_highest_greater": {
+            "statistic": 10.0,
+            "p": 0.047619047619047616
+          }
+        }
+      }
+    },
+    "decisions": {
+      "accession_reconciliation": "supported at accession level",
+      "molecular_file_to_donor_group": "unresolved by the inspected artifacts",
+      "participant_row_crosswalk": "unresolved by the inspected artifacts",
+      "crosswalk_basis": "a crosswalk needs a source explicitly linking molecular files or cells to samples and participants; equal counts, similar ages, or exact label matches do not establish it",
+      "access_class": "not established by the inspected artifacts (attribute keys listed per component)",
+      "nominal_feasible": true,
+      "loss_tolerant": false,
+      "multiplicity_feasible": false,
+      "full_layout_matches_table1": true,
+      "rank_scope": "planned untied design under an exchangeable null; ties, missing donors or processing strata in observed data need a different test; no molecular age effect is assessed"
+    },
+    "errors": [],
+    "interpretation_limits": [
+      "Group summaries derive from the published Table 1 labels; no row-level value is published.",
+      "Catalog descriptions are literal and are not mapped onto the paper groups.",
+      "Rank results are design arithmetic on abstract ranks, not observations, biological p-values, power or CIs.",
+      "A missing molecular link is an evidence limit, not zero biological signal."
+    ],
+    "provenance": {
+      "script_sha256": "20381e49a7339cf08237c12cd762027fcad72d6325ef0ec0b268fb739e30f444",
+      "brief_sha256": "9380c1668db2a6b21330b0ddf585d0ee3809be43041362ba842f9147fcb8af1b",
+      "design_sha256": "105be8a2e230415cc8eeb43c10221e2a47d38adef86b060583a740734ab6b420"
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages_used": {
+        "scipy": "1.16.2",
+        "numpy": "2.4.6",
+        "pandas": "2.3.2",
+        "lxml": "6.0.2",
+        "pyyaml": "6.0.2"
+      },
+      "provider": "local",
+      "registered_cpu": 1,
+      "cpu_affinity": 112,
+      "gpu": "not used",
+      "cuda": "not used",
+      "started_utc": "2026-11-17T21:32:19.415819+00:00",
+      "finished_utc": "2026-11-17T21:32:19.550242+00:00",
+      "elapsed_seconds": 0.13442338118329644,
+      "peak_rss_kib": 177040
+    }
+  }
+}

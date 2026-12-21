@@ -1,0 +1,934 @@
+{
+  "exp_172_strength_rna": {
+    "status": "completed",
+    "provenance": {
+      "source": "experiments/batch_172/storage/inputs/vonruff-S5.xlsx",
+      "environment": {
+        "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+        "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+        "provider": "local",
+        "cpu": 1,
+        "packages": {
+          "numpy": "2.4.6",
+          "scipy": "1.16.2",
+          "statsmodels": "0.14.6",
+          "openpyxl": "3.1.5"
+        }
+      },
+      "sha256": {
+        "measure.py": "08f8e7ff27de769cfcb87ee3fcbc7e94a084bc07f4a4b8871b28924956da2802",
+        "submit.sh": "610ec14ea07f58ae55a884ba1bd842b3768cc91a1abd24626b6ae671b4ec95b8",
+        "design.yaml": "a11062208ebc11c3746173ffdfcd0e5638bdd2f012fd3b75c5234f3194f5a2f7",
+        "inputs.sha256": "c3143c97fab7384b3bfad54b5caedd528d86505d84482b79bd3e79dec2c67bdb",
+        "experiments/batch_172/storage/inputs/vonruff-S5.xlsx": "52b2e49ddf5066aead8be98d405332ab61030aa784d937d1413242d5fa5544f6",
+        "strength.py": "4cb33ade830de4f00e67d2b0b13bc3ba1dafa939cffedf15006e587289de98d4"
+      },
+      "expected_source_sha256": "52b2e49ddf5066aead8be98d405332ab61030aa784d937d1413242d5fa5544f6"
+    },
+    "output_dir": "exp_172_strength_rna",
+    "scientific_status": "INTERPRETABLE",
+    "metrics": {
+      "experiment_id": "exp_172_strength_rna",
+      "hypothesis": "H172A",
+      "validation": {
+        "sheet": "Sheet1",
+        "headers_valid": true,
+        "errors": [],
+        "holm_padding_only": []
+      },
+      "genes": {
+        "IL1B": {
+          "match_rows": [
+            7403
+          ],
+          "extension": {
+            "r": 0.255528922950817,
+            "p": 0.30611585418023,
+            "compatible_n": [
+              18
+            ],
+            "inferred_n": 18,
+            "fisher_ci95": [
+              -0.23996918864996522,
+              0.6454031685196381
+            ],
+            "precision_status": "unique_n",
+            "issues": [],
+            "holm_p": 0.7929070435021979,
+            "bonferroni_simultaneous_ci95": [
+              -0.3423956515160365,
+              0.7061396843958614
+            ]
+          },
+          "flexion": {
+            "r": -0.038408808,
+            "p": 0.8836419,
+            "compatible_n": [
+              17
+            ],
+            "inferred_n": 17,
+            "fisher_ci95": [
+              -0.5096450211589714,
+              0.4505536252035048
+            ],
+            "precision_status": "unique_n",
+            "issues": []
+          },
+          "identity_status": "unique"
+        },
+        "IL10": {
+          "match_rows": [
+            7375
+          ],
+          "extension": {
+            "r": 0.078159477850265,
+            "p": 0.757878267184359,
+            "compatible_n": [
+              18
+            ],
+            "inferred_n": 18,
+            "fisher_ci95": [
+              -0.40343195751298117,
+              0.5258414288790251
+            ],
+            "precision_status": "unique_n",
+            "issues": [],
+            "holm_p": 0.7929070435021979,
+            "bonferroni_simultaneous_ci95": [
+              -0.49283936530990974,
+              0.602104609756414
+            ]
+          },
+          "flexion": {
+            "r": -0.201278806,
+            "p": 0.438540446,
+            "compatible_n": [
+              17
+            ],
+            "inferred_n": 17,
+            "fisher_ci95": [
+              -0.6217711862763067,
+              0.309287552817547
+            ],
+            "precision_status": "unique_n",
+            "issues": []
+          },
+          "identity_status": "unique"
+        },
+        "IL1RN": {
+          "match_rows": [
+            7411
+          ],
+          "extension": {
+            "r": 0.277833179707545,
+            "p": 0.264302347834066,
+            "compatible_n": [
+              18
+            ],
+            "inferred_n": 18,
+            "fisher_ci95": [
+              -0.21721188079805565,
+              0.6591974373066906
+            ],
+            "precision_status": "unique_n",
+            "issues": [],
+            "holm_p": 0.7929070435021979,
+            "bonferroni_simultaneous_ci95": [
+              -0.32102589808347093,
+              0.7179761992869124
+            ]
+          },
+          "flexion": {
+            "r": -0.229143133,
+            "p": 0.376333043,
+            "compatible_n": [
+              17
+            ],
+            "inferred_n": 17,
+            "fisher_ci95": [
+              -0.6393699627192513,
+              0.28262943504327426
+            ],
+            "precision_status": "unique_n",
+            "issues": []
+          },
+          "identity_status": "unique"
+        }
+      },
+      "scientific_status": "INTERPRETABLE",
+      "verdict": "NEGATIVE",
+      "precision_basis": "Fisher intervals are conditional on a unique n inferred from released r and p.",
+      "reason": "Nonnegative extension r for IL1B, IL10, IL1RN."
+    }
+  },
+  "exp_172_older_cells": {
+    "status": "completed",
+    "provenance": {
+      "source": "experiments/batch_172/storage/inputs/aas/ahmadi-ku.pdf",
+      "environment": {
+        "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+        "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+        "provider": "local",
+        "cpu": 1,
+        "packages": {
+          "numpy": "2.4.6",
+          "scipy": "1.16.2",
+          "pdfplumber": "0.11.9",
+          "pdfminer.six": "20251230",
+          "pypdfium2": "5.8.0",
+          "Pillow": "12.2.0"
+        }
+      },
+      "sha256": {
+        "measure.py": "08f8e7ff27de769cfcb87ee3fcbc7e94a084bc07f4a4b8871b28924956da2802",
+        "submit.sh": "610ec14ea07f58ae55a884ba1bd842b3768cc91a1abd24626b6ae671b4ec95b8",
+        "design.yaml": "a11062208ebc11c3746173ffdfcd0e5638bdd2f012fd3b75c5234f3194f5a2f7",
+        "inputs.sha256": "c3143c97fab7384b3bfad54b5caedd528d86505d84482b79bd3e79dec2c67bdb",
+        "experiments/batch_172/storage/inputs/aas/ahmadi-ku.pdf": "8a58e89b9fffaf2741988554e9481c246ba5f1f7cf5d9bb2890316858fef3c7d",
+        "cells.py": "08c014895ea283246153ffc94efc5addcb068eb885261c617564409da58a6d83"
+      },
+      "expected_source_sha256": "8a58e89b9fffaf2741988554e9481c246ba5f1f7cf5d9bb2890316858fef3c7d"
+    },
+    "output_dir": "exp_172_older_cells",
+    "scientific_status": "PENDING_VISUAL_QC",
+    "metrics": {
+      "experiment": "exp_172_older_cells",
+      "hypothesis": "H172B",
+      "verdict": "PENDING_VISUAL_QC",
+      "qc_failures": [],
+      "pdf_page": 5,
+      "published_pooled_rho": 0.54,
+      "published_pooled_p": 0.008,
+      "axes": {
+        "verified": true,
+        "x_ticks_pdf_x": [
+          422.91869990099997,
+          453.88369990099994,
+          484.84769990099994,
+          515.8116999009999,
+          546.7756999009998
+        ],
+        "x_labels": [
+          0,
+          0.1,
+          0.2,
+          0.3,
+          0.4
+        ],
+        "y_ticks_pdf_top": [
+          675.0848890020001,
+          659.1708890020001,
+          643.2578890020001,
+          627.3448890020001,
+          611.4308890020001,
+          595.5178890020001
+        ],
+        "y_labels": [
+          0,
+          0.5,
+          1,
+          1.5,
+          2,
+          2.5
+        ],
+        "rank_coordinates": "PDF x rightward; PDF y = page height minus top, upward"
+      },
+      "caption_age_key_verified": true,
+      "artifacts": {
+        "raw_markers_and_paints": "figure_3c_markers.json",
+        "indexed_overlay": "figure_3c_indexed.png"
+      },
+      "counts": {
+        "older": 17,
+        "young": 6,
+        "unidentified": 0,
+        "source_paints": 40
+      },
+      "repeated_center_ids": [],
+      "near_pairs": {
+        "x": [
+          {
+            "ids": [
+              7,
+              18
+            ],
+            "separation_pt": 1.0001031114370562e-09
+          }
+        ],
+        "y": [
+          {
+            "ids": [
+              6,
+              16
+            ],
+            "separation_pt": 0.07300000199995793
+          },
+          {
+            "ids": [
+              7,
+              15
+            ],
+            "separation_pt": 0.1479999980000457
+          },
+          {
+            "ids": [
+              12,
+              17
+            ],
+            "separation_pt": 0.22100000099999306
+          },
+          {
+            "ids": [
+              12,
+              23
+            ],
+            "separation_pt": 0.1475000010000258
+          },
+          {
+            "ids": [
+              13,
+              22
+            ],
+            "separation_pt": 0.07400000100005855
+          },
+          {
+            "ids": [
+              14,
+              20
+            ],
+            "separation_pt": 0.07399999899985232
+          },
+          {
+            "ids": [
+              17,
+              23
+            ],
+            "separation_pt": 0.07349999999996726
+          },
+          {
+            "ids": [
+              18,
+              19
+            ],
+            "separation_pt": 0.22100000000000364
+          }
+        ]
+      },
+      "exact_tie_points": 1e-05,
+      "near_tie_full_separation_points": 0.24,
+      "pooled_validation": {
+        "nominal": {
+          "n": 23,
+          "rho": 0.5396590231465184,
+          "nominal_two_sided_p": 0.007866274850115955,
+          "tie_blocks_in_axis_order": {
+            "x": [
+              [
+                3
+              ],
+              [
+                12
+              ],
+              [
+                19
+              ],
+              [
+                17
+              ],
+              [
+                14
+              ],
+              [
+                11
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                22
+              ],
+              [
+                7,
+                18
+              ],
+              [
+                13
+              ],
+              [
+                23
+              ],
+              [
+                16
+              ],
+              [
+                20
+              ],
+              [
+                21
+              ],
+              [
+                10
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ],
+              [
+                15
+              ],
+              [
+                4
+              ]
+            ],
+            "y": [
+              [
+                17
+              ],
+              [
+                23
+              ],
+              [
+                12
+              ],
+              [
+                22
+              ],
+              [
+                13
+              ],
+              [
+                11
+              ],
+              [
+                14
+              ],
+              [
+                20
+              ],
+              [
+                1
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                18
+              ],
+              [
+                19
+              ],
+              [
+                16
+              ],
+              [
+                6
+              ],
+              [
+                21
+              ],
+              [
+                3
+              ],
+              [
+                7
+              ],
+              [
+                15
+              ],
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ],
+              [
+                4
+              ]
+            ]
+          },
+          "matches_published_rounding": true
+        },
+        "near_ties_low_anchored": {
+          "n": 23,
+          "rho": 0.5373958045351368,
+          "nominal_two_sided_p": 0.008182145024286132,
+          "tie_blocks_in_axis_order": {
+            "x": [
+              [
+                3
+              ],
+              [
+                12
+              ],
+              [
+                19
+              ],
+              [
+                17
+              ],
+              [
+                14
+              ],
+              [
+                11
+              ],
+              [
+                8
+              ],
+              [
+                6
+              ],
+              [
+                22
+              ],
+              [
+                7,
+                18
+              ],
+              [
+                13
+              ],
+              [
+                23
+              ],
+              [
+                16
+              ],
+              [
+                20
+              ],
+              [
+                21
+              ],
+              [
+                10
+              ],
+              [
+                1
+              ],
+              [
+                2
+              ],
+              [
+                5
+              ],
+              [
+                9
+              ],
+              [
+                15
+              ],
+              [
+                4
+              ]
+            ],
+            "y": [
+              [
+                12,
+                17,
+                23
+              ],
+              [
+                13,
+                22
+              ],
+              [
+                11
+              ],
+              [
+                14,
+                20
+              ],
+              [
+                1
+              ],
+              [
+                8
+              ],
+              [
+                5
+              ],
+              [
+                18,
+                19
+              ],
+              [
+                6,
+                16
+              ],
+              [
+                21
+              ],
+              [
+                3
+              ],
+              [
+                7,
+                15
+              ],
+              [
+                9
+              ],
+              [
+                2
+              ],
+              [
+                10
+              ],
+              [
+                4
+              ]
+            ]
+          },
+          "matches_published_rounding": true
+        }
+      },
+      "pooled_p_convention": "SciPy two-sided asymptotic Spearman t approximation, df=n-2.",
+      "tie_treatment": "Exact ties receive midranks. The alternative merges whole exact groups low to high only while their full span fits 0.24 pt.",
+      "older_rho": 0.6450031868377981,
+      "younger_rho": 0.3142857142857143,
+      "older_sensitivity": {
+        "covariance_numerator_x4_bounds": [
+          928,
+          1136
+        ],
+        "always_defined": true,
+        "all_positive": true,
+        "all_nonpositive": false,
+        "uncertain_pairs_per_axis": [
+          1,
+          7
+        ]
+      },
+      "older_omissions": [
+        {
+          "omitted_id": 7,
+          "rho": 0.6676470588235294,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              840,
+              976
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              0,
+              6
+            ]
+          }
+        },
+        {
+          "omitted_id": 8,
+          "rho": 0.6710818593839967,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              796,
+              988
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              7
+            ]
+          }
+        },
+        {
+          "omitted_id": 9,
+          "rho": 0.5827816147282077,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              672,
+              876
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              7
+            ]
+          }
+        },
+        {
+          "omitted_id": 10,
+          "rho": 0.5827816147282077,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              672,
+              876
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              7
+            ]
+          }
+        },
+        {
+          "omitted_id": 11,
+          "rho": 0.6534218104528389,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              772,
+              964
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              7
+            ]
+          }
+        },
+        {
+          "omitted_id": 12,
+          "rho": 0.6092716881249444,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              704,
+              864
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              5
+            ]
+          }
+        },
+        {
+          "omitted_id": 13,
+          "rho": 0.6946285912922071,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              844,
+              1024
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              6
+            ]
+          }
+        },
+        {
+          "omitted_id": 14,
+          "rho": 0.6534218104528389,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              804,
+              964
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              6
+            ]
+          }
+        },
+        {
+          "omitted_id": 15,
+          "rho": 0.5827816147282077,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              704,
+              874
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              6
+            ]
+          }
+        },
+        {
+          "omitted_id": 16,
+          "rho": 0.6019133344036286,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              704,
+              900
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              7
+            ]
+          }
+        },
+        {
+          "omitted_id": 17,
+          "rho": 0.6092716881249444,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              736,
+              896
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              5
+            ]
+          }
+        },
+        {
+          "omitted_id": 18,
+          "rho": 0.6617647058823529,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              800,
+              944
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              0,
+              6
+            ]
+          }
+        },
+        {
+          "omitted_id": 19,
+          "rho": 0.7255336769217333,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              864,
+              1034
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              6
+            ]
+          }
+        },
+        {
+          "omitted_id": 20,
+          "rho": 0.6593084934298915,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              812,
+              980
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              6
+            ]
+          }
+        },
+        {
+          "omitted_id": 21,
+          "rho": 0.5901399684495234,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              684,
+              884
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              7
+            ]
+          }
+        },
+        {
+          "omitted_id": 22,
+          "rho": 0.6534218104528389,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              784,
+              964
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              6
+            ]
+          }
+        },
+        {
+          "omitted_id": 23,
+          "rho": 0.7299486891545227,
+          "sensitivity": {
+            "covariance_numerator_x4_bounds": [
+              908,
+              1036
+            ],
+            "always_defined": true,
+            "all_positive": true,
+            "all_nonpositive": false,
+            "uncertain_pairs_per_axis": [
+              1,
+              5
+            ]
+          }
+        }
+      ],
+      "older_omission_range": [
+        0.5827816147282077,
+        0.7299486891545227
+      ],
+      "undefined_omissions": 0,
+      "older_bootstrap": {
+        "seed": 172,
+        "draws_requested": 9999,
+        "draws_attempted": 9999,
+        "degenerate": 0,
+        "valid": 9999,
+        "percentile_95": [
+          0.15849286904380677,
+          0.8829462587436415
+        ],
+        "scope": "Paired older-marker resampling, conditional on nominal plotted centers."
+      },
+      "visual_qc": "PENDING: reconcile indexed overlay one-to-one with original glyphs and paint ledger",
+      "scientific_status": "PENDING_VISUAL_QC",
+      "estimate_scope": "Provisional until marker coverage, age coding and all overlap multiplicities are verified",
+      "conditional_verdict": "POSITIVE"
+    }
+  }
+}

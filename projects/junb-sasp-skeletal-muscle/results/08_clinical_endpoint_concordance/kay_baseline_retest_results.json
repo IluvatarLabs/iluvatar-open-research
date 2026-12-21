@@ -1,0 +1,1975 @@
+{
+  "exp_179_kay": {
+    "status": "completed",
+    "hypothesis": "H179A",
+    "decision": null,
+    "errors": {},
+    "arms": {
+      "retest_force_N": {
+        "status": "completed",
+        "unit": "N",
+        "paired_n": 27,
+        "mean_signed_change": 15.185185185185185,
+        "sample_sd_signed_change": 94.91252532931291,
+        "median_signed_change": 11.0,
+        "min_signed_change": -228.0,
+        "max_signed_change": 140.0,
+        "median_absolute_change": 51.0,
+        "median_absolute_symmetric_difference_pct": 7.429420505200595,
+        "marginal_95pct_interval_median_signed_change": {
+          "ranks_one_based": [
+            8,
+            20
+          ],
+          "lower": -24.0,
+          "upper": 87.0,
+          "nominal_coverage": 0.95,
+          "binomial_coverage": 0.9808427095413208
+        }
+      },
+      "retest_thickness_mm": {
+        "status": "completed",
+        "unit": "mm",
+        "paired_n": 27,
+        "mean_signed_change": 0.13888888888888895,
+        "sample_sd_signed_change": 0.9981071829808403,
+        "median_signed_change": 0.1,
+        "min_signed_change": -2.25,
+        "max_signed_change": 1.900000000000001,
+        "median_absolute_change": 0.849999999999999,
+        "median_absolute_symmetric_difference_pct": 4.100227790432802,
+        "marginal_95pct_interval_median_signed_change": {
+          "ranks_one_based": [
+            8,
+            20
+          ],
+          "lower": -0.399999999999999,
+          "upper": 0.9,
+          "nominal_coverage": 0.95,
+          "binomial_coverage": 0.9808427095413208
+        }
+      },
+      "joint": {
+        "status": "completed",
+        "complete_n": 26,
+        "excluded_ids": [
+          24
+        ],
+        "changed_n": 5,
+        "class_order": [
+          "ineligible",
+          "neither",
+          "force_only",
+          "thickness_only",
+          "both"
+        ],
+        "transition_table_C_rows_D_columns": {
+          "ineligible": {
+            "ineligible": 0,
+            "neither": 0,
+            "force_only": 1,
+            "thickness_only": 0,
+            "both": 1
+          },
+          "neither": {
+            "ineligible": 0,
+            "neither": 0,
+            "force_only": 1,
+            "thickness_only": 0,
+            "both": 0
+          },
+          "force_only": {
+            "ineligible": 0,
+            "neither": 0,
+            "force_only": 5,
+            "thickness_only": 0,
+            "both": 0
+          },
+          "thickness_only": {
+            "ineligible": 0,
+            "neither": 0,
+            "force_only": 0,
+            "thickness_only": 5,
+            "both": 0
+          },
+          "both": {
+            "ineligible": 0,
+            "neither": 0,
+            "force_only": 2,
+            "thickness_only": 0,
+            "both": 11
+          }
+        },
+        "row_margins_C": {
+          "ineligible": 2,
+          "neither": 1,
+          "force_only": 5,
+          "thickness_only": 5,
+          "both": 13
+        },
+        "column_margins_D": {
+          "ineligible": 0,
+          "neither": 0,
+          "force_only": 9,
+          "thickness_only": 5,
+          "both": 12
+        },
+        "group_switches": {
+          "ECCPF": {
+            "roster_n": 15,
+            "complete_n": 15,
+            "complete_ids": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ],
+            "changed_ids": [
+              6,
+              10,
+              12
+            ],
+            "changed_n": 3
+          },
+          "ECC": {
+            "roster_n": 12,
+            "complete_n": 11,
+            "complete_ids": [
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              25,
+              26,
+              27
+            ],
+            "changed_ids": [
+              17,
+              22
+            ],
+            "changed_n": 2
+          }
+        },
+        "eligibility_switches": {
+          "n": 2,
+          "became_eligible_ids": [
+            12,
+            17
+          ],
+          "became_ineligible_ids": []
+        },
+        "switches_among_double_gainers": {
+          "eligible_under_both_n": 24,
+          "eligible_under_both_ids": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            27
+          ],
+          "changed_n": 3,
+          "changed_ids": [
+            6,
+            10,
+            22
+          ]
+        },
+        "full_roster_outer_bounds": {
+          "roster_n": 27,
+          "lower": 5,
+          "upper": 6
+        }
+      }
+    },
+    "receipt": {
+      "document_sha256": {
+        "brief.md": "facc8f9bf2f625d39b1bd5241d9710a177262fac0ecd6f1a456d679102a706c4",
+        "design.yaml": "1e95a47982d2025ca909fd3749e9f4f5dd03b72c696f63512fd9f96295d41797",
+        "source.md": "1bf8ebd060dc591a3da10fad2217fe73189995930413fe77cc6460bbf0f41e5e"
+      },
+      "script_sha256": "8220f6dd30ade79b10582fd8f12b6499957059e751732759003e468a3b7b1465",
+      "source_doi": "10.24339/655b814f-302e-4b43-a46f-769c5695553a",
+      "asset_url": "https://pure.northampton.ac.uk/ws/files/15508890/Dataset.xlsx",
+      "article_doi": "10.1007/s00421-020-04466-7",
+      "expected_sha256": "08ec1bd99b1ee826cf9dfa4c82085f856ce99cc4d9e39153d7c2572fea6abd15",
+      "sheet": "Sheet1",
+      "blocks": {
+        "force_N": {
+          "title_row": 243,
+          "title": "Strength (N)",
+          "unit": "N"
+        },
+        "thickness_mm": {
+          "title_row": 363,
+          "title": "Muscle Thickness (mm)",
+          "unit": "mm"
+        }
+      },
+      "header_by_column": {
+        "A": "Subject",
+        "B": "Group",
+        "C": "Pre-training 1",
+        "D": "Pre-training 2",
+        "E": "Post-training",
+        "F": "8 weeks post-training"
+      },
+      "provider": "local",
+      "cpu_requested": 1,
+      "gpu_used": null,
+      "stochastic": false,
+      "seeds": [],
+      "KAY_MODE": "production",
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "started_utc": "2026-12-03T10:12:16.698763+00:00",
+      "job_id": "d552e1493e0d",
+      "address_space_limit_bytes": 70000000000,
+      "input_bytes": 32100,
+      "input_sha256": "08ec1bd99b1ee826cf9dfa4c82085f856ce99cc4d9e39153d7c2572fea6abd15",
+      "openpyxl": "3.1.5",
+      "finished_utc": "2026-12-03T10:12:16.888428+00:00"
+    },
+    "participant_records": {
+      "1": {
+        "participant_id": 1,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 245,
+          "unit": "N",
+          "visits": {
+            "C": "1130",
+            "D": "1084",
+            "E": "1584",
+            "F": "1216"
+          },
+          "retest": {
+            "D_minus_C": -46.0,
+            "absolute_change": 46.0,
+            "absolute_symmetric_difference_pct": 4.155374887082204
+          }
+        },
+        "thickness_mm": {
+          "row": 365,
+          "unit": "mm",
+          "visits": {
+            "C": "17.2",
+            "D": "16",
+            "E": "17.399999999999999",
+            "F": "17.5"
+          },
+          "retest": {
+            "D_minus_C": -1.2,
+            "absolute_change": 1.2,
+            "absolute_symmetric_difference_pct": 7.228915662650603
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "2": {
+        "participant_id": 2,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 246,
+          "unit": "N",
+          "visits": {
+            "C": "639",
+            "D": "622",
+            "E": "866",
+            "F": "824"
+          },
+          "retest": {
+            "D_minus_C": -17.0,
+            "absolute_change": 17.0,
+            "absolute_symmetric_difference_pct": 2.696272799365583
+          }
+        },
+        "thickness_mm": {
+          "row": 366,
+          "unit": "mm",
+          "visits": {
+            "C": "18.899999999999999",
+            "D": "18.5",
+            "E": "19.100000000000001",
+            "F": "17.899999999999999"
+          },
+          "retest": {
+            "D_minus_C": -0.399999999999999,
+            "absolute_change": 0.399999999999999,
+            "absolute_symmetric_difference_pct": 2.139037433155075
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "D": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "3": {
+        "participant_id": 3,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 247,
+          "unit": "N",
+          "visits": {
+            "C": "1114",
+            "D": "1223",
+            "E": "1460",
+            "F": "1286"
+          },
+          "retest": {
+            "D_minus_C": 109.0,
+            "absolute_change": 109.0,
+            "absolute_symmetric_difference_pct": 9.328198545143346
+          }
+        },
+        "thickness_mm": {
+          "row": 367,
+          "unit": "mm",
+          "visits": {
+            "C": "15.5",
+            "D": "16.5",
+            "E": "17.3",
+            "F": "17.7"
+          },
+          "retest": {
+            "D_minus_C": 1.0,
+            "absolute_change": 1.0,
+            "absolute_symmetric_difference_pct": 6.25
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "4": {
+        "participant_id": 4,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 248,
+          "unit": "N",
+          "visits": {
+            "C": "1255",
+            "D": "1389",
+            "E": "1868",
+            "F": "1455"
+          },
+          "retest": {
+            "D_minus_C": 134.0,
+            "absolute_change": 134.0,
+            "absolute_symmetric_difference_pct": 10.136157337367624
+          }
+        },
+        "thickness_mm": {
+          "row": 368,
+          "unit": "mm",
+          "visits": {
+            "C": "18.5",
+            "D": "18.5",
+            "E": "19",
+            "F": "19.8"
+          },
+          "retest": {
+            "D_minus_C": 0.0,
+            "absolute_change": 0.0,
+            "absolute_symmetric_difference_pct": 0.0
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "5": {
+        "participant_id": 5,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 249,
+          "unit": "N",
+          "visits": {
+            "C": "575",
+            "D": "524",
+            "E": "1074",
+            "F": "1065"
+          },
+          "retest": {
+            "D_minus_C": -51.0,
+            "absolute_change": 51.0,
+            "absolute_symmetric_difference_pct": 9.281164695177434
+          }
+        },
+        "thickness_mm": {
+          "row": 369,
+          "unit": "mm",
+          "visits": {
+            "C": "11.4",
+            "D": "11.7",
+            "E": "14.9",
+            "F": "14.5"
+          },
+          "retest": {
+            "D_minus_C": 0.3,
+            "absolute_change": 0.3,
+            "absolute_symmetric_difference_pct": 2.5974025974025974
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "6": {
+        "participant_id": 6,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 250,
+          "unit": "N",
+          "visits": {
+            "C": "1085",
+            "D": "934",
+            "E": "1106",
+            "F": "1054"
+          },
+          "retest": {
+            "D_minus_C": -151.0,
+            "absolute_change": 151.0,
+            "absolute_symmetric_difference_pct": 14.95789995047053
+          }
+        },
+        "thickness_mm": {
+          "row": 370,
+          "unit": "mm",
+          "visits": {
+            "C": "18",
+            "D": "17.2",
+            "E": "19.100000000000001",
+            "F": "18.100000000000001"
+          },
+          "retest": {
+            "D_minus_C": -0.8,
+            "absolute_change": 0.8,
+            "absolute_symmetric_difference_pct": 4.545454545454546
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "neither",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "D": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "changed": true
+        }
+      },
+      "7": {
+        "participant_id": 7,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 251,
+          "unit": "N",
+          "visits": {
+            "C": "698",
+            "D": "648",
+            "E": "740",
+            "F": "719"
+          },
+          "retest": {
+            "D_minus_C": -50.0,
+            "absolute_change": 50.0,
+            "absolute_symmetric_difference_pct": 7.429420505200595
+          }
+        },
+        "thickness_mm": {
+          "row": 371,
+          "unit": "mm",
+          "visits": {
+            "C": "21.3",
+            "D": "21.4",
+            "E": "22.6",
+            "F": "22.4"
+          },
+          "retest": {
+            "D_minus_C": 0.1,
+            "absolute_change": 0.1,
+            "absolute_symmetric_difference_pct": 0.468384074941452
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "8": {
+        "participant_id": 8,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 252,
+          "unit": "N",
+          "visits": {
+            "C": "1475",
+            "D": "1526",
+            "E": "1790",
+            "F": "1728"
+          },
+          "retest": {
+            "D_minus_C": 51.0,
+            "absolute_change": 51.0,
+            "absolute_symmetric_difference_pct": 3.3988670443185605
+          }
+        },
+        "thickness_mm": {
+          "row": 372,
+          "unit": "mm",
+          "visits": {
+            "C": "21.5",
+            "D": "22.4",
+            "E": "25.3",
+            "F": "24.4"
+          },
+          "retest": {
+            "D_minus_C": 0.9,
+            "absolute_change": 0.9,
+            "absolute_symmetric_difference_pct": 4.100227790432802
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "9": {
+        "participant_id": 9,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 253,
+          "unit": "N",
+          "visits": {
+            "C": "1102",
+            "D": "1224",
+            "E": "1725",
+            "F": "1676"
+          },
+          "retest": {
+            "D_minus_C": 122.0,
+            "absolute_change": 122.0,
+            "absolute_symmetric_difference_pct": 10.490111779879621
+          }
+        },
+        "thickness_mm": {
+          "row": 373,
+          "unit": "mm",
+          "visits": {
+            "C": "21.1",
+            "D": "22.2",
+            "E": "24",
+            "F": "23.3"
+          },
+          "retest": {
+            "D_minus_C": 1.1,
+            "absolute_change": 1.1,
+            "absolute_symmetric_difference_pct": 5.080831408775982
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "10": {
+        "participant_id": 10,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 254,
+          "unit": "N",
+          "visits": {
+            "C": "995",
+            "D": "835",
+            "E": "1387",
+            "F": "1225"
+          },
+          "retest": {
+            "D_minus_C": -160.0,
+            "absolute_change": 160.0,
+            "absolute_symmetric_difference_pct": 17.48633879781421
+          }
+        },
+        "thickness_mm": {
+          "row": 374,
+          "unit": "mm",
+          "visits": {
+            "C": "18.899999999999999",
+            "D": "20.8",
+            "E": "22",
+            "F": "20.9"
+          },
+          "retest": {
+            "D_minus_C": 1.900000000000001,
+            "absolute_change": 1.900000000000001,
+            "absolute_symmetric_difference_pct": 9.571788413098242
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "changed": true
+        }
+      },
+      "11": {
+        "participant_id": 11,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 255,
+          "unit": "N",
+          "visits": {
+            "C": "776",
+            "D": "787",
+            "E": "958",
+            "F": "760"
+          },
+          "retest": {
+            "D_minus_C": 11.0,
+            "absolute_change": 11.0,
+            "absolute_symmetric_difference_pct": 1.4075495841330774
+          }
+        },
+        "thickness_mm": {
+          "row": 375,
+          "unit": "mm",
+          "visits": {
+            "C": "18.8",
+            "D": "19.7",
+            "E": "20.8",
+            "F": "21.3"
+          },
+          "retest": {
+            "D_minus_C": 0.9,
+            "absolute_change": 0.9,
+            "absolute_symmetric_difference_pct": 4.675324675324675
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "12": {
+        "participant_id": 12,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 256,
+          "unit": "N",
+          "visits": {
+            "C": "691",
+            "D": "643",
+            "E": "805",
+            "F": "815"
+          },
+          "retest": {
+            "D_minus_C": -48.0,
+            "absolute_change": 48.0,
+            "absolute_symmetric_difference_pct": 7.19640179910045
+          }
+        },
+        "thickness_mm": {
+          "row": 376,
+          "unit": "mm",
+          "visits": {
+            "C": "21.7",
+            "D": "20.399999999999999",
+            "E": "21.4",
+            "F": "20"
+          },
+          "retest": {
+            "D_minus_C": -1.300000000000001,
+            "absolute_change": 1.300000000000001,
+            "absolute_symmetric_difference_pct": 6.175771971496442
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "ineligible",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": false,
+                "retains_half": null
+              }
+            }
+          },
+          "D": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "changed": true
+        }
+      },
+      "13": {
+        "participant_id": 13,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 257,
+          "unit": "N",
+          "visits": {
+            "C": "738",
+            "D": "780",
+            "E": "989",
+            "F": "1088"
+          },
+          "retest": {
+            "D_minus_C": 42.0,
+            "absolute_change": 42.0,
+            "absolute_symmetric_difference_pct": 5.533596837944664
+          }
+        },
+        "thickness_mm": {
+          "row": 377,
+          "unit": "mm",
+          "visits": {
+            "C": "19",
+            "D": "20.9",
+            "E": "24",
+            "F": "23.1"
+          },
+          "retest": {
+            "D_minus_C": 1.9,
+            "absolute_change": 1.9,
+            "absolute_symmetric_difference_pct": 9.523809523809524
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "14": {
+        "participant_id": 14,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 258,
+          "unit": "N",
+          "visits": {
+            "C": "649",
+            "D": "736",
+            "E": "1074",
+            "F": "1052"
+          },
+          "retest": {
+            "D_minus_C": 87.0,
+            "absolute_change": 87.0,
+            "absolute_symmetric_difference_pct": 12.563176895306858
+          }
+        },
+        "thickness_mm": {
+          "row": 378,
+          "unit": "mm",
+          "visits": {
+            "C": "19.8",
+            "D": "20.7",
+            "E": "24.4",
+            "F": "22"
+          },
+          "retest": {
+            "D_minus_C": 0.9,
+            "absolute_change": 0.9,
+            "absolute_symmetric_difference_pct": 4.444444444444445
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "D": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "15": {
+        "participant_id": 15,
+        "group": "ECCPF",
+        "force_N": {
+          "row": 259,
+          "unit": "N",
+          "visits": {
+            "C": "532",
+            "D": "541",
+            "E": "921",
+            "F": "940"
+          },
+          "retest": {
+            "D_minus_C": 9.0,
+            "absolute_change": 9.0,
+            "absolute_symmetric_difference_pct": 1.6775396085740912
+          }
+        },
+        "thickness_mm": {
+          "row": 379,
+          "unit": "mm",
+          "visits": {
+            "C": "17.2",
+            "D": "16.600000000000001",
+            "E": "19.399999999999999",
+            "F": "19.100000000000001"
+          },
+          "retest": {
+            "D_minus_C": -0.599999999999999,
+            "absolute_change": 0.599999999999999,
+            "absolute_symmetric_difference_pct": 3.55029585798816
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "16": {
+        "participant_id": 16,
+        "group": "ECC",
+        "force_N": {
+          "row": 260,
+          "unit": "N",
+          "visits": {
+            "C": "1572",
+            "D": "1344",
+            "E": "1992",
+            "F": "1976"
+          },
+          "retest": {
+            "D_minus_C": -228.0,
+            "absolute_change": 228.0,
+            "absolute_symmetric_difference_pct": 15.637860082304528
+          }
+        },
+        "thickness_mm": {
+          "row": 380,
+          "unit": "mm",
+          "visits": {
+            "C": "15.75",
+            "D": "16.95",
+            "E": "19.649999999999999",
+            "F": "17.2"
+          },
+          "retest": {
+            "D_minus_C": 1.2,
+            "absolute_change": 1.2,
+            "absolute_symmetric_difference_pct": 7.339449541284404
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "D": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "17": {
+        "participant_id": 17,
+        "group": "ECC",
+        "force_N": {
+          "row": 261,
+          "unit": "N",
+          "visits": {
+            "C": "484",
+            "D": "562",
+            "E": "912",
+            "F": "938"
+          },
+          "retest": {
+            "D_minus_C": 78.0,
+            "absolute_change": 78.0,
+            "absolute_symmetric_difference_pct": 14.91395793499044
+          }
+        },
+        "thickness_mm": {
+          "row": 381,
+          "unit": "mm",
+          "visits": {
+            "C": "21.85",
+            "D": "21",
+            "E": "21.75",
+            "F": "21.5"
+          },
+          "retest": {
+            "D_minus_C": -0.85,
+            "absolute_change": 0.85,
+            "absolute_symmetric_difference_pct": 3.9673278879813303
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "ineligible",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": false,
+                "retains_half": null
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": true
+        }
+      },
+      "18": {
+        "participant_id": 18,
+        "group": "ECC",
+        "force_N": {
+          "row": 262,
+          "unit": "N",
+          "visits": {
+            "C": "678",
+            "D": "818",
+            "E": "1284",
+            "F": "1356"
+          },
+          "retest": {
+            "D_minus_C": 140.0,
+            "absolute_change": 140.0,
+            "absolute_symmetric_difference_pct": 18.71657754010695
+          }
+        },
+        "thickness_mm": {
+          "row": 382,
+          "unit": "mm",
+          "visits": {
+            "C": "24.85",
+            "D": "22.6",
+            "E": "25.5",
+            "F": "25.5"
+          },
+          "retest": {
+            "D_minus_C": -2.25,
+            "absolute_change": 2.25,
+            "absolute_symmetric_difference_pct": 9.483667017913593
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "19": {
+        "participant_id": 19,
+        "group": "ECC",
+        "force_N": {
+          "row": 263,
+          "unit": "N",
+          "visits": {
+            "C": "1380",
+            "D": "1370",
+            "E": "1958",
+            "F": "2210"
+          },
+          "retest": {
+            "D_minus_C": -10.0,
+            "absolute_change": 10.0,
+            "absolute_symmetric_difference_pct": 0.7272727272727273
+          }
+        },
+        "thickness_mm": {
+          "row": 383,
+          "unit": "mm",
+          "visits": {
+            "C": "24.4",
+            "D": "24.2",
+            "E": "25.8",
+            "F": "25.4"
+          },
+          "retest": {
+            "D_minus_C": -0.2,
+            "absolute_change": 0.2,
+            "absolute_symmetric_difference_pct": 0.823045267489712
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "20": {
+        "participant_id": 20,
+        "group": "ECC",
+        "force_N": {
+          "row": 264,
+          "unit": "N",
+          "visits": {
+            "C": "782",
+            "D": "758",
+            "E": "1932",
+            "F": "1778"
+          },
+          "retest": {
+            "D_minus_C": -24.0,
+            "absolute_change": 24.0,
+            "absolute_symmetric_difference_pct": 3.116883116883117
+          }
+        },
+        "thickness_mm": {
+          "row": 384,
+          "unit": "mm",
+          "visits": {
+            "C": "14.7",
+            "D": "14.6",
+            "E": "16.649999999999999",
+            "F": "15.8"
+          },
+          "retest": {
+            "D_minus_C": -0.1,
+            "absolute_change": 0.1,
+            "absolute_symmetric_difference_pct": 0.6825938566552902
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "21": {
+        "participant_id": 21,
+        "group": "ECC",
+        "force_N": {
+          "row": 265,
+          "unit": "N",
+          "visits": {
+            "C": "1088",
+            "D": "1074",
+            "E": "2086",
+            "F": "1966"
+          },
+          "retest": {
+            "D_minus_C": -14.0,
+            "absolute_change": 14.0,
+            "absolute_symmetric_difference_pct": 1.2950971322849214
+          }
+        },
+        "thickness_mm": {
+          "row": 385,
+          "unit": "mm",
+          "visits": {
+            "C": "15.5",
+            "D": "15.85",
+            "E": "18.55",
+            "F": "18.7"
+          },
+          "retest": {
+            "D_minus_C": 0.35,
+            "absolute_change": 0.35,
+            "absolute_symmetric_difference_pct": 2.2328548644338118
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "22": {
+        "participant_id": 22,
+        "group": "ECC",
+        "force_N": {
+          "row": 266,
+          "unit": "N",
+          "visits": {
+            "C": "804",
+            "D": "898",
+            "E": "996",
+            "F": "1044"
+          },
+          "retest": {
+            "D_minus_C": 94.0,
+            "absolute_change": 94.0,
+            "absolute_symmetric_difference_pct": 11.045828437132785
+          }
+        },
+        "thickness_mm": {
+          "row": 386,
+          "unit": "mm",
+          "visits": {
+            "C": "25.7",
+            "D": "25.9",
+            "E": "28.15",
+            "F": "27"
+          },
+          "retest": {
+            "D_minus_C": 0.2,
+            "absolute_change": 0.2,
+            "absolute_symmetric_difference_pct": 0.7751937984496124
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "changed": true
+        }
+      },
+      "23": {
+        "participant_id": 23,
+        "group": "ECC",
+        "force_N": {
+          "row": 267,
+          "unit": "N",
+          "visits": {
+            "C": "1548",
+            "D": "1680",
+            "E": "2248",
+            "F": "1752"
+          },
+          "retest": {
+            "D_minus_C": 132.0,
+            "absolute_change": 132.0,
+            "absolute_symmetric_difference_pct": 8.178438661710038
+          }
+        },
+        "thickness_mm": {
+          "row": 387,
+          "unit": "mm",
+          "visits": {
+            "C": "19.8",
+            "D": "19.100000000000001",
+            "E": "20.85",
+            "F": "20.8"
+          },
+          "retest": {
+            "D_minus_C": -0.699999999999999,
+            "absolute_change": 0.699999999999999,
+            "absolute_symmetric_difference_pct": 3.5989717223650333
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "thickness_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": false
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "24": {
+        "participant_id": 24,
+        "group": "ECC",
+        "force_N": {
+          "row": 268,
+          "unit": "N",
+          "visits": {
+            "C": "440",
+            "D": "440",
+            "E": "854",
+            "F": null
+          },
+          "retest": {
+            "D_minus_C": 0.0,
+            "absolute_change": 0.0,
+            "absolute_symmetric_difference_pct": 0.0
+          }
+        },
+        "thickness_mm": {
+          "row": 388,
+          "unit": "mm",
+          "visits": {
+            "C": "21.7",
+            "D": "21.5",
+            "E": "24.05",
+            "F": null
+          },
+          "retest": {
+            "D_minus_C": -0.2,
+            "absolute_change": 0.2,
+            "absolute_symmetric_difference_pct": 0.9259259259259259
+          }
+        },
+        "joint": {
+          "status": "excluded",
+          "reason": "both follow-up values missing",
+          "C": null,
+          "D": null,
+          "changed": null
+        }
+      },
+      "25": {
+        "participant_id": 25,
+        "group": "ECC",
+        "force_N": {
+          "row": 269,
+          "unit": "N",
+          "visits": {
+            "C": "2026",
+            "D": "2054",
+            "E": "2806",
+            "F": "2634"
+          },
+          "retest": {
+            "D_minus_C": 28.0,
+            "absolute_change": 28.0,
+            "absolute_symmetric_difference_pct": 1.3725490196078431
+          }
+        },
+        "thickness_mm": {
+          "row": 389,
+          "unit": "mm",
+          "visits": {
+            "C": "20.100000000000001",
+            "D": "20.95",
+            "E": "22.2",
+            "F": "20.75"
+          },
+          "retest": {
+            "D_minus_C": 0.849999999999999,
+            "absolute_change": 0.849999999999999,
+            "absolute_symmetric_difference_pct": 4.1412911084043795
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "D": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "26": {
+        "participant_id": 26,
+        "group": "ECC",
+        "force_N": {
+          "row": 270,
+          "unit": "N",
+          "visits": {
+            "C": "1190",
+            "D": "1226",
+            "E": "1914",
+            "F": "1684"
+          },
+          "retest": {
+            "D_minus_C": 36.0,
+            "absolute_change": 36.0,
+            "absolute_symmetric_difference_pct": 2.980132450331126
+          }
+        },
+        "thickness_mm": {
+          "row": 390,
+          "unit": "mm",
+          "visits": {
+            "C": "16.5",
+            "D": "17.649999999999999",
+            "E": "18.75",
+            "F": "18.8"
+          },
+          "retest": {
+            "D_minus_C": 1.149999999999999,
+            "absolute_change": 1.149999999999999,
+            "absolute_symmetric_difference_pct": 6.734992679355778
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "D": {
+            "category": "both",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": true
+              }
+            }
+          },
+          "changed": false
+        }
+      },
+      "27": {
+        "participant_id": 27,
+        "group": "ECC",
+        "force_N": {
+          "row": 271,
+          "unit": "N",
+          "visits": {
+            "C": "762",
+            "D": "898",
+            "E": "1024",
+            "F": "984"
+          },
+          "retest": {
+            "D_minus_C": 136.0,
+            "absolute_change": 136.0,
+            "absolute_symmetric_difference_pct": 16.3855421686747
+          }
+        },
+        "thickness_mm": {
+          "row": 391,
+          "unit": "mm",
+          "visits": {
+            "C": "17.75",
+            "D": "17.350000000000001",
+            "E": "18.399999999999999",
+            "F": "17.45"
+          },
+          "retest": {
+            "D_minus_C": -0.399999999999999,
+            "absolute_change": 0.399999999999999,
+            "absolute_symmetric_difference_pct": 2.2792022792022735
+          }
+        },
+        "joint": {
+          "status": "complete",
+          "C": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "D": {
+            "category": "force_only",
+            "endpoints": {
+              "force_N": {
+                "gain": true,
+                "retains_half": true
+              },
+              "thickness_mm": {
+                "gain": true,
+                "retains_half": false
+              }
+            }
+          },
+          "changed": false
+        }
+      }
+    },
+    "decision_status": "requires_native_completion"
+  }
+}

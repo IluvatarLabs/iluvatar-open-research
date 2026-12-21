@@ -1,0 +1,2829 @@
+{
+  "exp_168_function_agreement": {
+    "status": "completed",
+    "hypothesis": "H168A",
+    "outcome": "cohort-specific proportions of confirmed functional gainers failing another recorded requirement",
+    "run_count": 1,
+    "seeds": [],
+    "units": {
+      "people": "counts of unique participants",
+      "fractions": "share of the stated denominator of people, 0 to 1",
+      "percent_and_pp": "percent of people; differences from 50% in percentage points",
+      "MASTERS": {
+        "gait": "m/s, week 16 minus baseline",
+        "stain": "percentage points of Sirius Red-stained area",
+        "torque": "N m (Biodex MVIC), week 16 minus week 4"
+      },
+      "Vienna": {
+        "sppb": "SPPB points",
+        "mass": "kg estimated appendicular skeletal muscle mass",
+        "il6": "pg/mL"
+      }
+    },
+    "notes": [
+      "Finite bounds are exact for these recorded people under each study's own operating rule; unknown tissue or inflammatory values widen them and are never imputed.",
+      "Binomial limits and the two-roster mixture interval are illustrative; they need independent, representative sampling of functional responders within each trial, which is unverified.",
+      "The two cohorts use different endpoints and selection: MASTERS two criteria (gait, staining), Vienna three (SPPB, estimated mass, IL-6). No cohort measured all four domains together.",
+      "Observed-minus-independent counts are descriptive; they cannot establish biological antagonism or independence. A staining change near zero can reflect measurement error.",
+      "Nothing here estimates an intervention's effect on aged human muscle or a common cross-study rate."
+    ],
+    "failed_sections": [],
+    "receipt_checks": {
+      "MASTERS": {
+        "status_completed": true,
+        "hypothesis_H161A": true,
+        "source_workbook_registered": true,
+        "registered_grid_cells": true,
+        "primary_grid_flag_unchanged": true,
+        "released_denominator_48": true,
+        "crosstab_partitions_released": true,
+        "gait_status_resolved_for_everyone": true,
+        "gait_pass_row_matches_component_count": true,
+        "primary_gainers_22": true,
+        "primary_partition": true,
+        "all_hold": true
+      },
+      "Vienna": {
+        "status_completed": true,
+        "hypothesis_H165B": true,
+        "same_pinned_input": true,
+        "h165a_receipt_premises_hold": true,
+        "visit_order_interpretable": true,
+        "training_recipients_35": true,
+        "definite_gainers_19": true,
+        "gainer_partition": true,
+        "recomputed_fields_and_roster_reproduces_receipt": true,
+        "recomputed_visit_order_reproduces_receipt": true,
+        "recomputed_training_envelope_reproduces_receipt": true,
+        "primary_partition": true,
+        "all_hold": true
+      }
+    },
+    "sample_selection": {
+      "MASTERS": {
+        "trial": "NCT02308228",
+        "arm": "Placebo, Sugar Pill",
+        "randomized": 55,
+        "released_completers": 48,
+        "paired_stain_records": 31,
+        "functional_gainers": 22,
+        "uncertain_function_status": 0,
+        "rule": "gait change >= 0.10 m/s; joint criterion adds Sirius Red change <= 0 pp (161 primary)"
+      },
+      "Vienna": {
+        "randomized": {
+          "training": 39,
+          "social_support": 41
+        },
+        "received_as_treated": {
+          "training": 35,
+          "social_support": 23
+        },
+        "crossovers": 3,
+        "training_visit_order": {
+          "forward_supported": 34,
+          "reverse_supported": 0,
+          "mixed_evidence": 0,
+          "no_discriminating_anchor": 1
+        },
+        "functional_gainers": 19,
+        "uncertain_sppb_responses": 2,
+        "rule": "SPPB gain >= 1 under every admitted interpretation; joint criterion adds retained estimated mass and nonincreasing IL-6 (H165B conservative envelope)"
+      }
+    },
+    "cohorts": {
+      "MASTERS": {
+        "N": 22,
+        "known_failures_F": 4,
+        "unknown_U": 9,
+        "definite_successes_S": 9,
+        "partition_holds": true,
+        "failure_fraction_bounds": [
+          0.18181818181818182,
+          0.5909090909090909
+        ],
+        "percent_bounds": [
+          18.181818181818183,
+          59.09090909090909
+        ],
+        "classification": "partially_identified",
+        "lower_bound_minus_50_pp": -31.818181818181817,
+        "strict_majority_count": 12,
+        "records_to_change_majority": {
+          "kind": "unknown records that would all have to fail to establish the majority",
+          "count": 8,
+          "unknown_records_that_would_have_to_pass_to_exclude_it": 2
+        },
+        "outer_binomial_limits": {
+          "lower_at_F": 0.05186729931243657,
+          "upper_at_F_plus_U": 0.7929068770028508,
+          "tail_each": 0.025,
+          "joint_coverage_at_least": 0.95,
+          "method": "exact Clopper-Pearson, union bound",
+          "requires": "independent, representative sampling of functional responders in this trial (unverified)"
+        },
+        "cell": "gait_min_0.10_stain_max_0"
+      },
+      "Vienna": {
+        "N": 19,
+        "known_failures_F": 17,
+        "unknown_U": 0,
+        "definite_successes_S": 2,
+        "partition_holds": true,
+        "failure_fraction_bounds": [
+          0.8947368421052632,
+          0.8947368421052632
+        ],
+        "percent_bounds": [
+          89.47368421052632,
+          89.47368421052632
+        ],
+        "classification": "positive",
+        "lower_bound_minus_50_pp": 39.473684210526315,
+        "strict_majority_count": 10,
+        "records_to_change_majority": {
+          "kind": "known failures that would have to be reversed to lose the majority",
+          "count": 8
+        },
+        "outer_binomial_limits": {
+          "lower_at_F": 0.668623335543234,
+          "upper_at_F_plus_U": 0.9869878356282223,
+          "tail_each": 0.025,
+          "joint_coverage_at_least": 0.95,
+          "method": "exact Clopper-Pearson, union bound",
+          "requires": "independent, representative sampling of functional responders in this trial (unverified)"
+        },
+        "selection": "H165B_training_conservative"
+      }
+    },
+    "pooled": {
+      "note": "secondary descriptive portfolio: disjoint rosters summed; each person judged by their own study's rule",
+      "primary_cell": {
+        "N": 41,
+        "known_failures_F": 21,
+        "unknown_U": 9,
+        "definite_successes_S": 11,
+        "partition_holds": true,
+        "failure_fraction_bounds": [
+          0.5121951219512195,
+          0.7317073170731707
+        ],
+        "percent_bounds": [
+          51.21951219512195,
+          73.17073170731707
+        ],
+        "classification": "positive",
+        "lower_bound_minus_50_pp": 1.2195121951219523,
+        "strict_majority_count": 21,
+        "records_to_change_majority": {
+          "kind": "known failures that would have to be reversed to lose the majority",
+          "count": 1
+        },
+        "one_record_sensitivity": {
+          "lower_if_one_known_failure_were_not": 0.4878048780487805,
+          "classification_then": "partially_identified",
+          "upper_if_one_more_record_failed": 0.7560975609756098,
+          "classification_then_upper": "positive"
+        }
+      },
+      "equal_weight_cohort_average": {
+        "bounds": [
+          0.5382775119617225,
+          0.742822966507177
+        ],
+        "classification": "positive"
+      },
+      "by_masters_cell": {
+        "gait_min_0.05_stain_max_0": {
+          "MASTERS": {
+            "N": 26,
+            "known_failures_F": 4,
+            "unknown_U": 10,
+            "definite_successes_S": 12,
+            "partition_holds": true,
+            "failure_fraction_bounds": [
+              0.15384615384615385,
+              0.5384615384615384
+            ],
+            "percent_bounds": [
+              15.384615384615385,
+              53.84615384615385
+            ],
+            "classification": "partially_identified",
+            "lower_bound_minus_50_pp": -34.61538461538461,
+            "strict_majority_count": 14,
+            "records_to_change_majority": {
+              "kind": "unknown records that would all have to fail to establish the majority",
+              "count": 10,
+              "unknown_records_that_would_have_to_pass_to_exclude_it": 1
+            }
+          },
+          "pooled": {
+            "N": 45,
+            "known_failures_F": 21,
+            "unknown_U": 10,
+            "definite_successes_S": 14,
+            "partition_holds": true,
+            "failure_fraction_bounds": [
+              0.4666666666666667,
+              0.6888888888888889
+            ],
+            "percent_bounds": [
+              46.666666666666664,
+              68.88888888888889
+            ],
+            "classification": "partially_identified",
+            "lower_bound_minus_50_pp": -3.3333333333333326,
+            "strict_majority_count": 23,
+            "records_to_change_majority": {
+              "kind": "unknown records that would all have to fail to establish the majority",
+              "count": 2,
+              "unknown_records_that_would_have_to_pass_to_exclude_it": 9
+            },
+            "one_record_sensitivity": {
+              "lower_if_one_known_failure_were_not": 0.4444444444444444,
+              "classification_then": "partially_identified",
+              "upper_if_one_more_record_failed": 0.7111111111111111,
+              "classification_then_upper": "partially_identified"
+            }
+          }
+        },
+        "gait_min_0.05_stain_max_0.5": {
+          "MASTERS": {
+            "N": 26,
+            "known_failures_F": 2,
+            "unknown_U": 10,
+            "definite_successes_S": 14,
+            "partition_holds": true,
+            "failure_fraction_bounds": [
+              0.07692307692307693,
+              0.46153846153846156
+            ],
+            "percent_bounds": [
+              7.6923076923076925,
+              46.15384615384615
+            ],
+            "classification": "negative",
+            "lower_bound_minus_50_pp": -42.30769230769231,
+            "strict_majority_count": 14,
+            "records_to_change_majority": {
+              "kind": "records beyond every possible failure needed for a majority",
+              "count": 2
+            }
+          },
+          "pooled": {
+            "N": 45,
+            "known_failures_F": 19,
+            "unknown_U": 10,
+            "definite_successes_S": 16,
+            "partition_holds": true,
+            "failure_fraction_bounds": [
+              0.4222222222222222,
+              0.6444444444444445
+            ],
+            "percent_bounds": [
+              42.22222222222222,
+              64.44444444444444
+            ],
+            "classification": "partially_identified",
+            "lower_bound_minus_50_pp": -7.777777777777778,
+            "strict_majority_count": 23,
+            "records_to_change_majority": {
+              "kind": "unknown records that would all have to fail to establish the majority",
+              "count": 4,
+              "unknown_records_that_would_have_to_pass_to_exclude_it": 7
+            },
+            "one_record_sensitivity": {
+              "lower_if_one_known_failure_were_not": 0.4,
+              "classification_then": "partially_identified",
+              "upper_if_one_more_record_failed": 0.6666666666666666,
+              "classification_then_upper": "partially_identified"
+            }
+          }
+        },
+        "gait_min_0.10_stain_max_0": {
+          "MASTERS": {
+            "N": 22,
+            "known_failures_F": 4,
+            "unknown_U": 9,
+            "definite_successes_S": 9,
+            "partition_holds": true,
+            "failure_fraction_bounds": [
+              0.18181818181818182,
+              0.5909090909090909
+            ],
+            "percent_bounds": [
+              18.181818181818183,
+              59.09090909090909
+            ],
+            "classification": "partially_identified",
+            "lower_bound_minus_50_pp": -31.818181818181817,
+            "strict_majority_count": 12,
+            "records_to_change_majority": {
+              "kind": "unknown records that would all have to fail to establish the majority",
+              "count": 8,
+              "unknown_records_that_would_have_to_pass_to_exclude_it": 2
+            }
+          },
+          "pooled": {
+            "N": 41,
+            "known_failures_F": 21,
+            "unknown_U": 9,
+            "definite_successes_S": 11,
+            "partition_holds": true,
+            "failure_fraction_bounds": [
+              0.5121951219512195,
+              0.7317073170731707
+            ],
+            "percent_bounds": [
+              51.21951219512195,
+              73.17073170731707
+            ],
+            "classification": "positive",
+            "lower_bound_minus_50_pp": 1.2195121951219523,
+            "strict_majority_count": 21,
+            "records_to_change_majority": {
+              "kind": "known failures that would have to be reversed to lose the majority",
+              "count": 1
+            },
+            "one_record_sensitivity": {
+              "lower_if_one_known_failure_were_not": 0.4878048780487805,
+              "classification_then": "partially_identified",
+              "upper_if_one_more_record_failed": 0.7560975609756098,
+              "classification_then_upper": "positive"
+            }
+          }
+        },
+        "gait_min_0.10_stain_max_0.5": {
+          "MASTERS": {
+            "N": 22,
+            "known_failures_F": 2,
+            "unknown_U": 9,
+            "definite_successes_S": 11,
+            "partition_holds": true,
+            "failure_fraction_bounds": [
+              0.09090909090909091,
+              0.5
+            ],
+            "percent_bounds": [
+              9.090909090909092,
+              50.0
+            ],
+            "classification": "negative",
+            "lower_bound_minus_50_pp": -40.90909090909091,
+            "strict_majority_count": 12,
+            "records_to_change_majority": {
+              "kind": "records beyond every possible failure needed for a majority",
+              "count": 1
+            }
+          },
+          "pooled": {
+            "N": 41,
+            "known_failures_F": 19,
+            "unknown_U": 9,
+            "definite_successes_S": 13,
+            "partition_holds": true,
+            "failure_fraction_bounds": [
+              0.4634146341463415,
+              0.6829268292682927
+            ],
+            "percent_bounds": [
+              46.34146341463415,
+              68.29268292682927
+            ],
+            "classification": "partially_identified",
+            "lower_bound_minus_50_pp": -3.6585365853658516,
+            "strict_majority_count": 21,
+            "records_to_change_majority": {
+              "kind": "unknown records that would all have to fail to establish the majority",
+              "count": 2,
+              "unknown_records_that_would_have_to_pass_to_exclude_it": 8
+            },
+            "one_record_sensitivity": {
+              "lower_if_one_known_failure_were_not": 0.43902439024390244,
+              "classification_then": "partially_identified",
+              "upper_if_one_more_record_failed": 0.7073170731707317,
+              "classification_then_upper": "partially_identified"
+            }
+          }
+        }
+      },
+      "survives_all_four_masters_cells": false,
+      "classification": "threshold_dependent",
+      "illustrative_mixture_interval": {
+        "weights": {
+          "MASTERS": 0.5365853658536586,
+          "Vienna": 0.4634146341463415
+        },
+        "tail_each": 0.0125,
+        "lower": 0.3172932379745694,
+        "upper": 0.8962566070244811,
+        "spans_50_percent": true,
+        "note": "illustrative conditional outer interval for the two-roster mixture; not a common rate"
+      }
+    },
+    "masters_association": {
+      "gait_min_0.05_stain_max_0": {
+        "stain_pass": {
+          "gainers": {
+            "n": 26,
+            "met": 12,
+            "failed": 4,
+            "unknown": 10,
+            "pass_rate_bounds": [
+              0.46153846153846156,
+              0.8461538461538461
+            ],
+            "resolved_only": {
+              "n": 16,
+              "pass_rate": 0.75
+            }
+          },
+          "nongainers": {
+            "n": 22,
+            "met": 7,
+            "failed": 8,
+            "unknown": 7,
+            "pass_rate_bounds": [
+              0.3181818181818182,
+              0.6363636363636364
+            ],
+            "resolved_only": {
+              "n": 15,
+              "pass_rate": 0.4666666666666667
+            }
+          },
+          "risk_difference_bounds": [
+            -0.1748251748251748,
+            0.5279720279720279
+          ],
+          "direction": "unresolved",
+          "resolved_only_difference": 0.2833333333333333,
+          "resolved_only_direction": "higher_in_gainers",
+          "completeness_changes_direction": true
+        },
+        "independence_complete_case": {
+          "complete_cases": 31,
+          "gainers": 16,
+          "other_criteria_met": 19,
+          "observed_joint_successes": 12,
+          "expected_given_both_margins": 9.806451612903226,
+          "observed_minus_expected": 2.193548387096774,
+          "note": "descriptive; conditions on both complete-case margins"
+        },
+        "resolved_stain_records": 31,
+        "resolved_equals_161_complete_case_n": true,
+        "resolved_equals_paired_stain_records": true
+      },
+      "gait_min_0.05_stain_max_0.5": {
+        "stain_pass": {
+          "gainers": {
+            "n": 26,
+            "met": 14,
+            "failed": 2,
+            "unknown": 10,
+            "pass_rate_bounds": [
+              0.5384615384615384,
+              0.9230769230769231
+            ],
+            "resolved_only": {
+              "n": 16,
+              "pass_rate": 0.875
+            }
+          },
+          "nongainers": {
+            "n": 22,
+            "met": 7,
+            "failed": 8,
+            "unknown": 7,
+            "pass_rate_bounds": [
+              0.3181818181818182,
+              0.6363636363636364
+            ],
+            "resolved_only": {
+              "n": 15,
+              "pass_rate": 0.4666666666666667
+            }
+          },
+          "risk_difference_bounds": [
+            -0.09790209790209792,
+            0.604895104895105
+          ],
+          "direction": "unresolved",
+          "resolved_only_difference": 0.4083333333333333,
+          "resolved_only_direction": "higher_in_gainers",
+          "completeness_changes_direction": true
+        },
+        "independence_complete_case": {
+          "complete_cases": 31,
+          "gainers": 16,
+          "other_criteria_met": 21,
+          "observed_joint_successes": 14,
+          "expected_given_both_margins": 10.838709677419354,
+          "observed_minus_expected": 3.161290322580646,
+          "note": "descriptive; conditions on both complete-case margins"
+        },
+        "resolved_stain_records": 31,
+        "resolved_equals_161_complete_case_n": true,
+        "resolved_equals_paired_stain_records": true
+      },
+      "gait_min_0.10_stain_max_0": {
+        "stain_pass": {
+          "gainers": {
+            "n": 22,
+            "met": 9,
+            "failed": 4,
+            "unknown": 9,
+            "pass_rate_bounds": [
+              0.4090909090909091,
+              0.8181818181818182
+            ],
+            "resolved_only": {
+              "n": 13,
+              "pass_rate": 0.6923076923076923
+            }
+          },
+          "nongainers": {
+            "n": 26,
+            "met": 10,
+            "failed": 8,
+            "unknown": 8,
+            "pass_rate_bounds": [
+              0.38461538461538464,
+              0.6923076923076923
+            ],
+            "resolved_only": {
+              "n": 18,
+              "pass_rate": 0.5555555555555556
+            }
+          },
+          "risk_difference_bounds": [
+            -0.2832167832167832,
+            0.4335664335664336
+          ],
+          "direction": "unresolved",
+          "resolved_only_difference": 0.1367521367521367,
+          "resolved_only_direction": "higher_in_gainers",
+          "completeness_changes_direction": true
+        },
+        "independence_complete_case": {
+          "complete_cases": 31,
+          "gainers": 13,
+          "other_criteria_met": 19,
+          "observed_joint_successes": 9,
+          "expected_given_both_margins": 7.967741935483871,
+          "observed_minus_expected": 1.032258064516129,
+          "note": "descriptive; conditions on both complete-case margins"
+        },
+        "resolved_stain_records": 31,
+        "resolved_equals_161_complete_case_n": true,
+        "resolved_equals_paired_stain_records": true
+      },
+      "gait_min_0.10_stain_max_0.5": {
+        "stain_pass": {
+          "gainers": {
+            "n": 22,
+            "met": 11,
+            "failed": 2,
+            "unknown": 9,
+            "pass_rate_bounds": [
+              0.5,
+              0.9090909090909091
+            ],
+            "resolved_only": {
+              "n": 13,
+              "pass_rate": 0.8461538461538461
+            }
+          },
+          "nongainers": {
+            "n": 26,
+            "met": 10,
+            "failed": 8,
+            "unknown": 8,
+            "pass_rate_bounds": [
+              0.38461538461538464,
+              0.6923076923076923
+            ],
+            "resolved_only": {
+              "n": 18,
+              "pass_rate": 0.5555555555555556
+            }
+          },
+          "risk_difference_bounds": [
+            -0.1923076923076923,
+            0.5244755244755244
+          ],
+          "direction": "unresolved",
+          "resolved_only_difference": 0.29059829059829057,
+          "resolved_only_direction": "higher_in_gainers",
+          "completeness_changes_direction": true
+        },
+        "independence_complete_case": {
+          "complete_cases": 31,
+          "gainers": 13,
+          "other_criteria_met": 21,
+          "observed_joint_successes": 11,
+          "expected_given_both_margins": 8.806451612903226,
+          "observed_minus_expected": 2.193548387096774,
+          "note": "descriptive; conditions on both complete-case margins"
+        },
+        "resolved_stain_records": 31,
+        "resolved_equals_161_complete_case_n": true,
+        "resolved_equals_paired_stain_records": true
+      }
+    },
+    "masters_correlations_156": {
+      "note": "distinct measurements from the shared MASTERS release; not an independent cohort",
+      "torque_gain_vs_stain_reduction": {
+        "n": 29,
+        "coefficient": 0.0005482146271791513,
+        "method": "Pearson of residuals after OLS of global midranks (average ties) of x and y on intercept + Male indicator, among people with all four readings valid",
+        "x": "Biodex MVIC week 16 minus week 4 (N·m)",
+        "y": "x1 %SR base minus % SR_wk16 (percentage points)",
+        "bootstrap_percentile_95": [
+          -0.33519303918988813,
+          0.32369310029239867
+        ],
+        "permutation_two_sided_p": 0.9977,
+        "registered_pattern": "NEGATIVE",
+        "population_decision": "excludes_strong_alignment"
+      },
+      "gait_gain_vs_stain_reduction": {
+        "n": 31,
+        "coefficient": 0.43185677637783043,
+        "x": "week 16 minus baseline gait speed (m/s)",
+        "y": "baseline minus week 16 Sirius Red (pp)",
+        "bootstrap_percentile_95": [
+          0.09882072476539577,
+          0.6864280590113806
+        ],
+        "meets_margin": false
+      }
+    },
+    "vienna_association": {
+      "mass": {
+        "gainers": {
+          "n": 19,
+          "met": 9,
+          "failed": 8,
+          "unknown": 2,
+          "pass_rate_bounds": [
+            0.47368421052631576,
+            0.5789473684210527
+          ],
+          "resolved_only": {
+            "n": 17,
+            "pass_rate": 0.5294117647058824
+          }
+        },
+        "nongainers": {
+          "n": 14,
+          "met": 9,
+          "failed": 5,
+          "unknown": 0,
+          "pass_rate_bounds": [
+            0.6428571428571429,
+            0.6428571428571429
+          ],
+          "resolved_only": {
+            "n": 14,
+            "pass_rate": 0.6428571428571429
+          }
+        },
+        "risk_difference_bounds": [
+          -0.16917293233082714,
+          -0.06390977443609025
+        ],
+        "direction": "lower_in_gainers",
+        "resolved_only_difference": -0.11344537815126055,
+        "resolved_only_direction": "lower_in_gainers",
+        "completeness_changes_direction": false
+      },
+      "il6": {
+        "gainers": {
+          "n": 19,
+          "met": 5,
+          "failed": 14,
+          "unknown": 0,
+          "pass_rate_bounds": [
+            0.2631578947368421,
+            0.2631578947368421
+          ],
+          "resolved_only": {
+            "n": 19,
+            "pass_rate": 0.2631578947368421
+          }
+        },
+        "nongainers": {
+          "n": 14,
+          "met": 6,
+          "failed": 7,
+          "unknown": 1,
+          "pass_rate_bounds": [
+            0.42857142857142855,
+            0.5
+          ],
+          "resolved_only": {
+            "n": 13,
+            "pass_rate": 0.46153846153846156
+          }
+        },
+        "risk_difference_bounds": [
+          -0.2368421052631579,
+          -0.16541353383458646
+        ],
+        "direction": "lower_in_gainers",
+        "resolved_only_difference": -0.19838056680161947,
+        "resolved_only_direction": "lower_in_gainers",
+        "completeness_changes_direction": false
+      },
+      "mass_and_il6": {
+        "gainers": {
+          "n": 19,
+          "met": 2,
+          "failed": 17,
+          "unknown": 0,
+          "pass_rate_bounds": [
+            0.10526315789473684,
+            0.10526315789473684
+          ],
+          "resolved_only": {
+            "n": 19,
+            "pass_rate": 0.10526315789473684
+          }
+        },
+        "nongainers": {
+          "n": 14,
+          "met": 5,
+          "failed": 9,
+          "unknown": 0,
+          "pass_rate_bounds": [
+            0.35714285714285715,
+            0.35714285714285715
+          ],
+          "resolved_only": {
+            "n": 14,
+            "pass_rate": 0.35714285714285715
+          }
+        },
+        "risk_difference_bounds": [
+          -0.2518796992481203,
+          -0.2518796992481203
+        ],
+        "direction": "lower_in_gainers",
+        "resolved_only_difference": -0.2518796992481203,
+        "resolved_only_direction": "lower_in_gainers",
+        "completeness_changes_direction": false
+      },
+      "excluded_ambiguous_function_status": 2,
+      "independence_complete_case": {
+        "complete_cases": 30,
+        "gainers": 17,
+        "other_criteria_met": 7,
+        "observed_joint_successes": 2,
+        "expected_given_both_margins": 3.966666666666667,
+        "observed_minus_expected": -1.9666666666666668,
+        "note": "descriptive; conditions on both complete-case margins"
+      }
+    },
+    "vienna_tri_state_patterns": {
+      "sppb_gain=met,mass=met,il6=met": 2,
+      "sppb_gain=met,mass=met,il6=failed": 7,
+      "sppb_gain=met,mass=met,il6=unknown": 0,
+      "sppb_gain=met,mass=failed,il6=met": 3,
+      "sppb_gain=met,mass=failed,il6=failed": 5,
+      "sppb_gain=met,mass=failed,il6=unknown": 0,
+      "sppb_gain=met,mass=unknown,il6=met": 0,
+      "sppb_gain=met,mass=unknown,il6=failed": 2,
+      "sppb_gain=met,mass=unknown,il6=unknown": 0,
+      "sppb_gain=failed,mass=met,il6=met": 5,
+      "sppb_gain=failed,mass=met,il6=failed": 4,
+      "sppb_gain=failed,mass=met,il6=unknown": 0,
+      "sppb_gain=failed,mass=failed,il6=met": 1,
+      "sppb_gain=failed,mass=failed,il6=failed": 3,
+      "sppb_gain=failed,mass=failed,il6=unknown": 1,
+      "sppb_gain=failed,mass=unknown,il6=met": 0,
+      "sppb_gain=failed,mass=unknown,il6=failed": 0,
+      "sppb_gain=failed,mass=unknown,il6=unknown": 0,
+      "sppb_gain=unknown,mass=met,il6=met": 0,
+      "sppb_gain=unknown,mass=met,il6=failed": 0,
+      "sppb_gain=unknown,mass=met,il6=unknown": 0,
+      "sppb_gain=unknown,mass=failed,il6=met": 1,
+      "sppb_gain=unknown,mass=failed,il6=failed": 0,
+      "sppb_gain=unknown,mass=failed,il6=unknown": 0,
+      "sppb_gain=unknown,mass=unknown,il6=met": 0,
+      "sppb_gain=unknown,mass=unknown,il6=failed": 0,
+      "sppb_gain=unknown,mass=unknown,il6=unknown": 1
+    },
+    "vienna_possible_gainers": {
+      "uncertain_sppb_responses": 2,
+      "reasons": {
+        "visit_order_not_forward_supported": 1,
+        "missing_or_invalid_sppb_value": 0,
+        "sppb_totals_disagree": 1
+      },
+      "joint_status_of_uncertain": {
+        "known_failure": 1,
+        "unknown": 1
+      },
+      "include_all_possible_gainers": {
+        "N": 21,
+        "known_failures_F": 18,
+        "unknown_U": 1,
+        "definite_successes_S": 2,
+        "partition_holds": true,
+        "failure_fraction_bounds": [
+          0.8571428571428571,
+          0.9047619047619048
+        ],
+        "percent_bounds": [
+          85.71428571428571,
+          90.47619047619048
+        ],
+        "classification": "positive",
+        "lower_bound_minus_50_pp": 35.71428571428571,
+        "strict_majority_count": 11,
+        "records_to_change_majority": {
+          "kind": "known failures that would have to be reversed to lose the majority",
+          "count": 8
+        }
+      },
+      "outer_over_inclusion": {
+        "lower": 0.85,
+        "upper": 0.9047619047619048,
+        "classification": "positive",
+        "rule": "lower adds only uncertain people without a known failure, as non-failures; upper adds every uncertain person as a failure"
+      }
+    },
+    "vienna_score_fields": {
+      "SPPB_Ges, display precision": {
+        "sppb_gain": {
+          "met": 19,
+          "failed": 15,
+          "unknown": 1
+        },
+        "gainers": {
+          "N": 19,
+          "known_failures_F": 17,
+          "unknown_U": 0,
+          "definite_successes_S": 2
+        },
+        "mass_and_il6_contrast": {
+          "gainers": {
+            "n": 19,
+            "met": 2,
+            "failed": 17,
+            "unknown": 0,
+            "pass_rate_bounds": [
+              0.10526315789473684,
+              0.10526315789473684
+            ],
+            "resolved_only": {
+              "n": 19,
+              "pass_rate": 0.10526315789473684
+            }
+          },
+          "nongainers": {
+            "n": 15,
+            "met": 5,
+            "failed": 10,
+            "unknown": 0,
+            "pass_rate_bounds": [
+              0.3333333333333333,
+              0.3333333333333333
+            ],
+            "resolved_only": {
+              "n": 15,
+              "pass_rate": 0.3333333333333333
+            }
+          },
+          "risk_difference_bounds": [
+            -0.22807017543859648,
+            -0.22807017543859648
+          ],
+          "direction": "lower_in_gainers",
+          "resolved_only_difference": -0.22807017543859648,
+          "resolved_only_direction": "lower_in_gainers",
+          "completeness_changes_direction": false
+        },
+        "direction_matches_envelope": true
+      },
+      "SPPB_Ges, full precision": {
+        "sppb_gain": {
+          "met": 19,
+          "failed": 15,
+          "unknown": 1
+        },
+        "gainers": {
+          "N": 19,
+          "known_failures_F": 17,
+          "unknown_U": 0,
+          "definite_successes_S": 2
+        },
+        "mass_and_il6_contrast": {
+          "gainers": {
+            "n": 19,
+            "met": 2,
+            "failed": 17,
+            "unknown": 0,
+            "pass_rate_bounds": [
+              0.10526315789473684,
+              0.10526315789473684
+            ],
+            "resolved_only": {
+              "n": 19,
+              "pass_rate": 0.10526315789473684
+            }
+          },
+          "nongainers": {
+            "n": 15,
+            "met": 5,
+            "failed": 10,
+            "unknown": 0,
+            "pass_rate_bounds": [
+              0.3333333333333333,
+              0.3333333333333333
+            ],
+            "resolved_only": {
+              "n": 15,
+              "pass_rate": 0.3333333333333333
+            }
+          },
+          "risk_difference_bounds": [
+            -0.22807017543859648,
+            -0.22807017543859648
+          ],
+          "direction": "lower_in_gainers",
+          "resolved_only_difference": -0.22807017543859648,
+          "resolved_only_direction": "lower_in_gainers",
+          "completeness_changes_direction": false
+        },
+        "direction_matches_envelope": true
+      },
+      "SPPB_Score, display precision": {
+        "sppb_gain": {
+          "met": 20,
+          "failed": 14,
+          "unknown": 1
+        },
+        "gainers": {
+          "N": 20,
+          "known_failures_F": 18,
+          "unknown_U": 0,
+          "definite_successes_S": 2
+        },
+        "mass_and_il6_contrast": {
+          "gainers": {
+            "n": 20,
+            "met": 2,
+            "failed": 18,
+            "unknown": 0,
+            "pass_rate_bounds": [
+              0.1,
+              0.1
+            ],
+            "resolved_only": {
+              "n": 20,
+              "pass_rate": 0.1
+            }
+          },
+          "nongainers": {
+            "n": 14,
+            "met": 5,
+            "failed": 9,
+            "unknown": 0,
+            "pass_rate_bounds": [
+              0.35714285714285715,
+              0.35714285714285715
+            ],
+            "resolved_only": {
+              "n": 14,
+              "pass_rate": 0.35714285714285715
+            }
+          },
+          "risk_difference_bounds": [
+            -0.2571428571428571,
+            -0.2571428571428571
+          ],
+          "direction": "lower_in_gainers",
+          "resolved_only_difference": -0.2571428571428571,
+          "resolved_only_direction": "lower_in_gainers",
+          "completeness_changes_direction": false
+        },
+        "direction_matches_envelope": true
+      },
+      "SPPB_Score, full precision": {
+        "sppb_gain": {
+          "met": 20,
+          "failed": 14,
+          "unknown": 1
+        },
+        "gainers": {
+          "N": 20,
+          "known_failures_F": 18,
+          "unknown_U": 0,
+          "definite_successes_S": 2
+        },
+        "mass_and_il6_contrast": {
+          "gainers": {
+            "n": 20,
+            "met": 2,
+            "failed": 18,
+            "unknown": 0,
+            "pass_rate_bounds": [
+              0.1,
+              0.1
+            ],
+            "resolved_only": {
+              "n": 20,
+              "pass_rate": 0.1
+            }
+          },
+          "nongainers": {
+            "n": 14,
+            "met": 5,
+            "failed": 9,
+            "unknown": 0,
+            "pass_rate_bounds": [
+              0.35714285714285715,
+              0.35714285714285715
+            ],
+            "resolved_only": {
+              "n": 14,
+              "pass_rate": 0.35714285714285715
+            }
+          },
+          "risk_difference_bounds": [
+            -0.2571428571428571,
+            -0.2571428571428571
+          ],
+          "direction": "lower_in_gainers",
+          "resolved_only_difference": -0.2571428571428571,
+          "resolved_only_direction": "lower_in_gainers",
+          "completeness_changes_direction": false
+        },
+        "direction_matches_envelope": true
+      },
+      "total_comparison": {
+        "sppb_gain_status_disagreements": 1,
+        "known_in_only_one_total": 0,
+        "envelope_gainers_gain_under_every_interpretation": true
+      }
+    },
+    "association_directions": {
+      "by_source_definition": {
+        "MASTERS gait_min_0.05_stain_max_0": "unresolved",
+        "MASTERS gait_min_0.05_stain_max_0.5": "unresolved",
+        "MASTERS gait_min_0.10_stain_max_0": "unresolved",
+        "MASTERS gait_min_0.10_stain_max_0.5": "unresolved",
+        "Vienna envelope mass_and_il6": "lower_in_gainers"
+      },
+      "all_agree": false
+    },
+    "evidence_receipts": {
+      "batch_156": {
+        "sha256": "910b78d823e0d834277f39a818ed3f3105aabb3bd12fb6f36cf2ad9dc2a1e92a",
+        "experiments": {
+          "exp_156_torque_collagen": "completed"
+        }
+      },
+      "batch_161": {
+        "sha256": "d89cebfbb6a583939d52ac2903cd01fd8f3bf66d3be242452857a992fc677552",
+        "experiments": {
+          "exp_161_gait_stain": "completed"
+        }
+      },
+      "batch_162": {
+        "sha256": "226911b157870177049ae96748a1645128b8b4d2c63638dcedb053863c2c515f",
+        "experiments": {
+          "exp_162_imfit": "completed"
+        }
+      },
+      "batch_163": {
+        "sha256": "5dc58c166da79b4909929e89c9aeb2744a7b05b4ef091432322491b949d3d94e",
+        "experiments": {
+          "exp_163_walk_bounds": "complete"
+        }
+      },
+      "batch_164": {
+        "sha256": "d85f042a16ba5ae51d03d6b757c9aa924ae06a84e1629fd42e76544607e62ff8",
+        "experiments": {
+          "exp_164_erg_transfer": "completed"
+        }
+      },
+      "batch_165": {
+        "sha256": "57324bcec198dc77c4c6a6360c6effead561815b6617a84cf5ece9674a0d93c1",
+        "experiments": {
+          "exp_165_vienna_joint": "completed",
+          "exp_165_release_envelope": "completed"
+        }
+      }
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "machine": "x86_64",
+      "device": "CPU only",
+      "gpu": null,
+      "cuda": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "provider": "local",
+      "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.3.2",
+        "scipy": "1.16.2",
+        "PyYAML": "6.0.2",
+        "pyreadstat": "1.3.8"
+      },
+      "started_utc": "2026-11-27T07:25:10.036002+00:00",
+      "seeds": [],
+      "independent_runs": 1,
+      "network": "not used",
+      "finished_utc": "2026-11-27T07:25:10.253016+00:00"
+    },
+    "provenance": {
+      "code_sha256": {
+        "experiments/batch_168/measure.py": "29f69e881d41591eb733ae623018786595240b12daa1ac9f7f2aa316212ecb37",
+        "experiments/batch_168/historical.py": "ff080b4ff801de50fc1f76a35d163583fa36bec5246039e0f0f816d6ad5342bd",
+        "experiments/batch_168/design.yaml": "b673d077adb4e2837f07fc1ebc35bdfbda7328d12c6c6f4f99b24bc33e10ae01",
+        "experiments/batch_168/brief.md": "d2630f894149501d44f9e735e85cc4e6d09e3cb8c4f5f051601a4cebc46be887",
+        "experiments/batch_168/inputs.sha256": "7f661887f5169b3a407655d59b6245aa8850cfaaa68ff53925ebd53724b47b48"
+      },
+      "inputs_sha256_verified": {
+        "experiments/batch_077/results.json": "48214b718bae64773e2e726fc12f9ca34de441aa8e0db594f48ade288cfb4835",
+        "experiments/batch_146/results.json": "1eb7456d913ccb438e8c91adc5c82ff7557eba32c62232004f7f3ed1f7fdee4a",
+        "experiments/batch_150/results.json": "a9f17baff6111d102f4a8be66669382f19a91044662f1acf291c674acc423ae3",
+        "experiments/batch_153/results.json": "ec22a9310152e9d7099485fc5f81e40ebf98f523cf36c3b4637435b320119897",
+        "experiments/batch_156/results.json": "910b78d823e0d834277f39a818ed3f3105aabb3bd12fb6f36cf2ad9dc2a1e92a",
+        "experiments/batch_157/results.json": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+        "experiments/batch_158/results.json": "43d4b24dc30fce3839d3526063e6a323f341587d519fc7adf5b1c327d1401d01",
+        "experiments/batch_161/results.json": "d89cebfbb6a583939d52ac2903cd01fd8f3bf66d3be242452857a992fc677552",
+        "experiments/batch_162/results.json": "226911b157870177049ae96748a1645128b8b4d2c63638dcedb053863c2c515f",
+        "experiments/batch_163/results.json": "5dc58c166da79b4909929e89c9aeb2744a7b05b4ef091432322491b949d3d94e",
+        "experiments/batch_164/results.json": "d85f042a16ba5ae51d03d6b757c9aa924ae06a84e1629fd42e76544607e62ff8",
+        "experiments/batch_165/results.json": "57324bcec198dc77c4c6a6360c6effead561815b6617a84cf5ece9674a0d93c1",
+        "experiments/batch_166/results.json": "14e94abad0c6a9eabbd7c569682b6e52eac7cd636f56aea13d09b792000ef745",
+        "experiments/batch_167/results.json": "c11ae66fcb4fff429a84ed59b036e24473c86eed5ccab32a31aba5187c6f8271",
+        "experiments/batch_165/storage/inputs/vienna-s1": "f3c29e78bc9e6a17f624adccd4c94532c2c3fedc69fd92dad1d5566728704440",
+        "experiments/batch_165/design.yaml": "03adedd1fffb272c1f7c125d60b505262530c30418bc870ba4aa9c28765183d6",
+        "experiments/batch_165/release_design.yaml": "60642bd070af06ca9f6e59ce87d5198ce4f7abf8f16fdf004e051c5ecac73a9a",
+        "experiments/batch_165/measure.py": "a6fd71cbf4f3b8c2a09e42cac6951ea02d014ed129be61dcf8144f6b90787327",
+        "experiments/batch_165/release_measure.py": "f1a9cb675f7f777cce45ff64e47b8611150106a5b7da7f669ef71f268387c2ba"
+      }
+    }
+  },
+  "exp_168_historical_portfolio": {
+    "status": "completed",
+    "experiment": "exp_168_historical_portfolio",
+    "protocol": "experiments/batch_168/brief.md (G1 historical fixed-benchmark synthesis)",
+    "alpha": 0.05,
+    "margin": 0.01,
+    "units": "squared log2-expression error reduction (comparator MSE minus candidate MSE); larger is better",
+    "method": {
+      "best_baseline_gain": "minimum over registered comparators of (comparator error - candidate error)",
+      "original_intervals": "reproduced from source SE, df and source family size at the source alpha before use",
+      "expanded_intervals": "two-sided alpha/8 per study, split Bonferroni over the source family; same source method",
+      "selection_aware_envelope": "[minimum lower endpoint, minimum upper endpoint] over comparators",
+      "portfolio_interval": "average of per-study extremal envelope bounds; union bound, no between-study independence assumed; conditional on each source sampling model",
+      "random_seeds": null,
+      "fitted_models": null
+    },
+    "studies": {
+      "146": {
+        "study": "146",
+        "experiment": "exp_146_vascular_benchmark",
+        "candidate": "signed within-atlas coexpression model (primary holdout il6_junb)",
+        "method": "Welch interval on scalar library projections, Bonferroni over 3 comparators",
+        "family_size": 3,
+        "units": {
+          "treated_libraries": 3,
+          "control_libraries": 3
+        },
+        "genes": 15027,
+        "registered_margin": 0.01,
+        "receipt_status": {
+          "experiment": "completed",
+          "prediction": "completed",
+          "contrast": "completed",
+          "recovery_source_status": "partial_failure"
+        },
+        "source_decision": "insufficient_practical_gain",
+        "comparators": {
+          "no_change": {
+            "gain": 0.0005718595278985106,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              -0.004522799936817881,
+              0.005666518992614902
+            ],
+            "original_family_95": [
+              -0.008087767142214822,
+              0.009231486198011566
+            ],
+            "expanded": [
+              -0.021999047370281515,
+              0.023142766426078258
+            ],
+            "expanded_half_width": 0.022570906898179886,
+            "expanded_upper_below_margin": false
+          },
+          "external_mean": {
+            "gain": 0.04401922326004226,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              0.03954855983465309,
+              0.04848988668543144
+            ],
+            "original_family_95": [
+              0.03761692512629729,
+              0.05042152139378718
+            ],
+            "expanded": [
+              0.03245277439239324,
+              0.05558567212769123
+            ],
+            "expanded_half_width": 0.011566448867648994,
+            "expanded_upper_below_margin": false
+          },
+          "mean_only": {
+            "gain": 0.0001006606845563307,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              -0.00022986815151175522,
+              0.00043118952062441663
+            ],
+            "original_family_95": [
+              -0.0004856745713312413,
+              0.000686995940443809
+            ],
+            "expanded": [
+              -0.001568894594123918,
+              0.0017702159632364857
+            ],
+            "expanded_half_width": 0.0016695552786802018,
+            "expanded_upper_below_margin": true
+          }
+        },
+        "best_baseline": {
+          "comparator": "mean_only",
+          "gain": 0.0001006606845563307,
+          "original_family_95": [
+            -0.0004856745713312413,
+            0.000686995940443809
+          ],
+          "expanded": [
+            -0.001568894594123918,
+            0.0017702159632364857
+          ]
+        },
+        "selection_aware_envelope": {
+          "original": [
+            -0.008087767142214822,
+            0.000686995940443809
+          ],
+          "expanded": [
+            -0.021999047370281515,
+            0.0017702159632364857
+          ]
+        },
+        "conditional_precision": {
+          "best_comparator_original_half_width": 0.0005863352558875251,
+          "best_comparator_expanded_half_width": 0.0016695552786802018,
+          "expanded_envelope_width": 0.023769263333518,
+          "expanded_two_sided_alpha_per_study": 0.00625,
+          "expanded_two_sided_alpha_per_interval": 0.0020833333333333333
+        },
+        "point_at_or_above_margin": false,
+        "expanded_upper_below_margin": true,
+        "classification_at_margin": "REFUTED",
+        "reproduction": {
+          "checks": 15,
+          "max_abs_diff": 1.5439038936193583e-16
+        }
+      },
+      "150": {
+        "study": "150",
+        "experiment": "exp_150_klf2_forecast",
+        "candidate": "KLF2 signed-regulon atlas forecast",
+        "method": "Welch interval on scalar library projections, Bonferroni over 4 comparators",
+        "family_size": 4,
+        "units": {
+          "treated_libraries": 4,
+          "control_libraries": 4
+        },
+        "genes": 15026,
+        "registered_margin": 0.01,
+        "receipt_status": {
+          "experiment": "completed",
+          "primary": "completed"
+        },
+        "source_decision": "negative",
+        "comparators": {
+          "no_change": {
+            "gain": -0.0043933336364920805,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              -0.007990798843820715,
+              -0.0007958684291635566
+            ],
+            "original_family_95": [
+              -0.009934107337669819,
+              0.0011474400646855464
+            ],
+            "expanded": [
+              -0.01407596021788128,
+              0.005289292944897007
+            ],
+            "expanded_half_width": 0.009682626581389143,
+            "expanded_upper_below_margin": true
+          },
+          "external_mean": {
+            "gain": 0.033862889394063816,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              0.01632840886520965,
+              0.05139736992291793
+            ],
+            "original_family_95": [
+              0.00860710033963083,
+              0.05911867844849675
+            ],
+            "expanded": [
+              -0.005409528474030985,
+              0.07313530726215856
+            ],
+            "expanded_half_width": 0.03927241786809477,
+            "expanded_upper_below_margin": false
+          },
+          "calibrated_mean": {
+            "gain": -0.0039000953500172297,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              -0.006544012736029902,
+              -0.0012561779640045297
+            ],
+            "original_family_95": [
+              -0.007876848737520549,
+              7.665803748611692e-05
+            ],
+            "expanded": [
+              -0.01056839951927646,
+              0.002768208819242028
+            ],
+            "expanded_half_width": 0.006668304169259244,
+            "expanded_upper_below_margin": true
+          },
+          "prior_only": {
+            "gain": -0.004024245383211222,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              -0.006726263323845344,
+              -0.0013222274425768788
+            ],
+            "original_family_95": [
+              -0.008087858925365062,
+              3.9368158942840355e-05
+            ],
+            "expanded": [
+              -0.010836650256650173,
+              0.0027881594902279495
+            ],
+            "expanded_half_width": 0.006812404873439062,
+            "expanded_upper_below_margin": true
+          }
+        },
+        "best_baseline": {
+          "comparator": "no_change",
+          "gain": -0.0043933336364920805,
+          "original_family_95": [
+            -0.009934107337669819,
+            0.0011474400646855464
+          ],
+          "expanded": [
+            -0.01407596021788128,
+            0.005289292944897007
+          ]
+        },
+        "selection_aware_envelope": {
+          "original": [
+            -0.009934107337669819,
+            3.9368158942840355e-05
+          ],
+          "expanded": [
+            -0.01407596021788128,
+            0.002768208819242028
+          ]
+        },
+        "conditional_precision": {
+          "best_comparator_original_half_width": 0.0055407737011776825,
+          "best_comparator_expanded_half_width": 0.009682626581389143,
+          "expanded_envelope_width": 0.016844169037123307,
+          "expanded_two_sided_alpha_per_study": 0.00625,
+          "expanded_two_sided_alpha_per_interval": 0.0015625
+        },
+        "point_at_or_above_margin": false,
+        "expanded_upper_below_margin": true,
+        "classification_at_margin": "REFUTED",
+        "reproduction": {
+          "checks": 28,
+          "max_abs_diff": 1.1102230246251565e-16
+        }
+      },
+      "153": {
+        "study": "153",
+        "experiment": "exp_153_erg_forecast",
+        "candidate": "signed direct-target ERG forecast",
+        "method": "paired t over culture blocks, Bonferroni over 2 registered endpoints",
+        "family_size": 2,
+        "units": {
+          "paired_blocks": 4
+        },
+        "genes": 35,
+        "registered_margin": 0.01,
+        "receipt_status": {
+          "experiment": "completed",
+          "primary": "completed"
+        },
+        "source_decision": "NEGATIVE",
+        "comparators": {
+          "zero": {
+            "gain": 0.006592765639997814,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              -0.0014654327811996753,
+              0.014650964061195303
+            ],
+            "original_family_95": [
+              -0.003982541301517617,
+              0.017168072581513247
+            ],
+            "expanded": [
+              -0.015607554091197738,
+              0.028793085371193364
+            ],
+            "expanded_half_width": 0.02220031973119555,
+            "expanded_upper_below_margin": false
+          }
+        },
+        "best_baseline": {
+          "comparator": "zero",
+          "gain": 0.006592765639997814,
+          "original_family_95": [
+            -0.003982541301517617,
+            0.017168072581513247
+          ],
+          "expanded": [
+            -0.015607554091197738,
+            0.028793085371193364
+          ]
+        },
+        "selection_aware_envelope": {
+          "original": [
+            -0.003982541301517617,
+            0.017168072581513247
+          ],
+          "expanded": [
+            -0.015607554091197738,
+            0.028793085371193364
+          ]
+        },
+        "conditional_precision": {
+          "best_comparator_original_half_width": 0.010575306941515431,
+          "best_comparator_expanded_half_width": 0.02220031973119555,
+          "expanded_envelope_width": 0.0444006394623911,
+          "expanded_two_sided_alpha_per_study": 0.00625,
+          "expanded_two_sided_alpha_per_interval": 0.003125
+        },
+        "point_at_or_above_margin": false,
+        "expanded_upper_below_margin": false,
+        "classification_at_margin": "INCONCLUSIVE",
+        "reproduction": {
+          "checks": 7,
+          "max_abs_diff": 3.642919299551295e-17
+        }
+      },
+      "157": {
+        "study": "157",
+        "experiment": "exp_157_vascular_transfer",
+        "candidate": "five-neighbour ERG atlas forecast",
+        "method": "paired t over donors, Bonferroni over 3 comparators",
+        "family_size": 3,
+        "units": {
+          "paired_donors": 3
+        },
+        "genes": 11435,
+        "registered_margin": 0.01,
+        "receipt_status": {
+          "experiment": "completed",
+          "primary": "completed",
+          "decision": "completed"
+        },
+        "source_decision": "NEGATIVE",
+        "comparators": {
+          "zero": {
+            "gain": -0.007330212943424355,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              -0.010492264468185864,
+              -0.004168161418662868
+            ],
+            "original_family_95": [
+              -0.012951375903558411,
+              -0.0017090499832903214
+            ],
+            "expanded": [
+              -0.023406059594107267,
+              0.008745633707258536
+            ],
+            "expanded_half_width": 0.0160758466506829,
+            "expanded_upper_below_margin": true
+          },
+          "mean": {
+            "gain": -0.005976055647611847,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              -0.0067381292981516325,
+              -0.005213981997072055
+            ],
+            "original_family_95": [
+              -0.007330790111539185,
+              -0.004621321183684502
+            ],
+            "expanded": [
+              -0.009850432471224108,
+              -0.0021016788239995804
+            ],
+            "expanded_half_width": 0.0038743768236122636,
+            "expanded_upper_below_margin": true
+          },
+          "ridge": {
+            "gain": -0.006006051390847061,
+            "sampling_models": 1,
+            "original_ordinary_95": [
+              -0.006454111514763378,
+              -0.005557991266930726
+            ],
+            "original_family_95": [
+              -0.00680256560092511,
+              -0.005209537180768994
+            ],
+            "expanded": [
+              -0.00828398575907596,
+              -0.0037281170226181426
+            ],
+            "expanded_half_width": 0.002277934368228909,
+            "expanded_upper_below_margin": true
+          }
+        },
+        "best_baseline": {
+          "comparator": "zero",
+          "gain": -0.007330212943424355,
+          "original_family_95": [
+            -0.012951375903558411,
+            -0.0017090499832903214
+          ],
+          "expanded": [
+            -0.023406059594107267,
+            0.008745633707258536
+          ]
+        },
+        "selection_aware_envelope": {
+          "original": [
+            -0.012951375903558411,
+            -0.005209537180768994
+          ],
+          "expanded": [
+            -0.023406059594107267,
+            -0.0037281170226181426
+          ]
+        },
+        "conditional_precision": {
+          "best_comparator_original_half_width": 0.005621162960134045,
+          "best_comparator_expanded_half_width": 0.0160758466506829,
+          "expanded_envelope_width": 0.019677942571489124,
+          "expanded_two_sided_alpha_per_study": 0.00625,
+          "expanded_two_sided_alpha_per_interval": 0.0020833333333333333
+        },
+        "point_at_or_above_margin": false,
+        "expanded_upper_below_margin": true,
+        "classification_at_margin": "REFUTED",
+        "reproduction": {
+          "checks": 16,
+          "max_abs_diff": 1.9081958235744878e-17
+        }
+      },
+      "158": {
+        "study": "158",
+        "experiment": "exp_158_yap1_transfer",
+        "candidate": "directly measured YAP1 response",
+        "method": "rectangular Bonferroni t bound over 21 arm means (df 3), endpoints propagated with |weights|",
+        "family_size": 21,
+        "units": {
+          "control": 4,
+          "reagent1": 4,
+          "reagent2": 4
+        },
+        "genes": 9943,
+        "registered_margin": 0.01,
+        "receipt_status": {
+          "experiment": "completed",
+          "primary": "completed",
+          "directional": "evaluable"
+        },
+        "source_decision": {
+          "all_point_margins": false,
+          "operational": false,
+          "with_precision": false
+        },
+        "comparators": {
+          "zero": {
+            "gain": -0.042594266184138335,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.06600198361778513,
+              -0.01918654875049147
+            ],
+            "expanded": [
+              -0.08986111533511026,
+              0.004672582966833663
+            ],
+            "expanded_half_width": 0.047266849150971964,
+            "expanded_upper_below_margin": true
+          },
+          "mean": {
+            "gain": -0.043707827467068396,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.05324849738024892,
+              -0.034167157553888064
+            ],
+            "expanded": [
+              -0.06297315766698361,
+              -0.02444249726715337
+            ],
+            "expanded_half_width": 0.01926533019991512,
+            "expanded_upper_below_margin": true
+          },
+          "ridge": {
+            "gain": -0.04345963853821212,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.05311747310643288,
+              -0.033801803969991516
+            ],
+            "expanded": [
+              -0.06296155755082603,
+              -0.023957719525598366
+            ],
+            "expanded_half_width": 0.01950191901261383,
+            "expanded_upper_below_margin": true
+          }
+        },
+        "best_baseline": {
+          "comparator": "mean",
+          "gain": -0.043707827467068396,
+          "original_family_95": [
+            -0.05324849738024892,
+            -0.034167157553888064
+          ],
+          "expanded": [
+            -0.06297315766698361,
+            -0.02444249726715337
+          ]
+        },
+        "selection_aware_envelope": {
+          "original": [
+            -0.06600198361778513,
+            -0.034167157553888064
+          ],
+          "expanded": [
+            -0.08986111533511026,
+            -0.02444249726715337
+          ]
+        },
+        "conditional_precision": {
+          "best_comparator_original_half_width": 0.009540669913180429,
+          "best_comparator_expanded_half_width": 0.01926533019991512,
+          "expanded_envelope_width": 0.0654186180679569,
+          "expanded_two_sided_alpha_per_study": 0.00625,
+          "expanded_two_sided_alpha_per_interval": 0.00029761904761904765
+        },
+        "point_at_or_above_margin": false,
+        "expanded_upper_below_margin": true,
+        "classification_at_margin": "REFUTED",
+        "reproduction": {
+          "checks": 27,
+          "max_abs_diff": 1.0658141036401503e-14
+        }
+      },
+      "164": {
+        "study": "164",
+        "experiment": "exp_164_erg_transfer",
+        "candidate": "five-neighbour ERG atlas forecast (unchanged from 157)",
+        "method": "rectangular Bonferroni t bound over 6 arm means (df 2)",
+        "family_size": 6,
+        "units": {
+          "treated_arrays": 3,
+          "control_arrays": 3
+        },
+        "genes": 10756,
+        "registered_margin": 0.01,
+        "receipt_status": {
+          "experiment": "completed"
+        },
+        "source_decision": "negative; miss_supported_conditional_preparation_model",
+        "comparators": {
+          "zero": {
+            "gain": -0.0072306558660818684,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.012476244497671578,
+              -0.0019850672344911757
+            ],
+            "expanded": [
+              -0.02214923074164953,
+              0.0076879190094867765
+            ],
+            "expanded_half_width": 0.014918574875568153,
+            "expanded_upper_below_margin": true
+          },
+          "mean": {
+            "gain": -0.006313107629435197,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.008702265584254649,
+              -0.003923949674615654
+            ],
+            "expanded": [
+              -0.013107927875896,
+              0.0004817126170256975
+            ],
+            "expanded_half_width": 0.006794820246460848,
+            "expanded_upper_below_margin": true
+          },
+          "ridge": {
+            "gain": -0.006068325961759002,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.008652653199128797,
+              -0.0034839987243894975
+            ],
+            "expanded": [
+              -0.013418212142594015,
+              0.0012815602190757213
+            ],
+            "expanded_half_width": 0.007349886180834868,
+            "expanded_upper_below_margin": true
+          }
+        },
+        "best_baseline": {
+          "comparator": "zero",
+          "gain": -0.0072306558660818684,
+          "original_family_95": [
+            -0.012476244497671578,
+            -0.0019850672344911757
+          ],
+          "expanded": [
+            -0.02214923074164953,
+            0.0076879190094867765
+          ]
+        },
+        "selection_aware_envelope": {
+          "original": [
+            -0.012476244497671578,
+            -0.003923949674615654
+          ],
+          "expanded": [
+            -0.02214923074164953,
+            0.0004817126170256975
+          ]
+        },
+        "conditional_precision": {
+          "best_comparator_original_half_width": 0.005245588631590201,
+          "best_comparator_expanded_half_width": 0.014918574875568153,
+          "expanded_envelope_width": 0.022630943358675226,
+          "expanded_two_sided_alpha_per_study": 0.00625,
+          "expanded_two_sided_alpha_per_interval": 0.0010416666666666667
+        },
+        "point_at_or_above_margin": false,
+        "expanded_upper_below_margin": true,
+        "classification_at_margin": "REFUTED",
+        "reproduction": {
+          "checks": 15,
+          "max_abs_diff": 4.917941054394248e-16
+        }
+      },
+      "166": {
+        "study": "166",
+        "experiment": "exp_166_isolate_transfer",
+        "candidate": "unscaled three-donor aortic empirical ERG response (24 h external)",
+        "method": "union over all six one-to-one pairings (paired t, df 2) and the conditional disjoint-arm Welch model, Bonferroni over 4 comparators per sampling model",
+        "family_size": 4,
+        "units": {
+          "isolates_per_arm": 3,
+          "pairings": 6
+        },
+        "genes": 10545,
+        "registered_margin": 0.01,
+        "receipt_status": {
+          "experiment": "completed",
+          "primary_24h": "completed"
+        },
+        "source_decision": "miss; population_qualified=False",
+        "comparators": {
+          "zero": {
+            "gain": -0.08079688225786291,
+            "sampling_models": 7,
+            "original_ordinary_95": [
+              -0.1793054843730436,
+              0.0177117198573178
+            ],
+            "original_family_95": [
+              -0.28364986034059675,
+              0.12205609582487097
+            ],
+            "expanded": [
+              -0.6593169717936385,
+              0.4977232072779127
+            ],
+            "expanded_half_width": 0.5785200895357756,
+            "expanded_upper_below_margin": false
+          },
+          "mean": {
+            "gain": -0.07913030310703562,
+            "sampling_models": 7,
+            "original_ordinary_95": [
+              -0.1870886424676569,
+              0.0288280362535856
+            ],
+            "original_family_95": [
+              -0.30144257003538333,
+              0.14318196382131204
+            ],
+            "expanded": [
+              -0.7131466916455087,
+              0.5548860854314375
+            ],
+            "expanded_half_width": 0.6340163885384731,
+            "expanded_upper_below_margin": false
+          },
+          "ridge": {
+            "gain": -0.07903498097708994,
+            "sampling_models": 7,
+            "original_ordinary_95": [
+              -0.18726660086214,
+              0.02919663890796048
+            ],
+            "original_family_95": [
+              -0.3019099984372906,
+              0.1438400364831111
+            ],
+            "expanded": [
+              -0.7146562879700566,
+              0.5565863260158772
+            ],
+            "expanded_half_width": 0.6356213069929669,
+            "expanded_upper_below_margin": false
+          },
+          "knn": {
+            "gain": -0.07258206752926949,
+            "sampling_models": 7,
+            "original_ordinary_95": [
+              -0.18560791834336743,
+              0.040443783284828505
+            ],
+            "original_family_95": [
+              -0.3053295631354557,
+              0.16016542807691672
+            ],
+            "expanded": [
+              -0.7363588741108398,
+              0.5911947390523009
+            ],
+            "expanded_half_width": 0.6637768065815703,
+            "expanded_upper_below_margin": false
+          }
+        },
+        "best_baseline": {
+          "comparator": "zero",
+          "gain": -0.08079688225786291,
+          "original_family_95": [
+            -0.28364986034059675,
+            0.12205609582487097
+          ],
+          "expanded": [
+            -0.6593169717936385,
+            0.4977232072779127
+          ]
+        },
+        "selection_aware_envelope": {
+          "original": [
+            -0.3053295631354557,
+            0.12205609582487097
+          ],
+          "expanded": [
+            -0.7363588741108398,
+            0.4977232072779127
+          ]
+        },
+        "conditional_precision": {
+          "best_comparator_original_half_width": 0.20285297808273386,
+          "best_comparator_expanded_half_width": 0.5785200895357756,
+          "expanded_envelope_width": 1.2340820813887525,
+          "expanded_two_sided_alpha_per_study": 0.00625,
+          "expanded_two_sided_alpha_per_interval": 0.0015625
+        },
+        "point_at_or_above_margin": false,
+        "expanded_upper_below_margin": false,
+        "classification_at_margin": "INCONCLUSIVE",
+        "reproduction": {
+          "checks": 156,
+          "max_abs_diff": 1.8735013540549517e-15
+        }
+      },
+      "167": {
+        "study": "167",
+        "experiment": "exp_167_tissue_transfer",
+        "candidate": "unscaled 24 h umbilical-vein ERG response",
+        "method": "paired t over two donors (df 1), Bonferroni over 5 comparators",
+        "family_size": 5,
+        "units": {
+          "paired_donors": 2
+        },
+        "genes": 10545,
+        "registered_margin": 0.01,
+        "receipt_status": {
+          "experiment": "failed",
+          "primary": "completed",
+          "collection": "completed",
+          "collection_note": "Collector completion only; the scorer job failed. qc_dependence is measure.py's registered stage applied to the checkpointed primary and sensitivity records. Nothing was rescored."
+        },
+        "source_decision": "NEGATIVE",
+        "comparators": {
+          "zero": {
+            "gain": -0.24330768979167713,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.6249998154116446,
+              0.13838443582829038
+            ],
+            "expanded": [
+              -3.2970919384542245,
+              2.81047655887087
+            ],
+            "expanded_half_width": 3.0537842486625473,
+            "expanded_upper_below_margin": false
+          },
+          "aortic": {
+            "gain": -0.17358116400068677,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.5512120911088154,
+              0.20404976310744186
+            ],
+            "expanded": [
+              -3.19487319389922,
+              2.8477108658978465
+            ],
+            "expanded_half_width": 3.0212920298985333,
+            "expanded_upper_below_margin": false
+          },
+          "mean": {
+            "gain": -0.24237058719954757,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.6869677439604047,
+              0.20222656956130952
+            ],
+            "expanded": [
+              -3.799435832156314,
+              3.314694657757219
+            ],
+            "expanded_half_width": 3.5570652449567666,
+            "expanded_upper_below_margin": false
+          },
+          "ridge": {
+            "gain": -0.24221525919464015,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.6837482142486259,
+              0.19931769585934556
+            ],
+            "expanded": [
+              -3.7747649056386794,
+              3.290334387249399
+            ],
+            "expanded_half_width": 3.532549646444039,
+            "expanded_upper_below_margin": false
+          },
+          "knn": {
+            "gain": -0.23620612792873025,
+            "sampling_models": 1,
+            "original_ordinary_95": null,
+            "original_family_95": [
+              -0.7323822404547383,
+              0.2599699845972778
+            ],
+            "expanded": [
+              -4.205936429630489,
+              3.733524173773028
+            ],
+            "expanded_half_width": 3.9697303017017584,
+            "expanded_upper_below_margin": false
+          }
+        },
+        "best_baseline": {
+          "comparator": "zero",
+          "gain": -0.24330768979167713,
+          "original_family_95": [
+            -0.6249998154116446,
+            0.13838443582829038
+          ],
+          "expanded": [
+            -3.2970919384542245,
+            2.81047655887087
+          ]
+        },
+        "selection_aware_envelope": {
+          "original": [
+            -0.7323822404547383,
+            0.13838443582829038
+          ],
+          "expanded": [
+            -4.205936429630489,
+            2.81047655887087
+          ]
+        },
+        "conditional_precision": {
+          "best_comparator_original_half_width": 0.3816921256199675,
+          "best_comparator_expanded_half_width": 3.0537842486625473,
+          "expanded_envelope_width": 7.016412988501359,
+          "expanded_two_sided_alpha_per_study": 0.00625,
+          "expanded_two_sided_alpha_per_interval": 0.00125
+        },
+        "point_at_or_above_margin": false,
+        "expanded_upper_below_margin": false,
+        "classification_at_margin": "INCONCLUSIVE",
+        "reproduction": {
+          "checks": 30,
+          "max_abs_diff": 0.0
+        }
+      }
+    },
+    "threshold_counts": {
+      "external_studies": 8,
+      "point_best_baseline_at_or_above_margin": 0,
+      "point_best_baseline_negative": 6,
+      "expanded_upper_below_margin": 5,
+      "expanded_upper_below_margin_studies": [
+        "146",
+        "150",
+        "157",
+        "158",
+        "164"
+      ],
+      "expanded_lower_above_margin": 0,
+      "inconclusive_studies": [
+        "153",
+        "166",
+        "167"
+      ],
+      "unavailable_studies": []
+    },
+    "portfolio": {
+      "studies": [
+        "146",
+        "150",
+        "153",
+        "157",
+        "158",
+        "164",
+        "166",
+        "167"
+      ],
+      "n_studies": 8,
+      "two_sided_alpha_per_study": 0.00625,
+      "mean_best_baseline_gain": -0.047509146954756575,
+      "point_minus_margin": -0.057509146954756576,
+      "point_at_or_above_margin": false,
+      "conditional_interval": [
+        -0.6411742838864445,
+        0.4142302968287136
+      ],
+      "unavailable_studies": [],
+      "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+    },
+    "sensitivity": {
+      "158_alternative_knn_candidate": {
+        "study_158": {
+          "study": "158",
+          "experiment": "exp_158_yap1_transfer",
+          "candidate": "YAP1-excluded five-neighbour forecast (alternative registered candidate)",
+          "method": "rectangular Bonferroni t bound over 21 arm means (df 3), endpoints propagated with |weights|",
+          "family_size": 21,
+          "units": {
+            "control": 4,
+            "reagent1": 4,
+            "reagent2": 4
+          },
+          "genes": 9943,
+          "registered_margin": 0.01,
+          "receipt_status": {
+            "experiment": "completed",
+            "primary": "completed",
+            "directional": "evaluable"
+          },
+          "source_decision": {
+            "all_point_margins": false,
+            "operational": false,
+            "with_precision": false
+          },
+          "comparators": {
+            "zero": {
+              "gain": -0.00441207526985303,
+              "sampling_models": 1,
+              "original_ordinary_95": null,
+              "original_family_95": [
+                -0.021915984355765427,
+                0.013091833816059415
+              ],
+              "expanded": [
+                -0.03975745367598883,
+                0.030933303136282824
+              ],
+              "expanded_half_width": 0.03534537840613583,
+              "expanded_upper_below_margin": false
+            },
+            "mean": {
+              "gain": -0.005525636552783091,
+              "sampling_models": 1,
+              "original_ordinary_95": null,
+              "original_family_95": [
+                -0.007699081458944384,
+                -0.003352191646621813
+              ],
+              "expanded": [
+                -0.009914440920773482,
+                -0.001136832184792714
+              ],
+              "expanded_half_width": 0.004388804367990384,
+              "expanded_upper_below_margin": true
+            },
+            "ridge": {
+              "gain": -0.0052774476239268175,
+              "sampling_models": 1,
+              "original_ordinary_95": null,
+              "original_family_95": [
+                -0.0076747673834078435,
+                -0.002880127864445809
+              ],
+              "expanded": [
+                -0.010118319091178633,
+                -0.00043657615667501946
+              ],
+              "expanded_half_width": 0.004840871467251807,
+              "expanded_upper_below_margin": true
+            }
+          },
+          "best_baseline": {
+            "comparator": "mean",
+            "gain": -0.005525636552783091,
+            "original_family_95": [
+              -0.007699081458944384,
+              -0.003352191646621813
+            ],
+            "expanded": [
+              -0.009914440920773482,
+              -0.001136832184792714
+            ]
+          },
+          "selection_aware_envelope": {
+            "original": [
+              -0.021915984355765427,
+              -0.003352191646621813
+            ],
+            "expanded": [
+              -0.03975745367598883,
+              -0.001136832184792714
+            ]
+          },
+          "conditional_precision": {
+            "best_comparator_original_half_width": 0.002173444906161286,
+            "best_comparator_expanded_half_width": 0.004388804367990384,
+            "expanded_envelope_width": 0.03862062149119612,
+            "expanded_two_sided_alpha_per_study": 0.00625,
+            "expanded_two_sided_alpha_per_interval": 0.00029761904761904765
+          },
+          "point_at_or_above_margin": false,
+          "expanded_upper_below_margin": true,
+          "classification_at_margin": "REFUTED",
+          "reproduction": {
+            "checks": 27,
+            "max_abs_diff": 1.0658141036401503e-14
+          }
+        },
+        "portfolio": {
+          "studies": [
+            "146",
+            "150",
+            "153",
+            "157",
+            "158",
+            "164",
+            "166",
+            "167"
+          ],
+          "n_studies": 8,
+          "two_sided_alpha_per_study": 0.00625,
+          "mean_best_baseline_gain": -0.04273637309047091,
+          "point_minus_margin": -0.05273637309047091,
+          "point_at_or_above_margin": false,
+          "conditional_interval": [
+            -0.6349113261790543,
+            0.41714350496400865
+          ],
+          "unavailable_studies": [],
+          "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+        }
+      },
+      "leave_one_out": {
+        "146": {
+          "studies": [
+            "150",
+            "153",
+            "157",
+            "158",
+            "164",
+            "166",
+            "167"
+          ],
+          "n_studies": 7,
+          "two_sided_alpha_per_study": 0.0071428571428571435,
+          "mean_best_baseline_gain": -0.05431054804608699,
+          "point_minus_margin": -0.06431054804608699,
+          "point_at_or_above_margin": false,
+          "conditional_interval": [
+            -0.6518288210393676,
+            0.41289403305087635
+          ],
+          "unavailable_studies": [],
+          "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+        },
+        "150": {
+          "studies": [
+            "146",
+            "153",
+            "157",
+            "158",
+            "164",
+            "166",
+            "167"
+          ],
+          "n_studies": 7,
+          "two_sided_alpha_per_study": 0.0071428571428571435,
+          "mean_best_baseline_gain": -0.053668548857365786,
+          "point_minus_margin": -0.06366854885736578,
+          "point_at_or_above_margin": false,
+          "conditional_interval": [
+            -0.6528168756936197,
+            0.41276557132483255
+          ],
+          "unavailable_studies": [],
+          "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+        },
+        "153": {
+          "studies": [
+            "146",
+            "150",
+            "157",
+            "158",
+            "164",
+            "166",
+            "167"
+          ],
+          "n_studies": 7,
+          "two_sided_alpha_per_study": 0.0071428571428571435,
+          "mean_best_baseline_gain": -0.05523799161115006,
+          "point_minus_margin": -0.06523799161115006,
+          "point_at_or_above_margin": false,
+          "conditional_interval": [
+            -0.6526939276091096,
+            0.40916068768401004
+          ],
+          "unavailable_studies": [],
+          "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+        },
+        "157": {
+          "studies": [
+            "146",
+            "150",
+            "153",
+            "158",
+            "164",
+            "166",
+            "167"
+          ],
+          "n_studies": 7,
+          "two_sided_alpha_per_study": 0.0071428571428571435,
+          "mean_best_baseline_gain": -0.05324899467066118,
+          "point_minus_margin": -0.06324899467066118,
+          "point_at_or_above_margin": false,
+          "conditional_interval": [
+            -0.6515862055198766,
+            0.4136852045299205
+          ],
+          "unavailable_studies": [],
+          "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+        },
+        "158": {
+          "studies": [
+            "146",
+            "150",
+            "153",
+            "157",
+            "164",
+            "166",
+            "167"
+          ],
+          "n_studies": 7,
+          "two_sided_alpha_per_study": 0.0071428571428571435,
+          "mean_best_baseline_gain": -0.04805219259585488,
+          "point_minus_margin": -0.05805219259585488,
+          "point_at_or_above_margin": false,
+          "conditional_interval": [
+            -0.6422396918493124,
+            0.416743909039569
+          ],
+          "unavailable_studies": [],
+          "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+        },
+        "164": {
+          "studies": [
+            "146",
+            "150",
+            "153",
+            "157",
+            "158",
+            "166",
+            "167"
+          ],
+          "n_studies": 7,
+          "two_sided_alpha_per_study": 0.0071428571428571435,
+          "mean_best_baseline_gain": -0.053263217110281535,
+          "point_minus_margin": -0.06326321711028153,
+          "point_at_or_above_margin": false,
+          "conditional_interval": [
+            -0.6517548169680929,
+            0.4131255087908764
+          ],
+          "unavailable_studies": [],
+          "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+        },
+        "166": {
+          "studies": [
+            "146",
+            "150",
+            "153",
+            "157",
+            "158",
+            "164",
+            "167"
+          ],
+          "n_studies": 7,
+          "two_sided_alpha_per_study": 0.0071428571428571435,
+          "mean_best_baseline_gain": -0.04275375619716996,
+          "point_minus_margin": -0.05275375619716996,
+          "point_at_or_above_margin": false,
+          "conditional_interval": [
+            -0.5557262271148912,
+            0.34737891022956946
+          ],
+          "unavailable_studies": [],
+          "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+        },
+        "167": {
+          "studies": [
+            "146",
+            "150",
+            "153",
+            "157",
+            "158",
+            "164",
+            "166"
+          ],
+          "n_studies": 7,
+          "two_sided_alpha_per_study": 0.0071428571428571435,
+          "mean_best_baseline_gain": -0.01953792654948221,
+          "point_minus_margin": -0.02953792654948221,
+          "point_at_or_above_margin": false,
+          "conditional_interval": [
+            -0.12482129839288054,
+            0.06616689134179492
+          ],
+          "unavailable_studies": [],
+          "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+        }
+      },
+      "leave_one_out_range": {
+        "mean_best_baseline_gain": [
+          -0.05523799161115006,
+          -0.01953792654948221
+        ],
+        "lowest_lower_limit": -0.6528168756936197,
+        "highest_upper_limit": 0.416743909039569,
+        "smallest_upper_limit": 0.06616689134179492
+      },
+      "without_167": {
+        "studies": [
+          "146",
+          "150",
+          "153",
+          "157",
+          "158",
+          "164",
+          "166"
+        ],
+        "n_studies": 7,
+        "two_sided_alpha_per_study": 0.0071428571428571435,
+        "mean_best_baseline_gain": -0.01953792654948221,
+        "point_minus_margin": -0.02953792654948221,
+        "point_at_or_above_margin": false,
+        "conditional_interval": [
+          -0.12482129839288054,
+          0.06616689134179492
+        ],
+        "unavailable_studies": [],
+        "decision": "INCONCLUSIVE: conditional interval crosses the margin"
+      }
+    },
+    "separate": {
+      "077_surrogate": {
+        "experiment": "exp_077_myod1_linear",
+        "role": "unperturbed sample-label folds with a relative-error margin; not a measured perturbation holdout",
+        "median_relative_gain": -0.01683779495206878,
+        "fold_range_relative_gain": [
+          -0.1032698805253177,
+          0.09090643433611541
+        ],
+        "eligible_folds": 15,
+        "registered_margin": 0.01,
+        "source_classification": "NEGATIVE",
+        "note": "fold range is not a sampling interval; no interval is reported"
+      },
+      "166_within_preparation": {
+        "experiment": "exp_166_donor_repeatability",
+        "role": "within-preparation leave-one-donor-out repeatability against zero; positive and non-external",
+        "donor_gains_vs_zero": {
+          "donor1": 0.09544366520897224,
+          "donor2": 0.03958477735734621,
+          "donor3": 0.08405856043784306
+        },
+        "mean_gain": 0.07302900100138716,
+        "gain_range": [
+          0.03958477735734621,
+          0.09544366520897224
+        ],
+        "registered_margin": 0.01,
+        "source_decision": "pass",
+        "population": "No interval or test for this census of three donors with overlapping training folds."
+      },
+      "153_specificity_control": {
+        "estimate": 0.007404507555784199,
+        "original_nominal_95": [
+          -0.00046717822566110304,
+          0.015276193337229502
+        ],
+        "original_simultaneous_975": [
+          -0.002926026508376525,
+          0.017735041619944922
+        ],
+        "role": "separate specificity control; not a baseline and not in the portfolio"
+      }
+    },
+    "nine_test_margin_index": {
+      "per_test": {
+        "146": 0.01006606845563307,
+        "150": -0.43933336364920805,
+        "153": 0.6592765639997814,
+        "157": -0.7330212943424355,
+        "158": -4.37078274670684,
+        "164": -0.7230655866081869,
+        "166": -8.079688225786292,
+        "167": -24.33076897916771,
+        "077": -1.683779495206878
+      },
+      "equal_weight_mean": -4.410121895445793,
+      "note": "descriptive only; averages heterogeneous operational tests; no biological unit; no interval"
+    },
+    "adverse_evidence": [
+      "146: best-baseline gain 0.000100661 below the 0.01 margin",
+      "150: candidate lost to no_change (best-baseline gain -0.00439333)",
+      "153: best-baseline gain 0.00659277 below the 0.01 margin",
+      "157: candidate lost to zero (best-baseline gain -0.00733021)",
+      "158: candidate lost to mean (best-baseline gain -0.0437078)",
+      "164: candidate lost to zero (best-baseline gain -0.00723066)",
+      "166: candidate lost to zero (best-baseline gain -0.0807969)",
+      "167: candidate lost to zero (best-baseline gain -0.243308)",
+      "077: median relative gain -0.0168378 below its 0.01 margin (source NEGATIVE)",
+      "146: receipt status fields not 'completed': {'recovery_source_status': 'partial_failure'}",
+      "167: receipt status fields not 'completed': {'experiment': 'failed'}",
+      "portfolio: expanded conditional upper limit does not exclude the margin; precision insufficient"
+    ],
+    "g1_biological": {
+      "classification": "INCONCLUSIVE",
+      "missing_inputs": [
+        "independent muscle perturbation responses with linked repair and adverse readouts",
+        "scored standard-model (GEARS, scGPT) arms: NOT RUN, no estimates"
+      ],
+      "note": "historical outcomes measure RNA prediction error in endothelial and other cultures; an absent standard-model score or muscle measurement is an unresolved input, not a negative measurement"
+    },
+    "environment": {
+      "python": "3.13.12",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "machine": "x86_64",
+      "device": "CPU only",
+      "gpu": null,
+      "cuda": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "provider": "local",
+      "packages": {
+        "numpy": "2.4.6",
+        "pandas": "2.3.2",
+        "scipy": "1.16.2",
+        "PyYAML": "6.0.2",
+        "pyreadstat": "1.3.8"
+      },
+      "started_utc": "2026-11-27T07:25:10.036002+00:00",
+      "seeds": [],
+      "independent_runs": 1,
+      "network": "not used",
+      "finished_utc": "2026-11-27T07:25:10.301863+00:00"
+    },
+    "provenance": {
+      "code_sha256": {
+        "experiments/batch_168/measure.py": "29f69e881d41591eb733ae623018786595240b12daa1ac9f7f2aa316212ecb37",
+        "experiments/batch_168/historical.py": "ff080b4ff801de50fc1f76a35d163583fa36bec5246039e0f0f816d6ad5342bd",
+        "experiments/batch_168/design.yaml": "b673d077adb4e2837f07fc1ebc35bdfbda7328d12c6c6f4f99b24bc33e10ae01",
+        "experiments/batch_168/brief.md": "d2630f894149501d44f9e735e85cc4e6d09e3cb8c4f5f051601a4cebc46be887",
+        "experiments/batch_168/inputs.sha256": "7f661887f5169b3a407655d59b6245aa8850cfaaa68ff53925ebd53724b47b48"
+      },
+      "inputs_sha256_verified": {
+        "experiments/batch_077/results.json": "48214b718bae64773e2e726fc12f9ca34de441aa8e0db594f48ade288cfb4835",
+        "experiments/batch_146/results.json": "1eb7456d913ccb438e8c91adc5c82ff7557eba32c62232004f7f3ed1f7fdee4a",
+        "experiments/batch_150/results.json": "a9f17baff6111d102f4a8be66669382f19a91044662f1acf291c674acc423ae3",
+        "experiments/batch_153/results.json": "ec22a9310152e9d7099485fc5f81e40ebf98f523cf36c3b4637435b320119897",
+        "experiments/batch_156/results.json": "910b78d823e0d834277f39a818ed3f3105aabb3bd12fb6f36cf2ad9dc2a1e92a",
+        "experiments/batch_157/results.json": "12050876b3dd9467ebde71c6d4826d02db6593e76397827cc49cc6eda0724781",
+        "experiments/batch_158/results.json": "43d4b24dc30fce3839d3526063e6a323f341587d519fc7adf5b1c327d1401d01",
+        "experiments/batch_161/results.json": "d89cebfbb6a583939d52ac2903cd01fd8f3bf66d3be242452857a992fc677552",
+        "experiments/batch_162/results.json": "226911b157870177049ae96748a1645128b8b4d2c63638dcedb053863c2c515f",
+        "experiments/batch_163/results.json": "5dc58c166da79b4909929e89c9aeb2744a7b05b4ef091432322491b949d3d94e",
+        "experiments/batch_164/results.json": "d85f042a16ba5ae51d03d6b757c9aa924ae06a84e1629fd42e76544607e62ff8",
+        "experiments/batch_165/results.json": "57324bcec198dc77c4c6a6360c6effead561815b6617a84cf5ece9674a0d93c1",
+        "experiments/batch_166/results.json": "14e94abad0c6a9eabbd7c569682b6e52eac7cd636f56aea13d09b792000ef745",
+        "experiments/batch_167/results.json": "c11ae66fcb4fff429a84ed59b036e24473c86eed5ccab32a31aba5187c6f8271",
+        "experiments/batch_165/storage/inputs/vienna-s1": "f3c29e78bc9e6a17f624adccd4c94532c2c3fedc69fd92dad1d5566728704440",
+        "experiments/batch_165/design.yaml": "03adedd1fffb272c1f7c125d60b505262530c30418bc870ba4aa9c28765183d6",
+        "experiments/batch_165/release_design.yaml": "60642bd070af06ca9f6e59ce87d5198ce4f7abf8f16fdf004e051c5ecac73a9a",
+        "experiments/batch_165/measure.py": "a6fd71cbf4f3b8c2a09e42cac6951ea02d014ed129be61dcf8144f6b90787327",
+        "experiments/batch_165/release_measure.py": "f1a9cb675f7f777cce45ff64e47b8611150106a5b7da7f669ef71f268387c2ba"
+      }
+    }
+  }
+}

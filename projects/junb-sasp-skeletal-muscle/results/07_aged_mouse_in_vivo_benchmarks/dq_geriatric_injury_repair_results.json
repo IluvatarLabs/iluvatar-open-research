@@ -1,0 +1,354 @@
+{
+  "exp_148_dq_repair": {
+    "status": "completed",
+    "mode": "production",
+    "hypothesis": "H148A",
+    "inputs": {
+      "data/runs/iteration_148/sources/41586_2022_5535_MOESM4_ESM.xlsx": {
+        "expected_sha256": "8b62d28c6c3d7846147ee1450911814defa6851b108082cc8b138fd6fb20f922",
+        "observed_sha256": "8b62d28c6c3d7846147ee1450911814defa6851b108082cc8b138fd6fb20f922",
+        "status": "verified"
+      },
+      "data/runs/iteration_148/sources/41586_2022_5535_MOESM10_ESM.xlsx": {
+        "expected_sha256": "caa029857edf344b674580c8cd02bcefdaf511d66466add7ddebede0079dbff3",
+        "observed_sha256": "caa029857edf344b674580c8cd02bcefdaf511d66466add7ddebede0079dbff3",
+        "status": "verified"
+      },
+      "data/runs/iteration_148/sources/PMC9812788.xml": {
+        "expected_sha256": "c14f16f5735bcdb4559d515bc871747eed0f7dfe57b6ab91add5ae3c042c44b7",
+        "observed_sha256": "c14f16f5735bcdb4559d515bc871747eed0f7dfe57b6ab91add5ae3c042c44b7",
+        "status": "verified"
+      },
+      "data/runs/iteration_148/sources/moiseeva-fig8.jpg": {
+        "expected_sha256": "d7b3ff1d6ba5cd31c42cd53083edbbe07114a11f7e02e7661d07b2ce98c8d51f",
+        "observed_sha256": "d7b3ff1d6ba5cd31c42cd53083edbbe07114a11f7e02e7661d07b2ce98c8d51f",
+        "status": "verified"
+      },
+      "data/runs/iteration_148/sources/moiseeva-fig2.jpg": {
+        "expected_sha256": "269255f53a862a724e15b1d4a7608fbcba1d225846bed19276b2a985ae1f40b7",
+        "observed_sha256": "269255f53a862a724e15b1d4a7608fbcba1d225846bed19276b2a985ae1f40b7",
+        "status": "verified"
+      },
+      "data/runs/iteration_148/sources/reporting.pdf": {
+        "expected_sha256": "617bbe2fe5322c6f53e13581917fefc43b4e92c8798729e8344b16f16f72877a",
+        "observed_sha256": "617bbe2fe5322c6f53e13581917fefc43b4e92c8798729e8344b16f16f72877a",
+        "status": "verified"
+      }
+    },
+    "runs": 1,
+    "seeds": [],
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "packages": {
+        "openpyxl": "3.1.5",
+        "scipy": "1.16.2",
+        "PyYAML": "6.0.2"
+      },
+      "gpu": "unused (CPU census)",
+      "cuda": "unused"
+    },
+    "contrast": "D+Q minus vehicle; one sampled muscle per mouse per histology endpoint",
+    "sampling": "Histology: Welch intervals at 97.5% per endpoint (Bonferroni, familywise >=95%), Holm across the two zero-null p values. Independent animals and approximate t sampling are assumptions.",
+    "linkage": "Row positions do not identify mice across endpoints; no force measurement shares the day-7 harvest.",
+    "histology": {
+      "csa": {
+        "arms": {
+          "vehicle": {
+            "values": {
+              "N4": 443.49,
+              "N5": 334.688,
+              "N6": 424.342,
+              "N7": 472.726,
+              "N8": 448.948
+            },
+            "n": 5,
+            "mean": 424.8388,
+            "sd": 53.26752824376217,
+            "min": 334.688,
+            "max": 472.726,
+            "zero_variance": false,
+            "status": "read",
+            "source_cells": {
+              "A1": "Analysis of SA-b-gal, Sirius Red and eMHC in regenerating muscle of vehicle- and D+Q-treated geriatric mice at 7 DPI.",
+              "M3": "CSA of eMHC+ fibers analysis",
+              "N3": "Vehicle",
+              "N16": "MEAN data eMHC",
+              "N10": "Vehicle",
+              "P10": "D+Q",
+              "N11": "Muscle",
+              "O11": "Mice",
+              "N12": 5,
+              "O12": 5
+            },
+            "range": "N4:N8"
+          },
+          "treated": {
+            "values": {
+              "O4": 460.134,
+              "O5": 493.298,
+              "O6": 608.706,
+              "O7": 704.7,
+              "O8": 601.84
+            },
+            "n": 5,
+            "mean": 573.7356,
+            "sd": 98.15802470913931,
+            "min": 460.134,
+            "max": 704.7,
+            "zero_variance": false,
+            "status": "read",
+            "source_cells": {
+              "A1": "Analysis of SA-b-gal, Sirius Red and eMHC in regenerating muscle of vehicle- and D+Q-treated geriatric mice at 7 DPI.",
+              "M3": "CSA of eMHC+ fibers analysis",
+              "O3": "D+Q",
+              "N16": "MEAN data eMHC",
+              "N10": "Vehicle",
+              "P10": "D+Q",
+              "P11": "Muscle",
+              "Q11": "Mice",
+              "P12": 5,
+              "Q12": 5
+            },
+            "range": "O4:O8"
+          }
+        },
+        "unit": "µm²",
+        "margin": 100,
+        "status": "completed",
+        "difference": 148.8968,
+        "finite_margin": "met",
+        "percent_change_vs_vehicle": 35.04783461397594,
+        "leave_one_out": {
+          "N4": 153.5596,
+          "N5": 126.35910000000001,
+          "N6": 148.7726,
+          "N7": 160.86860000000001,
+          "N8": 154.92409999999995,
+          "O4": 177.29719999999998,
+          "O5": 169.00620000000004,
+          "O6": 140.15420000000006,
+          "O7": 116.15570000000002,
+          "O8": 141.87070000000006
+        },
+        "leave_one_out_extrema": [
+          116.15570000000002,
+          177.29719999999998
+        ],
+        "degenerate_variance": false,
+        "welch": {
+          "t": 2.9812258234531477,
+          "df": 6.1679216785246735,
+          "p_two_sided": 0.02379336351210938,
+          "confidence": 0.975,
+          "low": 1.875096965113471,
+          "high": 295.91850303488667,
+          "half_width": 147.0217030348866
+        },
+        "population": "unresolved"
+      },
+      "sirius_red": {
+        "arms": {
+          "vehicle": {
+            "values": {
+              "H4": 24.0583372,
+              "H5": 35.8378224,
+              "H6": 28.0572729,
+              "H7": 25.117914,
+              "H8": 30.3264417
+            },
+            "n": 5,
+            "mean": 28.679557640000002,
+            "sd": 4.700563890439184,
+            "min": 24.0583372,
+            "max": 35.8378224,
+            "zero_variance": false,
+            "status": "read",
+            "source_cells": {
+              "A1": "Analysis of SA-b-gal, Sirius Red and eMHC in regenerating muscle of vehicle- and D+Q-treated geriatric mice at 7 DPI.",
+              "G3": "Sirius Red analysis",
+              "H3": "Vehicle",
+              "H16": "Sirius Red",
+              "H10": "Vehicle",
+              "J10": "D+Q",
+              "H11": "Muscle",
+              "I11": "Mice",
+              "H12": 5,
+              "I12": 5
+            },
+            "range": "H4:H8"
+          },
+          "treated": {
+            "values": {
+              "I4": 24.208153,
+              "I5": 24.5736418,
+              "I6": 19.8237533,
+              "I7": 21.3625204,
+              "I8": 19.6846394
+            },
+            "n": 5,
+            "mean": 21.93054158,
+            "sd": 2.3440762611997705,
+            "min": 19.6846394,
+            "max": 24.5736418,
+            "zero_variance": false,
+            "status": "read",
+            "source_cells": {
+              "A1": "Analysis of SA-b-gal, Sirius Red and eMHC in regenerating muscle of vehicle- and D+Q-treated geriatric mice at 7 DPI.",
+              "G3": "Sirius Red analysis",
+              "I3": "D+Q",
+              "H16": "Sirius Red",
+              "H10": "Vehicle",
+              "J10": "D+Q",
+              "J11": "Muscle",
+              "K11": "Mice",
+              "J12": 5,
+              "K12": 5
+            },
+            "range": "I4:I8"
+          }
+        },
+        "unit": "percentage points",
+        "margin": -5,
+        "scale_check_10_40_percent": true,
+        "status": "completed",
+        "difference": -6.74901606,
+        "finite_margin": "met",
+        "percent_change_vs_vehicle": -23.53249706539058,
+        "leave_one_out": {
+          "H4": -7.904321169999999,
+          "H5": -4.95944987,
+          "H6": -6.904587244999998,
+          "H7": -7.639426969999999,
+          "H8": -6.337295045000001,
+          "I4": -7.318418915000002,
+          "I5": -7.409791115000001,
+          "I6": -6.2223189900000015,
+          "I7": -6.607010765000002,
+          "I8": -6.187540515000002
+        },
+        "leave_one_out_extrema": [
+          -7.904321169999999,
+          -4.95944987
+        ],
+        "degenerate_variance": false,
+        "welch": {
+          "t": -2.8730928248118515,
+          "df": 5.873585136890404,
+          "p_two_sided": 0.02899883344781544,
+          "confidence": 0.975,
+          "low": -13.769597602734414,
+          "high": 0.27156548273441317,
+          "half_width": 7.020581542734414
+        },
+        "population": "unresolved"
+      }
+    },
+    "primary": {
+      "finite_H148A": "supported",
+      "population_per_endpoint": {
+        "csa": "unresolved",
+        "sirius_red": "unresolved"
+      },
+      "population_joint": "unresolved",
+      "holm_zero_null": {
+        "csa": 0.04758672702421876,
+        "sirius_red": 0.04758672702421876
+      }
+    },
+    "secondary_profile_counts": {
+      "A_csa": 3,
+      "B_sirius_red": 3,
+      "conditional_on_identical_rosters": [
+        1,
+        3
+      ],
+      "without_roster_verification": [
+        0,
+        3
+      ],
+      "scope": "Identification bounds on observed profiles; no test, sampling interval or row pairing."
+    },
+    "article_context": {
+      "status": "verified",
+      "fragments": [
+        "Sirius Red quantification in TA cryosections from old WT mice ( n = 5 mice/group)",
+        "Treatments were administered from 3 to 7 d.p.i. in b , g , and i",
+        "old ( n = 5 EDL from 3 mice (vehicle) and n = 7 EDL from 5 mice (D+Q group)) mice at 10 d.p.i.",
+        "specific force (mN mm −2 )"
+      ]
+    },
+    "force": {
+      "status": "completed",
+      "source_cells": {
+        "A1": "Force-frequency measurements in EDL muscles from vehicle- and D+Q-treated young and geriatric mice at 10 DPI",
+        "A5": "Frequency (Hz)",
+        "Q5": "Vehicle (Geriatric)",
+        "V5": "Q+D (Geriatric)",
+        "F19": "Vehicle (Geriatric)",
+        "H19": "D+Q (Geriatric)",
+        "F20": "Muscles",
+        "G20": "Mice",
+        "H20": "Muscles",
+        "I20": "Mice",
+        "A15": 200,
+        "F21": 5,
+        "G21": 3,
+        "H21": 7,
+        "I21": 5
+      },
+      "unit": "mN/mm²",
+      "frequency_Hz": 200,
+      "arms": {
+        "vehicle": {
+          "values": {
+            "Q15": 92.8554445496637,
+            "R15": 95.779911490863,
+            "S15": 104.874398243886,
+            "T15": 95.216882041256,
+            "U15": 92.98055
+          },
+          "muscle_weighted_mean": 96.34143726513375,
+          "partitions": 15,
+          "mouse_weighted_mean_range": [
+            95.76043847922206,
+            97.76359742825912
+          ]
+        },
+        "treated": {
+          "values": {
+            "V15": 151.117263965606,
+            "W15": 126.183541763625,
+            "X15": 122.951134433681,
+            "Y15": 152.21508575,
+            "Z15": 132.72573726,
+            "AA15": 157.4327729,
+            "AB15": 131.25690122
+          },
+          "muscle_weighted_mean": 139.126062470416,
+          "partitions": 105,
+          "mouse_weighted_mean_range": [
+            135.4274014710218,
+            143.46475599085178
+          ]
+        }
+      },
+      "muscle_weighted_difference": 42.78462520528225,
+      "partition_pairs": 1575,
+      "mouse_weighted_difference_range": [
+        37.66380404276268,
+        47.704317511629725
+      ],
+      "degenerate_partition_pairs": 0,
+      "welch_95_outer_envelope": {
+        "low": 20.78863644887869,
+        "high": 65.25434036807617,
+        "half_width": 22.23285195959874,
+        "relation_to_operational": "all_intervals_above"
+      },
+      "operational_difference": 10,
+      "scope": "Conditional on independent mice and the bilateral-allocation model; descriptive, no p values."
+    },
+    "failed_sections": []
+  }
+}

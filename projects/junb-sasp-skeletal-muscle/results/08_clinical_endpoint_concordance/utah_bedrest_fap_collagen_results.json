@@ -1,0 +1,6438 @@
+{
+  "exp_199_fap": {
+    "experiment": "exp_199_fap",
+    "hypothesis": "H199A",
+    "script_sha256": "ee358f41c998454891da3e9e452860f4682486812c467115b8a56bfeff8e1cc2",
+    "status": "completed",
+    "qc": {
+      "files": {
+        "brief.md": {
+          "sha256": "9fad798dd7d1586767579eede7acbc9e99f51c88ba14daa5b48ae165f643e1ca",
+          "expected_sha256": "9fad798dd7d1586767579eede7acbc9e99f51c88ba14daa5b48ae165f643e1ca"
+        },
+        "design.yaml": {
+          "sha256": "71da010a6b7d9b0f921043679ab45cc62ff550e9105c862a20327f1bfc1ca178",
+          "expected_sha256": "71da010a6b7d9b0f921043679ab45cc62ff550e9105c862a20327f1bfc1ca178"
+        },
+        "registration_ledger.md": {
+          "sha256": "8e171346eb1e1f367f424c031077a50583eb13e41e07c5a4685650ce48820461",
+          "expected_sha256": "8e171346eb1e1f367f424c031077a50583eb13e41e07c5a4685650ce48820461"
+        },
+        "storage/input/utah.pdf": {
+          "expected_sha256": "c7caec5681ec9641ce7e678bd77aede1220a2116030586a6fb0a04bb3cfcd564",
+          "sha256": "c7caec5681ec9641ce7e678bd77aede1220a2116030586a6fb0a04bb3cfcd564",
+          "bytes": 19654613
+        },
+        "storage/input/utah-page9-001.png": {
+          "expected_sha256": "fd99bd43fa4581a91acf175db7e577d467e29cd61e8358a4badb1e0b4e2c7f87",
+          "sha256": "fd99bd43fa4581a91acf175db7e577d467e29cd61e8358a4badb1e0b4e2c7f87",
+          "bytes": 3452451
+        },
+        "storage/input/utah_legend.png": {
+          "expected_sha256": "58bc02cfe06b08a1a9e80c78a73e0d204acd416cacb4e5f127b26abf72e45bc8",
+          "sha256": "58bc02cfe06b08a1a9e80c78a73e0d204acd416cacb4e5f127b26abf72e45bc8",
+          "bytes": 34702
+        }
+      },
+      "components": [
+        {
+          "color": "red",
+          "box_xyxy_inclusive": [
+            2378,
+            2905,
+            2399,
+            2925
+          ],
+          "area_px": 366,
+          "row_runs_local_x": [
+            [
+              [
+                7,
+                14
+              ]
+            ],
+            [
+              [
+                5,
+                16
+              ]
+            ],
+            [
+              [
+                4,
+                17
+              ]
+            ],
+            [
+              [
+                3,
+                18
+              ]
+            ],
+            [
+              [
+                2,
+                19
+              ]
+            ],
+            [
+              [
+                2,
+                19
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                2,
+                19
+              ]
+            ],
+            [
+              [
+                2,
+                18
+              ]
+            ],
+            [
+              [
+                3,
+                18
+              ]
+            ],
+            [
+              [
+                4,
+                17
+              ]
+            ],
+            [
+              [
+                8,
+                13
+              ]
+            ]
+          ],
+          "shape": "circle",
+          "chord_midpoint_xy_local": [
+            10.5,
+            10.0
+          ]
+        },
+        {
+          "color": "red",
+          "box_xyxy_inclusive": [
+            1939,
+            3195,
+            1959,
+            3215
+          ],
+          "area_px": 351,
+          "row_runs_local_x": [
+            [
+              [
+                7,
+                14
+              ]
+            ],
+            [
+              [
+                5,
+                16
+              ]
+            ],
+            [
+              [
+                3,
+                17
+              ]
+            ],
+            [
+              [
+                3,
+                18
+              ]
+            ],
+            [
+              [
+                2,
+                18
+              ]
+            ],
+            [
+              [
+                1,
+                19
+              ]
+            ],
+            [
+              [
+                1,
+                19
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                19
+              ]
+            ],
+            [
+              [
+                1,
+                19
+              ]
+            ],
+            [
+              [
+                2,
+                18
+              ]
+            ],
+            [
+              [
+                3,
+                17
+              ]
+            ],
+            [
+              [
+                4,
+                16
+              ]
+            ],
+            [
+              [
+                5,
+                15
+              ]
+            ],
+            [
+              [
+                8,
+                12
+              ]
+            ]
+          ],
+          "shape": "circle",
+          "chord_midpoint_xy_local": [
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "color": "red",
+          "box_xyxy_inclusive": [
+            1845,
+            3265,
+            1887,
+            3291
+          ],
+          "area_px": 928,
+          "row_runs_local_x": [
+            [
+              [
+                21,
+                42
+              ]
+            ],
+            [
+              [
+                21,
+                42
+              ]
+            ],
+            [
+              [
+                21,
+                42
+              ]
+            ],
+            [
+              [
+                21,
+                42
+              ]
+            ],
+            [
+              [
+                21,
+                42
+              ]
+            ],
+            [
+              [
+                1,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                42
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ]
+          ],
+          "shape": "two squares",
+          "isolated_square_sides_px": [
+            21,
+            22,
+            21,
+            21,
+            22,
+            21
+          ],
+          "exterior_corners_local": [
+            [
+              0,
+              26
+            ],
+            [
+              42,
+              0
+            ]
+          ],
+          "exposed_chords_local": [
+            {
+              "exposed_rows": [
+                25,
+                24
+              ],
+              "horizontal_runs": [
+                [
+                  [
+                    0,
+                    21
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    21
+                  ]
+                ]
+              ],
+              "centre_column": 10,
+              "vertical_run": [
+                5,
+                26
+              ]
+            },
+            {
+              "exposed_rows": [
+                1,
+                2
+              ],
+              "horizontal_runs": [
+                [
+                  [
+                    21,
+                    42
+                  ]
+                ],
+                [
+                  [
+                    21,
+                    42
+                  ]
+                ]
+              ],
+              "centre_column": 32,
+              "vertical_run": [
+                0,
+                20
+              ]
+            }
+          ]
+        },
+        {
+          "color": "red",
+          "box_xyxy_inclusive": [
+            1812,
+            3362,
+            1832,
+            3383
+          ],
+          "area_px": 442,
+          "row_runs_local_x": [
+            [
+              [
+                19,
+                19
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ]
+          ],
+          "shape": "square",
+          "chord_midpoint_xy_local": [
+            10.0,
+            11.0
+          ]
+        },
+        {
+          "color": "blue",
+          "box_xyxy_inclusive": [
+            2417,
+            3140,
+            2437,
+            3160
+          ],
+          "area_px": 364,
+          "row_runs_local_x": [
+            [
+              [
+                6,
+                15
+              ]
+            ],
+            [
+              [
+                5,
+                16
+              ]
+            ],
+            [
+              [
+                3,
+                17
+              ]
+            ],
+            [
+              [
+                2,
+                18
+              ]
+            ],
+            [
+              [
+                2,
+                19
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                20
+              ]
+            ],
+            [
+              [
+                1,
+                19
+              ]
+            ],
+            [
+              [
+                2,
+                19
+              ]
+            ],
+            [
+              [
+                3,
+                18
+              ]
+            ],
+            [
+              [
+                4,
+                17
+              ]
+            ],
+            [
+              [
+                5,
+                16
+              ]
+            ],
+            [
+              [
+                7,
+                14
+              ]
+            ]
+          ],
+          "shape": "circle",
+          "chord_midpoint_xy_local": [
+            10.5,
+            10.0
+          ]
+        },
+        {
+          "color": "blue",
+          "box_xyxy_inclusive": [
+            1972,
+            3278,
+            1992,
+            3299
+          ],
+          "area_px": 354,
+          "row_runs_local_x": [
+            [
+              [
+                7,
+                12
+              ]
+            ],
+            [
+              [
+                5,
+                14
+              ]
+            ],
+            [
+              [
+                4,
+                16
+              ]
+            ],
+            [
+              [
+                3,
+                17
+              ]
+            ],
+            [
+              [
+                2,
+                18
+              ]
+            ],
+            [
+              [
+                1,
+                18
+              ]
+            ],
+            [
+              [
+                1,
+                19
+              ]
+            ],
+            [
+              [
+                0,
+                19
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                19
+              ]
+            ],
+            [
+              [
+                1,
+                19
+              ]
+            ],
+            [
+              [
+                1,
+                18
+              ]
+            ],
+            [
+              [
+                2,
+                17
+              ]
+            ],
+            [
+              [
+                3,
+                17
+              ]
+            ],
+            [
+              [
+                4,
+                15
+              ]
+            ],
+            [
+              [
+                6,
+                14
+              ]
+            ],
+            [
+              [
+                11,
+                11
+              ]
+            ]
+          ],
+          "shape": "circle",
+          "chord_midpoint_xy_local": [
+            10.0,
+            10.5
+          ]
+        },
+        {
+          "color": "blue",
+          "box_xyxy_inclusive": [
+            2066,
+            3324,
+            2086,
+            3344
+          ],
+          "area_px": 441,
+          "row_runs_local_x": [
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ],
+            [
+              [
+                0,
+                20
+              ]
+            ]
+          ],
+          "shape": "square",
+          "chord_midpoint_xy_local": [
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "color": "blue",
+          "box_xyxy_inclusive": [
+            1841,
+            3334,
+            1862,
+            3354
+          ],
+          "area_px": 443,
+          "row_runs_local_x": [
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                0,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ],
+            [
+              [
+                1,
+                21
+              ]
+            ]
+          ],
+          "shape": "square",
+          "chord_midpoint_xy_local": [
+            11.0,
+            10.0
+          ]
+        }
+      ],
+      "axes": {
+        "x": {
+          "band_xyxy": [
+            1680,
+            3381,
+            2520,
+            3387
+          ],
+          "values": [
+            -5,
+            0,
+            5,
+            10,
+            15
+          ],
+          "tick_centres_px": [
+            1700.0,
+            1899.0,
+            2098.0,
+            2297.0,
+            2496.5
+          ],
+          "scanline_tick_centres_px": [
+            [
+              1700.0,
+              1899.0,
+              2098.0,
+              2297.0,
+              2496.5
+            ],
+            [
+              1700.0,
+              1899.0,
+              2098.0,
+              2297.0,
+              2496.5
+            ],
+            [
+              1700.0,
+              1899.0,
+              2098.0,
+              2297.0,
+              2496.5
+            ],
+            [
+              1700.0,
+              1899.0,
+              2098.0,
+              2297.0,
+              2496.5
+            ],
+            [
+              1700.0,
+              1899.0,
+              2098.0,
+              2297.0,
+              2496.5
+            ],
+            [
+              1700.0,
+              1899.0,
+              2098.0,
+              2297.0,
+              2496.5
+            ]
+          ],
+          "residual_px": [
+            0.10000000000059117,
+            9.094947017729282e-13,
+            -0.09999999999899956,
+            -0.19999999999845386,
+            0.2000000000016371
+          ],
+          "px_per_unit": 39.81999999999994,
+          "zero_px": 1898.999999999999
+        },
+        "y": {
+          "band_xyxy": [
+            1684,
+            2823,
+            1691,
+            3390
+          ],
+          "values": [
+            60,
+            40,
+            20,
+            0
+          ],
+          "tick_centres_px": [
+            2841.5,
+            3019.0,
+            3196.0,
+            3373.0
+          ],
+          "scanline_tick_centres_px": [
+            [
+              2841.5,
+              3019.0,
+              3196.0,
+              3373.0
+            ],
+            [
+              2841.5,
+              3019.0,
+              3196.0,
+              3373.0
+            ],
+            [
+              2841.5,
+              3019.0,
+              3196.0,
+              3373.0
+            ],
+            [
+              2841.5,
+              3019.0,
+              3196.0,
+              3373.0
+            ],
+            [
+              2841.5,
+              3019.0,
+              3196.0,
+              3373.0
+            ],
+            [
+              2841.5,
+              3019.0,
+              3196.0,
+              3373.0
+            ],
+            [
+              2841.5,
+              3019.0,
+              3196.0,
+              3373.0
+            ]
+          ],
+          "residual_px": [
+            -0.1499999999996362,
+            0.20000000000027285,
+            0.0500000000001819,
+            -0.09999999999990905
+          ],
+          "px_per_unit": -8.857500000000003,
+          "zero_px": 3373.1
+        }
+      },
+      "roi_xyxy_half_open": [
+        1600,
+        2790,
+        2580,
+        3470
+      ],
+      "qc_image_box": [
+        1450,
+        2734,
+        2610,
+        3595
+      ],
+      "geometry": "Zero-based native x right, y down. Component runs inclusive relative to each box.",
+      "legend": "Figure 6e: circle placebo, square metformin, red male, blue female.",
+      "visits": "Figure 6l: Sirius Red area REC minus PRE (pp), cultured FAP SA-beta-gal positive at REC (%).",
+      "visual_check": "Compare the labelled native crop and saved exposed chords with the pinned page when verifying the nine centre assignments.",
+      "eligibility": "20 randomized (10/arm), aged >=60. Nine assay-complete plotted participants, 4 placebo and 5 metformin. Other 11 have no plotted paired result. Reasons and individual ages >=65 unknown. No imputation or cross-panel identity assignment.",
+      "points": [
+        {
+          "color": "red",
+          "sex": "male",
+          "shape": "square",
+          "arm": "metformin",
+          "x_px": 1822.0,
+          "y_px": 3372.5,
+          "rect_xyxy_px": [
+            1820.0,
+            3370.5,
+            1824.0,
+            3374.5
+          ],
+          "id": "M1",
+          "collagen_pp": -1.9337016574585435,
+          "fap_percent": 0.06773920406434195
+        },
+        {
+          "color": "blue",
+          "sex": "female",
+          "shape": "square",
+          "arm": "metformin",
+          "x_px": 1851.5,
+          "y_px": 3344.0,
+          "rect_xyxy_px": [
+            1849.5,
+            3342.0,
+            1853.5,
+            3346.0
+          ],
+          "id": "M2",
+          "collagen_pp": -1.1928679055750668,
+          "fap_percent": 3.2853513971210724
+        },
+        {
+          "color": "red",
+          "sex": "male",
+          "shape": "square",
+          "arm": "metformin",
+          "x_px": 1855.0,
+          "y_px": 3281.0,
+          "rect_xyxy_px": [
+            1853.0,
+            3279.0,
+            1857.0,
+            3283.0
+          ],
+          "id": "M3",
+          "collagen_pp": -1.1049723756905865,
+          "fap_percent": 10.397967823878055
+        },
+        {
+          "color": "red",
+          "sex": "male",
+          "shape": "square",
+          "arm": "metformin",
+          "x_px": 1877.0,
+          "y_px": 3275.0,
+          "rect_xyxy_px": [
+            1875.0,
+            3273.0,
+            1879.0,
+            3277.0
+          ],
+          "id": "M4",
+          "collagen_pp": -0.5524861878452818,
+          "fap_percent": 11.075359864521577
+        },
+        {
+          "color": "red",
+          "sex": "male",
+          "shape": "circle",
+          "arm": "placebo",
+          "x_px": 1949.0,
+          "y_px": 3205.0,
+          "rect_xyxy_px": [
+            1947.0,
+            3203.0,
+            1951.0,
+            3207.0
+          ],
+          "id": "M5",
+          "collagen_pp": 1.2556504269211697,
+          "fap_percent": 18.97826700536267
+        },
+        {
+          "color": "blue",
+          "sex": "female",
+          "shape": "circle",
+          "arm": "placebo",
+          "x_px": 1982.0,
+          "y_px": 3288.5,
+          "rect_xyxy_px": [
+            1980.0,
+            3286.5,
+            1984.0,
+            3290.5
+          ],
+          "id": "M6",
+          "collagen_pp": 2.0843797086891267,
+          "fap_percent": 9.551227773073652
+        },
+        {
+          "color": "blue",
+          "sex": "female",
+          "shape": "square",
+          "arm": "metformin",
+          "x_px": 2076.0,
+          "y_px": 3334.0,
+          "rect_xyxy_px": [
+            2074.0,
+            3332.0,
+            2078.0,
+            3336.0
+          ],
+          "id": "M7",
+          "collagen_pp": 4.445002511300883,
+          "fap_percent": 4.414338131526943
+        },
+        {
+          "color": "red",
+          "sex": "male",
+          "shape": "circle",
+          "arm": "placebo",
+          "x_px": 2388.5,
+          "y_px": 2915.0,
+          "rect_xyxy_px": [
+            2386.5,
+            2913.0,
+            2390.5,
+            2917.0
+          ],
+          "id": "M8",
+          "collagen_pp": 12.292817679558052,
+          "fap_percent": 51.71888230313291
+        },
+        {
+          "color": "blue",
+          "sex": "female",
+          "shape": "circle",
+          "arm": "placebo",
+          "x_px": 2427.0,
+          "y_px": 3150.0,
+          "rect_xyxy_px": [
+            2425.0,
+            3148.0,
+            2429.0,
+            3152.0
+          ],
+          "id": "M9",
+          "collagen_pp": 13.259668508287335,
+          "fap_percent": 25.187694044594956
+        }
+      ],
+      "annotated_image": {
+        "sha256": "729054935d5ef24e2f202a5239c3449055ab6296ca654e5818ec64899444bd80"
+      },
+      "status": "geometry recorded"
+    },
+    "artifacts": {},
+    "software": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "numpy": "2.4.6",
+      "scipy": "1.16.2",
+      "Pillow": "12.2.0",
+      "PyYAML": "6.0.2"
+    },
+    "execution": {
+      "deterministic_runs": 1,
+      "seeds": [],
+      "gpu_used": null,
+      "cuda_used": null,
+      "provider": "local",
+      "native_job": "41f1a122d651"
+    },
+    "limitations": "Pairs reuse participants. Bounds cover centre reading only, conditional on mark identity. The nominal Welch interval assumes independent participants and approximately normal arm samples; shape is poorly identified at n=4/5. It excludes reading uncertainty. Post-publication selection and assay eligibility limit population, causal and multiplicity claims.",
+    "design": {
+      "hypotheses": [
+        {
+          "id": "H199A",
+          "prediction": "Both treatment arms have finite participant-pair concordance at least 0.75.",
+          "experiment": "exp_199_fap"
+        }
+      ],
+      "source": {
+        "pdf": "storage/input/utah.pdf",
+        "pdf_sha256": "c7caec5681ec9641ce7e678bd77aede1220a2116030586a6fb0a04bb3cfcd564",
+        "image": "storage/input/utah-page9-001.png",
+        "image_sha256": "fd99bd43fa4581a91acf175db7e577d467e29cd61e8358a4badb1e0b4e2c7f87",
+        "panel": "6l",
+        "width": 3950,
+        "height": 4560,
+        "x_ticks": [
+          -5,
+          0,
+          5,
+          10,
+          15
+        ],
+        "y_ticks": [
+          0,
+          20,
+          40,
+          60
+        ],
+        "x": "PRE to REC change in Sirius Red area, percentage points",
+        "y": "Percent of cultured FAPs staining positive for SA-beta-gal at REC",
+        "markers": {
+          "circle": "placebo",
+          "square": "metformin"
+        },
+        "colors": {
+          "red": "male",
+          "blue": "female"
+        },
+        "expected_n": {
+          "placebo": 4,
+          "metformin": 5
+        },
+        "source_r": 0.7955,
+        "max_absolute_r_discrepancy": 0.015,
+        "center_radius_native_px": 2
+      },
+      "analysis": {
+        "primary": "Within-arm fraction of unordered pairs ranked concordantly",
+        "threshold": 0.75,
+        "tie_score": 0.5,
+        "bounds": "conservative two-axis rectangle sign envelope per pair",
+        "sensitivity": "every single participant deletion, ranking and collagen mean difference",
+        "secondary": "pooled ranking and Pearson r, arm ranges and means, within and between cross-products, nominal Welch 95% CI for metformin minus placebo collagen change",
+        "runs": 1,
+        "seeds": []
+      }
+    },
+    "visual_review": {
+      "checkpoint_sha256": "79623a3344e2e80aa6aca131288e23d0d6abf3f7dd156684cd8fc4d673ef3ff4"
+    },
+    "pearson_check": {
+      "observed": 0.7955931278099977,
+      "printed": 0.7955,
+      "absolute_difference": 9.31278099977062e-05,
+      "max_absolute_difference": 0.015
+    },
+    "analyses": {
+      "decision": "REFUTE",
+      "threshold": 0.75,
+      "chance_ordering": 0.5,
+      "perfect_ordering": 1,
+      "primary": {
+        "placebo": {
+          "n_participants": 4,
+          "n_pairs": 6,
+          "concordant": 4,
+          "discordant": 2,
+          "ties": 0,
+          "uncertain": 0,
+          "score": 0.6666666666666666,
+          "lower": 0.6666666666666666,
+          "upper": 0.6666666666666666,
+          "pairs": [
+            {
+              "ids": [
+                "M5",
+                "M6"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M5",
+                "M8"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M5",
+                "M9"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M6",
+                "M8"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M6",
+                "M9"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M8",
+                "M9"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            }
+          ]
+        },
+        "metformin": {
+          "n_participants": 5,
+          "n_pairs": 10,
+          "concordant": 8,
+          "discordant": 2,
+          "ties": 0,
+          "uncertain": 1,
+          "score": 0.8,
+          "lower": 0.7,
+          "upper": 0.8,
+          "pairs": [
+            {
+              "ids": [
+                "M1",
+                "M2"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M3"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M4"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M7"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M2",
+                "M3"
+              ],
+              "score": 1,
+              "lower": 0,
+              "upper": 1,
+              "fixed": false
+            },
+            {
+              "ids": [
+                "M2",
+                "M4"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M2",
+                "M7"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M3",
+                "M4"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M3",
+                "M7"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M4",
+                "M7"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            }
+          ]
+        }
+      },
+      "arm_summaries": {
+        "placebo": {
+          "n": 4,
+          "collagen_change_pp": {
+            "mean": 7.223129080863921,
+            "sd": 6.43322359168548,
+            "median": 7.1885986941235895,
+            "range": [
+              1.2556504269211697,
+              13.259668508287335
+            ],
+            "ordered_values": [
+              1.2556504269211697,
+              2.0843797086891267,
+              12.292817679558052,
+              13.259668508287335
+            ]
+          },
+          "fap_percent": {
+            "mean": 26.35901778154105,
+            "sd": 18.087491210216903,
+            "median": 22.082980524978815,
+            "range": [
+              9.551227773073652,
+              51.71888230313291
+            ],
+            "ordered_values": [
+              9.551227773073652,
+              18.97826700536267,
+              25.187694044594956,
+              51.71888230313291
+            ]
+          }
+        },
+        "metformin": {
+          "n": 5,
+          "collagen_change_pp": {
+            "mean": -0.06780512305371911,
+            "sd": 2.5701848440782222,
+            "median": -1.1049723756905865,
+            "range": [
+              -1.9337016574585435,
+              4.445002511300883
+            ],
+            "ordered_values": [
+              -1.9337016574585435,
+              -1.1928679055750668,
+              -1.1049723756905865,
+              -0.5524861878452818,
+              4.445002511300883
+            ]
+          },
+          "fap_percent": {
+            "mean": 5.848151284222398,
+            "sd": 4.745036019912909,
+            "median": 4.414338131526943,
+            "range": [
+              0.06773920406434195,
+              11.075359864521577
+            ],
+            "ordered_values": [
+              0.06773920406434195,
+              3.2853513971210724,
+              4.414338131526943,
+              10.397967823878055,
+              11.075359864521577
+            ]
+          }
+        }
+      },
+      "pooled": {
+        "ranking": {
+          "n_participants": 9,
+          "n_pairs": 36,
+          "concordant": 28,
+          "discordant": 8,
+          "ties": 0,
+          "uncertain": 1,
+          "score": 0.7777777777777778,
+          "lower": 0.75,
+          "upper": 0.7777777777777778,
+          "pairs": [
+            {
+              "ids": [
+                "M1",
+                "M2"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M3"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M4"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M5"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M6"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M7"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M8"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M1",
+                "M9"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M2",
+                "M3"
+              ],
+              "score": 1,
+              "lower": 0,
+              "upper": 1,
+              "fixed": false
+            },
+            {
+              "ids": [
+                "M2",
+                "M4"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M2",
+                "M5"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M2",
+                "M6"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M2",
+                "M7"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M2",
+                "M8"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M2",
+                "M9"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M3",
+                "M4"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M3",
+                "M5"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M3",
+                "M6"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M3",
+                "M7"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M3",
+                "M8"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M3",
+                "M9"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M4",
+                "M5"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M4",
+                "M6"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M4",
+                "M7"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M4",
+                "M8"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M4",
+                "M9"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M5",
+                "M6"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M5",
+                "M7"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M5",
+                "M8"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M5",
+                "M9"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M6",
+                "M7"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M6",
+                "M8"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M6",
+                "M9"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M7",
+                "M8"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M7",
+                "M9"
+              ],
+              "score": 1,
+              "lower": 1,
+              "upper": 1,
+              "fixed": true
+            },
+            {
+              "ids": [
+                "M8",
+                "M9"
+              ],
+              "score": 0,
+              "lower": 0,
+              "upper": 0,
+              "fixed": true
+            }
+          ]
+        },
+        "pearson_r": 0.7955931278099977,
+        "spearman_rho": 0.7166666666666667
+      },
+      "covariance": {
+        "total_cross_product": 584.1759741208197,
+        "within_cross_products": {
+          "placebo": 251.91136716976348,
+          "metformin": -0.054011042919213756
+        },
+        "between_cross_product": 332.3186179939754,
+        "between_fraction": 0.568867315185484,
+        "pooled_sample_covariance": 73.02199676510246
+      },
+      "metformin_minus_placebo_collagen_pp": {
+        "estimate": -7.29093420391764,
+        "welch_df": 3.7689731648428992,
+        "se": 3.415810514607117,
+        "nominal_95_ci_pp": [
+          -17.008468079232145,
+          2.426599671396863
+        ],
+        "leave_one_out_range_pp": [
+          -9.280093755231892,
+          -5.278754394776502
+        ]
+      },
+      "leave_one_out": [
+        {
+          "omitted": "M1",
+          "arm": "metformin",
+          "arm_ranking": {
+            "placebo": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 4,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M5",
+                    "M6"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M8",
+                    "M9"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            },
+            "metformin": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 4,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 1,
+              "score": 0.6666666666666666,
+              "lower": 0.5,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M2",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 0,
+                  "upper": 1,
+                  "fixed": false
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M4",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            }
+          },
+          "pooled_ranking": {
+            "n_participants": 8,
+            "n_pairs": 28,
+            "concordant": 20,
+            "discordant": 8,
+            "ties": 0,
+            "uncertain": 1,
+            "score": 0.7142857142857143,
+            "lower": 0.6785714285714286,
+            "upper": 0.7142857142857143,
+            "pairs": [
+              {
+                "ids": [
+                  "M2",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 0,
+                "upper": 1,
+                "fixed": false
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M8",
+                  "M9"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              }
+            ]
+          },
+          "pooled_pearson_r": 0.768874010289705,
+          "mean_difference_pp": -6.824460070316434
+        },
+        {
+          "omitted": "M2",
+          "arm": "metformin",
+          "arm_ranking": {
+            "placebo": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 4,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M5",
+                    "M6"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M8",
+                    "M9"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            },
+            "metformin": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 4,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M1",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M4",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            }
+          },
+          "pooled_ranking": {
+            "n_participants": 8,
+            "n_pairs": 28,
+            "concordant": 20,
+            "discordant": 8,
+            "ties": 0,
+            "uncertain": 0,
+            "score": 0.7142857142857143,
+            "lower": 0.7142857142857143,
+            "upper": 0.7142857142857143,
+            "pairs": [
+              {
+                "ids": [
+                  "M1",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M8",
+                  "M9"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              }
+            ]
+          },
+          "pooled_pearson_r": 0.778289272763601,
+          "mean_difference_pp": -7.009668508287303
+        },
+        {
+          "omitted": "M3",
+          "arm": "metformin",
+          "arm_ranking": {
+            "placebo": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 4,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M5",
+                    "M6"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M8",
+                    "M9"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            },
+            "metformin": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 5,
+              "discordant": 1,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.8333333333333334,
+              "lower": 0.8333333333333334,
+              "upper": 0.8333333333333334,
+              "pairs": [
+                {
+                  "ids": [
+                    "M1",
+                    "M2"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M4",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            }
+          },
+          "pooled_ranking": {
+            "n_participants": 8,
+            "n_pairs": 28,
+            "concordant": 22,
+            "discordant": 6,
+            "ties": 0,
+            "uncertain": 0,
+            "score": 0.7857142857142857,
+            "lower": 0.7857142857142857,
+            "upper": 0.7857142857142857,
+            "pairs": [
+              {
+                "ids": [
+                  "M1",
+                  "M2"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M8",
+                  "M9"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              }
+            ]
+          },
+          "pooled_pearson_r": 0.8014937258345488,
+          "mean_difference_pp": -7.031642390758424
+        },
+        {
+          "omitted": "M4",
+          "arm": "metformin",
+          "arm_ranking": {
+            "placebo": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 4,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M5",
+                    "M6"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M8",
+                    "M9"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            },
+            "metformin": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 5,
+              "discordant": 1,
+              "ties": 0,
+              "uncertain": 1,
+              "score": 0.8333333333333334,
+              "lower": 0.6666666666666666,
+              "upper": 0.8333333333333334,
+              "pairs": [
+                {
+                  "ids": [
+                    "M1",
+                    "M2"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 0,
+                  "upper": 1,
+                  "fixed": false
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            }
+          },
+          "pooled_ranking": {
+            "n_participants": 8,
+            "n_pairs": 28,
+            "concordant": 22,
+            "discordant": 6,
+            "ties": 0,
+            "uncertain": 1,
+            "score": 0.7857142857142857,
+            "lower": 0.75,
+            "upper": 0.7857142857142857,
+            "pairs": [
+              {
+                "ids": [
+                  "M1",
+                  "M2"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 0,
+                "upper": 1,
+                "fixed": false
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M8",
+                  "M9"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              }
+            ]
+          },
+          "pooled_pearson_r": 0.80029299771179,
+          "mean_difference_pp": -7.1697639377197495
+        },
+        {
+          "omitted": "M5",
+          "arm": "placebo",
+          "arm_ranking": {
+            "placebo": {
+              "n_participants": 3,
+              "n_pairs": 3,
+              "concordant": 2,
+              "discordant": 1,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M6",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M8",
+                    "M9"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            },
+            "metformin": {
+              "n_participants": 5,
+              "n_pairs": 10,
+              "concordant": 8,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 1,
+              "score": 0.8,
+              "lower": 0.7,
+              "upper": 0.8,
+              "pairs": [
+                {
+                  "ids": [
+                    "M1",
+                    "M2"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 0,
+                  "upper": 1,
+                  "fixed": false
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M4",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            }
+          },
+          "pooled_ranking": {
+            "n_participants": 8,
+            "n_pairs": 28,
+            "concordant": 22,
+            "discordant": 6,
+            "ties": 0,
+            "uncertain": 1,
+            "score": 0.7857142857142857,
+            "lower": 0.75,
+            "upper": 0.7857142857142857,
+            "pairs": [
+              {
+                "ids": [
+                  "M1",
+                  "M2"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 0,
+                "upper": 1,
+                "fixed": false
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M8",
+                  "M9"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              }
+            ]
+          },
+          "pooled_pearson_r": 0.8173671370087159,
+          "mean_difference_pp": -9.280093755231892
+        },
+        {
+          "omitted": "M6",
+          "arm": "placebo",
+          "arm_ranking": {
+            "placebo": {
+              "n_participants": 3,
+              "n_pairs": 3,
+              "concordant": 2,
+              "discordant": 1,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M5",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M8",
+                    "M9"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            },
+            "metformin": {
+              "n_participants": 5,
+              "n_pairs": 10,
+              "concordant": 8,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 1,
+              "score": 0.8,
+              "lower": 0.7,
+              "upper": 0.8,
+              "pairs": [
+                {
+                  "ids": [
+                    "M1",
+                    "M2"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 0,
+                  "upper": 1,
+                  "fixed": false
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M4",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            }
+          },
+          "pooled_ranking": {
+            "n_participants": 8,
+            "n_pairs": 28,
+            "concordant": 24,
+            "discordant": 4,
+            "ties": 0,
+            "uncertain": 1,
+            "score": 0.8571428571428571,
+            "lower": 0.8214285714285714,
+            "upper": 0.8571428571428571,
+            "pairs": [
+              {
+                "ids": [
+                  "M1",
+                  "M2"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 0,
+                "upper": 1,
+                "fixed": false
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M8",
+                  "M9"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              }
+            ]
+          },
+          "pooled_pearson_r": 0.7950831956450253,
+          "mean_difference_pp": -9.003850661309237
+        },
+        {
+          "omitted": "M7",
+          "arm": "metformin",
+          "arm_ranking": {
+            "placebo": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 4,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M5",
+                    "M6"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M8",
+                    "M9"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            },
+            "metformin": {
+              "n_participants": 4,
+              "n_pairs": 6,
+              "concordant": 6,
+              "discordant": 0,
+              "ties": 0,
+              "uncertain": 1,
+              "score": 1.0,
+              "lower": 0.8333333333333334,
+              "upper": 1.0,
+              "pairs": [
+                {
+                  "ids": [
+                    "M1",
+                    "M2"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 0,
+                  "upper": 1,
+                  "fixed": false
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                }
+              ]
+            }
+          },
+          "pooled_ranking": {
+            "n_participants": 8,
+            "n_pairs": 28,
+            "concordant": 24,
+            "discordant": 4,
+            "ties": 0,
+            "uncertain": 1,
+            "score": 0.8571428571428571,
+            "lower": 0.8214285714285714,
+            "upper": 0.8571428571428571,
+            "pairs": [
+              {
+                "ids": [
+                  "M1",
+                  "M2"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 0,
+                "upper": 1,
+                "fixed": false
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M8",
+                  "M9"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              }
+            ]
+          },
+          "pooled_pearson_r": 0.8457545026961257,
+          "mean_difference_pp": -8.41913611250629
+        },
+        {
+          "omitted": "M8",
+          "arm": "placebo",
+          "arm_ranking": {
+            "placebo": {
+              "n_participants": 3,
+              "n_pairs": 3,
+              "concordant": 2,
+              "discordant": 1,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M5",
+                    "M6"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M9"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                }
+              ]
+            },
+            "metformin": {
+              "n_participants": 5,
+              "n_pairs": 10,
+              "concordant": 8,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 1,
+              "score": 0.8,
+              "lower": 0.7,
+              "upper": 0.8,
+              "pairs": [
+                {
+                  "ids": [
+                    "M1",
+                    "M2"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 0,
+                  "upper": 1,
+                  "fixed": false
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M4",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            }
+          },
+          "pooled_ranking": {
+            "n_participants": 8,
+            "n_pairs": 28,
+            "concordant": 21,
+            "discordant": 7,
+            "ties": 0,
+            "uncertain": 1,
+            "score": 0.75,
+            "lower": 0.7142857142857143,
+            "upper": 0.75,
+            "pairs": [
+              {
+                "ids": [
+                  "M1",
+                  "M2"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 0,
+                "upper": 1,
+                "fixed": false
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M9"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              }
+            ]
+          },
+          "pooled_pearson_r": 0.7092756307340081,
+          "mean_difference_pp": -5.6010380043529295
+        },
+        {
+          "omitted": "M9",
+          "arm": "placebo",
+          "arm_ranking": {
+            "placebo": {
+              "n_participants": 3,
+              "n_pairs": 3,
+              "concordant": 2,
+              "discordant": 1,
+              "ties": 0,
+              "uncertain": 0,
+              "score": 0.6666666666666666,
+              "lower": 0.6666666666666666,
+              "upper": 0.6666666666666666,
+              "pairs": [
+                {
+                  "ids": [
+                    "M5",
+                    "M6"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M5",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M6",
+                    "M8"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                }
+              ]
+            },
+            "metformin": {
+              "n_participants": 5,
+              "n_pairs": 10,
+              "concordant": 8,
+              "discordant": 2,
+              "ties": 0,
+              "uncertain": 1,
+              "score": 0.8,
+              "lower": 0.7,
+              "upper": 0.8,
+              "pairs": [
+                {
+                  "ids": [
+                    "M1",
+                    "M2"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M1",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M3"
+                  ],
+                  "score": 1,
+                  "lower": 0,
+                  "upper": 1,
+                  "fixed": false
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M2",
+                    "M7"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M4"
+                  ],
+                  "score": 1,
+                  "lower": 1,
+                  "upper": 1,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M3",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                },
+                {
+                  "ids": [
+                    "M4",
+                    "M7"
+                  ],
+                  "score": 0,
+                  "lower": 0,
+                  "upper": 0,
+                  "fixed": true
+                }
+              ]
+            }
+          },
+          "pooled_ranking": {
+            "n_participants": 8,
+            "n_pairs": 28,
+            "concordant": 21,
+            "discordant": 7,
+            "ties": 0,
+            "uncertain": 1,
+            "score": 0.75,
+            "lower": 0.7142857142857143,
+            "upper": 0.75,
+            "pairs": [
+              {
+                "ids": [
+                  "M1",
+                  "M2"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M1",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M3"
+                ],
+                "score": 1,
+                "lower": 0,
+                "upper": 1,
+                "fixed": false
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M6"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M7"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M2",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M4"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M3",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M5"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M4",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M6"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M5",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M7"
+                ],
+                "score": 0,
+                "lower": 0,
+                "upper": 0,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M6",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              },
+              {
+                "ids": [
+                  "M7",
+                  "M8"
+                ],
+                "score": 1,
+                "lower": 1,
+                "upper": 1,
+                "fixed": true
+              }
+            ]
+          },
+          "pooled_pearson_r": 0.8673497754664512,
+          "mean_difference_pp": -5.278754394776502
+        }
+      ]
+    }
+  }
+}

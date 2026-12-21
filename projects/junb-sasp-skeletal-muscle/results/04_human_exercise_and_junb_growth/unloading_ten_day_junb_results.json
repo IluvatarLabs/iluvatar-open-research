@@ -1,0 +1,1476 @@
+{
+  "exp_138_paired_junb": {
+    "id": "exp_138_paired_junb",
+    "status": "completed",
+    "started_utc": "2026-11-21T10:45:12.630867+00:00",
+    "runs": 1,
+    "seeds": [],
+    "across_seed_sd": null,
+    "arms": {
+      "primary_cpm": {
+        "status": "completed",
+        "before_visit": "baseline",
+        "after_visit": "ULLS",
+        "unit": "CPM",
+        "n_people": 11,
+        "people": {
+          "Subj_1": {
+            "before_library": "S1",
+            "after_library": "S12",
+            "before": 7.221954234018105,
+            "after": 4.756879038542161,
+            "ratio": 0.6586692305713434,
+            "log2_ratio": -0.6023739380211921,
+            "additive_change": -2.4650751954759436
+          },
+          "Subj_2": {
+            "before_library": "S2",
+            "after_library": "S13",
+            "before": 5.566367183797695,
+            "after": 10.899910416667794,
+            "ratio": 1.9581730878973833,
+            "log2_ratio": 0.9695082940603423,
+            "additive_change": 5.333543232870099
+          },
+          "Subj_3": {
+            "before_library": "S3",
+            "after_library": "S14",
+            "before": 4.864990675367248,
+            "after": 11.022220740642904,
+            "ratio": 2.2656201164888894,
+            "log2_ratio": 1.179905980310171,
+            "additive_change": 6.157230065275656
+          },
+          "Subj_4": {
+            "before_library": "S4",
+            "after_library": "S15",
+            "before": 3.6172065419542894,
+            "after": 78.16366151591602,
+            "ratio": 21.60884666367049,
+            "log2_ratio": 4.433550167686053,
+            "additive_change": 74.54645497396173
+          },
+          "Subj_5": {
+            "before_library": "S5",
+            "after_library": "S16",
+            "before": 11.411236750362347,
+            "after": 5.254103391003737,
+            "ratio": 0.46043242340379104,
+            "log2_ratio": -1.118938664030575,
+            "additive_change": -6.15713335935861
+          },
+          "Subj_6": {
+            "before_library": "S6",
+            "after_library": "S17",
+            "before": 4.813351665650502,
+            "after": 5.537291373320487,
+            "ratio": 1.150402413527404,
+            "log2_ratio": 0.20213860764607602,
+            "additive_change": 0.7239397076699854
+          },
+          "Subj_7": {
+            "before_library": "S7",
+            "after_library": "S18",
+            "before": 7.805562649047605,
+            "after": 31.083262439393046,
+            "ratio": 3.982193704279046,
+            "log2_ratio": 1.993563399211587,
+            "additive_change": 23.27769979034544
+          },
+          "Subj_8": {
+            "before_library": "S8",
+            "after_library": "S19",
+            "before": 9.697228874250639,
+            "after": 13.173145504776706,
+            "ratio": 1.3584443221460698,
+            "log2_ratio": 0.44195543577713237,
+            "additive_change": 3.4759166305260667
+          },
+          "Subj_9": {
+            "before_library": "S9",
+            "after_library": "S20",
+            "before": 8.044317554185403,
+            "after": 19.18170506779078,
+            "ratio": 2.3845037119165777,
+            "log2_ratio": 1.2536890285529754,
+            "additive_change": 11.137387513605377
+          },
+          "Subj_10": {
+            "before_library": "S10",
+            "after_library": "S21",
+            "before": 3.6985278385743903,
+            "after": 5.940906353510152,
+            "ratio": 1.606289478626743,
+            "log2_ratio": 0.6837319126219108,
+            "additive_change": 2.2423785149357616
+          },
+          "Subj_11": {
+            "before_library": "S11",
+            "after_library": "S22",
+            "before": 8.390011019288426,
+            "after": 7.379851572465517,
+            "ratio": 0.8795997473065795,
+            "log2_ratio": -0.1850809051551418,
+            "additive_change": -1.0101594468229091
+          }
+        },
+        "order_ranks_one_based": [
+          2,
+          10
+        ],
+        "nominal_coverage": 0.95,
+        "continuous_binomial_reference_coverage": 0.98828125,
+        "log2_fold": {
+          "median": 0.6837319126219108,
+          "interval": [
+            -0.6023739380211921,
+            1.993563399211587
+          ]
+        },
+        "additive_change": {
+          "median": 3.4759166305260667,
+          "interval": [
+            -2.4650751954759436,
+            23.27769979034544
+          ]
+        },
+        "fold": {
+          "median": 1.606289478626743,
+          "interval": [
+            0.6586692305713434,
+            3.982193704279046
+          ]
+        },
+        "percent_change": {
+          "median": 60.628947862674295,
+          "interval": [
+            -34.13307694286566,
+            298.2193704279046
+          ]
+        },
+        "signs": {
+          "positive": 8,
+          "negative": 3,
+          "ties": 0
+        },
+        "point_direction": "increase",
+        "interval_direction": "includes_zero",
+        "ratios_at_or_below_lower_margin": 2,
+        "ratios_at_or_above_upper_margin": 7,
+        "magnitude_class": "inconclusive",
+        "two_sided_sign_p": 0.2265625
+      },
+      "completers_AR_vs_ULLS": {
+        "status": "completed",
+        "before_visit": "ULLS",
+        "after_visit": "AR",
+        "unit": "CPM",
+        "n_people": 9,
+        "people": {
+          "Subj_1": {
+            "before_library": "S12",
+            "after_library": "S23",
+            "before": 4.756879038542161,
+            "after": 16.72834215043256,
+            "ratio": 3.5166633447882014,
+            "log2_ratio": 1.8142072303138745,
+            "additive_change": 11.9714631118904
+          },
+          "Subj_2": {
+            "before_library": "S13",
+            "after_library": "S24",
+            "before": 10.899910416667794,
+            "after": 13.449949265513672,
+            "ratio": 1.2339504410005462,
+            "log2_ratio": 0.30328445286778677,
+            "additive_change": 2.550038848845878
+          },
+          "Subj_3": {
+            "before_library": "S14",
+            "after_library": "S25",
+            "before": 11.022220740642904,
+            "after": 23.505969720824854,
+            "ratio": 2.1325983460075215,
+            "log2_ratio": 1.0926122737948092,
+            "additive_change": 12.48374898018195
+          },
+          "Subj_6": {
+            "before_library": "S17",
+            "after_library": "S26",
+            "before": 5.537291373320487,
+            "after": 13.875131449431017,
+            "ratio": 2.5057614840865177,
+            "log2_ratio": 1.3252490953851406,
+            "additive_change": 8.33784007611053
+          },
+          "Subj_7": {
+            "before_library": "S18",
+            "after_library": "S27",
+            "before": 31.083262439393046,
+            "after": 7.824981726846824,
+            "ratio": 0.2517426136366534,
+            "log2_ratio": -1.989978646053917,
+            "additive_change": -23.258280712546224
+          },
+          "Subj_8": {
+            "before_library": "S19",
+            "after_library": "S28",
+            "before": 13.173145504776706,
+            "after": 12.071895230933093,
+            "ratio": 0.9164018742946178,
+            "log2_ratio": -0.12594768553243796,
+            "additive_change": -1.101250273843613
+          },
+          "Subj_9": {
+            "before_library": "S20",
+            "after_library": "S29",
+            "before": 19.18170506779078,
+            "after": 9.33567207771908,
+            "ratio": 0.4866966750205747,
+            "log2_ratio": -1.0389051763377515,
+            "additive_change": -9.8460329900717
+          },
+          "Subj_10": {
+            "before_library": "S21",
+            "after_library": "S30",
+            "before": 5.940906353510152,
+            "after": 13.886131711507744,
+            "ratio": 2.3373759634004667,
+            "log2_ratio": 1.2248898081082933,
+            "additive_change": 7.945225357997592
+          },
+          "Subj_11": {
+            "before_library": "S22",
+            "after_library": "S31",
+            "before": 7.379851572465517,
+            "after": 12.988244526374578,
+            "ratio": 1.7599601291215896,
+            "log2_ratio": 0.8155427458113725,
+            "additive_change": 5.6083929539090605
+          }
+        },
+        "order_ranks_one_based": [
+          2,
+          8
+        ],
+        "nominal_coverage": 0.95,
+        "continuous_binomial_reference_coverage": 0.9609375,
+        "log2_fold": {
+          "median": 0.8155427458113725,
+          "interval": [
+            -1.0389051763377515,
+            1.3252490953851406
+          ]
+        },
+        "additive_change": {
+          "median": 5.6083929539090605,
+          "interval": [
+            -9.8460329900717,
+            11.9714631118904
+          ]
+        },
+        "fold": {
+          "median": 1.7599601291215896,
+          "interval": [
+            0.4866966750205746,
+            2.5057614840865177
+          ]
+        },
+        "percent_change": {
+          "median": 75.99601291215896,
+          "interval": [
+            -51.33033249794254,
+            150.57614840865176
+          ]
+        },
+        "signs": {
+          "positive": 6,
+          "negative": 3,
+          "ties": 0
+        },
+        "point_direction": "increase",
+        "interval_direction": "includes_zero",
+        "ratios_at_or_below_lower_margin": 2,
+        "ratios_at_or_above_upper_margin": 5
+      },
+      "completers_AR_vs_baseline": {
+        "status": "completed",
+        "before_visit": "baseline",
+        "after_visit": "AR",
+        "unit": "CPM",
+        "n_people": 9,
+        "people": {
+          "Subj_1": {
+            "before_library": "S1",
+            "after_library": "S23",
+            "before": 7.221954234018105,
+            "after": 16.72834215043256,
+            "ratio": 2.3163179394900917,
+            "log2_ratio": 1.2118332922926827,
+            "additive_change": 9.506387916414456
+          },
+          "Subj_2": {
+            "before_library": "S2",
+            "after_library": "S24",
+            "before": 5.566367183797695,
+            "after": 13.449949265513672,
+            "ratio": 2.4162885453663776,
+            "log2_ratio": 1.2727927469281293,
+            "additive_change": 7.883582081715977
+          },
+          "Subj_3": {
+            "before_library": "S3",
+            "after_library": "S25",
+            "before": 4.864990675367248,
+            "after": 23.505969720824854,
+            "ratio": 4.831657713105573,
+            "log2_ratio": 2.27251825410498,
+            "additive_change": 18.640979045457605
+          },
+          "Subj_6": {
+            "before_library": "S6",
+            "after_library": "S26",
+            "before": 4.813351665650502,
+            "after": 13.875131449431017,
+            "ratio": 2.88263405901714,
+            "log2_ratio": 1.5273877030312168,
+            "additive_change": 9.061779783780516
+          },
+          "Subj_7": {
+            "before_library": "S7",
+            "after_library": "S27",
+            "before": 7.805562649047605,
+            "after": 7.824981726846824,
+            "ratio": 1.0024878511226334,
+            "log2_ratio": 0.0035847531576699383,
+            "additive_change": 0.019419077799218698
+          },
+          "Subj_8": {
+            "before_library": "S8",
+            "after_library": "S28",
+            "before": 9.697228874250639,
+            "after": 12.071895230933093,
+            "ratio": 1.2448809229395401,
+            "log2_ratio": 0.3160077502446945,
+            "additive_change": 2.3746663566824537
+          },
+          "Subj_9": {
+            "before_library": "S9",
+            "after_library": "S29",
+            "before": 8.044317554185403,
+            "after": 9.33567207771908,
+            "ratio": 1.1605300281640167,
+            "log2_ratio": 0.21478385221522403,
+            "additive_change": 1.291354523533677
+          },
+          "Subj_10": {
+            "before_library": "S10",
+            "after_library": "S30",
+            "before": 3.6985278385743903,
+            "after": 13.886131711507744,
+            "ratio": 3.7545024176052166,
+            "log2_ratio": 1.908621720730204,
+            "additive_change": 10.187603872933353
+          },
+          "Subj_11": {
+            "before_library": "S11",
+            "after_library": "S31",
+            "before": 8.390011019288426,
+            "after": 12.988244526374578,
+            "ratio": 1.5480604848450052,
+            "log2_ratio": 0.6304618406562307,
+            "additive_change": 4.598233507086151
+          }
+        },
+        "order_ranks_one_based": [
+          2,
+          8
+        ],
+        "nominal_coverage": 0.95,
+        "continuous_binomial_reference_coverage": 0.9609375,
+        "log2_fold": {
+          "median": 1.2118332922926827,
+          "interval": [
+            0.21478385221522403,
+            1.908621720730204
+          ]
+        },
+        "additive_change": {
+          "median": 7.883582081715977,
+          "interval": [
+            1.291354523533677,
+            10.187603872933353
+          ]
+        },
+        "fold": {
+          "median": 2.3163179394900917,
+          "interval": [
+            1.1605300281640167,
+            3.7545024176052166
+          ]
+        },
+        "percent_change": {
+          "median": 131.63179394900916,
+          "interval": [
+            16.053002816401673,
+            275.45024176052164
+          ]
+        },
+        "signs": {
+          "positive": 9,
+          "negative": 0,
+          "ties": 0
+        },
+        "point_direction": "increase",
+        "interval_direction": "increase",
+        "ratios_at_or_below_lower_margin": 0,
+        "ratios_at_or_above_upper_margin": 6
+      },
+      "completers_ULLS_vs_baseline": {
+        "status": "completed",
+        "before_visit": "baseline",
+        "after_visit": "ULLS",
+        "unit": "CPM",
+        "n_people": 9,
+        "people": {
+          "Subj_1": {
+            "before_library": "S1",
+            "after_library": "S12",
+            "before": 7.221954234018105,
+            "after": 4.756879038542161,
+            "ratio": 0.6586692305713434,
+            "log2_ratio": -0.6023739380211921,
+            "additive_change": -2.4650751954759436
+          },
+          "Subj_2": {
+            "before_library": "S2",
+            "after_library": "S13",
+            "before": 5.566367183797695,
+            "after": 10.899910416667794,
+            "ratio": 1.9581730878973833,
+            "log2_ratio": 0.9695082940603423,
+            "additive_change": 5.333543232870099
+          },
+          "Subj_3": {
+            "before_library": "S3",
+            "after_library": "S14",
+            "before": 4.864990675367248,
+            "after": 11.022220740642904,
+            "ratio": 2.2656201164888894,
+            "log2_ratio": 1.179905980310171,
+            "additive_change": 6.157230065275656
+          },
+          "Subj_6": {
+            "before_library": "S6",
+            "after_library": "S17",
+            "before": 4.813351665650502,
+            "after": 5.537291373320487,
+            "ratio": 1.150402413527404,
+            "log2_ratio": 0.20213860764607602,
+            "additive_change": 0.7239397076699854
+          },
+          "Subj_7": {
+            "before_library": "S7",
+            "after_library": "S18",
+            "before": 7.805562649047605,
+            "after": 31.083262439393046,
+            "ratio": 3.982193704279046,
+            "log2_ratio": 1.993563399211587,
+            "additive_change": 23.27769979034544
+          },
+          "Subj_8": {
+            "before_library": "S8",
+            "after_library": "S19",
+            "before": 9.697228874250639,
+            "after": 13.173145504776706,
+            "ratio": 1.3584443221460698,
+            "log2_ratio": 0.44195543577713237,
+            "additive_change": 3.4759166305260667
+          },
+          "Subj_9": {
+            "before_library": "S9",
+            "after_library": "S20",
+            "before": 8.044317554185403,
+            "after": 19.18170506779078,
+            "ratio": 2.3845037119165777,
+            "log2_ratio": 1.2536890285529754,
+            "additive_change": 11.137387513605377
+          },
+          "Subj_10": {
+            "before_library": "S10",
+            "after_library": "S21",
+            "before": 3.6985278385743903,
+            "after": 5.940906353510152,
+            "ratio": 1.606289478626743,
+            "log2_ratio": 0.6837319126219108,
+            "additive_change": 2.2423785149357616
+          },
+          "Subj_11": {
+            "before_library": "S11",
+            "after_library": "S22",
+            "before": 8.390011019288426,
+            "after": 7.379851572465517,
+            "ratio": 0.8795997473065795,
+            "log2_ratio": -0.1850809051551418,
+            "additive_change": -1.0101594468229091
+          }
+        },
+        "order_ranks_one_based": [
+          2,
+          8
+        ],
+        "nominal_coverage": 0.95,
+        "continuous_binomial_reference_coverage": 0.9609375,
+        "log2_fold": {
+          "median": 0.6837319126219108,
+          "interval": [
+            -0.1850809051551418,
+            1.2536890285529754
+          ]
+        },
+        "additive_change": {
+          "median": 3.4759166305260667,
+          "interval": [
+            -1.0101594468229091,
+            11.137387513605377
+          ]
+        },
+        "fold": {
+          "median": 1.606289478626743,
+          "interval": [
+            0.8795997473065795,
+            2.3845037119165777
+          ]
+        },
+        "percent_change": {
+          "median": 60.628947862674295,
+          "interval": [
+            -12.040025269342047,
+            138.45037119165778
+          ]
+        },
+        "signs": {
+          "positive": 7,
+          "negative": 2,
+          "ties": 0
+        },
+        "point_direction": "increase",
+        "interval_direction": "includes_zero",
+        "ratios_at_or_below_lower_margin": 1,
+        "ratios_at_or_above_upper_margin": 6
+      },
+      "leave_one_out_cpm": {
+        "status": "completed",
+        "unit": "median within-person log2 CPM ratio",
+        "by_omitted_participant": {
+          "Subj_1": 0.8266201033411266,
+          "Subj_2": 0.5628436741995215,
+          "Subj_3": 0.5628436741995215,
+          "Subj_4": 0.5628436741995215,
+          "Subj_5": 0.8266201033411266,
+          "Subj_6": 0.8266201033411266,
+          "Subj_7": 0.5628436741995215,
+          "Subj_8": 0.8266201033411266,
+          "Subj_9": 0.5628436741995215,
+          "Subj_10": 0.7057318649187374,
+          "Subj_11": 0.8266201033411266
+        },
+        "range": [
+          0.5628436741995215,
+          0.8266201033411266
+        ],
+        "point_sign_changed": false,
+        "point_sign_reversed": false
+      },
+      "median_of_ratios": {
+        "status": "completed",
+        "before_visit": "baseline",
+        "after_visit": "ULLS",
+        "unit": "RSEM expected counts divided by size factor",
+        "n_people": 11,
+        "people": {
+          "Subj_1": {
+            "before_library": "S1",
+            "after_library": "S12",
+            "before": 781.0479567365735,
+            "after": 586.8506567137545,
+            "ratio": 0.7513631546592515,
+            "log2_ratio": -0.4124177240416984,
+            "additive_change": -194.19730002281904
+          },
+          "Subj_2": {
+            "before_library": "S2",
+            "after_library": "S13",
+            "before": 714.1883435558183,
+            "after": 1310.8228892301581,
+            "ratio": 1.835402245160991,
+            "log2_ratio": 0.8760962775117807,
+            "additive_change": 596.6345456743398
+          },
+          "Subj_3": {
+            "before_library": "S3",
+            "after_library": "S14",
+            "before": 614.1994979683425,
+            "after": 1059.2202095601242,
+            "ratio": 1.7245540139056241,
+            "log2_ratio": 0.7862233154461633,
+            "additive_change": 445.0207115917817
+          },
+          "Subj_4": {
+            "before_library": "S4",
+            "after_library": "S15",
+            "before": 436.2346790187388,
+            "after": 5673.962367125429,
+            "ratio": 13.006674251318978,
+            "log2_ratio": 3.7011802133999536,
+            "additive_change": 5237.727688106691
+          },
+          "Subj_5": {
+            "before_library": "S5",
+            "after_library": "S16",
+            "before": 1165.6905877680606,
+            "after": 595.6365526060537,
+            "ratio": 0.5109731165853494,
+            "log2_ratio": -0.9686807050732941,
+            "additive_change": -570.0540351620069
+          },
+          "Subj_6": {
+            "before_library": "S6",
+            "after_library": "S17",
+            "before": 531.5472458623738,
+            "after": 636.3946717398807,
+            "ratio": 1.1972494951176054,
+            "log2_ratio": 0.2597238271867931,
+            "additive_change": 104.84742587750691
+          },
+          "Subj_7": {
+            "before_library": "S7",
+            "after_library": "S18",
+            "before": 842.9186810949953,
+            "after": 3192.4604782520605,
+            "ratio": 3.7873884514042184,
+            "log2_ratio": 1.92120339803091,
+            "additive_change": 2349.541797157065
+          },
+          "Subj_8": {
+            "before_library": "S8",
+            "after_library": "S19",
+            "before": 1179.1418778851203,
+            "after": 1468.007586359892,
+            "ratio": 1.2449796024485824,
+            "log2_ratio": 0.3161221055966956,
+            "additive_change": 288.86570847477174
+          },
+          "Subj_9": {
+            "before_library": "S9",
+            "after_library": "S20",
+            "before": 905.2108546437302,
+            "after": 2042.7489500906086,
+            "ratio": 2.2566553854400992,
+            "log2_ratio": 1.1741861209327473,
+            "additive_change": 1137.5380954468783
+          },
+          "Subj_10": {
+            "before_library": "S10",
+            "after_library": "S21",
+            "before": 477.24069150220004,
+            "after": 681.645858110928,
+            "ratio": 1.4283062409563743,
+            "log2_ratio": 0.5143053385697732,
+            "additive_change": 204.40516660872794
+          },
+          "Subj_11": {
+            "before_library": "S11",
+            "after_library": "S22",
+            "before": 1014.9555682021675,
+            "after": 774.8105546903512,
+            "ratio": 0.7633935700878068,
+            "log2_ratio": -0.38950105981607747,
+            "additive_change": -240.14501351181627
+          }
+        },
+        "order_ranks_one_based": [
+          2,
+          10
+        ],
+        "nominal_coverage": 0.95,
+        "continuous_binomial_reference_coverage": 0.98828125,
+        "log2_fold": {
+          "median": 0.5143053385697732,
+          "interval": [
+            -0.4124177240416984,
+            1.92120339803091
+          ]
+        },
+        "additive_change": {
+          "median": 288.86570847477174,
+          "interval": [
+            -240.14501351181627,
+            2349.541797157065
+          ]
+        },
+        "fold": {
+          "median": 1.4283062409563743,
+          "interval": [
+            0.7513631546592515,
+            3.787388451404218
+          ]
+        },
+        "percent_change": {
+          "median": 42.830624095637425,
+          "interval": [
+            -24.86368453407485,
+            278.7388451404218
+          ]
+        },
+        "signs": {
+          "positive": 8,
+          "negative": 3,
+          "ties": 0
+        },
+        "point_direction": "increase",
+        "interval_direction": "includes_zero",
+        "ratios_at_or_below_lower_margin": 3,
+        "ratios_at_or_above_upper_margin": 6,
+        "magnitude_class": "inconclusive",
+        "reference_gene_count": 20589,
+        "size_factors": {
+          "S1": 1.0486039851151292,
+          "S12": 0.9338150920180369,
+          "S2": 0.7056961998156852,
+          "S13": 0.8612910327367398,
+          "S3": 0.9475748546280933,
+          "S14": 1.0743752712881032,
+          "S4": 0.9802521912331303,
+          "S15": 1.648407126242267,
+          "S5": 0.9951182690949265,
+          "S16": 0.9703904125277579,
+          "S6": 1.0742224787067023,
+          "S17": 0.8076748955090118,
+          "S7": 1.155508854940459,
+          "S18": 1.0469291703902217,
+          "S8": 0.9345779508539888,
+          "S19": 0.9509487641419866,
+          "S9": 1.2151864887136536,
+          "S20": 1.0911766714657374,
+          "S10": 0.9764464939759895,
+          "S21": 0.9124972925439218,
+          "S11": 0.9025025613904937,
+          "S22": 1.069938961184267
+        },
+        "interval_scope": "descriptive order-statistic envelope; the 22 libraries share a fitted reference"
+      }
+    },
+    "errors": {},
+    "sensitivity": {
+      "normalization": {
+        "point_sign_changed": false,
+        "point_sign_reversed": false,
+        "cpm_magnitude_class": "inconclusive",
+        "size_factor_magnitude_class": "inconclusive",
+        "magnitude_class_changed": false
+      },
+      "single_deletion": {
+        "point_sign_changed": false,
+        "point_sign_reversed": false
+      },
+      "interpretation_stability": "stable"
+    },
+    "environment": {
+      "python": "3.13.12 | packaged by conda-forge | (main, Feb  5 2026, 05:53:46) [GCC 14.3.0]",
+      "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+      "provider": "local",
+      "cpu_requested": 1,
+      "cpu_affinity": [
+        0
+      ],
+      "gpu": "unused",
+      "cuda": "unused",
+      "run_policy": "one deterministic run; no random seeds or across-run SD",
+      "script_sha256": "9a5296938cc024d79a0cdee04e88831d07147c8549aa7eb9fa8b33e9836d73f1",
+      "versions": {
+        "numpy": "2.4.6",
+        "pandas": "2.3.2",
+        "scipy": "1.16.2",
+        "PyYAML": "6.0.2",
+        "pydeseq2": "0.5.4"
+      }
+    },
+    "design": {
+      "iteration": 138,
+      "experiment": "exp_138_paired_junb",
+      "hypothesis": "H138A",
+      "pursuit": "G3AO",
+      "gene": {
+        "symbol": "JUNB",
+        "ensembl": "ENSG00000171223"
+      },
+      "inputs": {
+        "family.soft.gz": "5d2338442292ef12cf84363f8918ee0e9497ce343436f6a83c865bfcdbdb7e83",
+        "counts.txt.gz": "48a5f3ae3b7c722eba58f4181b3d71653e643f685d5fcdb4093603af38b3038d"
+      },
+      "source_directory": "experiments/batch_137/storage/sources",
+      "roster": {
+        "baseline": 11,
+        "ULLS": 11,
+        "AR": 9,
+        "missing_AR": [
+          "Subj_4",
+          "Subj_5"
+        ]
+      },
+      "primary": {
+        "visits": [
+          "baseline",
+          "ULLS"
+        ],
+        "metric": "median within-person log2 fold in JUNB CPM among all submitted RSEM expected counts",
+        "absolute": "median within-person additive CPM change",
+        "ci": "exact central order statistics with coverage at least 0.95",
+        "order_ranks": [
+          2,
+          10
+        ],
+        "fold_margins": [
+          0.8,
+          1.25
+        ],
+        "sign_test": "two-sided binomial tail, retain ties in n, one primary p"
+      },
+      "recovery": {
+        "complete_people": 9,
+        "comparisons": [
+          [
+            "ULLS",
+            "AR"
+          ],
+          [
+            "baseline",
+            "AR"
+          ],
+          [
+            "baseline",
+            "ULLS"
+          ]
+        ],
+        "order_ranks": [
+          2,
+          8
+        ],
+        "inference": "descriptive, no tests"
+      },
+      "sensitivity": {
+        "normalization": "PyDESeq2 median of ratios on all 22 primary libraries, fractional counts, no DE fit",
+        "sign_and_magnitude_comparison": true,
+        "omitted_participants": "each primary person once using CPM",
+        "shared_reference_interval": "descriptive order-statistic envelope"
+      },
+      "compute": {
+        "provider": "local",
+        "cpu": 1,
+        "runs": 1,
+        "seeds": [],
+        "storage": "mounted CIFS"
+      }
+    },
+    "hypothesis": "H138A",
+    "inputs": {
+      "family.soft.gz": {
+        "bytes": 3787,
+        "expected_sha256": "5d2338442292ef12cf84363f8918ee0e9497ce343436f6a83c865bfcdbdb7e83",
+        "sha256": "5d2338442292ef12cf84363f8918ee0e9497ce343436f6a83c865bfcdbdb7e83"
+      },
+      "counts.txt.gz": {
+        "bytes": 2315124,
+        "expected_sha256": "48a5f3ae3b7c722eba58f4181b3d71653e643f685d5fcdb4093603af38b3038d",
+        "sha256": "48a5f3ae3b7c722eba58f4181b3d71653e643f685d5fcdb4093603af38b3038d"
+      }
+    },
+    "roster": {
+      "participants": [
+        "Subj_1",
+        "Subj_2",
+        "Subj_3",
+        "Subj_4",
+        "Subj_5",
+        "Subj_6",
+        "Subj_7",
+        "Subj_8",
+        "Subj_9",
+        "Subj_10",
+        "Subj_11"
+      ],
+      "libraries": 31,
+      "libraries_by_participant": {
+        "Subj_1": {
+          "baseline": "S1",
+          "ULLS": "S12",
+          "AR": "S23"
+        },
+        "Subj_2": {
+          "baseline": "S2",
+          "ULLS": "S13",
+          "AR": "S24"
+        },
+        "Subj_3": {
+          "baseline": "S3",
+          "ULLS": "S14",
+          "AR": "S25"
+        },
+        "Subj_4": {
+          "baseline": "S4",
+          "ULLS": "S15"
+        },
+        "Subj_5": {
+          "baseline": "S5",
+          "ULLS": "S16"
+        },
+        "Subj_6": {
+          "baseline": "S6",
+          "ULLS": "S17",
+          "AR": "S26"
+        },
+        "Subj_7": {
+          "baseline": "S7",
+          "ULLS": "S18",
+          "AR": "S27"
+        },
+        "Subj_8": {
+          "baseline": "S8",
+          "ULLS": "S19",
+          "AR": "S28"
+        },
+        "Subj_9": {
+          "baseline": "S9",
+          "ULLS": "S20",
+          "AR": "S29"
+        },
+        "Subj_10": {
+          "baseline": "S10",
+          "ULLS": "S21",
+          "AR": "S30"
+        },
+        "Subj_11": {
+          "baseline": "S11",
+          "ULLS": "S22",
+          "AR": "S31"
+        }
+      },
+      "missing_visits": {
+        "Subj_4": [
+          "AR"
+        ],
+        "Subj_5": [
+          "AR"
+        ]
+      },
+      "actual": {
+        "baseline": 11,
+        "ULLS": 11,
+        "AR": 9,
+        "complete_triplets": 9,
+        "no_AR": [
+          "Subj_4",
+          "Subj_5"
+        ]
+      },
+      "predicted": {
+        "baseline": 11,
+        "ULLS": 11,
+        "AR": 9,
+        "no_AR": [
+          "Subj_4",
+          "Subj_5"
+        ],
+        "complete_triplets": 9
+      },
+      "matches_prediction": true
+    },
+    "matrix": {
+      "row_key_header": "symbol",
+      "library_columns": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S10",
+        "S11",
+        "S12",
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17",
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23",
+        "S24",
+        "S25",
+        "S26",
+        "S27",
+        "S28",
+        "S29",
+        "S30",
+        "S31"
+      ],
+      "dimensions": {
+        "rows": 58381,
+        "libraries": 31
+      },
+      "nonfinite_entries": 0,
+      "negative_entries": 0,
+      "fractional_entries": 225424,
+      "duplicate_row_keys": 0,
+      "rows_without_symbol_separator": 0,
+      "library_sums": {
+        "S1": 113405592.65,
+        "S2": 90543793.35000001,
+        "S3": 119630239.57,
+        "S4": 118218297.74999999,
+        "S5": 101654187.47999999,
+        "S6": 118628357.05000001,
+        "S7": 124782804.75,
+        "S8": 113640712.65,
+        "S9": 136742488.42,
+        "S10": 125996077.45,
+        "S11": 109177448.98,
+        "S12": 115203686.19,
+        "S13": 103578832.92999999,
+        "S14": 103245981.61999999,
+        "S15": 119659184.56999998,
+        "S16": 110009255.05000001,
+        "S17": 92825167.64,
+        "S18": 107526679.56,
+        "S19": 105973170.91,
+        "S20": 116204476.72000001,
+        "S21": 104697829.41999999,
+        "S22": 112332882.55999997,
+        "S23": 145798070.01,
+        "S24": 114346156.22999999,
+        "S25": 101378502.07000001,
+        "S26": 121792720.03000002,
+        "S27": 123706359.16999999,
+        "S28": 112741203.75999999,
+        "S29": 102188679.30000001,
+        "S30": 139131619.96,
+        "S31": 103863150.81000002
+      },
+      "zero_rows_per_library": {
+        "S1": 29986,
+        "S2": 31728,
+        "S3": 31443,
+        "S4": 30936,
+        "S5": 29877,
+        "S6": 30297,
+        "S7": 30442,
+        "S8": 30926,
+        "S9": 30320,
+        "S10": 31691,
+        "S11": 30831,
+        "S12": 30983,
+        "S13": 31485,
+        "S14": 30099,
+        "S15": 28798,
+        "S16": 30205,
+        "S17": 31415,
+        "S18": 30881,
+        "S19": 31241,
+        "S20": 30528,
+        "S21": 30924,
+        "S22": 30059,
+        "S23": 31183,
+        "S24": 31041,
+        "S25": 29058,
+        "S26": 29704,
+        "S27": 30474,
+        "S28": 30481,
+        "S29": 30497,
+        "S30": 30837,
+        "S31": 31113
+      },
+      "median_library_sum": 113405592.65,
+      "min_library_sum": 90543793.35000001,
+      "max_library_sum": 145798070.01,
+      "denominator": "sum of all submitted rows, fractional counts retained"
+    },
+    "target": {
+      "symbol": "JUNB",
+      "ensembl": "ENSG00000171223",
+      "submitted_row_key": "ENSG00000171223.5|JUNB"
+    },
+    "libraries": {
+      "S1": {
+        "subject": "Subj_1",
+        "visit": "baseline",
+        "gsm": "GSM6456083",
+        "expected_count": 819.01,
+        "all_row_expected_count_sum": 113405592.65,
+        "cpm": 7.221954234018105,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S2": {
+        "subject": "Subj_2",
+        "visit": "baseline",
+        "gsm": "GSM6456084",
+        "expected_count": 504.0,
+        "all_row_expected_count_sum": 90543793.35000001,
+        "cpm": 5.566367183797695,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S3": {
+        "subject": "Subj_3",
+        "visit": "baseline",
+        "gsm": "GSM6456085",
+        "expected_count": 582.0,
+        "all_row_expected_count_sum": 119630239.57,
+        "cpm": 4.864990675367248,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S4": {
+        "subject": "Subj_4",
+        "visit": "baseline",
+        "gsm": "GSM6456086",
+        "expected_count": 427.62,
+        "all_row_expected_count_sum": 118218297.74999999,
+        "cpm": 3.6172065419542894,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S5": {
+        "subject": "Subj_5",
+        "visit": "baseline",
+        "gsm": "GSM6456087",
+        "expected_count": 1160.0,
+        "all_row_expected_count_sum": 101654187.47999999,
+        "cpm": 11.411236750362347,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S6": {
+        "subject": "Subj_6",
+        "visit": "baseline",
+        "gsm": "GSM6456088",
+        "expected_count": 571.0,
+        "all_row_expected_count_sum": 118628357.05000001,
+        "cpm": 4.813351665650502,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S7": {
+        "subject": "Subj_7",
+        "visit": "baseline",
+        "gsm": "GSM6456089",
+        "expected_count": 974.0,
+        "all_row_expected_count_sum": 124782804.75,
+        "cpm": 7.805562649047605,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S8": {
+        "subject": "Subj_8",
+        "visit": "baseline",
+        "gsm": "GSM6456090",
+        "expected_count": 1102.0,
+        "all_row_expected_count_sum": 113640712.65,
+        "cpm": 9.697228874250639,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S9": {
+        "subject": "Subj_9",
+        "visit": "baseline",
+        "gsm": "GSM6456091",
+        "expected_count": 1100.0,
+        "all_row_expected_count_sum": 136742488.42,
+        "cpm": 8.044317554185403,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S10": {
+        "subject": "Subj_10",
+        "visit": "baseline",
+        "gsm": "GSM6456092",
+        "expected_count": 466.0,
+        "all_row_expected_count_sum": 125996077.45,
+        "cpm": 3.6985278385743903,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S11": {
+        "subject": "Subj_11",
+        "visit": "baseline",
+        "gsm": "GSM6456093",
+        "expected_count": 916.0,
+        "all_row_expected_count_sum": 109177448.98,
+        "cpm": 8.390011019288426,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S12": {
+        "subject": "Subj_1",
+        "visit": "ULLS",
+        "gsm": "GSM6456094",
+        "expected_count": 548.01,
+        "all_row_expected_count_sum": 115203686.19,
+        "cpm": 4.756879038542161,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S13": {
+        "subject": "Subj_2",
+        "visit": "ULLS",
+        "gsm": "GSM6456095",
+        "expected_count": 1129.0,
+        "all_row_expected_count_sum": 103578832.92999999,
+        "cpm": 10.899910416667794,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S14": {
+        "subject": "Subj_3",
+        "visit": "ULLS",
+        "gsm": "GSM6456096",
+        "expected_count": 1138.0,
+        "all_row_expected_count_sum": 103245981.61999999,
+        "cpm": 11.022220740642904,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S15": {
+        "subject": "Subj_4",
+        "visit": "ULLS",
+        "gsm": "GSM6456097",
+        "expected_count": 9353.0,
+        "all_row_expected_count_sum": 119659184.56999998,
+        "cpm": 78.16366151591602,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S16": {
+        "subject": "Subj_5",
+        "visit": "ULLS",
+        "gsm": "GSM6456098",
+        "expected_count": 578.0,
+        "all_row_expected_count_sum": 110009255.05000001,
+        "cpm": 5.254103391003737,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S17": {
+        "subject": "Subj_6",
+        "visit": "ULLS",
+        "gsm": "GSM6456099",
+        "expected_count": 514.0,
+        "all_row_expected_count_sum": 92825167.64,
+        "cpm": 5.537291373320487,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S18": {
+        "subject": "Subj_7",
+        "visit": "ULLS",
+        "gsm": "GSM6456100",
+        "expected_count": 3342.28,
+        "all_row_expected_count_sum": 107526679.56,
+        "cpm": 31.083262439393046,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S19": {
+        "subject": "Subj_8",
+        "visit": "ULLS",
+        "gsm": "GSM6456101",
+        "expected_count": 1396.0,
+        "all_row_expected_count_sum": 105973170.91,
+        "cpm": 13.173145504776706,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S20": {
+        "subject": "Subj_9",
+        "visit": "ULLS",
+        "gsm": "GSM6456102",
+        "expected_count": 2229.0,
+        "all_row_expected_count_sum": 116204476.72000001,
+        "cpm": 19.18170506779078,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S21": {
+        "subject": "Subj_10",
+        "visit": "ULLS",
+        "gsm": "GSM6456103",
+        "expected_count": 622.0,
+        "all_row_expected_count_sum": 104697829.41999999,
+        "cpm": 5.940906353510152,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S22": {
+        "subject": "Subj_11",
+        "visit": "ULLS",
+        "gsm": "GSM6456104",
+        "expected_count": 829.0,
+        "all_row_expected_count_sum": 112332882.55999997,
+        "cpm": 7.379851572465517,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S23": {
+        "subject": "Subj_1",
+        "visit": "AR",
+        "gsm": "GSM6456105",
+        "expected_count": 2438.96,
+        "all_row_expected_count_sum": 145798070.01,
+        "cpm": 16.72834215043256,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S24": {
+        "subject": "Subj_2",
+        "visit": "AR",
+        "gsm": "GSM6456106",
+        "expected_count": 1537.95,
+        "all_row_expected_count_sum": 114346156.22999999,
+        "cpm": 13.449949265513672,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S25": {
+        "subject": "Subj_3",
+        "visit": "AR",
+        "gsm": "GSM6456107",
+        "expected_count": 2383.0,
+        "all_row_expected_count_sum": 101378502.07000001,
+        "cpm": 23.505969720824854,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S26": {
+        "subject": "Subj_6",
+        "visit": "AR",
+        "gsm": "GSM6456108",
+        "expected_count": 1689.89,
+        "all_row_expected_count_sum": 121792720.03000002,
+        "cpm": 13.875131449431017,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S27": {
+        "subject": "Subj_7",
+        "visit": "AR",
+        "gsm": "GSM6456109",
+        "expected_count": 968.0,
+        "all_row_expected_count_sum": 123706359.16999999,
+        "cpm": 7.824981726846824,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S28": {
+        "subject": "Subj_8",
+        "visit": "AR",
+        "gsm": "GSM6456110",
+        "expected_count": 1361.0,
+        "all_row_expected_count_sum": 112741203.75999999,
+        "cpm": 12.071895230933093,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S29": {
+        "subject": "Subj_9",
+        "visit": "AR",
+        "gsm": "GSM6456111",
+        "expected_count": 954.0,
+        "all_row_expected_count_sum": 102188679.30000001,
+        "cpm": 9.33567207771908,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S30": {
+        "subject": "Subj_10",
+        "visit": "AR",
+        "gsm": "GSM6456112",
+        "expected_count": 1932.0,
+        "all_row_expected_count_sum": 139131619.96,
+        "cpm": 13.886131711507744,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      },
+      "S31": {
+        "subject": "Subj_11",
+        "visit": "AR",
+        "gsm": "GSM6456113",
+        "expected_count": 1349.0,
+        "all_row_expected_count_sum": 103863150.81000002,
+        "cpm": 12.988244526374578,
+        "count_gt_0": true,
+        "cpm_ge_1": true
+      }
+    },
+    "recovery_cpm_triplets": {
+      "Subj_1": {
+        "baseline": 7.221954234018105,
+        "ULLS": 4.756879038542161,
+        "AR": 16.72834215043256
+      },
+      "Subj_2": {
+        "baseline": 5.566367183797695,
+        "ULLS": 10.899910416667794,
+        "AR": 13.449949265513672
+      },
+      "Subj_3": {
+        "baseline": 4.864990675367248,
+        "ULLS": 11.022220740642904,
+        "AR": 23.505969720824854
+      },
+      "Subj_6": {
+        "baseline": 4.813351665650502,
+        "ULLS": 5.537291373320487,
+        "AR": 13.875131449431017
+      },
+      "Subj_7": {
+        "baseline": 7.805562649047605,
+        "ULLS": 31.083262439393046,
+        "AR": 7.824981726846824
+      },
+      "Subj_8": {
+        "baseline": 9.697228874250639,
+        "ULLS": 13.173145504776706,
+        "AR": 12.071895230933093
+      },
+      "Subj_9": {
+        "baseline": 8.044317554185403,
+        "ULLS": 19.18170506779078,
+        "AR": 9.33567207771908
+      },
+      "Subj_10": {
+        "baseline": 3.6985278385743903,
+        "ULLS": 5.940906353510152,
+        "AR": 13.886131711507744
+      },
+      "Subj_11": {
+        "baseline": 8.390011019288426,
+        "ULLS": 7.379851572465517,
+        "AR": 12.988244526374578
+      }
+    },
+    "scope": {
+      "unit": "one person, paired observed biopsies",
+      "cpm": "JUNB expected counts per million expected counts across all deposited rows",
+      "primary_inference": "population inference assumes independent representative people; continuous differences give the stated reference coverage",
+      "recovery": "descriptive, conditional on observed triplets"
+    },
+    "finished_utc": "2026-11-21T10:45:13.877957+00:00"
+  }
+}
